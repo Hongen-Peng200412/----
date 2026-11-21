@@ -1,4 +1,4 @@
-"""直接运行可将论文草稿.md 转换成 Nature Article 初次投稿用 Word."""
+"""将 Markdown 按作者确认的 Nature 版式编译为 Word."""
 
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ from TOOLS.word.manuscript_conversion import markdown_to_word
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Markdown → Nature Article Word")
+    parser = argparse.ArgumentParser(description="Markdown → Nature 版 Word（按作者确认的 Results 样稿排版）")
     parser.add_argument("source", nargs="?", type=Path, default=ROOT / "论文草稿.md")
     parser.add_argument("--output", type=Path, help="输出 DOCX；默认与输入同名，加 .nature.docx")
     parser.add_argument("--bib", type=Path, help="BibTeX 文献库；默认输入旁的 references.bib")

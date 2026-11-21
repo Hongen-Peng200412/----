@@ -1,4 +1,4 @@
-"""在 Markdown、Nature Article 投稿用 Word 和表格文件之间保留可编辑结构."""
+"""在 Markdown、论文 Word 版式和表格文件之间保留可编辑结构."""
 
 from __future__ import annotations
 
@@ -569,7 +569,7 @@ def _append_bibliography(document: dict, original: dict, pandoc: str,
         })
 
 
-def _format_content_paragraphs(document, body_spacing: float, body_size: float) -> None:
+def _format_content_paragraphs(document, body_spacing: float, body_size: float, *, center_authors: bool) -> None:
     """设置论文开头和正文段落节奏, 并使块级公式保持独立、居中."""
     from docx.enum.text import WD_ALIGN_PARAGRAPH
     from docx.oxml.ns import qn
@@ -578,9 +578,9 @@ def _format_content_paragraphs(document, body_spacing: float, body_size: float) 
     for paragraph in document.paragraphs:
         paragraph_format = paragraph.paragraph_format
         if paragraph.style.name in FRONT_MATTER_STYLES:
-            # 四种开头样式在两种版式中共用原稿格式, 不继承正文缩进或章节标题层级.
+            # 署名对齐取决于版式, 四种开头段落均独立于章节大纲和正文缩进.
             is_title = paragraph.style.name == "Manuscript Title"
-            paragraph.alignment = (WD_ALIGN_PARAGRAPH.CENTER if paragraph.style.name == "Manuscript Authors"
+            paragraph.alignment = (WD_ALIGN_PARAGRAPH.CENTER if center_authors and paragraph.style.name == "Manuscript Authors"
                                    else WD_ALIGN_PARAGRAPH.JUSTIFY)
             paragraph_format.first_line_indent = Pt(0)
             paragraph_format.left_indent = Pt(0)
@@ -760,7 +760,7 @@ def _repair_underbraces(document) -> None:
 
 
 def _apply_nature_layout(path: Path, image_align: str, image_size: str) -> None:
-    """设置 Nature 初次投稿需要的字体、双倍行距、行号和表格分页."""
+    """按作者确认的 Results 参考稿设置 Nature 版的页面、正文和章节样式."""
     from docx import Document
     from docx.enum.text import WD_ALIGN_PARAGRAPH
     from docx.oxml import OxmlElement
@@ -778,11 +778,7 @@ def _apply_nature_layout(path: Path, image_align: str, image_size: str) -> None:
         sect_pr = section._sectPr
         for old in sect_pr.findall(qn("w:lnNumType")):
             sect_pr.remove(old)
-        numbering = OxmlElement("w:lnNumType")
-        numbering.set(qn("w:countBy"), "1")
-        numbering.set(qn("w:start"), "1")
-        numbering.set(qn("w:restart"), "continuous")
-        sect_pr.append(numbering)
+    document.styles["Normal"].paragraph_format.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
     for style in document.styles:
         if style.type != 1:
             continue
@@ -794,19 +790,24 @@ def _apply_nature_layout(path: Path, image_align: str, image_size: str) -> None:
         style.paragraph_format.space_after = Pt(6)
     if "Image Caption" in document.styles:
         document.styles["Image Caption"].font.italic = False
-    for level, size in ((1, 14), (2, 12), (3, 12), (4, 12), (5, 12), (6, 12)):
+    for level in range(1, 7):
         name = f"Heading {level}"
         if name not in document.styles:
             continue
         style = document.styles[name]
-        style.font.size = Pt(size)
-        style.font.bold = level <= 3
-        style.font.italic = level >= 4
-        style.paragraph_format.space_before = Pt(12 if level <= 2 else 9)
-        style.paragraph_format.space_after = Pt(6)
+        # Pandoc 的标题带有西文字体主题, Word 对主题的优先级高于同一样式中指定的字体名.
+        for attribute in ("w:asciiTheme", "w:hAnsiTheme"):
+            style.element.rPr.rFonts.attrib.pop(qn(attribute), None)
+        style.font.bold = level <= 2
+        style.font.italic = level >= 3
+        style.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+        style.paragraph_format.first_line_indent = Pt(0)
+        # 三级标题以参考稿中的独立斜体段为样例, 保留 Word 大纲层级, 段前与普通正文相同.
+        if level <= 2:
+            style.paragraph_format.space_before = Pt(12)
+        elif level >= 4:
+            style.paragraph_format.space_before = Pt(9)
     for paragraph in document.paragraphs:
-        if paragraph._p.find(qn("m:oMathPara")) is None:
-            paragraph.paragraph_format.line_spacing = 2
         if paragraph.style.name == "Table Caption":
             paragraph.paragraph_format.keep_with_next = True
         for run in paragraph.runs:
@@ -817,7 +818,7 @@ def _apply_nature_layout(path: Path, image_align: str, image_size: str) -> None:
             if paragraph.style.name == "Table Caption":
                 run.font.bold = True
                 run.font.italic = False
-    _format_content_paragraphs(document, 2.0, 12)
+    _format_content_paragraphs(document, 2.0, 12, center_authors=False)
     # 图注使用 12 pt 单倍行距, 给竖幅多面板图留出可读宽度; 正文仍为 12 pt 双倍行距.
     for paragraph in document.paragraphs:
         if paragraph.style.name in ("Figure Caption", "Image Caption"):
@@ -970,7 +971,7 @@ def _apply_operation_layout(path: Path, reference: Path, image_align: str, image
         style.paragraph_format.alignment = (
             WD_ALIGN_PARAGRAPH.CENTER if level == 1 else WD_ALIGN_PARAGRAPH.LEFT
         )
-    _format_content_paragraphs(document, 1.5, 10.5)
+    _format_content_paragraphs(document, 1.5, 10.5, center_authors=True)
     # 表格单元格不继承正文两字首行缩进和 1.5 倍行距, 防止短标签及数值被挤成多行.
     for table in document.tables:
         wide_table = len(table.columns) >= 7

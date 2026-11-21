@@ -1,4 +1,4 @@
-"""核对论文开头在两种 Word 版式、回转及 Word 手工修改中的保留行为."""
+"""核对两种 Word 版式的论文开头、标题层级和从 Word 回转的正文."""
 
 from __future__ import annotations
 
@@ -29,7 +29,8 @@ def main() -> None:
         text = text.replace("*", r"\*")
         blocks.append(f'::: {{custom-style="{style}"}}\n' + (f"**{text}**" if index == 0 else text) + "\n:::")
     front = "\n\n".join(blocks) + "\n\n"
-    body = "# Abstract\n\nBody with $x^2$ and **emphasis**.\n\n# Introduction\n\nNext paragraph.\n"
+    body = ("# Abstract\n\nBody with $x^2$ and **emphasis**.\n\n# Results\n\n"
+            "## A section\n\n### A subsection\n\nNext paragraph.\n")
     TEMP_ROOT.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="front_matter_test_", dir=TEMP_ROOT) as folder:
         work = Path(folder)
@@ -54,13 +55,28 @@ def main() -> None:
                 assert fmt.line_spacing == (2.0 if index == 0 else 1.5)
                 assert fmt.keep_together is True
                 assert fmt.keep_with_next == (index != 3)
-                assert paragraph.alignment == (WD_ALIGN_PARAGRAPH.CENTER if index == 1 else WD_ALIGN_PARAGRAPH.JUSTIFY)
+                centered = profile == "operation" and index == 1
+                assert paragraph.alignment == (WD_ALIGN_PARAGRAPH.CENTER if centered else WD_ALIGN_PARAGRAPH.JUSTIFY)
                 assert all(run.font.name == "Times New Roman" for run in paragraph.runs)
                 assert all(run.font.size == Pt(14 if index == 0 else 12) for run in paragraph.runs)
                 assert all(run.font.superscript is not True for run in paragraph.runs)
             assert all(run.bold for run in actual.paragraphs[0].runs)
             if profile == "operation":
                 assert actual.paragraphs[5].paragraph_format.first_line_indent == Pt(21)
+            else:
+                assert actual.styles["Normal"].paragraph_format.alignment == WD_ALIGN_PARAGRAPH.JUSTIFY
+                assert not actual._element.xpath(".//w:sectPr/w:lnNumType")
+                ordinary = actual.paragraphs[5].paragraph_format
+                assert ordinary.first_line_indent == Pt(24) and ordinary.line_spacing == 2.0
+                assert ordinary.space_after == Pt(6)
+                for level, paragraph in enumerate(actual.paragraphs[6:9], start=1):
+                    style = paragraph.style
+                    assert style.name == f"Heading {level}" and style.font.size == Pt(12)
+                    assert style.font.bold == (level <= 2) and style.font.italic == (level == 3)
+                    assert style.paragraph_format.alignment == WD_ALIGN_PARAGRAPH.JUSTIFY
+                    assert style.paragraph_format.space_before == Pt(0 if level == 3 else 12)
+                    assert style.paragraph_format.line_spacing == 2.0
+                    assert paragraph.paragraph_format.keep_with_next
             first = work / f"{profile}_first.md"
             word_to_markdown(word, first)
             returned = first.read_text(encoding="utf-8")
@@ -68,6 +84,9 @@ def main() -> None:
             assert r"Yang\*" in returned and r"\*Corresponding author:" in returned
             rebuilt = work / f"{profile}_rebuilt.docx"
             markdown_to_word(first, rebuilt, profile=profile, reference=reference)
+            headings = [(p.style.name, p.text) for p in Document(rebuilt).paragraphs if p.style.name.startswith("Heading ")]
+            assert headings == [("Heading 1", "Abstract"), ("Heading 1", "Results"),
+                                ("Heading 2", "A section"), ("Heading 3", "A subsection")]
             second = work / f"{profile}_second.md"
             word_to_markdown(rebuilt, second)
             assert first.read_bytes() == second.read_bytes(), "两次回转内容不一致"

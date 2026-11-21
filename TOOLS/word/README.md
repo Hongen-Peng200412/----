@@ -1,6 +1,6 @@
 # 论文草稿与 Word 双向转换
 
-这组工具提供两种 Markdown → Word 版式：Nature 主刊 Article 初次投稿版，以及参照 `D:/OneDrive/Operation.docx` 的阅读版。两者都能用同一个 `word_to_md.py` 转回 Markdown，并保留图表、公式与引用。运行入口统一位于 `TOOLS/word/`；固定依赖位于 `TOOLS/runtime/.manuscript_deps/`。脚本从自身位置定位项目根，迁移后不在旧目录保留转发入口。PPT 图集导图需要本机安装 Microsoft PowerPoint。
+这组工具将 Markdown 编译为两种 Word 版式。Nature 版采用作者确认的 `main_1119.docx` Results 段落和标题格式，Operation 阅读版参照 `D:/OneDrive/Operation.docx`。两种 Word 都能用 `word_to_md.py` 转回 Markdown，保留图表、公式与引用。运行入口位于 `TOOLS/word/`，固定依赖位于 `TOOLS/runtime/.manuscript_deps/`。脚本从自身位置定位项目根。PPT 图集导图需要本机安装 Microsoft PowerPoint。
 
 ## 文件与产物
 
@@ -92,7 +92,7 @@ MOE Frontiers Science Center for Nonlinear Expectations, Research Center for Mat
 # Abstract
 ```
 
-四种段落在 Nature 与 Operation 中共用 Times New Roman 字体和零首行缩进。标题为 14 磅粗体、双倍行距; 其余三段为 12 磅、1.5 倍行距。作者居中, 标题、单位和通讯信息两端对齐; 段前为零、段后为 6 磅。每段内部不拆页, 前三段与下段保持同页, 通讯信息不强制与 Abstract 同页; 不额外插入标题页或分页符。四种样式不占章节标题层级。
+四种段落均使用 Times New Roman，首行顶格、段前 0 磅、段后 6 磅。论文题名用 14 磅粗体、双倍行距，署名、单位和通讯信息用 12 磅、1.5 倍行距。Nature 版四段都两端对齐。Operation 版署名居中，其余三段两端对齐。每段内部不拆页，前三段与下段保持同页，通讯信息可与 Abstract 分页。四种样式独立于章节标题层级。
 
 `\*` 表示普通星号, 不会变成列表标记、斜体或上标。`xxx` 是作者保留的署名占位符。Word 回转保留四种 `custom-style` 和 Word 中实际保存的文字, 再次编译恢复相同格式; Word 中修改署名后回转, 不从旧 Markdown 或老板文档恢复原署名。
 
@@ -261,7 +261,19 @@ $$
 
 行内 `$...$` 和块级 `$$...$$` 公式转换为 Word 可编辑公式。多行公式保留明确的换行和对齐点；下括号使用 Word 可伸展的原生公式结构。极长的独立公式才缩小字号，其余公式沿用正文大小。Markdown 中相邻的正文行各自成为 Word 段落，段间留白，正文首行缩进两个汉字宽度。
 
-Nature 版采用 A4、四边 2.54 cm 页边距、12 磅正文、双倍行距、连续行号和 6 磅段后间距；图注为 12 磅单倍行距，以保留图内文字的可读尺寸；表格另起一页，表题与表体同页。这些版式参照 [Nature 的格式指南](https://www.nature.com/nature/for-authors/formatting-guide)；其中 A4、页边距与图注行距是本工具的排版选择，并非 Nature 对初次投稿的硬性规定。Operation 版沿用 `D:/OneDrive/Operation.docx` 的 A4 页面和标题层级；该模板四边页边距现为 2.54 cm。阅读版正文为 10.5 磅、1.5 倍行距和 6 磅段后间距，图注与表注使用华文仿宋、9 磅、单倍行距。一级至六级标题均有明确样式，但默认不显示模板中的自动章节编号。两种版式仅改变 Word 的排版，不改写原稿内容。
+### Nature 与 Operation 的正文和标题
+
+Nature 版使用 A4 纸，四边页边距 2.54 cm，关闭行号。普通正文使用 Times New Roman 12 磅、双倍行距、两端对齐，首行缩进两字（24 磅），段前 0 磅、段后 6 磅。独立公式居中，图注两端对齐、12 磅单倍行距。表格另起一页，表题与表体同页。
+
+Markdown 中的井号数决定 Word 的标题级别。前三个级别都用 12 磅、双倍行距、两端对齐、首行顶格、段后 6 磅，并与下段同页。下表中的参考稿文字只用于辨认样式。编译时保留输入稿的标题文字与层级。
+
+| Markdown | Word 样式 | 字形 | 段前 | 参考稿示例 |
+| --- | --- | --- | --- | --- |
+| `#` | 标题 1 | 粗体 | 12 磅 | Results |
+| `##` | 标题 2 | 粗体 | 12 磅 | Overview of LigandSeek |
+| `###` | 标题 3 | 斜体 | 0 磅 | LigandSeek assign ligand types and builds ligand structures accurately. |
+
+Operation 版沿用 `D:/OneDrive/Operation.docx` 的 A4 页面和标题层级，四边页边距为 2.54 cm。阅读版正文为 10.5 磅、1.5 倍行距和 6 磅段后间距，图注与表注使用华文仿宋、9 磅、单倍行距。一级至六级标题均有独立样式，默认隐藏模板中的自动章节编号。
 
 Operation 版式文件若被 Word 独占锁定，转换器会从当前打开的文档读取临时版式副本，不会保存或关闭该文档。若有多个同名文档同时打开，无法确定使用哪一份时会提示关闭多余文档，或用 `--reference` 指定另一份可读取的版式文件。
 

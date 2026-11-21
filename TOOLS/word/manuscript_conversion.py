@@ -1584,7 +1584,7 @@ def _export_images(document: dict, media_root: Path, destination: Path) -> dict[
 
 
 def _normalize_equation_spacing(document: dict) -> None:
-    """消除 Word 公式回读时在隐形定界符旁累积的空白命令."""
+    """规范 Word 回读中的范数定界符、空集以及混进黑板体的标点."""
     def normalize(node: dict):
         if node.get("t") != "Math":
             return node
@@ -1597,6 +1597,13 @@ def _normalize_equation_spacing(document: dict) -> None:
             r"(\\(?:left|right)\.)(?:\s*\\\s*)*\\parallel\s*",
             r"\1\\parallel", expression,
         )
+        # Word 的双竖线定界符回读时可被拆成隐形定界符与普通的平行符号.
+        expression = re.sub(
+            r"\\left\.\s*\\parallel\s*(.*?)\s*\\right\.\s*\\parallel",
+            lambda match: r"\left\lVert " + match.group(1) + r" \right\rVert", expression,
+        )
+        expression = re.sub(r"\\varnothing\b", r"\\emptyset", expression)
+        expression = re.sub(r"\\mathbb\{([=()\s]+)([A-Z])\}", r"\1\\mathbb{\2}", expression)
         expression = re.sub(r"(\\parallel)\s+(?=\\mathbf)", r"\1", expression)
         expression = re.sub(r"(\\right\.)(?:\s*\\\s*)+$", r"\1", expression)
         node["c"][1] = expression
@@ -1634,6 +1641,8 @@ def _normalize_group_char_underbraces(document: dict) -> None:
         if base is None:
             return None
         value = base[0]
+        if value == "︸":
+            return r"\underbrace{" + upper[0] + "}_{" + label[0] + "}", body[1]
         while value.startswith(r"\overset{}"):
             nested = braced(value, len(r"\overset{}"))
             if nested is None:
@@ -1700,6 +1709,84 @@ def same_image_pixels(left: bytes, right: bytes) -> bool:
     from PIL import Image
     with Image.open(BytesIO(left)) as first, Image.open(BytesIO(right)) as second:
         return first.size == second.size and first.convert('RGBA').tobytes() == second.convert('RGBA').tobytes()
+
+
+def _comparable_caption(markup: str, style, document) -> bytes:
+    """比较 Word 保存前后的图注, 合并同样式文字运行并忽略等于继承值的直接格式."""
+    from docx.oxml.ns import qn
+    from lxml import etree
+
+    caption = etree.fromstring(markup.encode("utf-8"))
+    defaults = document.styles.element.find("./" + qn("w:docDefaults") + "/" + qn("w:rPrDefault") + "/" + qn("w:rPr"))
+    style_chain = []
+    while style is not None:
+        style_chain.append(style)
+        style = style.base_style
+    fonts = {}
+    size = None
+    inherited_indent = 0
+    run_defaults = [defaults] + [item.element.find(qn("w:rPr")) for item in reversed(style_chain)]
+    for properties in run_defaults:
+        if properties is None:
+            continue
+        family = properties.find(qn("w:rFonts"))
+        if family is not None:
+            fonts.update(family.attrib)
+        point_size = properties.find(qn("w:sz"))
+        if point_size is not None:
+            size = point_size.get(qn("w:val"))
+    for item in reversed(style_chain):
+        first_line = item.paragraph_format.first_line_indent
+        if first_line is not None:
+            inherited_indent = first_line.twips
+    indent = caption.find("./" + qn("w:pPr") + "/" + qn("w:ind"))
+    if indent is not None and dict(indent.attrib) == {qn("w:firstLine"): str(inherited_indent)}:
+        indent.getparent().remove(indent)
+    math_pr = document.settings.element.find(qn("m:mathPr"))
+    math_font = math_pr.find(qn("m:mathFont")) if math_pr is not None else None
+    math_font_name = math_font.get(qn("m:val")) if math_font is not None else "Cambria Math"
+    for node in list(caption.iter()):
+        if node.tag == qn("w:proofErr"):
+            node.getparent().remove(node)
+            continue
+        for name in list(node.attrib):
+            if (name.startswith(qn("w:rsid")) or name in {qn("w14:paraId"), qn("w14:textId")}
+                    or name == "{http://www.w3.org/XML/1998/namespace}space"):
+                del node.attrib[name]
+        if node.tag != qn("w:rPr"):
+            continue
+        font = node.find(qn("w:rFonts"))
+        if font is not None:
+            expected = fonts
+            if node.getparent().tag == qn("m:r"):
+                expected = {qn("w:ascii"): math_font_name, qn("w:hAnsi"): math_font_name}
+            if all(expected.get(name) == value for name, value in font.attrib.items()):
+                node.remove(font)
+        point_size = node.find(qn("w:sz"))
+        if point_size is not None and point_size.get(qn("w:val")) == size:
+            node.remove(point_size)
+        if not len(node) and not node.attrib:
+            node.getparent().remove(node)
+    run_tags = {qn("w:r"): qn("w:t"), qn("m:r"): qn("m:t")}
+    for parent in list(caption.iter()):
+        previous = None
+        for run in list(parent):
+            text_tag = run_tags.get(run.tag)
+            if text_tag is None or run.attrib or len(run.findall(text_tag)) != 1:
+                previous = None
+                continue
+            properties = [node for node in run if node.tag != text_tag]
+            if any(node.tag not in {qn("w:rPr"), qn("m:rPr")} for node in properties):
+                previous = None
+                continue
+            signature = (run.tag, tuple(etree.tostring(node, method="c14n", exclusive=True) for node in properties))
+            if previous is not None and previous[1] == signature:
+                keep = previous[0].find(text_tag)
+                keep.text = (keep.text or "") + (run.findtext(text_tag) or "")
+                parent.remove(run)
+            else:
+                previous = (run, signature)
+    return etree.tostring(caption, method="c14n", exclusive=True)
 
 
 def word_to_markdown(source: Path, target: Path) -> None:
@@ -1867,6 +1954,7 @@ def word_to_markdown(source: Path, target: Path) -> None:
                 raise ValueError("PPT 图集图片已改为 Word 浮动对象，无法可靠回转；请改为与文字在一行后重试")
         marked_images = {}
         edited_images = {}
+        relations_by_title = {}
         source_paragraphs = {id(paragraph._p): paragraph for paragraph in source_word.paragraphs}
         for shape in source_word.inline_shapes:
             inline = shape._inline
@@ -1881,6 +1969,7 @@ def word_to_markdown(source: Path, target: Path) -> None:
             try:
                 metadata = json.loads(zlib.decompress(base64.urlsafe_b64decode(encoded + "=" * (-len(encoded) % 4))))
                 relation = inline.xpath(".//a:blip")[0].get(qn("r:embed"))
+                relations_by_title.setdefault(title, []).append(relation)
             except (ValueError, IndexError, KeyError, zlib.error) as exc:
                 raise ValueError("Word 中的 PPT 图名标记已损坏") from exc
             if prefix == PPT_TITLE_PREFIX:
@@ -1893,7 +1982,7 @@ def word_to_markdown(source: Path, target: Path) -> None:
                     caption = source_paragraphs.get(id(following))
                     if caption is None or caption.style.name not in ("Figure Caption", "Image Caption"):
                         break
-                    caption_markup.append(etree.tostring(caption._p, method="c14n", exclusive=True).decode("utf-8"))
+                    caption_markup.append((etree.tostring(caption._p, method="c14n", exclusive=True).decode("utf-8"), caption.style))
                     following = following.getnext()
                 marked_images.setdefault(relation, []).append((metadata, picture_markup(inline), source_word.part.related_parts[relation].blob, caption_markup))
             else:
@@ -1935,7 +2024,10 @@ def word_to_markdown(source: Path, target: Path) -> None:
                     block = {"t": "Figure", "c": [["", [], []], [None, caption_tail], [block]]}
                 skip_captions = True
             image_node = image_nodes[0]
-            relation = Path(image_node["c"][2][0]).stem
+            # Word 另存后 Pandoc 会以 imageN 命名导出的资源, 关系号仍从图片标题标记取得.
+            image_path, image_title = image_node["c"][2]
+            title_relations = relations_by_title.get(image_title, [])
+            relation = title_relations.pop(0) if title_relations else Path(image_path).stem
             edited_candidates = edited_images.get(relation, [])
             if edited_candidates:
                 edited_origin = edited_candidates.pop(0)
@@ -1967,8 +2059,12 @@ def word_to_markdown(source: Path, target: Path) -> None:
             metadata, current_markup, word_pixels, caption_markup = candidates.pop(0)
             ppt_path = Path(metadata["resolved"])
             name = metadata["name"]
-            unchanged = (current_markup == metadata["markup"] and ppt_path.is_file()
-                         and "caption_markup" in metadata and caption_markup == metadata["caption_markup"])
+            baseline = metadata.get("caption_markup")
+            same_caption = baseline is not None and len(baseline) == len(caption_markup) and all(
+                current == saved or _comparable_caption(current, style, source_word) == _comparable_caption(saved, style, source_word)
+                for (current, style), saved in zip(caption_markup, baseline)
+            )
+            unchanged = current_markup == metadata["markup"] and ppt_path.is_file() and same_caption
             if unchanged:
                 try:
                     if ppt_path not in figure_indices:

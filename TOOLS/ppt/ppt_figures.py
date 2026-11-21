@@ -29,7 +29,9 @@ def read_ppt_figures(ppt_path: Path) -> dict[str, tuple[int, str]]:
     figures: dict[str, tuple[int, str]] = {}
     with ZipFile(ppt_path) as package:
         names = set(package.namelist())
-        for page, slide in enumerate(presentation.slides, 1):
+        # slides 集合会把部件依显示顺序重编号, 原包中的第 1 页却可能仍是 slide10.xml. 由原始关系同时定位批注和备注.
+        for page, slide_id in enumerate(presentation.element.get_or_add_sldIdLst(), 1):
+            slide = presentation.part.related_slide(slide_id.rId)
             slide_part = slide.part.partname.lstrip("/")
             parent = PurePosixPath(slide_part).parent
             relationships = str(parent / "_rels" / (PurePosixPath(slide_part).name + ".rels"))

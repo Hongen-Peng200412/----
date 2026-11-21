@@ -40,6 +40,7 @@ def make_captioned_ppt(target: Path, caption: str, name_suffix: str = "", modern
     from pptx import Presentation
     from pptx.dml.color import RGBColor
     from pptx.enum.shapes import MSO_SHAPE
+    from pptx.opc.packuri import PackURI
     from pptx.util import Inches
 
     p_ns = "http://schemas.openxmlformats.org/presentationml/2006/main"
@@ -53,6 +54,8 @@ def make_captioned_ppt(target: Path, caption: str, name_suffix: str = "", modern
     pages = []
     for index, name in enumerate(("fig-overview", "fig-overview_v2"), 1):
         slide = presentation.slides.add_slide(presentation.slide_layouts[6])
+        # 模拟删页和重排后的真实图集, 显示页 1、2 分别指向 slide9.xml、slide8.xml.
+        slide.part.partname = PackURI(f"/ppt/slides/slide{10 - index}.xml")
         box = slide.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(1), Inches(1), Inches(6), Inches(2))
         box.fill.solid(); box.fill.fore_color.rgb = RGBColor(34, 104, 160)
         box.text = f"Round-trip figure fixture {index}"
@@ -122,7 +125,8 @@ def test_ppt_figures(root: Path) -> None:
     caption = "总流程示意。"
     make_captioned_ppt(first, caption, modern=True)
     make_captioned_ppt(second, caption, "-secondary", modern=False)
-    assert read_ppt_figures(first)["fig-overview"][1] == caption
+    assert read_ppt_figures(first)["fig-overview"] == (1, caption)
+    assert read_ppt_figures(second)["fig-overview_v2-secondary"] == (2, caption)
     source = root / "ppt_article.md"
     source.write_text(
         "# 多图集测试\n\n前文。{{figref:fig-overview-secondary|a–c}}；{{figref:fig-overview|a,b}}。\n"

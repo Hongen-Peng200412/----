@@ -25,11 +25,13 @@ sys.path.insert(0, str(ROOT))
 from TOOLS.runtime.paths import configure_runtime
 configure_runtime(ROOT)
 from TOOLS.ppt.ppt_figures import export_ppt_figures, picture_markup, read_ppt_figures
+from TOOLS.word.endnote_citations import prepare_citations, read_citations, write_citations
 
 
 DEPENDENCIES = ROOT / "TOOLS/runtime/.manuscript_deps"
 TEMP_ROOT = ROOT / "temp"
 CSL = Path(__file__).with_name("nature_article.csl")
+ENDNOTE_XML = ROOT / "references.endnote" / "records.xml"
 OPERATION_REFERENCE = Path(r"D:\OneDrive\Operation.docx")
 CITATION_STYLE_PREFIX = "MDCITE_"
 FIGURE_REFERENCE_STYLE_PREFIX = "MDFIGREF_"
@@ -361,12 +363,27 @@ def _remove_duplicate_captions(document: dict) -> None:
 
 
 def _insert_tables(document: dict, tables: dict[str, str], pandoc: str) -> None:
+    """把 HTML 表格换成原生表格节点, 按 Markdown 语法读取回转稿中的文献引用."""
     parsed = {}
+
+    def restore_citation(node):
+        if node.get("t") != "Span":
+            return node
+        literal = dict(node["c"][0][2]).get("endnote-markdown")
+        if literal is None:
+            return node
+        blocks = _as_json(pandoc, literal, PANDOC_INPUT)["blocks"]
+        if len(blocks) == 1 and blocks[0]["t"] == "Para" and len(blocks[0]["c"]) == 1:
+            return blocks[0]["c"][0]
+        raise ValueError("HTML 表格的 endnote-markdown 属性需要包含一组完整引文。")
+
     for token, markup in tables.items():
         # HTML 表体与表注中的美元公式也按原生数学解析, 如 $\\mathrm{PRAUC}_{0.3}$.
         is_note = HTML_TABLE_NOTE.fullmatch(markup)
         is_booktabs = re.search(r'\bdata-layout=["\']booktabs["\']', markup, re.I)
         table_doc = _as_json(pandoc, markup, "html+tex_math_dollars" if is_note or is_booktabs else "html")
+        if "data-endnote-markdown" in markup:
+            table_doc["blocks"] = _walk_nodes(table_doc["blocks"], restore_citation)
         if is_note:
             parsed[token] = {"t": "Div", "c": [["", ["table-note"], []], table_doc["blocks"]]}
             continue
@@ -1023,8 +1040,9 @@ def _apply_operation_layout(path: Path, reference: Path, image_align: str, image
 def markdown_to_word(source: Path, target: Path, bibliography: Path | None = None,
                      profile: str = "nature", reference: Path | None = None,
                      image_align: str = "center", image_size: str = "fit",
-                     english: bool = False) -> None:
-    """在 temp 中生成 Word 后发布; english 选择 PPT 双语备注的英文部分, 无分隔标记时保留原图注."""
+                     english: bool = False, *, citation_engine: str | None = None,
+                     endnote_xml: Path = ENDNOTE_XML) -> None:
+    """在 temp 中生成 Word 后发布; 默认用 EndNote, 显式提供 BibTeX 时沿用 Pandoc 入口."""
     pandoc = ensure_dependencies()
     from docx import Document
     from PIL import Image
@@ -1033,6 +1051,10 @@ def markdown_to_word(source: Path, target: Path, bibliography: Path | None = Non
         raise ValueError(f"未知图片对齐方式：{image_align}")
     if image_size not in ("fit", "original"):
         raise ValueError(f"未知图片放置方式：{image_size}")
+    if citation_engine is None:
+        citation_engine = "pandoc" if bibliography is not None else "endnote"
+    if citation_engine not in ("endnote", "pandoc"):
+        raise ValueError(f"未知引用引擎：{citation_engine}")
 
     source = source.resolve()
     target = target.resolve()
@@ -1242,11 +1264,14 @@ def markdown_to_word(source: Path, target: Path, bibliography: Path | None = Non
                     table_layouts.append(layout)
                 if "c" in node:
                     pending.append(node["c"])
-        original = copy.deepcopy(document)
+        original = copy.deepcopy(document) if citation_engine == "pandoc" else None
+        if citation_engine == "endnote":
+            endnote_layout, endnote_replacements = prepare_citations(document, endnote_xml.resolve(), source_text)
         keys = _citation_keys(document)
         _encode_references(document, keys, figure_numbers, source.parent, reference_numbers)
-        bib = bibliography.resolve() if bibliography else source.parent / "references.bib"
-        _append_bibliography(document, original, pandoc, bib, keys)
+        if citation_engine == "pandoc":
+            bib = bibliography.resolve() if bibliography else source.parent / "references.bib"
+            _append_bibliography(document, original, pandoc, bib, keys)
         target.parent.mkdir(parents=True, exist_ok=True)
         completed_word = figure_root / "completed.docx"
         options = ["--standalone", f"--resource-path={source.parent}"]
@@ -1459,6 +1484,10 @@ def markdown_to_word(source: Path, target: Path, bibliography: Path | None = Non
             if marked != set(figure_specs):
                 raise RuntimeError(f"Word 图片标记不完整：{sorted(set(figure_specs) - marked)}")
             word.save(completed_word)
+        if citation_engine == "endnote" and endnote_replacements:
+            cited_word = figure_root / "with_endnote.docx"
+            write_citations(completed_word, cited_word, endnote_layout, endnote_replacements)
+            os.replace(cited_word, completed_word)
         with ZipFile(completed_word) as package:
             damaged_member = package.testzip()
         if damaged_member is not None:
@@ -1790,8 +1819,8 @@ def _comparable_caption(markup: str, style, document) -> bytes:
     return etree.tostring(caption, method="c14n", exclusive=True)
 
 
-def word_to_markdown(source: Path, target: Path) -> None:
-    """把 Word 的文字、公式和表格写回 Markdown, 同时识别未改动的 PPT 图集图片."""
+def word_to_markdown(source: Path, target: Path, *, endnote_xml: Path = ENDNOTE_XML) -> None:
+    """把 Word 的正文、公式、图表和文献引用写回 Markdown."""
     pandoc = ensure_dependencies()
     from docx import Document
     from docx.oxml.ns import qn
@@ -1815,6 +1844,9 @@ def word_to_markdown(source: Path, target: Path) -> None:
                     table._tbl.tblPr.remove(description)
             pandoc_source = media_root / "source_without_layout_metadata.docx"
             parsed_word.save(pandoc_source)
+        pandoc_source, endnote_markers, endnote_layout_marker = read_citations(
+            pandoc_source, media_root / "source_with_citation_tokens.docx", endnote_xml.resolve(),
+        )
         document = _as_json(
             pandoc, "", "docx+styles",
             [str(pandoc_source), f"--extract-media={media_root}"],
@@ -2130,13 +2162,27 @@ def word_to_markdown(source: Path, target: Path) -> None:
             pandoc, json.dumps(document, ensure_ascii=False), "json", PANDOC_OUTPUT,
             ["--wrap=none"],
         )
+        for token in endnote_markers:
+            if markdown.count(token) != 1:
+                raise ValueError(f"Pandoc 回转后的 EndNote 引文位置不唯一：{token}")
+        table_citations = set()
         for match in reversed(list(HTML_TABLE.finditer(markdown))):
             markup = match.group(0)
             if not re.search(r'\bdata-layout=["\']booktabs["\']', markup, re.I):
                 markup = re.sub(r"<table\b[^>]*>", "<table>", markup, flags=re.I)
                 markup = re.sub(r"<colgroup>.*?</colgroup>\s*", "", markup, flags=re.I | re.S)
+            # HTML 读取器把 [@key] 当作文字, 用 span 属性保存引文的 Markdown 写法供重编译.
+            for token, literal in endnote_markers.items():
+                if token in markup:
+                    table_citations.add(token)
+                    label = re.search(r"\[@[^\]]+\]", literal).group()
+                    markup = markup.replace(token, f'<span data-endnote-markdown="{html.escape(literal)}">{html.escape(label)}</span>')
+            if markup != match.group(0):
                 markdown = markdown[:match.start()] + markup + markdown[match.end():]
-        for token, literal in {**citations, **images, **recovered, **booktabs_math}.items():
-            markdown = markdown.replace(token, literal)
+        for token, literal in {**citations, **endnote_markers, **images, **recovered, **booktabs_math}.items():
+            if token not in table_citations:
+                markdown = markdown.replace(token, literal)
+        if endnote_layout_marker:
+            markdown = markdown.rstrip() + "\n\n" + endnote_layout_marker + "\n"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(_normalize_markdown_spacing(markdown), encoding="utf-8")

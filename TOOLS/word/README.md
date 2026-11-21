@@ -13,13 +13,15 @@
 ├─ TOOLS/word/md_to_word_operation.py    # Markdown → Operation 阅读版 Word
 ├─ TOOLS/word/word_to_md.py              # Word → Markdown 命令入口
 ├─ TOOLS/word/manuscript_conversion.py   # 双向转换实现
-├─ TOOLS/word/nature_article.csl         # Word 参考文献的数字编号格式
+├─ TOOLS/word/endnote_citations.py       # EndNote 临时引文和原生字段回转
+├─ TOOLS/word/nature_article.csl         # Pandoc 旧模式的参考文献样式
 ├─ 画图/PPT/总览图.pptx             # 可引用的成品图片图集之一
 ├─ TOOLS/ppt/ppt_figures.py      # 读取图名批注、备注并裁边导图
 ├─ TOOLS/ppt/export_slide.ps1    # 调用本机 PowerPoint 导出指定页
 ├─ TOOLS/word/snapshot_open_word.ps1 # 读取 Word 中已打开的版式文件
 ├─ TOOLS/word/test_roundtrip.py   # 可再生的往返测试
-├─ references.bib             # 可选；出现 [@key] 引用时需要
+├─ references.bib             # 初次建库来源和 Pandoc 旧模式所用的 BibTeX
+├─ references.endnote/        # LigandSeek.enl、LigandSeek.Data 和全库 XML 导出
 ├─ 论文草稿.nature.docx        # 默认 Word 输出
 ├─ 论文草稿.operation.docx     # 阅读版 Word 输出
 ├─ draft.nature.docx          # 英文 Nature Word
@@ -49,7 +51,7 @@ python TOOLS/word/md_to_word_operation.py draft.md --english
 处理其他文件时可指定输入和输出，例如：
 
 ```powershell
-python TOOLS/word/md_to_word.py 文章.md --output 文章.nature.docx --bib references.bib
+python TOOLS/word/md_to_word.py 文章.md --output 文章.nature.docx --endnote-xml references.endnote/records.xml
 python TOOLS/word/md_to_word_operation.py 文章.md --output 文章.operation.docx --reference D:/OneDrive/Operation.docx
 python TOOLS/word/md_to_word_operation.py 文章.md --output 文章.operation.docx --image-align right --image-size original
 python TOOLS/word/word_to_md.py 文章.nature.docx --output 文章.from_word.md
@@ -241,13 +243,24 @@ XLSX 中的合并关系会进入可编辑的 Word 表格。回转时以 Word 中
 
 ### 文献引用
 
-文献使用同目录的 `references.bib` 和正文中的 `[@key]`：
+两个 Word 排版入口都默认使用 EndNote。Word 的字号、标题和图表版式由编译入口决定。引文与文末列表由 EndNote 的输出样式决定，默认采用 `Nature LigandSeek`。它沿用 EndNote 的 Nature 样式，并在会议论文条目中保留题名。
 
 ```markdown
-这一结果与已有研究一致 [@smith2020]。
+已有研究给出了相关背景[@bai2015cryo; @jamali2024modelangelo]。
 ```
 
-Word 中显示按首次出现顺序编号的上标引用，并生成参考文献列表。引用键附着在 Word 字符样式中，回转后恢复为 `[@key]`。可用 `--bib` 指定其他 `.bib` 文件；Word 中的参考文献列表不反写到 `.bib`。
+1. 在 EndNote 打开 `references.endnote/LigandSeek.enl`。`LigandSeek.Data` 与 `.enl` 放在同一个目录。编译器读取 `references.endnote/records.xml`，用 EndNote 条目的 `Label` 匹配 Markdown 的 `@key`。首次在新电脑使用时，将 `Nature LigandSeek.ens` 放到 EndNote 的 Styles 文件夹，在 Word 的 **Select Another Style** 中选用一次，并在 EndNote 的 **Edit → Preferences → Temporary Citations** 将左右分隔符设为 `⟦` 和 `⟧`，记录号标记用 `#`，前缀标记用 `\`。当前电脑已完成设置。
+2. 用任一入口编译 Markdown。在 Word 打开新建文档，于 **EndNote 2025** 选项卡点一次 **Update Citations and Bibliography**，然后保存。EndNote 把临时引文变成活引用并生成文末参考文献。Word 显示字段代码时，用 `Alt+F9` 切换到引文结果。
+3. 在 Word 编辑正文，通过 **Insert Citation** 增加引文，通过 **Edit & Manage Citation(s)** 修改或移除引用。编辑条目题名、作者或 DOI 时，在 EndNote 库内更新该条目。更新引用后保存 Word，再用 `word_to_md.py` 回转。
+4. 回转稿的普通引用沿用 `[@key]`。含前后缀、页码、显示选项或库快照之外的引用，会在引文旁保存 `endnote-field` 属性。它保存该处实际 Word 字段，重编译时可以继续编辑。合并单元格的 HTML 表格用 `data-endnote-markdown` 保存引文。末尾的 `endnote-layout` 注释记录当前 EndNote 输出样式和文献表设置。复制回转稿时一并保留这些内容。
+
+在 Word 插入 EndNote 库现有条目时，可以直接回转和重编译。要在 Markdown 中用一个新的普通 `[@key]` 手写引用，给库记录设置唯一 `Label`，然后用 EndNote 的 **File → Export** 导出 XML，取消勾选 **Export Selected References**，更新 `records.xml`。两个方向都可指定 `--endnote-xml` 读取另一个库的导出文件。库合并、迁移或重导入会改变记录号，需要重新导出。EndNote 按当前打开的库解析临时引文。
+
+旧版 Word 的上标文字及其字符样式仍可回转。需要编译旧版静态引用时使用 `--citation-engine pandoc`，并在需要时指定 `--bib`。单独指定 `--bib` 也会选用旧模式。旧模式生成的列表来自 BibTeX 和 `nature_article.csl`。Word 中更新后的文献条目由 EndNote 库维护。
+
+回转使用 Word 保存的正文内容及引用字段，并沿用现有图表与公式规则。Word 的审阅批注和修订历史由原工作稿保存。按《Nature》主刊的格式要求投稿时，从完成的工作稿用 **Convert to Plain Text** 生成提交副本。 [Nature 格式指南](https://www.nature.com/nature/for-authors/formatting-guide#References)
+
+阅读实现时依次查看 `endnote_citations.py` 的 `prepare_citations`、`write_citations` 和 `read_citations`。第一步根据 Label 决定临时引文，第二步使用与公式花括号分开的 `⟦…⟧` 写入 Word，第三步读取 `EN.CITE` 和 `EN.REFLIST` 字段，按 Word 的实际内容回转。
 
 ### 公式
 

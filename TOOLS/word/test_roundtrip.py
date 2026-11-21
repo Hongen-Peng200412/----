@@ -398,12 +398,12 @@ def main() -> None:
         first_markdown = root / "first.md"
         second_word = root / "second.docx"
         second_markdown = root / "second.md"
-        markdown_to_word(source, first_word, None)
+        markdown_to_word(source, first_word, citation_engine="pandoc")
         original_word = first_word.read_bytes()
         pending_before = set(TEMP_ROOT.glob("pending_manuscript_figures_*.docx"))
         with patch("TOOLS.word.manuscript_conversion.os.replace", side_effect=OSError(errno.EINVAL, "target busy")):
             try:
-                markdown_to_word(source, first_word, None)
+                markdown_to_word(source, first_word, citation_engine="pandoc")
             except RuntimeError as error:
                 assert "完整 Word 已保留" in str(error)
             else:
@@ -412,7 +412,7 @@ def main() -> None:
         assert len(pending_after) == 1 and first_word.read_bytes() == original_word
         pending_after.pop().unlink()
         word_to_markdown(first_word, first_markdown)
-        markdown_to_word(first_markdown, second_word, None)
+        markdown_to_word(first_markdown, second_word, citation_engine="pandoc")
         word_to_markdown(second_word, second_markdown)
         assert first_markdown.read_bytes() == second_markdown.read_bytes()
         result = first_markdown.read_text(encoding="utf-8")
@@ -432,7 +432,8 @@ def main() -> None:
         assert "0.99" in edited and edited.count('&&"') == 2
         if (ROOT / "论文草稿.operation.docx").is_file():
             operation_word = root / "operation.docx"
-            markdown_to_word(source, operation_word, profile="operation", reference=ROOT / "论文草稿.operation.docx")
+            markdown_to_word(source, operation_word, profile="operation", reference=ROOT / "论文草稿.operation.docx",
+                             citation_engine="pandoc")
             operation = Document(operation_word)
             levels = {paragraph.style.name for paragraph in operation.paragraphs}
             assert all(f"Heading {level}" in levels for level in range(1, 7))
@@ -449,7 +450,8 @@ def main() -> None:
             operation_md = root / "operation.md"
             word_to_markdown(operation_word, operation_md)
             second_operation_word = root / "operation_second.docx"
-            markdown_to_word(operation_md, second_operation_word, profile="operation", reference=ROOT / "论文草稿.operation.docx")
+            markdown_to_word(operation_md, second_operation_word, profile="operation", reference=ROOT / "论文草稿.operation.docx",
+                             citation_engine="pandoc")
             second_operation_md = root / "operation_second.md"
             word_to_markdown(second_operation_word, second_operation_md)
             assert operation_md.read_bytes() == second_operation_md.read_bytes()

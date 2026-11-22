@@ -1,0 +1,344 @@
+{
+  "status": "通过",
+  "verified_at": "2026-11-22T18:42:23.655266+08:00",
+  "native_application": "UCSF ChimeraX 1.10.1",
+  "verification_workspace": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建",
+  "scope": {
+    "Findings_production_pages_static": 118,
+    "match_pages": 18,
+    "build_pages": 100,
+    "unique_natively_executable_CXC_across_pages": 317,
+    "source_and_output_paths_preserved_against_prior_manifest": true,
+    "relative_path_resolution_checked_for_all": "从当前归属脚本顺序解释 cd/open/save。逐个输入须真实存在，相对路径到仓内材料，绝对路径仅可读 D 盘冻结镜像。每图输出四份 PNG 和四份 CXS。",
+    "static_details": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/118份入口相对路径最终验收.json",
+    "native_pages_tested": 2,
+    "formal_native_rebuild_files": 16,
+    "independent_CXS_opened": 8,
+    "formal_original_CXS_opened": 8,
+    "identical_decoded_RGB_PNG": 8,
+    "original_16_files_unchanged_during_check": true,
+    "original_sha256_evidence": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/原件启动SHA256.json"
+  },
+  "tested_examples": [
+    {
+      "representative": "findings-build-7lep-a-901-zk1-strict-gt-5zg2-top5",
+      "verified_class": "Build",
+      "formal_page_working_directory": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-strict-gt-5zg2-top5",
+      "isolated_page_working_directory": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-strict-gt-5zg2-top5",
+      "formal_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+      "dependencies_sha256": {
+        "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/earlier.cxc": "6fcef34d0e821885c1088c64324202bcd98ca7f2fa65d19fedd4a3e53d413995",
+        "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/later.cxc": "30858fc211446965c25f8d1558ce514af6f7c161e61d74d95cd657bc77de8c6c",
+        "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/sources.cxc": "9ad4486c13725ee8af486f51bc97497f51d1f9942026fed9631f1913df2cbe70",
+        "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/upper.cxc": "21c02b60a35784f90588808bc377b7ffbc602698aea4497cf8a054d23b38cd68",
+        "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/材料/pdb_00005zg2_xyz_v1-3.cif": "09439596dd9b636b54cfb7716e9939fcc22752ec4fd8f0a21591fd0a3121b675",
+        "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-strict-gt-5zg2-top5/ChimeraX/lower.cxc": "3e037aa663589a0c9dcb5d0cf3446ed80cc5423117c1e566f6c82d50d5e2261e",
+        "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-strict-gt-5zg2-top5/ChimeraX/rebuild.cxc": "491f1ea18aed2acb83d59a8803695cdc53fb761561aa980912597362518bbb7f",
+        "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-strict-gt-5zg2-top5/ChimeraX/材料/selected.sdf": "0194ce0cc85052a41823274e9c437972ff7c1181b5ee996e82632a803867bb5b",
+        "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7lep/old.cif": "562b75c7c36f1b49dd8e79f281f86e246d150a064cb432389f28e2e189abc57a"
+      },
+      "formal_vs_isolated_command_inputs_byte_identical": true,
+      "compared_figure_outputs": {
+        "earlier": {
+          "models": 4,
+          "model_names": [
+            "old.cif",
+            "missing structure",
+            "pdb_00005zg2_xyz_v1-3.cif",
+            "metal coordination bonds"
+          ],
+          "camera_model_and_density_equal": true,
+          "png": {
+            "original_size_px": [
+              1080,
+              1275
+            ],
+            "new_size_px": [
+              1080,
+              1275
+            ],
+            "different_pixels": 0,
+            "max_rgb_difference": 0,
+            "mean_rgb_difference": 0.0
+          }
+        },
+        "upper": {
+          "models": 4,
+          "model_names": [
+            "old.cif",
+            "missing structure",
+            "pdb_00005zg2_xyz_v1-3.cif",
+            "metal coordination bonds"
+          ],
+          "camera_model_and_density_equal": true,
+          "png": {
+            "original_size_px": [
+              1260,
+              750
+            ],
+            "new_size_px": [
+              1260,
+              750
+            ],
+            "different_pixels": 0,
+            "max_rgb_difference": 0,
+            "mean_rgb_difference": 0.0
+          }
+        },
+        "lower": {
+          "models": 5,
+          "model_names": [
+            "old.cif",
+            "missing structure",
+            "pdb_00005zg2_xyz_v1-3.cif",
+            "metal coordination bonds",
+            "selected.sdf"
+          ],
+          "camera_model_and_density_equal": true,
+          "png": {
+            "original_size_px": [
+              1260,
+              750
+            ],
+            "new_size_px": [
+              1260,
+              750
+            ],
+            "different_pixels": 0,
+            "max_rgb_difference": 0,
+            "mean_rgb_difference": 0.0
+          }
+        },
+        "later": {
+          "models": 4,
+          "model_names": [
+            "old.cif",
+            "missing structure",
+            "pdb_00005zg2_xyz_v1-3.cif",
+            "metal coordination bonds"
+          ],
+          "camera_model_and_density_equal": true,
+          "png": {
+            "original_size_px": [
+              1080,
+              1275
+            ],
+            "new_size_px": [
+              1080,
+              1275
+            ],
+            "different_pixels": 0,
+            "max_rgb_difference": 0,
+            "mean_rgb_difference": 0.0
+          }
+        }
+      },
+      "complete_chimerax_session_reopening_comparison": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/Build-重开比较.json",
+      "native_rebuild_stderr": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/Build-正式签收.stderr",
+      "native_reopening_stderr": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/Build-最终逐会话重开.stderr"
+    },
+    {
+      "representative": "findings-match-9e1t-a-802-uga-strict-ca2-archive-match",
+      "verified_class": "Match",
+      "formal_page_working_directory": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-strict-ca2-archive-match",
+      "isolated_page_working_directory": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-strict-ca2-archive-match",
+      "formal_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+      "dependencies_sha256": {
+        "画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top1/ChimeraX/earlier.cxc": "5a9213b9daac277602c102fc65cce01252427a46bb04c7648fd36eab7aa73289",
+        "画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top1/ChimeraX/later.cxc": "e07c69e4acf50da230cc46be4694e0608d9fd13dd71922729715a0c6b658cf80",
+        "画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top1/ChimeraX/sources.cxc": "e0e53f9a08de5c5e1b043734bccd6e08c42c7718332ea00fc60ad96536d355c6",
+        "画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top1/ChimeraX/upper.cxc": "de5ced9bc9e48db8df7f6e5395d103453fbbb6963ff85e33a565bcaf7333a968",
+        "画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-strict-ca2-archive-match/ChimeraX/lower.cxc": "7e69bbd7b31ff34b2fbb176e4e75a9d2da57f6d7feb3cd7b16ac8bafe2af0eac",
+        "画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-strict-ca2-archive-match/ChimeraX/rebuild.cxc": "e1dac6c0f24ca5fc3067551ac0950d2c48a2c37d07da95a4d614a5107ce94f05",
+        "画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-strict-ca2-archive-match/ChimeraX/材料/predicted-blob.mrc": "b8578b146ba11cfffda3e2db24ce7ff0c2286f57b582d6d0b0d9c8ec105659dd",
+        "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/old.cif": "79037814ac2e82991d1d764735fe9f81a98b87e24d77748aaaeb842ffff0560b",
+        "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/reference.cif": "d363efc375ce9fc79aa54547b56ee20693e430b344b94d3e467ab0b233264c64"
+      },
+      "formal_vs_isolated_command_inputs_byte_identical": true,
+      "compared_figure_outputs": {
+        "earlier": {
+          "models": 8,
+          "model_names": [
+            "old.cif",
+            "metal coordination bonds",
+            "missing structure",
+            "labels",
+            "reference.cif",
+            "metal coordination bonds",
+            "missing structure",
+            "labels"
+          ],
+          "camera_model_and_density_equal": true,
+          "png": {
+            "original_size_px": [
+              1080,
+              1275
+            ],
+            "new_size_px": [
+              1080,
+              1275
+            ],
+            "different_pixels": 0,
+            "max_rgb_difference": 0,
+            "mean_rgb_difference": 0.0
+          }
+        },
+        "upper": {
+          "models": 8,
+          "model_names": [
+            "old.cif",
+            "metal coordination bonds",
+            "missing structure",
+            "labels",
+            "reference.cif",
+            "metal coordination bonds",
+            "missing structure",
+            "labels"
+          ],
+          "camera_model_and_density_equal": true,
+          "png": {
+            "original_size_px": [
+              1260,
+              750
+            ],
+            "new_size_px": [
+              1260,
+              750
+            ],
+            "different_pixels": 0,
+            "max_rgb_difference": 0,
+            "mean_rgb_difference": 0.0
+          }
+        },
+        "lower": {
+          "models": 10,
+          "model_names": [
+            "old.cif",
+            "metal coordination bonds",
+            "missing structure",
+            "labels",
+            "reference.cif",
+            "metal coordination bonds",
+            "missing structure",
+            "labels",
+            "predicted-blob.mrc",
+            "surface"
+          ],
+          "camera_model_and_density_equal": true,
+          "png": {
+            "original_size_px": [
+              1260,
+              750
+            ],
+            "new_size_px": [
+              1260,
+              750
+            ],
+            "different_pixels": 0,
+            "max_rgb_difference": 0,
+            "mean_rgb_difference": 0.0
+          }
+        },
+        "later": {
+          "models": 8,
+          "model_names": [
+            "old.cif",
+            "metal coordination bonds",
+            "missing structure",
+            "labels",
+            "reference.cif",
+            "metal coordination bonds",
+            "missing structure",
+            "labels"
+          ],
+          "camera_model_and_density_equal": true,
+          "png": {
+            "original_size_px": [
+              1080,
+              1275
+            ],
+            "new_size_px": [
+              1080,
+              1275
+            ],
+            "different_pixels": 0,
+            "max_rgb_difference": 0,
+            "mean_rgb_difference": 0.0
+          }
+        }
+      },
+      "complete_chimerax_session_reopening_comparison": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/Match-重开比较.json",
+      "native_rebuild_stderr": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/Match-正式签收.stderr",
+      "native_reopening_stderr": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/Match-最终逐会话重开.stderr"
+    }
+  ],
+  "formal_command_file_changes": {
+    "298 CXC files": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/正式CXC命令变更.json",
+    "100 Build README files (list ordering only)": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/Build读取顺序文档.json",
+    "5 volume-producing panel CXC files within 298 above": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/预测图形工具窗口修正.json",
+    "fix": "每个保存目录通过 cd 分段进入，只给 save 传 PNG/CXS basename，同目录嵌套 open 加 ./ 恢复 cwd。Build 按早晚全景、局部上、局部下导出。打开预测体积后收起 Volume Viewer，使窗口大小按目标绘图区设定。"
+  },
+  "publication_target_guard": {
+    "tested_casebook_sha256": "8fd9d4c1072a6828e71e8ff10e9ddd4ed694d64f1cbab1bf720d57bd666de3e3",
+    "exercised_in_sandbox_with_sentinel": true,
+    "three_cases": [
+      {
+        "command": [
+          "D:\\Anaconda\\python.exe",
+          "-X",
+          "utf8",
+          "-B",
+          "TOOLS/ppt/casebook.py",
+          "--order",
+          "画图\\画图代码\\BACKUP\\Build\\单页测试顺序.json",
+          "--output",
+          "画图/PPT/BACKUP-Findings/BACKUP-Match.pptx"
+        ],
+        "isolated_target": "画图/PPT/BACKUP-Findings/BACKUP-Match.pptx",
+        "exit_code": 2,
+        "message": "casebook.py: error: 正式 PPT 目录内只能发布到本册声明的目标",
+        "before": "8c01eeb1457e523f5376c41ea8d131b62964b311f1acc93dc61843f409279622",
+        "after": "8c01eeb1457e523f5376c41ea8d131b62964b311f1acc93dc61843f409279622"
+      },
+      {
+        "command": [
+          "D:\\Anaconda\\python.exe",
+          "-X",
+          "utf8",
+          "-B",
+          "TOOLS/ppt/casebook.py",
+          "--order",
+          "画图\\画图代码\\BACKUP\\Build\\单页测试顺序.json",
+          "--output",
+          "画图/PPT/总览图.pptx"
+        ],
+        "isolated_target": "画图/PPT/总览图.pptx",
+        "exit_code": 2,
+        "message": "casebook.py: error: 正式 PPT 目录内只能发布到本册声明的目标",
+        "before": "8c01eeb1457e523f5376c41ea8d131b62964b311f1acc93dc61843f409279622",
+        "after": "8c01eeb1457e523f5376c41ea8d131b62964b311f1acc93dc61843f409279622"
+      },
+      {
+        "command": [
+          "D:\\Anaconda\\python.exe",
+          "-X",
+          "utf8",
+          "-B",
+          "TOOLS/ppt/casebook.py",
+          "--order",
+          "画图\\画图代码\\BACKUP\\Build\\单页测试顺序.json",
+          "--output",
+          "画图/PPT/BACKUP-Findings/BACKUP-Build.pptx"
+        ],
+        "isolated_target": "画图/PPT/BACKUP-Findings/BACKUP-Build.pptx",
+        "exit_code": 2,
+        "message": "casebook.py: error: 完整图集的页序与分类中的全部生产声明不一致",
+        "before": "8c01eeb1457e523f5376c41ea8d131b62964b311f1acc93dc61843f409279622",
+        "after": "8c01eeb1457e523f5376c41ea8d131b62964b311f1acc93dc61843f409279622"
+      }
+    ],
+    "all_targets_retained_original_bytes": true
+  },
+  "CXS_comparison": "在真正的 ChimeraX 分别重开正式和隔离会话，比较模型数量、类型、名称和可见性，模型变换与相机、视野宽度，原子数、元素、坐标和显示掩码；体数据额外核对完整网格、间距和原点。PNG 解码为 RGB 后逐像素比对。",
+  "initial_native_failure": "D:/Temp/Finding-reorganization-20261122/CXC-独立重建/原生首次失败.json"
+}

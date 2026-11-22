@@ -1,0 +1,37 @@
+{
+  "id": "findings-x-9lno-substrate-strict-gt",
+  "title": "X — 未归属密度位于底物口袋 | 9LNO · 底物口袋 · 整图 GT",
+  "notes_zh": "本页考察 9LNO 的底物口袋。LigandSeek 用早版去配体受体（GT）搜索整张图。区域 1 排在全图第 2。交集占 GT 掩膜的 82.4%、占 CA2 的 95.5%。其中 70 个共同体素距蛋白重原子至少 3 Å，23 个达到主图等值 0.438，两半图的相关系数为 0.52。配准同研究的底物结合结构 9LNM 后，该区域位于底物口袋。该位置与功能一致，但 Match 的胆固醇预测缺少独立化学证据。蓝色为独立 9LNM 中的底物（ABU），绿色只显示本页受体对应的预测区域。",
+  "notes_en": "9LNO, substrate pocket. STRICT-GT. The shared region falls in the protein-registered substrate pocket from 9LNM. Twenty-three of 70 protein-excluded common voxels exceed the primary-map contour. Chemical identity in 9LNO remains unresolved.",
+  "case": "9LNO",
+  "site": "substrate pocket",
+  "condition": "strict-gt",
+  "reference": "9LNM independent bound substrate and 9LNO half maps",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/9LNO/findings-x-9lno-substrate-strict-gt/view.png"
+  ],
+  "panel_labels": [
+    "Region 1 (green), site-specific reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/9LNO/findings-x-9lno-substrate-strict-gt/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/9lno-posthoc/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lno/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/find/inputs/density/9lno/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/match.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-9lno-substrate-strict-ca2/frozen_records/事后底物口袋证据.json"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "底物口袋"
+}

@@ -1,0 +1,31 @@
+# Refine — 用早版受体全图 — F+B｜7U6Y · E1601 · ATP
+
+7U6Y v1.0 的早期公开坐标在此处缺少ATP（ATP），7U6Y v2.1 在 E 链 1601 处列出这一份配体。LigandSeek 用从早版坐标取出的去配体受体搜索 EMD-26308 全图（7.4 Å）。与该实例配对的区域编号为 2，在全图排第 3，首次进入 100% 检查预算。区域中被参考实例覆盖的体素占 44.2%，参考实例中被区域覆盖的体素占 68.6%，两者均达到 30%。该区域通过 Find 的默认前景阈值。匹配集合只包含 ATP，身份由这个单候选集合限定。中下图青绿色显示模型首选姿态。按完整配体的对称等价重原子在地图坐标系内比较，RMSD 为 2.372 Å，处于 2 至不足 3 Å 的区间。选图只依据原始排名和 RMSD。7.4 Å 低分辨率主图对原子级构象的约束有限。Build 的位点来自这次全图搜索的预测区域中心，进入 Build 的身份为实际匹配结果 ATP。
+
+## 图面与材料
+
+[页面声明](page.json)保存四幅图、两个全景定位框及中英文图注。[原生视图](native.json)给出完整受体、模拟密度、同一地图的两份沉积坐标、Find 区域和实际绘出的姿态。每页的早、晚全景分别标出同一物理位点，上下局部采用相同相机，早版为橙色，晚版为蓝色，预测为青绿色。
+
+## 复现
+
+恢复原件后，在 ChimeraX 命令行运行第二条命令。已导出的视图可直接从 [页面声明](page.json) 的 cxs 路径打开。
+
+```powershell
+python "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Find/findings-find-8xxv-a-402-imn-strict-gt-pose1/restore_inputs.py" "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Find/findings-find-7u6y-e-1601-atp-strict-gt-pose1/native.json"
+```
+
+```chimerax
+runscript "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Find/findings-find-8xxv-a-402-imn-strict-gt-pose1/render_views.py" "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Find/findings-find-7u6y-e-1601-atp-strict-gt-pose1/native.json"
+```
+
+[同一册共用的视图生成程序](<../findings-find-8xxv-a-402-imn-strict-gt-pose1/render_views.py>) · [输入恢复程序](<../findings-find-8xxv-a-402-imn-strict-gt-pose1/restore_inputs.py>) · [服务器来源与选图依据](trace.md)
+
+[逐条件科学判定](evidence.json) · [四画面会话追溯](原生会话/README.md)
+
+## 生成候选 PPT
+
+在论文根目录运行下列命令，可从本图声明的原生图像、图注与批注生成单页候选。完整图集依照[本册页序](../README.md)装订。
+
+```powershell
+D:/Anaconda/python.exe -X utf8 -B TOOLS/figure_runner/run.py --figure findings-find-7u6y-e-1601-atp-strict-gt-pose1
+```

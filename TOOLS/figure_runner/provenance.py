@@ -90,6 +90,17 @@ def process(project: Path, synchronize: bool):
             slide = deck.figures[figure]
             if not update_source_comment(deck, slide, expected, synchronize):
                 errors.append(f"{figure} 的来源批注未对应当前 Figure 目录")
+    # 从正式 PPT 实页反查生产目录。作者用精确等于 drafting 的批注标记尚在编辑的页面。
+    declared = {(project / entry["pptx"], figure) for entry in entries.values()
+                if entry["kind"] == "figure" for figure in entry["figures"]}
+    for path in sorted((project / "画图/PPT").rglob("*.pptx")):
+        deck = decks.get(path) or Deck(path)
+        for slide in deck.slides:
+            messages = [comment_text(node) for part in slide.comments for node in deck.comments(part)]
+            if "drafting" in messages:
+                continue
+            if not slide.names or (path, slide.names[0]) not in declared:
+                errors.append(f"{path.name} 第 {slide.page} 页缺少对应的生产目录")
     changed = [deck for deck in decks.values() if deck.changed]
     if errors:
         return count, len(changed), errors

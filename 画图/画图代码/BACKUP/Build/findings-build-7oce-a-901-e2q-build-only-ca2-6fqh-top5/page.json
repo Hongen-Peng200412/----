@@ -1,0 +1,90 @@
+{
+  "id": "findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top5",
+  "title": "Refine — 用早版已知位点 — B｜7OCE · A901 · E2Q",
+  "notes_zh": "早版 7OCE v1.3 在这里建有 E2Q A901。图中以6FQH · 独立晶体 的 E2Q A301 为参照。E2Q 为NBQX。本次使用CryoAtom2 重建受体。右侧为独立晶体结构。使用 62 对口袋受体 Cα 配准后，在固定地图坐标系内比较 23/23 个共有重原子。晶体和电镜实验的样品与构象条件可有差异。查询中心取自早版 E2Q A901 的已建配体。Build 使用给定身份 E2Q。下图绿色是模型原排名第 4 位的姿态。它与参照的重原子 RMSD 为 3.268 Å，早版为 6.696 Å，相对改善 3.428 Å。这一姿态的 RMSD 至少为 3 Å。在原排名前五中按参照 RMSD 选出这份姿态，选择使用了参考坐标。",
+  "notes_en": "7OCE v1.3 models E2Q A901 at this site. The reference is E2Q A301 in 6FQH · 独立晶体. The experiment uses the CryoAtom2 receptor. The complete independent crystal is aligned using 62 pocket receptor Cα pairs. RMSD uses 23/23 common heavy atoms. The center comes from the early modeled ligand. Build received the ligand identity E2Q. The green prediction is original model rank 4. Its fixed-frame heavy-atom RMSD is 3.268 Å. The early pose is 6.696 Å from this reference, an improvement of 3.428 Å. The best of the first five was selected using the reference.",
+  "case": "7OCE",
+  "site": "A901",
+  "condition": "build-only-ca2",
+  "reference": "6FQH · 独立晶体",
+  "outcome": "B",
+  "rank": 4,
+  "rmsd": 3.268437655911192,
+  "panels": [
+    "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.png",
+    "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.png",
+    "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top5/lower.png",
+    "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.png"
+  ],
+  "boxes": [
+    [
+      0.6534302837530999,
+      0.4130213102129022,
+      0.116224843964986,
+      0.0586007616630182
+    ],
+    [
+      0.6534302837530999,
+      0.4130213102129022,
+      0.116224843964986,
+      0.0586007616630182
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/7oce/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7oce/build-only/ca2/attempts/487453-pV25lbIY/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7oce/build-only/ca2/attempts/487453-pV25lbIY/poses.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7oce/build-only/ca2/attempts/487453-pV25lbIY/predictions/build/0/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7oce/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/7oce/external/pdb_00006fqh_xyz_v1-3.cif.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7oce/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7oce/external_reference.json"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+    "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+    "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top5/lower.cxs",
+    "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+    "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+  ],
+  "panel_labels": [
+    "7OCE v1.3",
+    "",
+    "",
+    "6FQH · 独立晶体"
+  ],
+  "top_scope": "top5",
+  "sdf_index": 48,
+  "site_id": "7oce-A-901-E2Q",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Build/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top1/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top1/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top5/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top1/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Build/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top1/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/7oce/external_pose_comparison.json",
+  "reference_label": "独立晶体结构",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  LigandSeek 预测姿态",
+  "native_inputs": {
+    "derived": [
+      {
+        "file": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top5/ChimeraX/材料/selected.sdf",
+        "sha256": "9d98e842cf3a39fbe4198283ffcf837979901d72704af42f98ebcfee62e8c07a",
+        "server": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7oce/build-only/ca2/attempts/487453-pV25lbIY/predictions/build/0/poses.sdf",
+        "source_sha256": "562ecefdd42eb429e7be32e56b71a2df208d4d76cd57e1622c696eb71d766635",
+        "sdf_index": 48,
+        "model_rank": 4
+      }
+    ],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+  },
+  "early_ccd": "E2Q",
+  "reference_ccd": "E2Q",
+  "native_reopening": "画图/画图代码/BACKUP/Build/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top5/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Build/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top1/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 3.268 Å。达到或超过 2 Å。"
+}

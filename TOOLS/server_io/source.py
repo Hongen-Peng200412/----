@@ -11,6 +11,7 @@ from pathlib import Path, PurePosixPath
 import shlex
 import shutil
 import tarfile
+from tempfile import NamedTemporaryFile
 
 from TOOLS.runtime.paths import configure_runtime
 
@@ -191,3 +192,43 @@ class SourceStore:
         """关闭本次只读连接, 不删除原件或缓存."""
         self.sftp.close()
         self.client.close()
+
+
+
+def verify_sources(work: Path, sources: list[dict]) -> None:
+    """按清单的 SHA-256 验证本地原件，将缺失或损坏的副本恢复到清单指定路径。
+
+    work 是当前图的构建目录。sources 每项提供 remote、local 和 sha256；其余病例字段保留给调用方。
+    例如 local 可为 D:/AdaLigand_LigandFinding/server/storage/.../reference.cif。
+    """
+    store = None
+    try:
+        for source in sources:
+            target = Path(source["local"])
+            digest = source["sha256"]
+            if target.is_file():
+                with target.open("rb") as cached:
+                    if hashlib.file_digest(cached, "sha256").hexdigest() == digest:
+                        continue
+
+            # 首个需恢复的原件才建立 SSH 连接。逐件读取可保留服务器上指向同一底层文件的不同路径。
+            if store is None:
+                store = SourceStore(work, Path("D:/AdaLigand_Visualization/server"))
+            remote = source["remote"]
+            store.read_many([remote])
+            raw = store.read_bytes(remote, digest)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            # 临时件与目标在同一目录。Windows 上先校验并关闭临时件，再原子替换最终文件。
+            incoming = NamedTemporaryFile(dir=target.parent, prefix=target.name + ".", suffix=".part", delete=False)
+            try:
+                with incoming:
+                    incoming.write(raw)
+                    incoming.seek(0)
+                    if hashlib.file_digest(incoming, "sha256").hexdigest() != digest:
+                        raise ValueError(f"缓存写入字节与冻结原件不符: {remote}")
+                os.replace(incoming.name, target)
+            finally:
+                Path(incoming.name).unlink(missing_ok=True)
+    finally:
+        if store is not None:
+            store.close()

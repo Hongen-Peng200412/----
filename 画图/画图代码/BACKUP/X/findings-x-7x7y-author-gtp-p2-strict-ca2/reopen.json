@@ -1,0 +1,39 @@
+{
+  "models": [
+    {
+      "name": "Complete receptor (hidden)",
+      "id": "1"
+    },
+    {
+      "name": "Pocket residues, original coordinates",
+      "id": "2"
+    },
+    {
+      "name": "Experimental density, local native grid",
+      "id": "3"
+    },
+    {
+      "name": "LigandSeek Find region 1",
+      "id": "4"
+    },
+    {
+      "name": "Comparison coordinate model",
+      "id": "5"
+    },
+    {
+      "name": "LigandSeek actual ranked pose",
+      "id": "6"
+    }
+  ],
+  "volumes": 2,
+  "structures": 4,
+  "embedded_maps": true,
+  "embedded_reopened": true,
+  "image_size": [
+    960,
+    680
+  ],
+  "reopen_mean_absolute_difference_255": 0.00052,
+  "png_sha256": "1a077ddf4738a887d40208b0687d41b8a460b71f4c389bf029d35967f03ba3a3",
+  "cxs_sha256": "0b7c92bab4ed9a77db22ab6911aaf945351a021b564fc6c4075e64ed9df2865a"
+}

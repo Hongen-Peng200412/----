@@ -1,0 +1,90 @@
+{
+  "id": "findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1",
+  "title": "Refine — 用早版已知位点 — B｜9OUK · D1 · A1CEK",
+  "notes_zh": "早版 9OUK v1.3 在这里建有 A1CEK B502。图中以9OUK v2.0 的 A1CEK D1 为参照。本次使用CryoAtom2 重建受体。查询中心取自早版 A1CEK B502 的已建配体。Build 使用给定身份 A1CEK。下图绿色是模型原排名第 1 位的姿态。它与参照的重原子 RMSD 为 1.511 Å，早版为 2.663 Å，相对改善 1.152 Å。这一姿态低于 2 Å。展示原排名首选姿态。按原始三维坐标核查，C17 在该姿态中为 S，参照为 S。",
+  "notes_en": "9OUK v1.3 models A1CEK B502 at this site. The reference is A1CEK D1 in 9OUK v2.0. The experiment uses the CryoAtom2 receptor. The center comes from the early modeled ligand. Build received the ligand identity A1CEK. The green prediction is original model rank 1. Its fixed-frame heavy-atom RMSD is 1.511 Å. The early pose is 2.663 Å from this reference, an improvement of 1.152 Å. Shown as Top-1. The C17 center is S in this pose and S in the reference.",
+  "case": "9OUK",
+  "site": "D1",
+  "condition": "build-only-ca2",
+  "reference": "9OUK v2.0",
+  "outcome": "B",
+  "rank": 1,
+  "rmsd": 1.5113740524901456,
+  "panels": [
+    "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/earlier.png",
+    "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/upper.png",
+    "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1/lower.png",
+    "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/later.png"
+  ],
+  "boxes": [
+    [
+      0.33122202457003846,
+      0.7395250704602867,
+      0.1692786895248939,
+      0.08535059976045067
+    ],
+    [
+      0.33122202457003846,
+      0.7395250704602867,
+      0.1692786895248939,
+      0.08535059976045067
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/9ouk/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9ouk/build-only/ca2/attempts/489825-Vrq9vjUm/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9ouk/build-only/ca2/attempts/489825-Vrq9vjUm/poses.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9ouk/build-only/ca2/attempts/489825-Vrq9vjUm/predictions/build/0/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9ouk/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9ouk/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9ouk/experiment.map.gz"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/earlier.cxs",
+    "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/upper.cxs",
+    "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1/lower.cxs",
+    "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/later.cxs",
+    "画图/Chimera/BACKUP/Build/9ouk/initial.cxs"
+  ],
+  "panel_labels": [
+    "9OUK v1.3",
+    "",
+    "",
+    "9OUK v2.0"
+  ],
+  "top_scope": "top1",
+  "sdf_index": 12,
+  "site_id": "9ouk-D-1-A1CEK",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Build/findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Build/findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/9ouk/results/build-only/ca2.json",
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  LigandSeek 预测姿态",
+  "native_inputs": {
+    "derived": [
+      {
+        "file": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1/ChimeraX/材料/selected.sdf",
+        "sha256": "10fc86a9a0d6faf0102d5406bc42dc6810474f5c592d764416bca55e60e19494",
+        "server": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9ouk/build-only/ca2/attempts/489825-Vrq9vjUm/predictions/build/0/poses.sdf",
+        "source_sha256": "7330c3a43b4a4bbbecead21047454c2101f4057778fcdb44096400e642404d5e",
+        "sdf_index": 12,
+        "model_rank": 1
+      }
+    ],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/9ouk/initial.cxs"
+  },
+  "early_ccd": "A1CEK",
+  "reference_ccd": "A1CEK",
+  "native_reopening": "画图/画图代码/BACKUP/Build/findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Build/findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "stereochemical_evidence": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/9ouk/旧中心姿态证据.json",
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 1.511 Å。小于 2 Å。"
+}

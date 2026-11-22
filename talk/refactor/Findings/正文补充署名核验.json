@@ -1,0 +1,45 @@
+{
+  "画图\\PPT\\Method总图.pptx": {
+    "before": "c071037efd8937e00348e8210af0a178da4de56d4c877a0d0de771e8dc438780",
+    "after": "f78458288ff1e5064bd2adf93c6641832768faf960c7a23a3e299ef070c80ae3",
+    "changed_parts": [
+      "docProps/core.xml"
+    ]
+  },
+  "画图\\PPT\\stage1可视化.pptx": {
+    "before": "934cc96f43cbe2ed42a42dee6875ebcac9f5d07d9ecb948bd326383ef0a2f7b6",
+    "after": "858ab12e17147339779b8f5f5ea7553da050f72e1c9e9d973e412aa3f5cc4485",
+    "changed_parts": [
+      "docProps/core.xml"
+    ]
+  },
+  "画图\\PPT\\stage1结果.pptx": {
+    "before": "bbffea7d2953da0db4dc587e82742d9ac9996698eab77551d267409a15e2fb76",
+    "after": "0678941f14109e34c15a01c04739139059a102f459abea0f806a4ae7e2724f2a",
+    "changed_parts": [
+      "docProps/core.xml"
+    ]
+  },
+  "画图\\PPT\\stage2-stage3结果.pptx": {
+    "before": "deeab6bb0a64a0dc6cf8435cfbb629125400a89874b218d87e9cb71964fcb3a7",
+    "after": "6acc10dfa6f6800386e4da6700ff769f5404711e39c563de461375e26ad4b04c",
+    "changed_parts": [
+      "docProps/core.xml"
+    ]
+  },
+  "画图\\PPT\\总览图.pptx": {
+    "before": "b6eee0e05242d30376cdc87cb5c1824881d9304d7aafa8bf504247b0be163b2a",
+    "after": "e49a5c1aee8886d2d67b25c99b5e9f938e468d47976ae0f2584bcecbee1bf0f9",
+    "changed_parts": [
+      "docProps/core.xml"
+    ]
+  },
+  "画图\\PPT\\E2E结果.pptx": {
+    "before": "6fb80693fa595b5e4190123da03da4dc9dc7e522b7cadb66600dc1929013ea08",
+    "after": "713851875e17302bd73d9d5ad176c2fc2baaa2a49d771d7dcc1126bdab27ec5a",
+    "changed_parts": [
+      "ppt/authors.xml",
+      "ppt/commentAuthors.xml"
+    ]
+  }
+}

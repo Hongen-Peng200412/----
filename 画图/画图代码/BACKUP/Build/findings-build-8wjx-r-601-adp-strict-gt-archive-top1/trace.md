@@ -1,0 +1,31 @@
+# 8WJX R601 图件来源
+
+早版 8WJX v1.1 在这里建有 ADP R601。图中以8WJX v2.0 的 ADP R601 为参照。ADP 为腺苷二磷酸。本次使用早版人工受体。先搜索整张电镜图。与该实例配对的区域编号为 0，考察顺位第 1，区域与配体的双向覆盖分别为 69.5% 和 90.9%。后续步骤使用该预测区域的中心。Match 对 2 个候选实际评分，原始分数为 ADP 2.5625、CLR -2.59375，ADP 唯一排第一。下图绿色是模型原排名第 1 位的姿态。它与参照的重原子 RMSD 为 0.983 Å，早版为 2.032 Å，相对改善 1.049 Å。这一姿态低于 2 Å。展示原排名首选姿态。按全体沉积实例（2 份）折算，这个区域首次进入 100% 的检查预算。该区域通过了 Find 的默认前景阈值。
+
+## 科学数据
+
+判定与原始排名记录为 `C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/8wjx/results/strict/gt.json`。下列服务器科学追溯和证据文件均有 D 盘同路径镜像。
+
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/8wjx/trace.md`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8wjx/strict/gt/attempts/487455-HfnHrAQZ/sites.json`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8wjx/strict/gt/attempts/487455-HfnHrAQZ/predictions/build/0/poses.sdf`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8wjx/old.cif`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8wjx/reference.cif`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8wjx/experiment.map.gz`
+
+## ChimeraX 原生重建
+
+从空白 ChimeraX 会话打开 [sources.cxc](../findings-build-8wjx-r-601-adp-build-only-ca2-archive-top1/ChimeraX/sources.cxc) 读取早版与参照的全套坐标，再打开一个面板命令文件即可重建对应 PNG 和 CXS。通篇相机使用正投影，受体卡通透明度 55%。已给出每幅图的定位框坐标和源图像文件的绝对路径。
+
+- [earlier.cxc](../findings-build-8wjx-r-601-adp-build-only-ca2-archive-top1/ChimeraX/earlier.cxc)  →  `C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs`
+- [upper.cxc](../findings-build-8wjx-r-601-adp-build-only-ca2-archive-top1/ChimeraX/upper.cxc)  →  `C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs`
+- [lower.cxc](ChimeraX/lower.cxc)  →  `C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-strict-gt-archive-top1/lower.cxs`
+- [later.cxc](../findings-build-8wjx-r-601-adp-build-only-ca2-archive-top1/ChimeraX/later.cxc)  →  `C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs`
+
+含完整原图、受体与历史分析模型的病例初始会话为 `C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/8wjx/initial.cxs`。
+
+原始文件 `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8wjx/strict/gt/attempts/487455-HfnHrAQZ/predictions/build/0/poses.sdf` 的 SHA-256 为 `13486ad37d68d3796e01af774400192775b9fa6e9dacee2a2ad59b2269b3895d`。本页提取材料为 `selected.sdf`，SHA-256 为 `07a406a4e0e5b31e0787948aaa7727a036d91768ec099b5662a48dcf855af64b`。选取多记录 SDF 中从零计数的第 2 条记录，这条记录在模型原排名第 1 位。
+
+## 本地同文的实验说明
+
+服务器上的原始说明在本地逐字节保存。[8WJX-历史配体简图](<../../../../../追溯文档/source/Findings/8WJX/8WJX-历史配体简图.md>)。

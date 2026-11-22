@@ -1,0 +1,89 @@
+{
+  "id": "findings-build-9lk8-a-701-abu-build-only-gt-archive-top5",
+  "title": "Refine — 用早版已知受体与位点 — B｜9LK8 · A701 · ABU",
+  "notes_zh": "早版 9LK8 v1.1 在这里建有 ABU A701。图中以9LK8 v2.0 的 ABU A701 为参照。ABU 为γ-氨基丁酸。本次使用早版人工受体。查询中心取自早版 ABU A701 的已建配体。Build 使用给定身份 ABU。下图绿色是模型原排名第 3 位的姿态。它与参照的重原子 RMSD 为 1.239 Å，早版为 2.071 Å，相对改善 0.832 Å。这一姿态低于 2 Å。在原排名前五中按参照 RMSD 选出这份姿态，选择使用了参考坐标。",
+  "notes_en": "9LK8 v1.1 models ABU A701 at this site. The reference is ABU A701 in 9LK8 v2.0. The experiment uses the early deposited receptor. The center comes from the early modeled ligand. Build received the ligand identity ABU. The green prediction is original model rank 3. Its fixed-frame heavy-atom RMSD is 1.239 Å. The early pose is 2.071 Å from this reference, an improvement of 0.832 Å. The best of the first five was selected using the reference.",
+  "case": "9LK8",
+  "site": "A701",
+  "condition": "build-only-gt",
+  "reference": "9LK8 v2.0",
+  "outcome": "B",
+  "rank": 3,
+  "rmsd": 1.2388993236500123,
+  "panels": [
+    "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/earlier.png",
+    "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/upper.png",
+    "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/findings-build-9lk8-a-701-abu-build-only-gt-archive-top5/lower.png",
+    "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/later.png"
+  ],
+  "boxes": [
+    [
+      0.34080167561391106,
+      0.42320216686747236,
+      0.18694889257160974,
+      0.0942599458344251
+    ],
+    [
+      0.34080167561391106,
+      0.42320216686747236,
+      0.18694889257160974,
+      0.0942599458344251
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/9lk8/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lk8/build-only/gt/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/9lk8/build-only/gt/attempts/487455-first/poses.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/9lk8/build-only/gt/attempts/487455-first/predictions/build/0/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lk8/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lk8/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lk8/experiment.map.gz"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/earlier.cxs",
+    "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/upper.cxs",
+    "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/findings-build-9lk8-a-701-abu-build-only-gt-archive-top5/lower.cxs",
+    "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/later.cxs",
+    "画图/Chimera/BACKUP/Build/9lk8/initial.cxs"
+  ],
+  "panel_labels": [
+    "9LK8 v1.1",
+    "",
+    "",
+    "9LK8 v2.0"
+  ],
+  "top_scope": "top5",
+  "sdf_index": 14,
+  "site_id": "9lk8-A-701-ABU",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Build/findings-build-9lk8-a-701-abu-build-only-gt-archive-top1/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-9lk8-a-701-abu-build-only-gt-archive-top1/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-9lk8-a-701-abu-build-only-gt-archive-top5/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-9lk8-a-701-abu-build-only-gt-archive-top1/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Build/findings-build-9lk8-a-701-abu-build-only-gt-archive-top1/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/9lk8/results/build-only/gt.json",
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  LigandSeek 预测姿态",
+  "native_inputs": {
+    "derived": [
+      {
+        "file": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-9lk8-a-701-abu-build-only-gt-archive-top5/ChimeraX/材料/selected.sdf",
+        "sha256": "7376cf6abd11279a604d13cfa49b4d2a75fb0f301eb0def3533815a7325b7a7e",
+        "server": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/9lk8/build-only/gt/attempts/487455-first/predictions/build/0/poses.sdf",
+        "source_sha256": "6f0b09bd141af92c5269f495941b06514a76782e10eb4685fdea78da55bd421d",
+        "sdf_index": 14,
+        "model_rank": 3
+      }
+    ],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/9lk8/initial.cxs"
+  },
+  "early_ccd": "ABU",
+  "reference_ccd": "ABU",
+  "native_reopening": "画图/画图代码/BACKUP/Build/findings-build-9lk8-a-701-abu-build-only-gt-archive-top5/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Build/findings-build-9lk8-a-701-abu-build-only-gt-archive-top1/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 1.239 Å。小于 2 Å。"
+}

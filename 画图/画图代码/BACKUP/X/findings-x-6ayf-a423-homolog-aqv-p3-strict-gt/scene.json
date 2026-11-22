@@ -1,0 +1,245 @@
+{
+  "case": "6ayf",
+  "id": "findings-x-6ayf-a423-homolog-aqv-p3-strict-gt",
+  "receptor": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/gt/attempts/487453-RNHa0B2V/prepared/receptor.cif",
+  "map": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6ayf/experiment.map.gz",
+  "raw_mask": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/gt/attempts/487453-RNHa0B2V/predictions/find/blobs/F2_blobs.npz",
+  "grid": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/gt/attempts/487453-RNHa0B2V/predictions/find/inputs/density/6ayf/exp.npz",
+  "blob": 6,
+  "center": null,
+  "atoms": {
+    "name": "AQV",
+    "labels": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "N1",
+      "N2",
+      "O1",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "O2",
+      "O3",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C22",
+      "C21"
+    ],
+    "xyz": [
+      [
+        88.824,
+        111.114,
+        110.185
+      ],
+      [
+        87.584,
+        110.875,
+        109.44
+      ],
+      [
+        87.527,
+        109.834,
+        108.474
+      ],
+      [
+        88.683,
+        109.023,
+        108.23
+      ],
+      [
+        89.904,
+        109.258,
+        108.96
+      ],
+      [
+        89.955,
+        110.325,
+        109.949
+      ],
+      [
+        90.469,
+        111.84,
+        111.549
+      ],
+      [
+        91.599,
+        110.565,
+        114.347
+      ],
+      [
+        93.079,
+        112.308,
+        113.875
+      ],
+      [
+        89.186,
+        112.062,
+        111.19
+      ],
+      [
+        90.971,
+        110.831,
+        110.838
+      ],
+      [
+        91.201,
+        112.628,
+        112.565
+      ],
+      [
+        92.037,
+        111.818,
+        113.645
+      ],
+      [
+        92.402,
+        109.852,
+        115.339
+      ],
+      [
+        92.393,
+        108.301,
+        115.185
+      ],
+      [
+        91.558,
+        107.739,
+        114.061
+      ],
+      [
+        90.228,
+        108.522,
+        113.897
+      ],
+      [
+        90.27,
+        109.941,
+        114.055
+      ],
+      [
+        92.326,
+        110.321,
+        110.947
+      ],
+      [
+        88.346,
+        113.032,
+        111.718
+      ],
+      [
+        89.05,
+        110.686,
+        113.942
+      ],
+      [
+        87.844,
+        110.034,
+        113.654
+      ],
+      [
+        87.815,
+        108.61,
+        113.501
+      ],
+      [
+        89.018,
+        107.859,
+        113.629
+      ],
+      [
+        92.401,
+        107.759,
+        112.722
+      ],
+      [
+        91.788,
+        110.256,
+        116.703
+      ],
+      [
+        93.946,
+        110.244,
+        115.407
+      ]
+    ],
+    "elements": [
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "N",
+      "N",
+      "O",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "O",
+      "O",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C"
+    ]
+  },
+  "pose_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/gt/attempts/487453-RNHa0B2V/predictions/build/6/poses.sdf",
+  "pose_index": 5,
+  "highlight": [
+    [
+      "A",
+      423
+    ],
+    [
+      "A",
+      497
+    ]
+  ],
+  "deposited": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6ayf/old.cif",
+  "contour": 0.293,
+  "camera": {
+    "place": [
+      [
+        0.6497065125247486,
+        -0.31903744037255893,
+        -0.6899975065064713,
+        61.71625009152192
+      ],
+      [
+        -0.11648937726413156,
+        0.8551664493276948,
+        -0.5050946115195016,
+        89.79947463738142
+      ],
+      [
+        0.7512068106381901,
+        0.4085406383479032,
+        0.5184427393290345,
+        138.0223290796028
+      ]
+    ],
+    "field_width": 81.08777424434315
+  }
+}

@@ -65,6 +65,9 @@ def main():
             "--build",
             str(build),
         ]
+        # 逐图内容留在本图 page.json，可共用版面工具；其它入口沿用自己的命令参数。
+        if "page" in item:
+            command.extend(["--page", str(item["directory"] / item["page"])])
         environment = dict(os.environ)
         environment.update(
             {

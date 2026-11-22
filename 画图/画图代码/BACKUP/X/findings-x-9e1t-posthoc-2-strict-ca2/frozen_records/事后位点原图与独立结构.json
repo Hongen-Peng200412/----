@@ -1,0 +1,2467 @@
+{
+  "methods": {
+    "selection": "两份受体均自动选中的未归属前景按 0.30 双向体素重合配对。另列未配对前景并保留实际交集。",
+    "registration": "以未经修改的 Find 区域中心为基准，选距其 17 Å 内的受体 Cα，按同编号同种残基匹配。每条参与链至少3个局部Cα，整体至少9个对应位置。刚体最小二乘，不对配体再拟合。",
+    "map": "只在真实主图/半图计算。对 Find 体素中心三线性插值；排除距目标沉积蛋白重原子不足 2.6 Å 后，在同组位置上求两张半图 Pearson r。半图共享坐标系，未以模型结果改变原图阈值。",
+    "external_maps": "同蛋白独立模型按 UniProt 交叉引用检索。不同链的对应位置与所有被检索的非蛋白分子未强制按名称预筛。距裸掩膜最近的原子超过 3.5 Å、质心超过 18 Å 或局部 Cα RMSD 超过 2 Å 的外部比较从初筛中排除。"
+  },
+  "original_sources": {
+    "9e1t/gt/match": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/gt/attempts/487455-cmRpeVsg/predictions/match.json",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\9e1t\\strict\\gt\\attempts\\487455-cmRpeVsg\\predictions\\match.json",
+      "sha256": "c67a37de389d8abb077fc2f33fc743d1cd818f7955efdd003b33b0ec6b2ee59d"
+    },
+    "9e1t/gt/reference": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/gt/attempts/487455-cmRpeVsg/evaluation/reference.json",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\9e1t\\strict\\gt\\attempts\\487455-cmRpeVsg\\evaluation\\reference.json",
+      "sha256": "4a80d883b7eeed93086d99e1b9fbf20c06470143e6a1583817232e4de725c227"
+    },
+    "9e1t/gt/voxel": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/gt/attempts/487455-cmRpeVsg/predictions/find/blobs/F2_blobs.npz",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\9e1t\\strict\\gt\\attempts\\487455-cmRpeVsg\\predictions\\find\\blobs\\F2_blobs.npz",
+      "sha256": "84a98799ad3b3c310a9192be71321e60f7a810799e363d0cff1ff84a380b5928"
+    },
+    "9e1t/gt/grid": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/gt/attempts/487455-cmRpeVsg/predictions/find/inputs/density/9e1t/exp.npz",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\9e1t\\strict\\gt\\attempts\\487455-cmRpeVsg\\predictions\\find\\inputs\\density\\9e1t\\exp.npz",
+      "sha256": "f77c73997a275fcff41b00a48d0f75a080d9f33bffca4837ffdae7a8f6ee918d"
+    },
+    "9e1t/gt/account": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/gt/attempts/487455-cmRpeVsg/evaluation/accounting.json",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\9e1t\\strict\\gt\\attempts\\487455-cmRpeVsg\\evaluation\\accounting.json",
+      "sha256": "56ba1bedc3842229785b056b1283307a7927042efbd1a40d14a18bdb71a082c2"
+    },
+    "9e1t/ca2/match": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/predictions/match.json",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\9e1t\\strict\\ca2\\attempts\\487455-8IJCt39e\\predictions\\match.json",
+      "sha256": "aa65e7526ab6c4d77eb6cfa891725a74891477b1415204e1474eb07ec554ff54"
+    },
+    "9e1t/ca2/reference": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/evaluation/reference.json",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\9e1t\\strict\\ca2\\attempts\\487455-8IJCt39e\\evaluation\\reference.json",
+      "sha256": "c630c92678d3d40719e5ed100286d30953b66396088654cc65b5892b65528cdc"
+    },
+    "9e1t/ca2/voxel": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/predictions/find/blobs/F2_blobs.npz",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\9e1t\\strict\\ca2\\attempts\\487455-8IJCt39e\\predictions\\find\\blobs\\F2_blobs.npz",
+      "sha256": "0f08407ece1feaf7a2e35f52d477db2016f016b69692aa5c9387d3969456566c"
+    },
+    "9e1t/ca2/grid": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/predictions/find/inputs/density/9e1t/exp.npz",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\9e1t\\strict\\ca2\\attempts\\487455-8IJCt39e\\predictions\\find\\inputs\\density\\9e1t\\exp.npz",
+      "sha256": "f77c73997a275fcff41b00a48d0f75a080d9f33bffca4837ffdae7a8f6ee918d"
+    },
+    "9e1t/ca2/account": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/evaluation/accounting.json",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\9e1t\\strict\\ca2\\attempts\\487455-8IJCt39e\\evaluation\\accounting.json",
+      "sha256": "56ba1bedc3842229785b056b1283307a7927042efbd1a40d14a18bdb71a082c2"
+    },
+    "9e1t/experiment.map.gz": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/experiment.map.gz",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\inputs\\9e1t\\experiment.map.gz",
+      "sha256": "ec0dd741d6b7e4c6636c984cca3bac15f3aa7f3ec6f6d058918d67b92e5bf6a3"
+    },
+    "9e1t/old.cif": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/old.cif",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\inputs\\9e1t\\old.cif",
+      "sha256": "79037814ac2e82991d1d764735fe9f81a98b87e24d77748aaaeb842ffff0560b"
+    },
+    "9e1t/reference.cif": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/reference.cif",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\inputs\\9e1t\\reference.cif",
+      "sha256": "d363efc375ce9fc79aa54547b56ee20693e430b344b94d3e467ab0b233264c64"
+    }
+  },
+  "maps": [
+    {
+      "name": "experiment.map.gz",
+      "sha256": "ec0dd741d6b7e4c6636c984cca3bac15f3aa7f3ec6f6d058918d67b92e5bf6a3",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "voxel_xyz": [
+        0.827,
+        0.827,
+        0.827
+      ],
+      "origin_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "emd_47420_half_map_1.map.gz",
+      "sha256": "74a80f2435ce6afc1262b16b5cf36d43945cde2ba77ab5305db5589c3959a69f",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "voxel_xyz": [
+        0.827,
+        0.827,
+        0.827
+      ],
+      "origin_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "emd_47420_half_map_2.map.gz",
+      "sha256": "deb7186736e6cc684362fe3791efcf2a004fa535445d476bf9c33815f04e6340",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "voxel_xyz": [
+        0.827,
+        0.827,
+        0.827
+      ],
+      "origin_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "threshold": 0.0078,
+  "screened_PDBs": [
+    "7ui6",
+    "7ui7",
+    "7zvj",
+    "9e1t"
+  ],
+  "sites": {
+    "3": {
+      "selection": {
+        "gt_blob": 3,
+        "ca2_blob": 3,
+        "gt_rank": 4,
+        "ca2_rank": 4,
+        "gt_center_xyz_A": [
+          123.1945357905457,
+          127.21691930609492,
+          91.3548388894554
+        ],
+        "ca2_center_xyz_A": [
+          123.12245767497451,
+          127.45679836918617,
+          91.52933903611624
+        ],
+        "gt_fraction": 0.8885793871866295,
+        "ca2_fraction": 0.9437869822485208,
+        "gt_predicted_smiles": "O=c1ccn(C2OC(COP(=O)(O)OP(=O)(O)O)C(O)C2O)c(=O)[nH]1",
+        "ca2_predicted_smiles": "O=c1ccn(C2OC(COP(=O)(O)OP(=O)(O)O)C(O)C2O)c(=O)[nH]1"
+      },
+      "original_map": {
+        "gt": {
+          "voxels": 359,
+          "n_free_protein_2p6": 252,
+          "n_free_above_threshold": 57,
+          "half_r_in_free_voxels": 0.8986,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              36.6501006004685,
+              "('B', 802, 'UGA')"
+            ],
+            [
+              37.88831404892639,
+              "('A', 802, 'UGA')"
+            ],
+            [
+              43.71426625576939,
+              "('B', 801, 'MN')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              0.5179114908244393,
+              [
+                "B",
+                380,
+                "HIS"
+              ]
+            ],
+            [
+              0.9138135700742648,
+              [
+                "B",
+                244,
+                "ASP"
+              ]
+            ],
+            [
+              1.147035236844372,
+              [
+                "B",
+                215,
+                "HIS"
+              ]
+            ],
+            [
+              1.525569803434496,
+              [
+                "B",
+                332,
+                "LEU"
+              ]
+            ],
+            [
+              1.6115965074984224,
+              [
+                "B",
+                334,
+                "ASP"
+              ]
+            ],
+            [
+              1.6920348366258657,
+              [
+                "B",
+                217,
+                "SER"
+              ]
+            ],
+            [
+              1.7538066923307096,
+              [
+                "B",
+                242,
+                "ASP"
+              ]
+            ],
+            [
+              1.813760734643402,
+              [
+                "B",
+                216,
+                "TYR"
+              ]
+            ],
+            [
+              2.0060864527782893,
+              [
+                "B",
+                145,
+                "ALA"
+              ]
+            ],
+            [
+              2.1570723690735614,
+              [
+                "B",
+                243,
+                "THR"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "B:380": [
+              [
+                380,
+                "HIS"
+              ],
+              [
+                381,
+                "TRP"
+              ],
+              [
+                382,
+                "ASN"
+              ]
+            ],
+            "B:244": [
+              [
+                244,
+                "ASP"
+              ],
+              [
+                245,
+                "ILE"
+              ],
+              [
+                246,
+                "THR"
+              ]
+            ],
+            "B:215": [
+              [
+                215,
+                "HIS"
+              ],
+              [
+                216,
+                "TYR"
+              ],
+              [
+                217,
+                "SER"
+              ]
+            ],
+            "B:332": [
+              [
+                332,
+                "LEU"
+              ],
+              [
+                333,
+                "ALA"
+              ],
+              [
+                334,
+                "ASP"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 28,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        },
+        "ca2": {
+          "voxels": 338,
+          "n_free_protein_2p6": 234,
+          "n_free_above_threshold": 56,
+          "half_r_in_free_voxels": 0.8964,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              36.6501006004685,
+              "('B', 802, 'UGA')"
+            ],
+            [
+              37.88831404892639,
+              "('A', 802, 'UGA')"
+            ],
+            [
+              43.71426625576939,
+              "('B', 801, 'MN')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              0.5179114908244393,
+              [
+                "B",
+                380,
+                "HIS"
+              ]
+            ],
+            [
+              0.9138135700742648,
+              [
+                "B",
+                244,
+                "ASP"
+              ]
+            ],
+            [
+              1.147035236844372,
+              [
+                "B",
+                215,
+                "HIS"
+              ]
+            ],
+            [
+              1.525569803434496,
+              [
+                "B",
+                332,
+                "LEU"
+              ]
+            ],
+            [
+              1.6115965074984224,
+              [
+                "B",
+                334,
+                "ASP"
+              ]
+            ],
+            [
+              1.6920348366258657,
+              [
+                "B",
+                217,
+                "SER"
+              ]
+            ],
+            [
+              1.7538066923307096,
+              [
+                "B",
+                242,
+                "ASP"
+              ]
+            ],
+            [
+              1.813760734643402,
+              [
+                "B",
+                216,
+                "TYR"
+              ]
+            ],
+            [
+              2.0060864527782893,
+              [
+                "B",
+                145,
+                "ALA"
+              ]
+            ],
+            [
+              2.1570723690735614,
+              [
+                "B",
+                243,
+                "THR"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "B:380": [
+              [
+                380,
+                "HIS"
+              ],
+              [
+                381,
+                "TRP"
+              ],
+              [
+                382,
+                "ASN"
+              ]
+            ],
+            "B:244": [
+              [
+                244,
+                "ASP"
+              ],
+              [
+                245,
+                "ILE"
+              ],
+              [
+                246,
+                "THR"
+              ]
+            ],
+            "B:215": [
+              [
+                215,
+                "HIS"
+              ],
+              [
+                216,
+                "TYR"
+              ],
+              [
+                217,
+                "SER"
+              ]
+            ],
+            "B:332": [
+              [
+                332,
+                "LEU"
+              ],
+              [
+                333,
+                "ALA"
+              ],
+              [
+                334,
+                "ASP"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 20,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        }
+      },
+      "comparison": {
+        "pdb": "7ui7",
+        "coordinate_version": "1.1",
+        "mapping_target_to_source": {
+          "B": "B"
+        },
+        "source_ligand": [
+          "B",
+          801,
+          "MN"
+        ],
+        "n_fit_CA": 95,
+        "fit_CA_RMSD_A": 0.644,
+        "centroid_to_GT_center_A": 4.444,
+        "n_atoms": 1,
+        "n_within_1p5A_of_F2_world_voxels": {
+          "gt": 1,
+          "ca2": 1
+        },
+        "n_within_2A_of_F2_world_voxels": {
+          "gt": 1,
+          "ca2": 1
+        },
+        "n_primary_atom_values_above_contour": 1,
+        "n_clear_of_deposited_protein_2A": 1,
+        "minimum_atom_to_gt_voxel_A": 0.628,
+        "source_atom_names": [
+          "MN"
+        ],
+        "transferred_xyz": [
+          [
+            119.2161,
+            128.3463,
+            89.7277
+          ]
+        ],
+        "rotation_row_vector": [
+          [
+            -0.7369,
+            -0.6754,
+            -0.0283
+          ],
+          [
+            0.6759,
+            -0.737,
+            -0.0101
+          ],
+          [
+            -0.014,
+            -0.0265,
+            0.9995
+          ]
+        ],
+        "translation_xyz": [
+          113.9083,
+          279.3523,
+          -7.5095
+        ],
+        "source_file_sha256": "2dcee2f77e203f0b3b83d22c42d5e1d36306a5502f84d08d155172f2e23983e8",
+        "source_bond_connections": {},
+        "atom_names_within_1p5A_of_F2": {
+          "gt": [
+            "MN"
+          ],
+          "ca2": [
+            "MN"
+          ]
+        },
+        "primary_values": [
+          0.025200000032782555
+        ]
+      },
+      "other_comparisons": [
+        {
+          "pdb": "7ui6",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            801,
+            "MN"
+          ],
+          "n_fit_CA": 95,
+          "fit_CA_RMSD_A": 0.659,
+          "n_atoms": 1,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 1
+        },
+        {
+          "pdb": "7ui6",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            801,
+            "MN"
+          ],
+          "n_fit_CA": 95,
+          "fit_CA_RMSD_A": 0.683,
+          "n_atoms": 1,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 1
+        },
+        {
+          "pdb": "7ui7",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            801,
+            "MN"
+          ],
+          "n_fit_CA": 95,
+          "fit_CA_RMSD_A": 0.644,
+          "n_atoms": 1,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 1
+        },
+        {
+          "pdb": "7ui7",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            801,
+            "MN"
+          ],
+          "n_fit_CA": 95,
+          "fit_CA_RMSD_A": 0.671,
+          "n_atoms": 1,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 1
+        }
+      ]
+    },
+    "4": {
+      "selection": {
+        "gt_blob": 4,
+        "ca2_blob": 2,
+        "gt_rank": 5,
+        "ca2_rank": 3,
+        "gt_center_xyz_A": [
+          122.23643703023772,
+          126.12255347125671,
+          104.7624692657954
+        ],
+        "ca2_center_xyz_A": [
+          122.3911153762022,
+          126.22461036053672,
+          104.79753635446048
+        ],
+        "gt_fraction": 0.9547511312217195,
+        "ca2_fraction": 0.9723502304147466,
+        "gt_predicted_smiles": "O=c1ccn(C2OC(COP(=O)(O)OP(=O)(O)O)C(O)C2O)c(=O)[nH]1",
+        "ca2_predicted_smiles": "O=c1ccn(C2OC(COP(=O)(O)OP(=O)(O)O)C(O)C2O)c(=O)[nH]1"
+      },
+      "original_map": {
+        "gt": {
+          "voxels": 221,
+          "n_free_protein_2p6": 181,
+          "n_free_above_threshold": 40,
+          "half_r_in_free_voxels": 0.8709,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              26.83385555360873,
+              "('B', 802, 'UGA')"
+            ],
+            [
+              29.31192537850198,
+              "('A', 802, 'UGA')"
+            ],
+            [
+              33.236783016283084,
+              "('B', 801, 'MN')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              0.4714292212137903,
+              [
+                "B",
+                148,
+                "ASN"
+              ]
+            ],
+            [
+              1.542079604969059,
+              [
+                "B",
+                518,
+                "GLN"
+              ]
+            ],
+            [
+              2.128869293012329,
+              [
+                "B",
+                151,
+                "ARG"
+              ]
+            ],
+            [
+              3.167838602982706,
+              [
+                "B",
+                462,
+                "HIS"
+              ]
+            ],
+            [
+              3.4570819770018866,
+              [
+                "B",
+                524,
+                "MET"
+              ]
+            ],
+            [
+              3.986136647017568,
+              [
+                "B",
+                216,
+                "TYR"
+              ]
+            ],
+            [
+              4.108094234101082,
+              [
+                "B",
+                527,
+                "HIS"
+              ]
+            ],
+            [
+              4.193630950399545,
+              [
+                "B",
+                514,
+                "LEU"
+              ]
+            ],
+            [
+              4.8881580035365415,
+              [
+                "B",
+                147,
+                "TYR"
+              ]
+            ],
+            [
+              4.917851593869012,
+              [
+                "B",
+                146,
+                "GLY"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "B:148": [
+              [
+                148,
+                "ASN"
+              ],
+              [
+                149,
+                "ALA"
+              ],
+              [
+                150,
+                "SER"
+              ]
+            ],
+            "B:518": [
+              [
+                518,
+                "GLN"
+              ],
+              [
+                519,
+                "GLY"
+              ],
+              [
+                520,
+                "SER"
+              ]
+            ],
+            "B:151": [
+              [
+                151,
+                "ARG"
+              ],
+              [
+                152,
+                "ASP"
+              ],
+              [
+                153,
+                "VAL"
+              ]
+            ],
+            "B:462": [
+              [
+                462,
+                "HIS"
+              ],
+              [
+                463,
+                "TYR"
+              ],
+              [
+                464,
+                "GLU"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 1,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        },
+        "ca2": {
+          "voxels": 217,
+          "n_free_protein_2p6": 182,
+          "n_free_above_threshold": 40,
+          "half_r_in_free_voxels": 0.8659,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              26.83385555360873,
+              "('B', 802, 'UGA')"
+            ],
+            [
+              29.31192537850198,
+              "('A', 802, 'UGA')"
+            ],
+            [
+              33.236783016283084,
+              "('B', 801, 'MN')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              0.4714292212137903,
+              [
+                "B",
+                148,
+                "ASN"
+              ]
+            ],
+            [
+              1.542079604969059,
+              [
+                "B",
+                518,
+                "GLN"
+              ]
+            ],
+            [
+              2.128869293012329,
+              [
+                "B",
+                151,
+                "ARG"
+              ]
+            ],
+            [
+              3.167838602982706,
+              [
+                "B",
+                462,
+                "HIS"
+              ]
+            ],
+            [
+              3.4570819770018866,
+              [
+                "B",
+                524,
+                "MET"
+              ]
+            ],
+            [
+              3.986136647017568,
+              [
+                "B",
+                216,
+                "TYR"
+              ]
+            ],
+            [
+              4.108094234101082,
+              [
+                "B",
+                527,
+                "HIS"
+              ]
+            ],
+            [
+              4.193630950399545,
+              [
+                "B",
+                514,
+                "LEU"
+              ]
+            ],
+            [
+              4.8881580035365415,
+              [
+                "B",
+                147,
+                "TYR"
+              ]
+            ],
+            [
+              4.917851593869012,
+              [
+                "B",
+                146,
+                "GLY"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "B:148": [
+              [
+                148,
+                "ASN"
+              ],
+              [
+                149,
+                "ALA"
+              ],
+              [
+                150,
+                "SER"
+              ]
+            ],
+            "B:518": [
+              [
+                518,
+                "GLN"
+              ],
+              [
+                519,
+                "GLY"
+              ],
+              [
+                520,
+                "SER"
+              ]
+            ],
+            "B:151": [
+              [
+                151,
+                "ARG"
+              ],
+              [
+                152,
+                "ASP"
+              ],
+              [
+                153,
+                "VAL"
+              ]
+            ],
+            "B:462": [
+              [
+                462,
+                "HIS"
+              ],
+              [
+                463,
+                "TYR"
+              ],
+              [
+                464,
+                "GLU"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 1,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        }
+      },
+      "comparison": {
+        "pdb": "7zvj",
+        "coordinate_version": "1.3",
+        "mapping_target_to_source": {
+          "B": "A"
+        },
+        "source_ligand": [
+          "A",
+          801,
+          "NAG"
+        ],
+        "n_fit_CA": 57,
+        "fit_CA_RMSD_A": 1.352,
+        "centroid_to_GT_center_A": 2.168,
+        "n_atoms": 14,
+        "n_within_1p5A_of_F2_world_voxels": {
+          "gt": 14,
+          "ca2": 14
+        },
+        "n_within_2A_of_F2_world_voxels": {
+          "gt": 14,
+          "ca2": 14
+        },
+        "n_primary_atom_values_above_contour": 5,
+        "n_clear_of_deposited_protein_2A": 12,
+        "minimum_atom_to_gt_voxel_A": 0.029,
+        "source_atom_names": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "N2",
+          "O3",
+          "O4",
+          "O5",
+          "O6",
+          "O7"
+        ],
+        "transferred_xyz": [
+          [
+            120.604,
+            124.5244,
+            103.7179
+          ],
+          [
+            120.7918,
+            126.0181,
+            103.9686
+          ],
+          [
+            120.1371,
+            126.4182,
+            105.2912
+          ],
+          [
+            118.6751,
+            125.9842,
+            105.3246
+          ],
+          [
+            118.5735,
+            124.4877,
+            105.0395
+          ],
+          [
+            117.1486,
+            123.9847,
+            104.9562
+          ],
+          [
+            122.8352,
+            126.7989,
+            102.8619
+          ],
+          [
+            124.2784,
+            127.1589,
+            103.0397
+          ],
+          [
+            122.197,
+            126.3906,
+            103.9624
+          ],
+          [
+            120.2589,
+            127.8238,
+            105.4747
+          ],
+          [
+            118.095,
+            126.2741,
+            106.5928
+          ],
+          [
+            119.1949,
+            124.1957,
+            103.7777
+          ],
+          [
+            116.9354,
+            122.8249,
+            105.7551
+          ],
+          [
+            122.2729,
+            126.8714,
+            101.7722
+          ]
+        ],
+        "rotation_row_vector": [
+          [
+            -0.341,
+            0.2891,
+            0.8945
+          ],
+          [
+            -0.6222,
+            -0.7827,
+            0.0157
+          ],
+          [
+            0.7046,
+            -0.5512,
+            0.4468
+          ]
+        ],
+        "translation_xyz": [
+          93.0397,
+          97.2092,
+          60.3308
+        ],
+        "source_file_sha256": "dc1822068e6b4c695ba27d3e9bc0ced5338e49d895a1f4b821abcba7f06c9ea7",
+        "source_bond_connections": {},
+        "atom_names_within_1p5A_of_F2": {
+          "gt": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "N2",
+            "O3",
+            "O4",
+            "O5",
+            "O6",
+            "O7"
+          ],
+          "ca2": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "N2",
+            "O3",
+            "O4",
+            "O5",
+            "O6",
+            "O7"
+          ]
+        },
+        "primary_values": [
+          0.01269999984651804,
+          0.009399999864399433,
+          0.007300000172108412,
+          0.00430000014603138,
+          0.007699999958276749,
+          0.003100000089034438,
+          0.007000000216066837,
+          0.008200000040233135,
+          0.012299999594688416,
+          0.002199999988079071,
+          0.001500000013038516,
+          0.008500000461935997,
+          0.007300000172108412,
+          0.0017000000225380063
+        ]
+      },
+      "other_comparisons": [
+        {
+          "pdb": "7zvj",
+          "coordinate_version": "1.3",
+          "mapping_target_to_source": {
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            801,
+            "NAG"
+          ],
+          "n_fit_CA": 57,
+          "fit_CA_RMSD_A": 1.352,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 5
+        },
+        {
+          "pdb": "7zvj",
+          "coordinate_version": "1.3",
+          "mapping_target_to_source": {
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            801,
+            "NAG"
+          ],
+          "n_fit_CA": 57,
+          "fit_CA_RMSD_A": 1.268,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 13,
+            "ca2": 13
+          },
+          "n_primary_atom_values_above_contour": 5
+        },
+        {
+          "pdb": "7zvj",
+          "coordinate_version": "1.3",
+          "mapping_target_to_source": {
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            802,
+            "PO4"
+          ],
+          "n_fit_CA": 57,
+          "fit_CA_RMSD_A": 1.268,
+          "n_atoms": 5,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 4,
+            "ca2": 4
+          },
+          "n_primary_atom_values_above_contour": 0
+        },
+        {
+          "pdb": "7zvj",
+          "coordinate_version": "1.3",
+          "mapping_target_to_source": {
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            802,
+            "PO4"
+          ],
+          "n_fit_CA": 57,
+          "fit_CA_RMSD_A": 1.352,
+          "n_atoms": 5,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 3,
+            "ca2": 3
+          },
+          "n_primary_atom_values_above_contour": 1
+        }
+      ],
+      "sequon": [
+        {
+          "chain": "B",
+          "author_id": 148,
+          "comp": "ASN"
+        },
+        {
+          "chain": "B",
+          "author_id": 149,
+          "comp": "ALA"
+        },
+        {
+          "chain": "B",
+          "author_id": 150,
+          "comp": "SER"
+        }
+      ],
+      "ND2_to_transferred_sugar_C1_A": 2.028,
+      "same_sample_deposited_site": "No NAG bound to N148 in either 9E1T coordinate version.",
+      "source_N_glycosidic_links": [
+        [
+          "A",
+          "148",
+          "ASN",
+          "ND2",
+          "A",
+          "801",
+          "NAG",
+          "C1"
+        ],
+        [
+          "B",
+          "148",
+          "ASN",
+          "ND2",
+          "B",
+          "801",
+          "NAG",
+          "C1"
+        ]
+      ]
+    },
+    "5": {
+      "selection": {
+        "gt_blob": 5,
+        "ca2_blob": 4,
+        "gt_rank": 6,
+        "ca2_rank": 5,
+        "gt_center_xyz_A": [
+          89.1451116862776,
+          85.37295037091559,
+          104.90533248826407
+        ],
+        "ca2_center_xyz_A": [
+          89.13313839257809,
+          85.2612123808317,
+          105.041323092423
+        ],
+        "gt_fraction": 0.9563318777292577,
+        "ca2_fraction": 0.9605263157894737,
+        "gt_predicted_smiles": "O=c1ccn(C2OC(COP(=O)(O)OP(=O)(O)O)C(O)C2O)c(=O)[nH]1",
+        "ca2_predicted_smiles": "O=c1ccn(C2OC(COP(=O)(O)OP(=O)(O)O)C(O)C2O)c(=O)[nH]1"
+      },
+      "original_map": {
+        "gt": {
+          "voxels": 229,
+          "n_free_protein_2p6": 191,
+          "n_free_above_threshold": 41,
+          "half_r_in_free_voxels": 0.8587,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              26.96112634752291,
+              "('A', 802, 'UGA')"
+            ],
+            [
+              29.651027815115068,
+              "('B', 802, 'UGA')"
+            ],
+            [
+              33.08994598696748,
+              "('A', 801, 'MN')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              0.46459919519499754,
+              [
+                "A",
+                148,
+                "ASN"
+              ]
+            ],
+            [
+              1.5139948936354164,
+              [
+                "A",
+                518,
+                "GLN"
+              ]
+            ],
+            [
+              2.1059634991145764,
+              [
+                "A",
+                151,
+                "ARG"
+              ]
+            ],
+            [
+              2.8881000121317726,
+              [
+                "A",
+                462,
+                "HIS"
+              ]
+            ],
+            [
+              3.4553312392148494,
+              [
+                "A",
+                527,
+                "HIS"
+              ]
+            ],
+            [
+              3.8079698327600857,
+              [
+                "A",
+                524,
+                "MET"
+              ]
+            ],
+            [
+              3.9530527188497313,
+              [
+                "A",
+                216,
+                "TYR"
+              ]
+            ],
+            [
+              4.573460187935568,
+              [
+                "A",
+                514,
+                "LEU"
+              ]
+            ],
+            [
+              4.928124179040067,
+              [
+                "A",
+                147,
+                "TYR"
+              ]
+            ],
+            [
+              4.971390161903514,
+              [
+                "A",
+                145,
+                "ALA"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "A:148": [
+              [
+                148,
+                "ASN"
+              ],
+              [
+                149,
+                "ALA"
+              ],
+              [
+                150,
+                "SER"
+              ]
+            ],
+            "A:518": [
+              [
+                518,
+                "GLN"
+              ],
+              [
+                519,
+                "GLY"
+              ],
+              [
+                520,
+                "SER"
+              ]
+            ],
+            "A:151": [
+              [
+                151,
+                "ARG"
+              ],
+              [
+                152,
+                "ASP"
+              ],
+              [
+                153,
+                "VAL"
+              ]
+            ],
+            "A:462": [
+              [
+                462,
+                "HIS"
+              ],
+              [
+                463,
+                "TYR"
+              ],
+              [
+                464,
+                "GLU"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 1,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        },
+        "ca2": {
+          "voxels": 228,
+          "n_free_protein_2p6": 193,
+          "n_free_above_threshold": 41,
+          "half_r_in_free_voxels": 0.8586,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              26.96112634752291,
+              "('A', 802, 'UGA')"
+            ],
+            [
+              29.651027815115068,
+              "('B', 802, 'UGA')"
+            ],
+            [
+              33.08994598696748,
+              "('A', 801, 'MN')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              0.46459919519499754,
+              [
+                "A",
+                148,
+                "ASN"
+              ]
+            ],
+            [
+              1.5139948936354164,
+              [
+                "A",
+                518,
+                "GLN"
+              ]
+            ],
+            [
+              2.1059634991145764,
+              [
+                "A",
+                151,
+                "ARG"
+              ]
+            ],
+            [
+              2.8881000121317726,
+              [
+                "A",
+                462,
+                "HIS"
+              ]
+            ],
+            [
+              3.4553312392148494,
+              [
+                "A",
+                527,
+                "HIS"
+              ]
+            ],
+            [
+              3.8079698327600857,
+              [
+                "A",
+                524,
+                "MET"
+              ]
+            ],
+            [
+              3.9530527188497313,
+              [
+                "A",
+                216,
+                "TYR"
+              ]
+            ],
+            [
+              4.573460187935568,
+              [
+                "A",
+                514,
+                "LEU"
+              ]
+            ],
+            [
+              4.928124179040067,
+              [
+                "A",
+                147,
+                "TYR"
+              ]
+            ],
+            [
+              4.971390161903514,
+              [
+                "A",
+                145,
+                "ALA"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "A:148": [
+              [
+                148,
+                "ASN"
+              ],
+              [
+                149,
+                "ALA"
+              ],
+              [
+                150,
+                "SER"
+              ]
+            ],
+            "A:518": [
+              [
+                518,
+                "GLN"
+              ],
+              [
+                519,
+                "GLY"
+              ],
+              [
+                520,
+                "SER"
+              ]
+            ],
+            "A:151": [
+              [
+                151,
+                "ARG"
+              ],
+              [
+                152,
+                "ASP"
+              ],
+              [
+                153,
+                "VAL"
+              ]
+            ],
+            "A:462": [
+              [
+                462,
+                "HIS"
+              ],
+              [
+                463,
+                "TYR"
+              ],
+              [
+                464,
+                "GLU"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 1,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        }
+      },
+      "comparison": {
+        "pdb": "7zvj",
+        "coordinate_version": "1.3",
+        "mapping_target_to_source": {
+          "A": "A"
+        },
+        "source_ligand": [
+          "A",
+          801,
+          "NAG"
+        ],
+        "n_fit_CA": 56,
+        "fit_CA_RMSD_A": 1.364,
+        "centroid_to_GT_center_A": 2.466,
+        "n_atoms": 14,
+        "n_within_1p5A_of_F2_world_voxels": {
+          "gt": 14,
+          "ca2": 14
+        },
+        "n_within_2A_of_F2_world_voxels": {
+          "gt": 14,
+          "ca2": 14
+        },
+        "n_primary_atom_values_above_contour": 5,
+        "n_clear_of_deposited_protein_2A": 12,
+        "minimum_atom_to_gt_voxel_A": 0.11,
+        "source_atom_names": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "N2",
+          "O3",
+          "O4",
+          "O5",
+          "O6",
+          "O7"
+        ],
+        "transferred_xyz": [
+          [
+            91.0248,
+            87.1838,
+            103.7467
+          ],
+          [
+            90.8276,
+            85.6912,
+            103.9971
+          ],
+          [
+            91.4793,
+            85.2869,
+            105.3199
+          ],
+          [
+            92.944,
+            85.7119,
+            105.354
+          ],
+          [
+            93.0549,
+            87.2079,
+            105.0692
+          ],
+          [
+            94.4829,
+            87.7021,
+            104.9865
+          ],
+          [
+            88.7799,
+            84.9231,
+            102.8896
+          ],
+          [
+            87.3344,
+            84.572,
+            103.0668
+          ],
+          [
+            89.4202,
+            85.3273,
+            103.9903
+          ],
+          [
+            91.3488,
+            83.882,
+            105.5033
+          ],
+          [
+            93.5218,
+            85.4183,
+            106.6224
+          ],
+          [
+            92.4358,
+            87.5038,
+            103.8071
+          ],
+          [
+            94.7029,
+            88.8605,
+            105.7856
+          ],
+          [
+            89.3422,
+            84.8473,
+            101.8001
+          ]
+        ],
+        "rotation_row_vector": [
+          [
+            0.3389,
+            -0.2913,
+            0.8946
+          ],
+          [
+            0.627,
+            0.7788,
+            0.0161
+          ],
+          [
+            -0.7014,
+            0.5555,
+            0.4466
+          ]
+        ],
+        "translation_xyz": [
+          118.7738,
+          114.3344,
+          60.3742
+        ],
+        "source_file_sha256": "dc1822068e6b4c695ba27d3e9bc0ced5338e49d895a1f4b821abcba7f06c9ea7",
+        "source_bond_connections": {},
+        "atom_names_within_1p5A_of_F2": {
+          "gt": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "N2",
+            "O3",
+            "O4",
+            "O5",
+            "O6",
+            "O7"
+          ],
+          "ca2": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "N2",
+            "O3",
+            "O4",
+            "O5",
+            "O6",
+            "O7"
+          ]
+        },
+        "primary_values": [
+          0.013000000268220901,
+          0.009999999776482582,
+          0.007499999832361937,
+          0.0044999998062849045,
+          0.007799999788403511,
+          0.0035000001080334187,
+          0.007600000128149986,
+          0.008100000210106373,
+          0.012900000438094139,
+          0.002300000051036477,
+          0.00139999995008111,
+          0.008700000122189522,
+          0.007499999832361937,
+          0.002099999925121665
+        ]
+      },
+      "other_comparisons": [
+        {
+          "pdb": "7zvj",
+          "coordinate_version": "1.3",
+          "mapping_target_to_source": {
+            "A": "A"
+          },
+          "source_ligand": [
+            "A",
+            801,
+            "NAG"
+          ],
+          "n_fit_CA": 56,
+          "fit_CA_RMSD_A": 1.364,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 5
+        },
+        {
+          "pdb": "7zvj",
+          "coordinate_version": "1.3",
+          "mapping_target_to_source": {
+            "A": "B"
+          },
+          "source_ligand": [
+            "B",
+            801,
+            "NAG"
+          ],
+          "n_fit_CA": 56,
+          "fit_CA_RMSD_A": 1.278,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 13,
+            "ca2": 13
+          },
+          "n_primary_atom_values_above_contour": 5
+        },
+        {
+          "pdb": "7zvj",
+          "coordinate_version": "1.3",
+          "mapping_target_to_source": {
+            "A": "B"
+          },
+          "source_ligand": [
+            "B",
+            802,
+            "PO4"
+          ],
+          "n_fit_CA": 56,
+          "fit_CA_RMSD_A": 1.278,
+          "n_atoms": 5,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 3,
+            "ca2": 3
+          },
+          "n_primary_atom_values_above_contour": 0
+        },
+        {
+          "pdb": "7zvj",
+          "coordinate_version": "1.3",
+          "mapping_target_to_source": {
+            "A": "A"
+          },
+          "source_ligand": [
+            "A",
+            802,
+            "PO4"
+          ],
+          "n_fit_CA": 56,
+          "fit_CA_RMSD_A": 1.364,
+          "n_atoms": 5,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 3,
+            "ca2": 3
+          },
+          "n_primary_atom_values_above_contour": 0
+        }
+      ],
+      "sequon": [
+        {
+          "chain": "A",
+          "author_id": 148,
+          "comp": "ASN"
+        },
+        {
+          "chain": "A",
+          "author_id": 149,
+          "comp": "ALA"
+        },
+        {
+          "chain": "A",
+          "author_id": 150,
+          "comp": "SER"
+        }
+      ],
+      "ND2_to_transferred_sugar_C1_A": 2.027,
+      "same_sample_deposited_site": "No NAG bound to N148 in either 9E1T coordinate version.",
+      "source_N_glycosidic_links": [
+        [
+          "A",
+          "148",
+          "ASN",
+          "ND2",
+          "A",
+          "801",
+          "NAG",
+          "C1"
+        ],
+        [
+          "B",
+          "148",
+          "ASN",
+          "ND2",
+          "B",
+          "801",
+          "NAG",
+          "C1"
+        ]
+      ]
+    },
+    "2": {
+      "selection": {
+        "gt_blob": 2,
+        "ca2_blob": 5,
+        "gt_center_xyz_A": [
+          88.66468378287904,
+          84.44395464132815,
+          91.30520952975048
+        ],
+        "ca2_center_xyz_A": [
+          91.0616960261286,
+          84.41094920500036,
+          90.86608582550717
+        ],
+        "pair_confirmed": false,
+        "gt_fraction": 0.2735294117647059,
+        "ca2_fraction": 0.9587628865979382,
+        "gt_predicted_smiles": "O=c1ccn(C2OC(COP(=O)(O)OP(=O)(O)O)C(O)C2O)c(=O)[nH]1",
+        "ca2_predicted_smiles": "O=c1ccn(C2OC(COP(=O)(O)OP(=O)(O)O)C(O)C2O)c(=O)[nH]1",
+        "intersection_voxels": 93
+      },
+      "original_map": {
+        "gt": {
+          "voxels": 340,
+          "n_free_protein_2p6": 239,
+          "n_free_above_threshold": 56,
+          "half_r_in_free_voxels": 0.8947,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              36.68273851413724,
+              "('A', 802, 'UGA')"
+            ],
+            [
+              37.813431108273335,
+              "('B', 802, 'UGA')"
+            ],
+            [
+              43.42652040535845,
+              "('A', 801, 'MN')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              0.4284844755961292,
+              [
+                "A",
+                380,
+                "HIS"
+              ]
+            ],
+            [
+              0.8737604367919228,
+              [
+                "A",
+                244,
+                "ASP"
+              ]
+            ],
+            [
+              1.2100655301951047,
+              [
+                "A",
+                215,
+                "HIS"
+              ]
+            ],
+            [
+              1.6791442028508068,
+              [
+                "A",
+                217,
+                "SER"
+              ]
+            ],
+            [
+              1.6959492861470715,
+              [
+                "A",
+                334,
+                "ASP"
+              ]
+            ],
+            [
+              1.7391871461920554,
+              [
+                "A",
+                216,
+                "TYR"
+              ]
+            ],
+            [
+              1.7832780077417865,
+              [
+                "A",
+                242,
+                "ASP"
+              ]
+            ],
+            [
+              2.0322022840707112,
+              [
+                "A",
+                224,
+                "LYS"
+              ]
+            ],
+            [
+              2.0644583687104694,
+              [
+                "A",
+                145,
+                "ALA"
+              ]
+            ],
+            [
+              2.095389665110193,
+              [
+                "A",
+                332,
+                "LEU"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "A:380": [
+              [
+                380,
+                "HIS"
+              ],
+              [
+                381,
+                "TRP"
+              ],
+              [
+                382,
+                "ASN"
+              ]
+            ],
+            "A:244": [
+              [
+                244,
+                "ASP"
+              ],
+              [
+                245,
+                "ILE"
+              ],
+              [
+                246,
+                "THR"
+              ]
+            ],
+            "A:215": [
+              [
+                215,
+                "HIS"
+              ],
+              [
+                216,
+                "TYR"
+              ],
+              [
+                217,
+                "SER"
+              ]
+            ],
+            "A:217": [
+              [
+                217,
+                "SER"
+              ],
+              [
+                218,
+                "GLY"
+              ],
+              [
+                219,
+                "ILE"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 26,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        },
+        "ca2": {
+          "voxels": 97,
+          "n_free_protein_2p6": 45,
+          "n_free_above_threshold": 27,
+          "half_r_in_free_voxels": 0.9043,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              36.68273851413724,
+              "('A', 802, 'UGA')"
+            ],
+            [
+              37.813431108273335,
+              "('B', 802, 'UGA')"
+            ],
+            [
+              43.42652040535845,
+              "('A', 801, 'MN')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              0.4284844755961292,
+              [
+                "A",
+                380,
+                "HIS"
+              ]
+            ],
+            [
+              0.8737604367919228,
+              [
+                "A",
+                244,
+                "ASP"
+              ]
+            ],
+            [
+              1.2100655301951047,
+              [
+                "A",
+                215,
+                "HIS"
+              ]
+            ],
+            [
+              1.6791442028508068,
+              [
+                "A",
+                217,
+                "SER"
+              ]
+            ],
+            [
+              1.6959492861470715,
+              [
+                "A",
+                334,
+                "ASP"
+              ]
+            ],
+            [
+              1.7391871461920554,
+              [
+                "A",
+                216,
+                "TYR"
+              ]
+            ],
+            [
+              1.7832780077417865,
+              [
+                "A",
+                242,
+                "ASP"
+              ]
+            ],
+            [
+              2.0322022840707112,
+              [
+                "A",
+                224,
+                "LYS"
+              ]
+            ],
+            [
+              2.0644583687104694,
+              [
+                "A",
+                145,
+                "ALA"
+              ]
+            ],
+            [
+              2.095389665110193,
+              [
+                "A",
+                332,
+                "LEU"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "A:380": [
+              [
+                380,
+                "HIS"
+              ],
+              [
+                381,
+                "TRP"
+              ],
+              [
+                382,
+                "ASN"
+              ]
+            ],
+            "A:244": [
+              [
+                244,
+                "ASP"
+              ],
+              [
+                245,
+                "ILE"
+              ],
+              [
+                246,
+                "THR"
+              ]
+            ],
+            "A:215": [
+              [
+                215,
+                "HIS"
+              ],
+              [
+                216,
+                "TYR"
+              ],
+              [
+                217,
+                "SER"
+              ]
+            ],
+            "A:217": [
+              [
+                217,
+                "SER"
+              ],
+              [
+                218,
+                "GLY"
+              ],
+              [
+                219,
+                "ILE"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 7,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        }
+      },
+      "comparison": {
+        "pdb": "7ui7",
+        "coordinate_version": "1.1",
+        "mapping_target_to_source": {
+          "A": "A"
+        },
+        "source_ligand": [
+          "A",
+          801,
+          "MN"
+        ],
+        "n_fit_CA": 94,
+        "fit_CA_RMSD_A": 0.672,
+        "centroid_to_GT_center_A": 4.318,
+        "n_atoms": 1,
+        "n_within_1p5A_of_F2_world_voxels": {
+          "gt": 1,
+          "ca2": 1
+        },
+        "n_within_2A_of_F2_world_voxels": {
+          "gt": 1,
+          "ca2": 1
+        },
+        "n_primary_atom_values_above_contour": 1,
+        "n_clear_of_deposited_protein_2A": 1,
+        "minimum_atom_to_gt_voxel_A": 0.329,
+        "source_atom_names": [
+          "MN"
+        ],
+        "transferred_xyz": [
+          [
+            92.6375,
+            83.671,
+            89.7995
+          ]
+        ],
+        "rotation_row_vector": [
+          [
+            -0.737,
+            -0.6756,
+            0.0197
+          ],
+          [
+            0.6759,
+            -0.7369,
+            0.0157
+          ],
+          [
+            0.0039,
+            0.0249,
+            0.9997
+          ]
+        ],
+        "translation_xyz": [
+          113.4798,
+          272.3665,
+          -16.1108
+        ],
+        "source_file_sha256": "2dcee2f77e203f0b3b83d22c42d5e1d36306a5502f84d08d155172f2e23983e8",
+        "source_bond_connections": {},
+        "atom_names_within_1p5A_of_F2": {
+          "gt": [
+            "MN"
+          ],
+          "ca2": [
+            "MN"
+          ]
+        },
+        "primary_values": [
+          0.026100000366568565
+        ]
+      },
+      "other_comparisons": [
+        {
+          "pdb": "7ui6",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A"
+          },
+          "source_ligand": [
+            "A",
+            801,
+            "MN"
+          ],
+          "n_fit_CA": 94,
+          "fit_CA_RMSD_A": 0.661,
+          "n_atoms": 1,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 1
+        },
+        {
+          "pdb": "7ui6",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B"
+          },
+          "source_ligand": [
+            "B",
+            801,
+            "MN"
+          ],
+          "n_fit_CA": 94,
+          "fit_CA_RMSD_A": 0.686,
+          "n_atoms": 1,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 1
+        },
+        {
+          "pdb": "7ui7",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B"
+          },
+          "source_ligand": [
+            "B",
+            801,
+            "MN"
+          ],
+          "n_fit_CA": 94,
+          "fit_CA_RMSD_A": 0.646,
+          "n_atoms": 1,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 1
+        },
+        {
+          "pdb": "7ui7",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A"
+          },
+          "source_ligand": [
+            "A",
+            801,
+            "MN"
+          ],
+          "n_fit_CA": 94,
+          "fit_CA_RMSD_A": 0.672,
+          "n_atoms": 1,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 1
+        }
+      ]
+    }
+  }
+}

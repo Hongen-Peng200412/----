@@ -1,0 +1,90 @@
+{
+  "id": "findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top5",
+  "title": "Refine — 用早版已知位点 — B｜9OTY · B502 · A1CEH",
+  "notes_zh": "早版 9OTY v1.1 在这里建有 A1CEH B502。图中以9OTY v2.2 的 A1CEH B502 为参照。本次使用CryoAtom2 重建受体。查询中心取自早版 A1CEH B502 的已建配体。Build 使用给定身份 A1CEH。下图绿色是模型原排名第 2 位的姿态。它与参照的重原子 RMSD 为 2.327 Å，早版为 2.675 Å，相对改善 0.348 Å。这一姿态位于 2 至 3 Å 之间。在原排名前五中按参照 RMSD 选出这份姿态，选择使用了参考坐标。按原始三维坐标核查，C17 在该姿态中为 S，参照为 R。",
+  "notes_en": "9OTY v1.1 models A1CEH B502 at this site. The reference is A1CEH B502 in 9OTY v2.2. The experiment uses the CryoAtom2 receptor. The center comes from the early modeled ligand. Build received the ligand identity A1CEH. The green prediction is original model rank 2. Its fixed-frame heavy-atom RMSD is 2.327 Å. The early pose is 2.675 Å from this reference, an improvement of 0.348 Å. The best of the first five was selected using the reference. The C17 center is S in this pose and R in the reference.",
+  "case": "9OTY",
+  "site": "B502",
+  "condition": "build-only-ca2",
+  "reference": "9OTY v2.2",
+  "outcome": "B",
+  "rank": 2,
+  "rmsd": 2.3273062595511576,
+  "panels": [
+    "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/earlier.png",
+    "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/upper.png",
+    "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top5/lower.png",
+    "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/later.png"
+  ],
+  "boxes": [
+    [
+      0.30435920580686215,
+      0.5563966839692339,
+      0.12978151929752468,
+      0.06543606015001235
+    ],
+    [
+      0.30435920580686215,
+      0.5563966839692339,
+      0.12978151929752468,
+      0.06543606015001235
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/9oty/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9oty/build-only/ca2/attempts/487453-fb1lHc65/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9oty/build-only/ca2/attempts/487453-fb1lHc65/poses.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9oty/build-only/ca2/attempts/487453-fb1lHc65/predictions/build/0/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9oty/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9oty/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9oty/experiment.map.gz"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/earlier.cxs",
+    "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/upper.cxs",
+    "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top5/lower.cxs",
+    "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/later.cxs",
+    "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+  ],
+  "panel_labels": [
+    "9OTY v1.1",
+    "",
+    "",
+    "9OTY v2.2"
+  ],
+  "top_scope": "top5",
+  "sdf_index": 21,
+  "site_id": "9oty-B-502-A1CEH",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Build/findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top1/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top1/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top5/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top1/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Build/findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top1/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/9oty/results/build-only/ca2.json",
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  LigandSeek 预测姿态",
+  "native_inputs": {
+    "derived": [
+      {
+        "file": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top5/ChimeraX/材料/selected.sdf",
+        "sha256": "0f3cf1ed92de8e647d26b4e3f57aa3721119a65d6eac084e266a1280fee43f00",
+        "server": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9oty/build-only/ca2/attempts/487453-fb1lHc65/predictions/build/0/poses.sdf",
+        "source_sha256": "c11dd6056cb83f9cfbb34daf83fbbddee87ad6ebb61247d7c5c349a3e0421888",
+        "sdf_index": 21,
+        "model_rank": 2
+      }
+    ],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+  },
+  "early_ccd": "A1CEH",
+  "reference_ccd": "A1CEH",
+  "native_reopening": "画图/画图代码/BACKUP/Build/findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top5/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Build/findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top1/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "stereochemical_evidence": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/9oty/v3事后证据.json",
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 2.327 Å。达到或超过 2 Å。"
+}

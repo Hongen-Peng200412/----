@@ -1,0 +1,93 @@
+{
+  "id": "findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5",
+  "title": "De novo — 用CA2 — F+B｜7LRD · B2003 · X5M",
+  "notes_zh": "早版 7LRD v1.2 在这里建有 X5M B2003。图中以7KWE · 独立晶体 的 X5M B1101 为参照。本次使用CryoAtom2 重建受体。右侧为独立晶体结构。使用 76 对口袋受体 Cα 配准后，在固定地图坐标系内比较 22/22 个共有重原子。晶体和电镜实验的样品与构象条件可有差异。先搜索整张电镜图。与该实例配对的区域编号为 4，考察顺位第 5，区域与配体的双向覆盖分别为 73.5% 和 81.3%。后续步骤使用该预测区域的中心。Build 使用给定身份 X5M。下图绿色是模型原排名第 5 位的姿态。它与参照的重原子 RMSD 为 1.206 Å，早版为 1.517 Å，相对改善 0.311 Å。这一姿态低于 2 Å。在原排名前五中按参照 RMSD 选出这份姿态，选择使用了参考坐标。原始三维坐标给出的 C21 构型为 R，独立晶体参照为 R。按全体沉积实例（8 份）折算，这个区域首次进入 100% 的检查预算。该区域通过了 Find 的默认前景阈值。这里用参考实例在已经冻结的 Find 输出中配对区域，再向 Build 提供配体身份；建模中心仍取自该预测区域。",
+  "notes_en": "7LRD v1.2 models X5M B2003 at this site. The reference is X5M B1101 in 7KWE · 独立晶体. The experiment uses the CryoAtom2 receptor. The complete independent crystal is aligned using 76 pocket receptor Cα pairs. RMSD uses 22/22 common heavy atoms. Whole-map region 4 ranked 5; region and occurrence coverage were 73.5% and 81.3%. The site is the predicted region center. Build received the ligand identity X5M. The green prediction is original model rank 5. Its fixed-frame heavy-atom RMSD is 1.206 Å. The early pose is 1.517 Å from this reference, an improvement of 0.311 Å. The best of the first five was selected using the reference. The three-dimensional coordinates give C21 the R configuration. The independent crystal reference has the R configuration. Using all 8 deposited instances as the budget denominator, this region first falls within the 100% inspection budget. It passes the default Find foreground threshold. The reference instance was used retrospectively to pair a region in the frozen Find output. Build was given the ligand identity and used the predicted region center.",
+  "case": "7LRD",
+  "site": "B2003",
+  "condition": "find-build-ca2",
+  "reference": "7KWE · 独立晶体",
+  "outcome": "F+B",
+  "rank": 5,
+  "rmsd": 1.2064341777480394,
+  "panels": [
+    "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/earlier.png",
+    "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/upper.png",
+    "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/lower.png",
+    "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/later.png"
+  ],
+  "boxes": [
+    [
+      0.3347229056171891,
+      0.4823984504066992,
+      0.1160308329768166,
+      0.058502940996714214
+    ],
+    [
+      0.3347229056171891,
+      0.4823984504066992,
+      0.1160308329768166,
+      0.058502940996714214
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/7lrd/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7lrd/find-build/ca2/attempts/487453-JPAZsBWA/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7lrd/find-build/ca2/attempts/487453-JPAZsBWA/poses.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7lrd/find-build/ca2/attempts/487453-JPAZsBWA/predictions/build/4/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7lrd/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/7lrd/external/pdb_00007kwe_xyz_v1-2.cif.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7lrd/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7lrd/external_reference.json"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/earlier.cxs",
+    "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/upper.cxs",
+    "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/lower.cxs",
+    "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/later.cxs",
+    "画图/Chimera/BACKUP/Build/7lrd/initial.cxs"
+  ],
+  "panel_labels": [
+    "7LRD v1.2",
+    "",
+    "",
+    "7KWE · 独立晶体"
+  ],
+  "top_scope": "top5",
+  "sdf_index": 7,
+  "site_id": "7lrd-B-2003-X5M",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Build/findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Build/findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/7lrd/external_pose_comparison.json",
+  "reference_label": "独立晶体结构",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  LigandSeek 预测姿态",
+  "native_inputs": {
+    "derived": [
+      {
+        "file": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/ChimeraX/材料/selected.sdf",
+        "sha256": "a230bbc4c98553eb63d653f7be6e9ee25c380c9279e5e630d2ebe762fbbc9bae",
+        "server": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7lrd/find-build/ca2/attempts/487453-JPAZsBWA/predictions/build/4/poses.sdf",
+        "source_sha256": "90d734dbfd06aceb05d2d3200afec666d6bbc3afb97b6588b06d2deec4389269",
+        "sdf_index": 7,
+        "model_rank": 5
+      }
+    ],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lrd/initial.cxs"
+  },
+  "early_ccd": "X5M",
+  "reference_ccd": "X5M",
+  "native_reopening": "画图/画图代码/BACKUP/Build/findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Build/findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 1.206 Å。小于 2 Å。",
+  "find_rank": 5,
+  "find_budget_percent": 100,
+  "default_selected": true
+}

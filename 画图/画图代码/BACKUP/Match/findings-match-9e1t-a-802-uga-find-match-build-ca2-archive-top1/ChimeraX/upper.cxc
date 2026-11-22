@@ -1,0 +1,22 @@
+hide models
+hide atoms
+hide cartoons
+hide pseudobonds
+show #80 models
+cartoon #80
+show #80 cartoons
+color #80 #acb9bf target c
+transparency #80 55 target c
+show (#80/A:901 & ~H) atoms
+style #80/A:901 stick
+size #80/A:901 stickRadius 0.24
+color #80/A:901 #db813c
+windowsize 840 500
+view matrix camera 0.682128842,0.688016521,-0.247656031,-41.519153477,-0.717296452,0.695389645,-0.043806865,88.581131570,0.142077593,0.207524718,0.967857143,653.774503978
+zoom pixelSize 0.025704935
+clip off
+wait 2
+cd "../../../../.."
+cd "Chimera/BACKUP/Match/9e1t/a-802-uga-archive"
+save "upper.png" supersample 2
+save "upper.cxs" includeMaps true

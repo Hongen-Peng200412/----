@@ -1,0 +1,11 @@
+{
+  "kind": "figure",
+  "figures": [
+    "backup-complex-30ga"
+  ],
+  "pptx": "画图/PPT/BACKUP-E2E/BACKUP-E2E-testset.pptx",
+  "entry": "run.py",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

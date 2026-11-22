@@ -1,0 +1,93 @@
+{
+  "id": "findings-build-9oul-c-503-a1cek-find-build-gt-archive-top5",
+  "title": "Refine — 用早版受体全图 — F+B｜9OUL · C503 · A1CEK",
+  "notes_zh": "早版 9OUL v1.3 在这里建有 A1CEK C503。图中以9OUL v2.0 的 A1CEK C503 为参照。本次使用早版人工受体。先搜索整张电镜图。与该实例配对的区域编号为 1，考察顺位第 2，区域与配体的双向覆盖分别为 48.0% 和 66.2%。后续步骤使用该预测区域的中心。Build 使用给定身份 A1CEK。下图绿色是模型原排名第 2 位的姿态。它与参照的重原子 RMSD 为 1.651 Å，早版为 2.656 Å，相对改善 1.005 Å。这一姿态低于 2 Å。在原排名前五中按参照 RMSD 选出这份姿态，选择使用了参考坐标。按原始三维坐标核查，C17 在该姿态中为 R，参照为 S。按全体沉积实例（3 份）折算，这个区域首次进入 100% 的检查预算。该区域通过了 Find 的默认前景阈值。这里用参考实例在已经冻结的 Find 输出中配对区域，再向 Build 提供配体身份；建模中心仍取自该预测区域。",
+  "notes_en": "9OUL v1.3 models A1CEK C503 at this site. The reference is A1CEK C503 in 9OUL v2.0. The experiment uses the early deposited receptor. Whole-map region 1 ranked 2; region and occurrence coverage were 48.0% and 66.2%. The site is the predicted region center. Build received the ligand identity A1CEK. The green prediction is original model rank 2. Its fixed-frame heavy-atom RMSD is 1.651 Å. The early pose is 2.656 Å from this reference, an improvement of 1.005 Å. The best of the first five was selected using the reference. The C17 center is R in this pose and S in the reference. Using all 3 deposited instances as the budget denominator, this region first falls within the 100% inspection budget. It passes the default Find foreground threshold. The reference instance was used retrospectively to pair a region in the frozen Find output. Build was given the ligand identity and used the predicted region center.",
+  "case": "9OUL",
+  "site": "C503",
+  "condition": "find-build-gt",
+  "reference": "9OUL v2.0",
+  "outcome": "F+B",
+  "rank": 2,
+  "rmsd": 1.6505238860381732,
+  "panels": [
+    "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/earlier.png",
+    "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/upper.png",
+    "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/findings-build-9oul-c-503-a1cek-find-build-gt-archive-top5/lower.png",
+    "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/later.png"
+  ],
+  "boxes": [
+    [
+      0.31999558968642555,
+      0.7436820344229242,
+      0.21793476517832605,
+      0.10988307487982829
+    ],
+    [
+      0.31999558968642555,
+      0.7436820344229242,
+      0.21793476517832605,
+      0.10988307487982829
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/9oul/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9oul/find-build/gt/attempts/487455-pzBjh2ZJ/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9oul/find-build/gt/attempts/487455-pzBjh2ZJ/poses.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9oul/find-build/gt/attempts/487455-pzBjh2ZJ/predictions/build/1/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9oul/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9oul/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9oul/experiment.map.gz"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/earlier.cxs",
+    "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/upper.cxs",
+    "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/findings-build-9oul-c-503-a1cek-find-build-gt-archive-top5/lower.cxs",
+    "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/later.cxs",
+    "画图/Chimera/BACKUP/Build/9oul/initial.cxs"
+  ],
+  "panel_labels": [
+    "9OUL v1.3",
+    "",
+    "",
+    "9OUL v2.0"
+  ],
+  "top_scope": "top5",
+  "sdf_index": 34,
+  "site_id": "9oul-C-503-A1CEK",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Build/findings-build-9oul-c-503-a1cek-build-only-gt-archive-top1/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-9oul-c-503-a1cek-build-only-gt-archive-top1/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-9oul-c-503-a1cek-find-build-gt-archive-top5/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-9oul-c-503-a1cek-build-only-gt-archive-top1/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Build/findings-build-9oul-c-503-a1cek-build-only-gt-archive-top1/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/9oul/results/find-build/gt.json",
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  LigandSeek 预测姿态",
+  "native_inputs": {
+    "derived": [
+      {
+        "file": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-9oul-c-503-a1cek-find-build-gt-archive-top5/ChimeraX/材料/selected.sdf",
+        "sha256": "a4a0e58586eb72943c94c62197660a10984dec9554d2916d1dc4c6909edd14e7",
+        "server": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9oul/find-build/gt/attempts/487455-pzBjh2ZJ/predictions/build/1/poses.sdf",
+        "source_sha256": "540e2401153b844f4f734a6c69e1d96598c69d386e57a939ea600ba86581fa1b",
+        "sdf_index": 34,
+        "model_rank": 2
+      }
+    ],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/9oul/initial.cxs"
+  },
+  "early_ccd": "A1CEK",
+  "reference_ccd": "A1CEK",
+  "native_reopening": "画图/画图代码/BACKUP/Build/findings-build-9oul-c-503-a1cek-find-build-gt-archive-top5/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Build/findings-build-9oul-c-503-a1cek-build-only-gt-archive-top1/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "stereochemical_evidence": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/9oul/宽松条件姿态与手性证据.json",
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 1.651 Å。小于 2 Å。",
+  "find_rank": 2,
+  "find_budget_percent": 100,
+  "default_selected": true
+}

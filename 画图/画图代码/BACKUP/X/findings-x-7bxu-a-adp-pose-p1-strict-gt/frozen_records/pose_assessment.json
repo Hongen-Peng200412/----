@@ -1,0 +1,6057 @@
+{
+  "case": "7BXU",
+  "map": "EMD-30238",
+  "contour_level": 0.035,
+  "frame": "fixed 7BXU native original map world XYZ in angstrom; no realignment of ligand poses",
+  "scope": "Same-map EMERALD ADP exists at registered chain A only. Independent ATP 7JM7 A:901/C:901 transferred by local protein Kabsch to 7BXU A/B respectively. ADP/ATP have a 27-heavy-atom common subgraph including the O3B bridge; PG/O1G/O2G/O3G excluded from every cross-identity comparison. No full cross-identity RMSD.",
+  "equivalent_atom_mapping": "Element-preserving heavy-atom graph isomorphisms. Atomic connectivity from CCD, figure PDB CONECT, and original SDF molecular graph. Within a given phosphate group, graph-equivalent oxygens may exchange. No inter-phosphate swaps. One correspondence minimizes fixed-world whole comparison; no ligand fitting.",
+  "strict_sources_sha256": {
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/7bxu/scientific_analysis/sources/Figure4/detected_unmodeled_density_id/7bxu/top_structures/7bxu_1_top_identity.pdb.gz": "1649906b139eb9ca540b388ae937e03cad84fd9b6515459521aefe934f678377",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/7bxu/scientific_analysis/sources/pdb_00007jm7_xyz_v1-1.cif.gz": "53c4982d81601fd4729bb02994ddbc98c1fb21a511418177e66f8c42971faa00",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7bxu/old.cif": "d379ea120506e04941123fadaa8057268bad2e17bf5c8ea45d9df550ff1fc109",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7bxu/experiment.map.gz": "40b19c569d3cf574cccec10aec2dffc05da8c767b314b72c52764b008b805d0d",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/predictions/match.json": "0477a9f790be4e02485c915fb68e625300825d6b4b4aa6b8a12b1e6a74706c73",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/prepared/receptor.cif": "35ea216eff9a2736eaa74dab7d2123de2808521b0961dd459a1339f2ebaf9335",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/predictions/build/0/poses.sdf": "37e3dd9793af23f338cb6f8ebce7d0aa6185a98bf66a7423910772b7b79cdcc7",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/predictions/build/0/ranking.json": "c346536219573e7cbb493f174881b8159cba37e58955699dbf0311c8b87c224b",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/predictions/build/0/scientific_input.json": "2259c95c9642c911d9bffefdf761d9a30be62676d6b9a2063b10af931b89dd52",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/predictions/build/0/result.json": "fcb81728d01571ea40512ed39fadcfd48dc536a0a15fc030839317d87d64ec15",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/predictions/build/1/poses.sdf": "1c579d085c7c5590ebfa379558977c4520a6734fb8dc8d771712515fdc71d501",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/predictions/build/1/ranking.json": "775fb6d26dab01e8aa92802d125e73f3d730c86d35b391afb315d9fa29258fdc",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/predictions/build/1/scientific_input.json": "8744a1896bcb38f750926620faae7d0bfb7ea8e939fa660e11a3d11812214b68",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/predictions/build/1/result.json": "1f33036c37aa618960c1faa9c4b4ad5ca5ce0a163038d246e11b1a59851138a9",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/ca2/attempts/489825-Lejm7dMk/prepared/receptor.cif": "51c4a0f5e66f259d2307bac50532da071f2debd30a34ec2ae72634b6223fccd2",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/ca2/attempts/489825-Lejm7dMk/predictions/match.json": "fa230b58a4aacdcb6538072548e9852410611ce2c97e7e9a512c079b7ad0f1ce",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/ca2/attempts/489825-Lejm7dMk/predictions/build/0/poses.sdf": "188fc7229dca5dff9656b00c8ab0a09380331314ed7cfbec370ded4f627d9fc8",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/ca2/attempts/489825-Lejm7dMk/predictions/build/0/ranking.json": "1de6661e46d41864caf4c6302d00a2bcacf0d471d47ed101a7965ea7c111f3cd",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/ca2/attempts/489825-Lejm7dMk/predictions/build/0/scientific_input.json": "50219b3eae2e9510b595f1ec8d894fdca599e1aff5c0b09965e814e5d1d4bd6b",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/ca2/attempts/489825-Lejm7dMk/predictions/build/0/result.json": "d807710f73ea4cbb348007ab3cf2c8a58fbab98cd97c3a9d3ecd5403693b1e51",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/ca2/attempts/489825-Lejm7dMk/predictions/build/1/poses.sdf": "25be91eb154b76fa505f29d98e29de2fe5f2821cc187704285f4a2a0e9313a25",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/ca2/attempts/489825-Lejm7dMk/predictions/build/1/ranking.json": "a19ce1bd712de2d5a73d9f2b6dce3a1bee0d4eb096cb32ed7e04b7a5414290dc",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/ca2/attempts/489825-Lejm7dMk/predictions/build/1/scientific_input.json": "b96ac2af1b319225b8c54f3afceddf96cabc9353cec2bba19ffdda132d05ae8c",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/ca2/attempts/489825-Lejm7dMk/predictions/build/1/result.json": "75fe57b2db3e9914e0235c262103dc07ae254f4dd60ddb895fd45c1df2cd129c"
+  },
+  "author_adp": {
+    "member_sha256": "1649906b139eb9ca540b388ae937e03cad84fd9b6515459521aefe934f678377",
+    "CCD_reference_mapping": {
+      "PB": "P",
+      "O3B": "O",
+      "O1B": "O2",
+      "O2B": "O3",
+      "O3A": "O6",
+      "PA": "P2",
+      "O1A": "O4",
+      "O2A": "O5",
+      "O5'": "O7",
+      "C5'": "C",
+      "C4'": "C2",
+      "O4'": "O8",
+      "C3'": "C3",
+      "O3'": "O9",
+      "C2'": "C4",
+      "O2'": "O10",
+      "C1'": "C5",
+      "N9": "N",
+      "C8": "C6",
+      "N7": "N2",
+      "C5": "C7",
+      "C6": "C8",
+      "N6": "N3",
+      "N1": "N4",
+      "C2": "C9",
+      "N3": "N5",
+      "C4": "C10"
+    },
+    "source_graph_mapping_count": 12,
+    "phosphorus_in_target_map": {
+      "PA": {
+        "value": 0.09186087548732758,
+        "above_0_035": true
+      },
+      "PB": {
+        "value": 0.08735039830207825,
+        "above_0_035": true
+      }
+    }
+  },
+  "CCD_ADP_sha256": "fa9eabb464c85c7c5a44146d492b907acd3151a250a4598001cc6abba8da84af",
+  "CCD_ribose_CIP": {
+    "ATP": {
+      "C1'": "R",
+      "C2'": "R",
+      "C3'": "S",
+      "C4'": "R"
+    },
+    "ADP": {
+      "C1'": "R",
+      "C2'": "R",
+      "C3'": "S",
+      "C4'": "R"
+    }
+  },
+  "receptor_contacts": "All ligand vs frozen receptor ATOM non-H/D distances; strict comparison <2 A",
+  "transform_definition": "source_xyz @ rotation_right + translation_A; C-alpha selection uses only target-to-fixed-center <=12 A with identical author residue number and residue name on both paired chains",
+  "independent_ATP_registration": {
+    "A": {
+      "source": "7JM7 A:901 ATP",
+      "destination": "7BXU A",
+      "target_local_selection_center_xyz_A": [
+        96.988,
+        124.723,
+        63.698
+      ],
+      "center_source": "EMERALD author marker",
+      "radius_A": 12,
+      "n_CA": 31,
+      "same_number_residue_type_CA": [
+        [
+          92,
+          "LEU"
+        ],
+        [
+          93,
+          "LYS"
+        ],
+        [
+          94,
+          "TYR"
+        ],
+        [
+          95,
+          "GLU"
+        ],
+        [
+          96,
+          "SER"
+        ],
+        [
+          631,
+          "MET"
+        ],
+        [
+          632,
+          "SER"
+        ],
+        [
+          633,
+          "THR"
+        ],
+        [
+          634,
+          "PRO"
+        ],
+        [
+          635,
+          "VAL"
+        ],
+        [
+          636,
+          "THR"
+        ],
+        [
+          656,
+          "SER"
+        ],
+        [
+          657,
+          "ASN"
+        ],
+        [
+          658,
+          "HIS"
+        ],
+        [
+          659,
+          "ASN"
+        ],
+        [
+          660,
+          "GLY"
+        ],
+        [
+          661,
+          "PHE"
+        ],
+        [
+          680,
+          "LEU"
+        ],
+        [
+          681,
+          "ARG"
+        ],
+        [
+          767,
+          "ARG"
+        ],
+        [
+          768,
+          "HIS"
+        ],
+        [
+          769,
+          "LEU"
+        ],
+        [
+          770,
+          "VAL"
+        ],
+        [
+          780,
+          "GLY"
+        ],
+        [
+          781,
+          "LEU"
+        ],
+        [
+          782,
+          "VAL"
+        ],
+        [
+          783,
+          "THR"
+        ],
+        [
+          784,
+          "ARG"
+        ],
+        [
+          785,
+          "LYS"
+        ],
+        [
+          786,
+          "ASP"
+        ],
+        [
+          787,
+          "LEU"
+        ]
+      ],
+      "fit_rmsd_A": 0.575192731972915,
+      "rotation_right": [
+        [
+          -0.5806144735611769,
+          0.8141327266005333,
+          -0.008645031478080739
+        ],
+        [
+          -0.8141173841340057,
+          -0.5804078413317602,
+          0.018428851603083184
+        ],
+        [
+          0.009985887145296335,
+          0.017738128384552725,
+          0.9997927989635319
+        ]
+      ],
+      "translation_A": [
+        296.7660073420597,
+        74.82954546390667,
+        -32.46201425245579
+      ],
+      "ATP_xyz_by_CCD_atom_name": {
+        "PG": [
+          98.9089433568819,
+          125.08687593526489,
+          68.1521404363689
+        ],
+        "O1G": [
+          99.43367373953794,
+          126.48524198426838,
+          68.35913903180368
+        ],
+        "O2G": [
+          99.9708088945959,
+          124.03403653686908,
+          67.95717176965304
+        ],
+        "O3G": [
+          97.80609531206389,
+          124.69122203784059,
+          69.10236840033023
+        ],
+        "PB": [
+          98.50412665710834,
+          126.3009564895882,
+          65.66113123381697
+        ],
+        "O1B": [
+          98.10072126109941,
+          127.63460809869281,
+          66.23862276795718
+        ],
+        "O2B": [
+          99.90358763572908,
+          126.08242294203853,
+          65.14492579224046
+        ],
+        "O3B": [
+          98.16152637395035,
+          125.15292359993268,
+          66.7331384773789
+        ],
+        "PA": [
+          96.09037602615845,
+          126.72992300434385,
+          64.3533546394373
+        ],
+        "O1A": [
+          96.30428965962619,
+          127.91194550989039,
+          63.442062834471315
+        ],
+        "O2A": [
+          95.51257078142439,
+          126.91225999596544,
+          65.73317612087763
+        ],
+        "O3A": [
+          97.46924806769306,
+          125.92025900187673,
+          64.49597685433758
+        ],
+        "O5'": [
+          95.1904009693921,
+          125.64877843642365,
+          63.58335962617096
+        ],
+        "C5'": [
+          93.77293717501192,
+          125.7538312675675,
+          63.528639480977375
+        ],
+        "C4'": [
+          93.27762682764637,
+          124.59198782523328,
+          62.68301930897485
+        ],
+        "O4'": [
+          93.95965308659979,
+          124.62411594969157,
+          61.429379023359886
+        ],
+        "C3'": [
+          93.58306589850213,
+          123.25935865740314,
+          63.344744686335545
+        ],
+        "O3'": [
+          92.38934761321642,
+          122.48049546723308,
+          63.459504376003565
+        ],
+        "C2'": [
+          94.59936887148831,
+          122.57564590010463,
+          62.452538918249104
+        ],
+        "O2'": [
+          94.23996518351845,
+          121.21507727800834,
+          62.22021368578254
+        ],
+        "C1'": [
+          94.60358002482292,
+          123.37803802655851,
+          61.15799570089696
+        ],
+        "N9": [
+          95.96982445275992,
+          123.61702495747525,
+          60.61500084826761
+        ],
+        "C8": [
+          97.08926482174883,
+          123.92765943370657,
+          61.30145440274491
+        ],
+        "N7": [
+          98.14743734311767,
+          124.06910103426736,
+          60.46420522319882
+        ],
+        "C5": [
+          97.70766877783277,
+          123.85029946413357,
+          59.21521904157221
+        ],
+        "C6": [
+          98.29831831758858,
+          123.84197819585901,
+          57.86018772175686
+        ],
+        "N6": [
+          99.61011589751831,
+          124.10486544309984,
+          57.67238621875791
+        ],
+        "N1": [
+          97.48520609670987,
+          123.5642736256509,
+          56.821018010909185
+        ],
+        "C2": [
+          96.17741296638462,
+          123.30036591744334,
+          56.99079389206641
+        ],
+        "N3": [
+          95.58069170754803,
+          123.29168116343965,
+          58.193155865142884
+        ],
+        "C4": [
+          96.27796078824156,
+          123.55036381897976,
+          59.32183833281549
+        ]
+      },
+      "phosphorus_in_EMD30238": {
+        "PA": {
+          "value": 0.07262258976697922,
+          "above_0_035": true
+        },
+        "PB": {
+          "value": 0.10201071202754974,
+          "above_0_035": true
+        },
+        "PG": {
+          "value": 0.07733292877674103,
+          "above_0_035": true
+        }
+      }
+    },
+    "B": {
+      "source": "7JM7 C:901 ATP",
+      "destination": "7BXU B",
+      "target_local_selection_center_xyz_A": [
+        119.0,
+        91.16260162601625,
+        63.48780487804878
+      ],
+      "center_source": "GT strict Find blob 1",
+      "radius_A": 12,
+      "n_CA": 31,
+      "same_number_residue_type_CA": [
+        [
+          92,
+          "LEU"
+        ],
+        [
+          93,
+          "LYS"
+        ],
+        [
+          94,
+          "TYR"
+        ],
+        [
+          95,
+          "GLU"
+        ],
+        [
+          96,
+          "SER"
+        ],
+        [
+          631,
+          "MET"
+        ],
+        [
+          632,
+          "SER"
+        ],
+        [
+          633,
+          "THR"
+        ],
+        [
+          634,
+          "PRO"
+        ],
+        [
+          635,
+          "VAL"
+        ],
+        [
+          636,
+          "THR"
+        ],
+        [
+          656,
+          "SER"
+        ],
+        [
+          657,
+          "ASN"
+        ],
+        [
+          658,
+          "HIS"
+        ],
+        [
+          659,
+          "ASN"
+        ],
+        [
+          660,
+          "GLY"
+        ],
+        [
+          661,
+          "PHE"
+        ],
+        [
+          680,
+          "LEU"
+        ],
+        [
+          681,
+          "ARG"
+        ],
+        [
+          767,
+          "ARG"
+        ],
+        [
+          768,
+          "HIS"
+        ],
+        [
+          769,
+          "LEU"
+        ],
+        [
+          770,
+          "VAL"
+        ],
+        [
+          780,
+          "GLY"
+        ],
+        [
+          781,
+          "LEU"
+        ],
+        [
+          782,
+          "VAL"
+        ],
+        [
+          783,
+          "THR"
+        ],
+        [
+          784,
+          "ARG"
+        ],
+        [
+          785,
+          "LYS"
+        ],
+        [
+          786,
+          "ASP"
+        ],
+        [
+          787,
+          "LEU"
+        ]
+      ],
+      "fit_rmsd_A": 0.5749073997737907,
+      "rotation_right": [
+        [
+          -0.5822991150467293,
+          0.8129047581501591,
+          0.010658085786264112
+        ],
+        [
+          -0.8129251650311257,
+          -0.5820690396288479,
+          -0.018663042749460738
+        ],
+        [
+          -0.008967534494703819,
+          -0.01953169942380458,
+          0.9997690213457827
+        ]
+      ],
+      "translation_A": [
+        299.0029970452733,
+        78.13736331796036,
+        -29.95785608007116
+      ],
+      "ATP_xyz_by_CCD_atom_name": {
+        "PG": [
+          117.02903252044203,
+          90.88877726327678,
+          68.18701226993261
+        ],
+        "O1G": [
+          116.50458221343962,
+          89.4893202407307,
+          68.39702397801463
+        ],
+        "O2G": [
+          115.96643961811623,
+          91.94096899224976,
+          67.99198947791166
+        ],
+        "O3G": [
+          118.13281767815215,
+          91.28566342720076,
+          69.13488130018135
+        ],
+        "PB": [
+          117.430311328654,
+          89.6711819951651,
+          65.6962537346362
+        ],
+        "O1B": [
+          117.83445393987594,
+          88.3391107681408,
+          66.27599419029602
+        ],
+        "O2B": [
+          116.02871888924588,
+          89.8893208459258,
+          65.18282693792347
+        ],
+        "O3B": [
+          117.77345667503235,
+          90.82064114920797,
+          66.76702911932057
+        ],
+        "PA": [
+          119.84168974132058,
+          89.24198812666572,
+          64.38619237188698
+        ],
+        "O1A": [
+          119.62745024703108,
+          88.05850306392978,
+          63.476945680736826
+        ],
+        "O2A": [
+          120.42168869508552,
+          89.06119880376306,
+          65.76518092671836
+        ],
+        "O3A": [
+          118.46315039851785,
+          90.05112177652204,
+          64.529667167636
+        ],
+        "O5'": [
+          120.740790557146,
+          90.32180045422434,
+          63.613167106947735
+        ],
+        "C5'": [
+          122.15737200653362,
+          90.21782100136454,
+          63.55682644104899
+        ],
+        "C4'": [
+          122.65098467187926,
+          91.37843586792974,
+          62.70872581723231
+        ],
+        "O4'": [
+          121.96732629439987,
+          91.3443004776343,
+          61.45663915967558
+        ],
+        "C3'": [
+          122.34670958880872,
+          92.71165675917038,
+          63.36918984273402
+        ],
+        "O3'": [
+          123.54009864554487,
+          93.49121366634225,
+          63.48214376140465
+        ],
+        "C2'": [
+          121.3287015904894,
+          93.39403838421546,
+          62.4781830901453
+        ],
+        "O2'": [
+          121.68706653223228,
+          94.7548165368667,
+          62.242920709394035
+        ],
+        "C1'": [
+          121.32277593740969,
+          92.58992329227245,
+          61.18512554867818
+        ],
+        "N9": [
+          119.95590831892784,
+          92.34984717489787,
+          60.64405404562876
+        ],
+        "C8": [
+          118.83789195724609,
+          92.04064280843,
+          61.33214784357276
+        ],
+        "N7": [
+          117.77814228905237,
+          91.89648528622419,
+          60.496635875044014
+        ],
+        "C5": [
+          118.21554531766526,
+          92.1142515202973,
+          59.246522897006464
+        ],
+        "C6": [
+          117.62307969349774,
+          92.12093552292575,
+          57.89302786255356
+        ],
+        "N6": [
+          116.31128781494871,
+          91.85783775212857,
+          57.7070826276744
+        ],
+        "N1": [
+          118.43391770372716,
+          92.3980298072584,
+          56.85147062516456
+        ],
+        "C2": [
+          119.74168532505692,
+          92.66217165580076,
+          57.01939600278862
+        ],
+        "N3": [
+          120.34142364869263,
+          92.67252660706514,
+          58.22125403023899
+        ],
+        "C4": [
+          119.64590341137284,
+          92.41536921421537,
+          59.35125521376994
+        ]
+      },
+      "phosphorus_in_EMD30238": {
+        "PA": {
+          "value": 0.07317329943180084,
+          "above_0_035": true
+        },
+        "PB": {
+          "value": 0.10246966779232025,
+          "above_0_035": true
+        },
+        "PG": {
+          "value": 0.07649999111890793,
+          "above_0_035": true
+        }
+      }
+    }
+  },
+  "conditions": {
+    "gt": {
+      "0": {
+        "target_pocket": "A",
+        "predicted_ccd": "ADP",
+        "model_ranking": "successful candidate_metrics ordered by decreasing self_ranking, then sample_index",
+        "successful_samples": 50,
+        "model_center_xyz_A": [
+          96.97900262467192,
+          124.87139107611549,
+          63.351706036745405
+        ],
+        "prepared_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+        "top_five": [
+          {
+            "rank": 1,
+            "sample_index": 2,
+            "sdf_index": 2,
+            "self_ranking": 2.389952629804611,
+            "block_sha256": "5106d224064a1789d2fa136c8efe59191b78442a4edacaaa7129023ba7d0c310",
+            "model_xyz_by_CCD_atom_name": {
+              "PB": [
+                98.2638,
+                124.8681,
+                67.1363
+              ],
+              "O1B": [
+                99.76,
+                125.1972,
+                66.9692
+              ],
+              "O2B": [
+                98.0947,
+                123.5781,
+                67.8164
+              ],
+              "O3B": [
+                97.6005,
+                125.9729,
+                67.96
+              ],
+              "PA": [
+                97.7582,
+                125.9289,
+                64.5337
+              ],
+              "O1A": [
+                97.7416,
+                127.2688,
+                65.2702
+              ],
+              "O2A": [
+                98.9552,
+                125.7711,
+                63.7566
+              ],
+              "O3A": [
+                97.6103,
+                124.7909,
+                65.6662
+              ],
+              "O5'": [
+                96.4949,
+                125.8033,
+                63.6602
+              ],
+              "C5'": [
+                95.2816,
+                125.1635,
+                64.122
+              ],
+              "C4'": [
+                94.3187,
+                125.0483,
+                63.0116
+              ],
+              "O4'": [
+                95.0964,
+                124.9526,
+                61.8382
+              ],
+              "C3'": [
+                93.5291,
+                123.7873,
+                63.1445
+              ],
+              "O3'": [
+                93.3256,
+                123.4219,
+                64.4916
+              ],
+              "C2'": [
+                94.442,
+                122.8531,
+                62.3032
+              ],
+              "O2'": [
+                93.7772,
+                121.6891,
+                61.9162
+              ],
+              "C1'": [
+                94.9423,
+                123.7302,
+                61.2175
+              ],
+              "N9": [
+                96.1404,
+                123.4112,
+                60.4094
+              ],
+              "C8": [
+                97.406,
+                123.2301,
+                60.935
+              ],
+              "N7": [
+                98.2753,
+                123.0977,
+                59.8681
+              ],
+              "C5": [
+                97.5053,
+                123.2146,
+                58.7184
+              ],
+              "C6": [
+                97.7702,
+                123.2618,
+                57.357
+              ],
+              "N6": [
+                99.0216,
+                123.2242,
+                56.9879
+              ],
+              "N1": [
+                96.763,
+                123.3955,
+                56.4332
+              ],
+              "C2": [
+                95.4745,
+                123.4693,
+                56.855
+              ],
+              "N3": [
+                95.1521,
+                123.4584,
+                58.1673
+              ],
+              "C4": [
+                96.1608,
+                123.3602,
+                59.0796
+              ]
+            },
+            "comparisons": {
+              "shared_27_heavy_atom_core_of_7JM7_ATP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.4879539813853913,
+                "P_displacements_A": {
+                  "PB": 2.0704969235895687,
+                  "PA": 1.8589779746638073
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O3B": "O1B",
+                  "O1B": "O2B",
+                  "O2B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              },
+              "same_CCD_full_author_ADP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.3203471528632444,
+                "P_displacements_A": {
+                  "PB": 1.3878551581487168,
+                  "PA": 1.0202173984009462
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O2B": "O1B",
+                  "O1B": "O2B",
+                  "O3B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.0628734678030014,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.07094116508960724,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 2,
+            "heavy_atoms_at_contour": 17,
+            "total_heavy": 27,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "R",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": false,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.504786509864668,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O2B",
+              "prepared_protein_atom": [
+                "A",
+                "783",
+                "THR",
+                "OG1"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.0097831958439833,
+              "C2'": -2.3193396169259706,
+              "C3'": 2.5016628797600076,
+              "C4'": 2.515034519252963
+            }
+          },
+          {
+            "rank": 2,
+            "sample_index": 16,
+            "sdf_index": 16,
+            "self_ranking": 2.3699102103710175,
+            "block_sha256": "695bd22632a979de00bd222eb65caf1c1df9003866a014a9259d134bf21cfa59",
+            "model_xyz_by_CCD_atom_name": {
+              "PB": [
+                98.302,
+                124.8132,
+                67.2262
+              ],
+              "O1B": [
+                97.2623,
+                124.2918,
+                68.2012
+              ],
+              "O2B": [
+                99.4157,
+                123.8456,
+                67.0524
+              ],
+              "O3B": [
+                98.8876,
+                126.1192,
+                67.7413
+              ],
+              "PA": [
+                97.9088,
+                126.1804,
+                64.7255
+              ],
+              "O1A": [
+                97.6289,
+                127.5046,
+                65.4314
+              ],
+              "O2A": [
+                99.2627,
+                126.0984,
+                64.2023
+              ],
+              "O3A": [
+                97.6332,
+                125.0071,
+                65.7591
+              ],
+              "O5'": [
+                96.8482,
+                126.062,
+                63.6301
+              ],
+              "C5'": [
+                95.4692,
+                126.3894,
+                63.8714
+              ],
+              "C4'": [
+                94.6386,
+                125.4299,
+                63.136
+              ],
+              "O4'": [
+                95.2568,
+                125.1433,
+                61.9043
+              ],
+              "C3'": [
+                94.6242,
+                124.1186,
+                63.8639
+              ],
+              "O3'": [
+                93.6327,
+                123.7704,
+                64.8932
+              ],
+              "C2'": [
+                94.4561,
+                123.1477,
+                62.704
+              ],
+              "O2'": [
+                93.1041,
+                122.7306,
+                62.7168
+              ],
+              "C1'": [
+                94.9442,
+                123.8488,
+                61.4517
+              ],
+              "N9": [
+                96.1359,
+                123.3645,
+                60.7211
+              ],
+              "C8": [
+                97.2814,
+                122.9174,
+                61.3519
+              ],
+              "N7": [
+                98.3,
+                122.8472,
+                60.4088
+              ],
+              "C5": [
+                97.6834,
+                123.106,
+                59.1867
+              ],
+              "C6": [
+                98.1161,
+                123.153,
+                57.8784
+              ],
+              "N6": [
+                99.3885,
+                123.0037,
+                57.6103
+              ],
+              "N1": [
+                97.2476,
+                123.3822,
+                56.8364
+              ],
+              "C2": [
+                95.9122,
+                123.6122,
+                57.1083
+              ],
+              "N3": [
+                95.4392,
+                123.6598,
+                58.3875
+              ],
+              "C4": [
+                96.3234,
+                123.3896,
+                59.4022
+              ]
+            },
+            "comparisons": {
+              "shared_27_heavy_atom_core_of_7JM7_ATP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.666652374654505,
+                "P_displacements_A": {
+                  "PB": 2.168804924539617,
+                  "PA": 1.9357513916650306
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O3B": "O1B",
+                  "O2B": "O2B",
+                  "O1B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              },
+              "same_CCD_full_author_ADP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.3002219989935047,
+                "P_displacements_A": {
+                  "PB": 1.3827757880437477,
+                  "PA": 0.7102849076250948
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O2B": "O2B",
+                  "O3B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.07802660763263702,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.06975139677524567,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 2,
+            "heavy_atoms_at_contour": 18,
+            "total_heavy": 27,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.4106533326050936,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O3B",
+              "prepared_protein_atom": [
+                "A",
+                "95",
+                "GLU",
+                "OE1"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.3050873008750172,
+              "C2'": -2.414792750434006,
+              "C3'": -2.372835505861007,
+              "C4'": 2.528731023040021
+            }
+          },
+          {
+            "rank": 3,
+            "sample_index": 47,
+            "sdf_index": 47,
+            "self_ranking": 2.3676836788654327,
+            "block_sha256": "05e137bc1862bfc542e62ba81c5936dc742942c8543a854f6d6dbbd0e110cf92",
+            "model_xyz_by_CCD_atom_name": {
+              "PB": [
+                98.582,
+                125.1734,
+                67.297
+              ],
+              "O1B": [
+                99.7184,
+                126.1509,
+                66.8835
+              ],
+              "O2B": [
+                97.7251,
+                125.7708,
+                68.3598
+              ],
+              "O3B": [
+                99.1963,
+                123.8554,
+                67.8009
+              ],
+              "PA": [
+                97.1382,
+                125.9628,
+                64.9849
+              ],
+              "O1A": [
+                96.3728,
+                126.9282,
+                65.8261
+              ],
+              "O2A": [
+                98.1957,
+                126.546,
+                64.1928
+              ],
+              "O3A": [
+                97.7197,
+                124.8459,
+                65.9627
+              ],
+              "O5'": [
+                96.1509,
+                125.266,
+                64.0514
+              ],
+              "C5'": [
+                95.2716,
+                126.0192,
+                63.2463
+              ],
+              "C4'": [
+                94.1537,
+                125.1923,
+                62.8075
+              ],
+              "O4'": [
+                94.5726,
+                124.898,
+                61.5015
+              ],
+              "C3'": [
+                94.0628,
+                123.9538,
+                63.6814
+              ],
+              "O3'": [
+                92.7822,
+                123.6001,
+                64.2059
+              ],
+              "C2'": [
+                94.4724,
+                122.9049,
+                62.6392
+              ],
+              "O2'": [
+                93.5346,
+                121.8299,
+                62.6898
+              ],
+              "C1'": [
+                94.7691,
+                123.5454,
+                61.3113
+              ],
+              "N9": [
+                96.0892,
+                123.2967,
+                60.687
+              ],
+              "C8": [
+                97.3333,
+                123.2341,
+                61.3097
+              ],
+              "N7": [
+                98.291,
+                123.292,
+                60.3165
+              ],
+              "C5": [
+                97.6109,
+                123.2683,
+                59.1176
+              ],
+              "C6": [
+                97.977,
+                123.3039,
+                57.7891
+              ],
+              "N6": [
+                99.2505,
+                123.4057,
+                57.4721
+              ],
+              "N1": [
+                97.0269,
+                123.2552,
+                56.7953
+              ],
+              "C2": [
+                95.6879,
+                123.1617,
+                57.0909
+              ],
+              "N3": [
+                95.2543,
+                123.1777,
+                58.387
+              ],
+              "C4": [
+                96.2183,
+                123.2338,
+                59.3767
+              ]
+            },
+            "comparisons": {
+              "shared_27_heavy_atom_core_of_7JM7_ATP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.2795162126046484,
+                "P_displacements_A": {
+                  "PB": 1.9883446670330458,
+                  "PA": 1.4440437411653706
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O2B": "O1B",
+                  "O1B": "O2B",
+                  "O3B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              },
+              "same_CCD_full_author_ADP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.3174119122987586,
+                "P_displacements_A": {
+                  "PB": 1.0172863706941166,
+                  "PA": 1.01464963903803
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O3B": "O1B",
+                  "O1B": "O2B",
+                  "O2B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.07340660691261292,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.08365920931100845,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 2,
+            "heavy_atoms_at_contour": 18,
+            "total_heavy": 27,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.7749813891267734,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "C2",
+              "prepared_protein_atom": [
+                "A",
+                "634",
+                "PRO",
+                "O"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.1518991398960066,
+              "C2'": -2.155475432439994,
+              "C3'": -2.603811151702974,
+              "C4'": 2.5396279204980035
+            }
+          },
+          {
+            "rank": 4,
+            "sample_index": 43,
+            "sdf_index": 43,
+            "self_ranking": 2.362716555595398,
+            "block_sha256": "cab3b9b88d90f8c466f3021ed9c9fec48423e2f4583cebd4ae724c1d03971115",
+            "model_xyz_by_CCD_atom_name": {
+              "PB": [
+                98.4025,
+                125.0623,
+                67.5438
+              ],
+              "O1B": [
+                98.9745,
+                123.6595,
+                67.783
+              ],
+              "O2B": [
+                97.5369,
+                125.4662,
+                68.6673
+              ],
+              "O3B": [
+                99.5555,
+                126.0715,
+                67.3542
+              ],
+              "PA": [
+                97.5815,
+                126.053,
+                64.9288
+              ],
+              "O1A": [
+                98.8884,
+                125.8247,
+                64.21
+              ],
+              "O2A": [
+                97.4304,
+                127.3704,
+                65.5044
+              ],
+              "O3A": [
+                97.52,
+                124.9831,
+                66.1636
+              ],
+              "O5'": [
+                96.4676,
+                125.7577,
+                63.932
+              ],
+              "C5'": [
+                95.074,
+                125.929,
+                64.2527
+              ],
+              "C4'": [
+                94.2839,
+                124.9976,
+                63.4157
+              ],
+              "O4'": [
+                94.9128,
+                124.9637,
+                62.1502
+              ],
+              "C3'": [
+                94.4225,
+                123.6152,
+                63.9763
+              ],
+              "O3'": [
+                93.3644,
+                123.0722,
+                64.798
+              ],
+              "C2'": [
+                94.5927,
+                122.7684,
+                62.7068
+              ],
+              "O2'": [
+                93.4209,
+                121.9769,
+                62.6209
+              ],
+              "C1'": [
+                94.8874,
+                123.6848,
+                61.5553
+              ],
+              "N9": [
+                96.1211,
+                123.3662,
+                60.8036
+              ],
+              "C8": [
+                97.3896,
+                123.1892,
+                61.3761
+              ],
+              "N7": [
+                98.2804,
+                123.0599,
+                60.3424
+              ],
+              "C5": [
+                97.5411,
+                123.0724,
+                59.1753
+              ],
+              "C6": [
+                97.8618,
+                122.9124,
+                57.8478
+              ],
+              "N6": [
+                99.1429,
+                122.648,
+                57.5232
+              ],
+              "N1": [
+                96.8946,
+                122.9826,
+                56.8701
+              ],
+              "C2": [
+                95.5905,
+                123.2522,
+                57.203
+              ],
+              "N3": [
+                95.2154,
+                123.3884,
+                58.5041
+              ],
+              "C4": [
+                96.192,
+                123.2856,
+                59.4742
+              ]
+            },
+            "comparisons": {
+              "shared_27_heavy_atom_core_of_7JM7_ATP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.5866058789444695,
+                "P_displacements_A": {
+                  "PB": 2.255889970675683,
+                  "PA": 1.735745609865702
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O2B": "O1B",
+                  "O3B": "O2B",
+                  "O1B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              },
+              "same_CCD_full_author_ADP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.2837429210739233,
+                "P_displacements_A": {
+                  "PB": 1.0155184784138651,
+                  "PA": 0.711277786803439
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O3B": "O2B",
+                  "O2B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.07860782742500305,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.08199207484722137,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 2,
+            "heavy_atoms_at_contour": 20,
+            "total_heavy": 27,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.6997687197239792,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O3B",
+              "prepared_protein_atom": [
+                "A",
+                "95",
+                "GLU",
+                "OE1"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.288746028185994,
+              "C2'": -2.399686953290965,
+              "C3'": -2.409675836988001,
+              "C4'": 2.612727258790003
+            }
+          },
+          {
+            "rank": 5,
+            "sample_index": 5,
+            "sdf_index": 5,
+            "self_ranking": 2.3603808283805847,
+            "block_sha256": "05de0f04ce1128d5fd009f85d392b5f3634141fe7f24f01815cd994917b16b72",
+            "model_xyz_by_CCD_atom_name": {
+              "PB": [
+                98.6508,
+                125.4451,
+                67.4386
+              ],
+              "O1B": [
+                99.8251,
+                126.4304,
+                67.1519
+              ],
+              "O2B": [
+                99.0795,
+                124.0568,
+                67.2803
+              ],
+              "O3B": [
+                98.1241,
+                125.6911,
+                68.869
+              ],
+              "PA": [
+                97.678,
+                126.3437,
+                64.8792
+              ],
+              "O1A": [
+                98.6674,
+                125.4615,
+                64.1273
+              ],
+              "O2A": [
+                98.1505,
+                127.742,
+                64.9936
+              ],
+              "O3A": [
+                97.4475,
+                125.7722,
+                66.4048
+              ],
+              "O5'": [
+                96.3087,
+                126.2751,
+                64.1585
+              ],
+              "C5'": [
+                95.3543,
+                125.2476,
+                64.5069
+              ],
+              "C4'": [
+                94.5893,
+                124.9014,
+                63.3063
+              ],
+              "O4'": [
+                95.4556,
+                124.8231,
+                62.2148
+              ],
+              "C3'": [
+                93.9402,
+                123.5516,
+                63.3874
+              ],
+              "O3'": [
+                92.5016,
+                123.4844,
+                63.3603
+              ],
+              "C2'": [
+                94.4417,
+                122.8057,
+                62.128
+              ],
+              "O2'": [
+                93.3239,
+                122.0307,
+                61.6516
+              ],
+              "C1'": [
+                95.1133,
+                123.8493,
+                61.2825
+              ],
+              "N9": [
+                96.2678,
+                123.4243,
+                60.4601
+              ],
+              "C8": [
+                97.5327,
+                123.1777,
+                60.9743
+              ],
+              "N7": [
+                98.398,
+                123.0396,
+                59.9038
+              ],
+              "C5": [
+                97.6412,
+                123.2365,
+                58.7595
+              ],
+              "C6": [
+                97.9321,
+                123.3256,
+                57.3991
+              ],
+              "N6": [
+                99.2164,
+                123.2987,
+                56.9982
+              ],
+              "N1": [
+                96.9387,
+                123.5547,
+                56.4833
+              ],
+              "C2": [
+                95.6305,
+                123.6792,
+                56.8954
+              ],
+              "N3": [
+                95.3148,
+                123.6074,
+                58.2093
+              ],
+              "C4": [
+                96.3038,
+                123.4274,
+                59.1299
+              ]
+            },
+            "comparisons": {
+              "shared_27_heavy_atom_core_of_7JM7_ATP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.5929918192916106,
+                "P_displacements_A": {
+                  "PB": 1.9782311834165005,
+                  "PA": 1.7164589813409816
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O3B": "O1B",
+                  "O1B": "O2B",
+                  "O2B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              },
+              "same_CCD_full_author_ADP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.19578108054635,
+                "P_displacements_A": {
+                  "PB": 0.7213657948641696,
+                  "PA": 0.5374321631610816
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O2B": "O1B",
+                  "O1B": "O2B",
+                  "O3B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.08803362399339676,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.0889190286397934,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 2,
+            "heavy_atoms_at_contour": 20,
+            "total_heavy": 27,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.5752739621252068,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O1B",
+              "prepared_protein_atom": [
+                "A",
+                "95",
+                "GLU",
+                "OE1"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.2188598475400005,
+              "C2'": -2.335176752887981,
+              "C3'": -2.511819682307012,
+              "C4'": 2.37589988644802
+            }
+          }
+        ]
+      },
+      "1": {
+        "target_pocket": "B",
+        "predicted_ccd": "ADP",
+        "model_ranking": "successful candidate_metrics ordered by decreasing self_ranking, then sample_index",
+        "successful_samples": 50,
+        "model_center_xyz_A": [
+          119.0,
+          91.16260162601625,
+          63.48780487804878
+        ],
+        "prepared_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+        "top_five": [
+          {
+            "rank": 1,
+            "sample_index": 48,
+            "sdf_index": 48,
+            "self_ranking": 2.3926049172878265,
+            "block_sha256": "41ac3ac34b2c131c4fffb1368b1e60708aafd35fc1730b0e3f4c1609d38030d0",
+            "model_xyz_by_CCD_atom_name": {
+              "PB": [
+                117.0195,
+                90.5457,
+                67.5342
+              ],
+              "O1B": [
+                118.0032,
+                90.2904,
+                68.7105
+              ],
+              "O2B": [
+                117.194,
+                91.883,
+                66.9371
+              ],
+              "O3B": [
+                115.5857,
+                90.3714,
+                68.1082
+              ],
+              "PA": [
+                118.1508,
+                89.0487,
+                65.1114
+              ],
+              "O1A": [
+                117.3923,
+                89.4637,
+                63.9086
+              ],
+              "O2A": [
+                118.4758,
+                87.6494,
+                65.1892
+              ],
+              "O3A": [
+                117.2809,
+                89.3823,
+                66.3896
+              ],
+              "O5'": [
+                119.4468,
+                89.8948,
+                65.1753
+              ],
+              "C5'": [
+                120.3641,
+                89.7975,
+                64.0089
+              ],
+              "C4'": [
+                120.6212,
+                91.151,
+                63.4131
+              ],
+              "O4'": [
+                119.371,
+                91.7085,
+                63.057
+              ],
+              "C3'": [
+                121.3301,
+                91.0936,
+                62.0772
+              ],
+              "O3'": [
+                122.7483,
+                90.8923,
+                61.9465
+              ],
+              "C2'": [
+                120.8631,
+                92.3018,
+                61.3162
+              ],
+              "O2'": [
+                121.9413,
+                92.5311,
+                60.2486
+              ],
+              "C1'": [
+                119.4829,
+                92.5348,
+                61.9568
+              ],
+              "N9": [
+                118.4046,
+                92.4987,
+                61.0249
+              ],
+              "C8": [
+                117.1282,
+                92.152,
+                61.3733
+              ],
+              "N7": [
+                116.375,
+                92.1606,
+                60.2247
+              ],
+              "C5": [
+                117.1969,
+                92.5688,
+                59.1731
+              ],
+              "C6": [
+                116.9825,
+                92.792,
+                57.7995
+              ],
+              "N6": [
+                115.7654,
+                92.6141,
+                57.2596
+              ],
+              "N1": [
+                118.0394,
+                93.1942,
+                57.0312
+              ],
+              "C2": [
+                119.2773,
+                93.3921,
+                57.5674
+              ],
+              "N3": [
+                119.4849,
+                93.1345,
+                58.854
+              ],
+              "C4": [
+                118.462,
+                92.7649,
+                59.6804
+              ]
+            },
+            "comparisons": {
+              "shared_27_heavy_atom_core_of_7JM7_ATP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 2.063790869106494,
+                "P_displacements_A": {
+                  "PB": 2.076437854330249,
+                  "PA": 1.8499714919658696
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O3B": "O2B",
+                  "O2B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.07843036949634552,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.08552343398332596,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 2,
+            "heavy_atoms_at_contour": 13,
+            "total_heavy": 27,
+            "ribose_CIP": {
+              "C1'": "S",
+              "C2'": "R",
+              "C3'": "R",
+              "C4'": "S"
+            },
+            "ribose_matches_CCD": {
+              "C1'": false,
+              "C2'": true,
+              "C3'": false,
+              "C4'": false
+            },
+            "frozen_receptor": {
+              "closest_A": 2.647253115967571,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O3A",
+              "prepared_protein_atom": [
+                "B",
+                "95",
+                "GLU",
+                "OE1"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": -1.9865137631680188,
+              "C2'": -0.32900282660001445,
+              "C3'": 2.008352425110028,
+              "C4'": -2.6062363974480163
+            }
+          },
+          {
+            "rank": 2,
+            "sample_index": 47,
+            "sdf_index": 47,
+            "self_ranking": 2.380578398704529,
+            "block_sha256": "79909b4b457ba4511f76a34bee44ab15fb953514329d977298fc07a90bfc54e2",
+            "model_xyz_by_CCD_atom_name": {
+              "PB": [
+                116.7451,
+                90.5719,
+                67.6853
+              ],
+              "O1B": [
+                116.832,
+                89.841,
+                69.0259
+              ],
+              "O2B": [
+                115.5857,
+                90.1016,
+                66.8923
+              ],
+              "O3B": [
+                116.665,
+                92.0649,
+                68.0337
+              ],
+              "PA": [
+                118.3049,
+                89.5997,
+                65.4311
+              ],
+              "O1A": [
+                117.2204,
+                90.0955,
+                64.506
+              ],
+              "O2A": [
+                118.3196,
+                88.1911,
+                65.6339
+              ],
+              "O3A": [
+                118.1125,
+                90.2989,
+                66.8724
+              ],
+              "O5'": [
+                119.629,
+                90.0594,
+                64.8737
+              ],
+              "C5'": [
+                119.8719,
+                89.79,
+                63.4904
+              ],
+              "C4'": [
+                120.8371,
+                90.6818,
+                62.8248
+              ],
+              "O4'": [
+                120.3546,
+                90.857,
+                61.5002
+              ],
+              "C3'": [
+                120.7558,
+                92.0206,
+                63.4915
+              ],
+              "O3'": [
+                121.7813,
+                92.3218,
+                64.4012
+              ],
+              "C2'": [
+                120.7566,
+                92.9482,
+                62.3134
+              ],
+              "O2'": [
+                122.0685,
+                93.4548,
+                62.2649
+              ],
+              "C1'": [
+                120.3585,
+                92.1973,
+                61.1058
+              ],
+              "N9": [
+                119.0598,
+                92.5042,
+                60.4915
+              ],
+              "C8": [
+                117.8453,
+                92.497,
+                61.1775
+              ],
+              "N7": [
+                116.8367,
+                92.6072,
+                60.2441
+              ],
+              "C5": [
+                117.4717,
+                92.7073,
+                59.0012
+              ],
+              "C6": [
+                117.0345,
+                92.7901,
+                57.6793
+              ],
+              "N6": [
+                115.7246,
+                92.803,
+                57.4368
+              ],
+              "N1": [
+                117.9705,
+                92.8206,
+                56.6575
+              ],
+              "C2": [
+                119.3027,
+                92.8008,
+                56.9232
+              ],
+              "N3": [
+                119.7561,
+                92.7268,
+                58.1669
+              ],
+              "C4": [
+                118.8638,
+                92.6603,
+                59.1877
+              ]
+            },
+            "comparisons": {
+              "shared_27_heavy_atom_core_of_7JM7_ATP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.7652416426333666,
+                "P_displacements_A": {
+                  "PB": 2.2884738440513623,
+                  "PA": 1.892488426554114
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O2B": "O2B",
+                  "O3B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.09597337990999222,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.08239651471376419,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 2,
+            "heavy_atoms_at_contour": 20,
+            "total_heavy": 27,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.500259708510289,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O1B",
+              "prepared_protein_atom": [
+                "B",
+                "95",
+                "GLU",
+                "OE1"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.210279279964018,
+              "C2'": -2.4098989400809785,
+              "C3'": -2.3499272937280518,
+              "C4'": 2.6277942964220458
+            }
+          },
+          {
+            "rank": 3,
+            "sample_index": 6,
+            "sdf_index": 6,
+            "self_ranking": 2.3737479150295258,
+            "block_sha256": "3807637a3e397c02da94aa03af1aab7bf44707772e2b0bcfa2b56d7e40f528cd",
+            "model_xyz_by_CCD_atom_name": {
+              "PB": [
+                116.7994,
+                90.6325,
+                67.4289
+              ],
+              "O1B": [
+                115.6587,
+                89.9827,
+                68.268
+              ],
+              "O2B": [
+                118.0601,
+                90.5295,
+                68.1669
+              ],
+              "O3B": [
+                116.3405,
+                92.0981,
+                67.1469
+              ],
+              "PA": [
+                118.0693,
+                89.2255,
+                65.0955
+              ],
+              "O1A": [
+                117.3824,
+                88.4112,
+                64.0771
+              ],
+              "O2A": [
+                118.9628,
+                88.5012,
+                65.9303
+              ],
+              "O3A": [
+                116.9064,
+                89.9094,
+                65.9721
+              ],
+              "O5'": [
+                118.8152,
+                90.3304,
+                64.3407
+              ],
+              "C5'": [
+                120.1844,
+                90.0947,
+                63.9356
+              ],
+              "C4'": [
+                120.6109,
+                91.3212,
+                63.2011
+              ],
+              "O4'": [
+                119.4676,
+                92.1687,
+                62.9729
+              ],
+              "C3'": [
+                121.0304,
+                90.8961,
+                61.8333
+              ],
+              "O3'": [
+                122.3746,
+                90.446,
+                61.7382
+              ],
+              "C2'": [
+                120.7274,
+                92.1243,
+                60.9859
+              ],
+              "O2'": [
+                121.8635,
+                92.9326,
+                60.9245
+              ],
+              "C1'": [
+                119.5706,
+                92.7576,
+                61.6772
+              ],
+              "N9": [
+                118.362,
+                92.6923,
+                60.8778
+              ],
+              "C8": [
+                117.1044,
+                92.3311,
+                61.3323
+              ],
+              "N7": [
+                116.3004,
+                92.2601,
+                60.228
+              ],
+              "C5": [
+                117.0295,
+                92.688,
+                59.1323
+              ],
+              "C6": [
+                116.6975,
+                92.8749,
+                57.7856
+              ],
+              "N6": [
+                115.4262,
+                92.67,
+                57.3748
+              ],
+              "N1": [
+                117.6706,
+                93.2452,
+                56.8863
+              ],
+              "C2": [
+                118.9422,
+                93.4765,
+                57.3414
+              ],
+              "N3": [
+                119.2455,
+                93.3182,
+                58.642
+              ],
+              "C4": [
+                118.3059,
+                92.9343,
+                59.5483
+              ]
+            },
+            "comparisons": {
+              "shared_27_heavy_atom_core_of_7JM7_ATP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 2.0866019077721645,
+                "P_displacements_A": {
+                  "PB": 2.079481784465256,
+                  "PA": 1.9091240307425557
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O2B": "O1B",
+                  "O1B": "O2B",
+                  "O3B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.08198912441730499,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.08342591673135757,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 2,
+            "heavy_atoms_at_contour": 13,
+            "total_heavy": 27,
+            "ribose_CIP": {
+              "C1'": "S",
+              "C2'": "S",
+              "C3'": "R",
+              "C4'": "S"
+            },
+            "ribose_matches_CCD": {
+              "C1'": false,
+              "C2'": false,
+              "C3'": false,
+              "C4'": false
+            },
+            "frozen_receptor": {
+              "closest_A": 2.6945944425831527,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O1A",
+              "prepared_protein_atom": [
+                "B",
+                "659",
+                "ASN",
+                "N"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": -2.1737200208739735,
+              "C2'": 2.460518456609977,
+              "C3'": 2.3590919199099933,
+              "C4'": -2.6670429069499884
+            }
+          },
+          {
+            "rank": 4,
+            "sample_index": 37,
+            "sdf_index": 37,
+            "self_ranking": 2.370573550462723,
+            "block_sha256": "5ef211099e3ccc168781e3eb23d341fbc5bbdb21d7d5b349d0da962e28191d65",
+            "model_xyz_by_CCD_atom_name": {
+              "PB": [
+                116.8588,
+                90.4314,
+                67.6485
+              ],
+              "O1B": [
+                117.8531,
+                90.0066,
+                68.7748
+              ],
+              "O2B": [
+                115.7792,
+                89.4481,
+                67.484
+              ],
+              "O3B": [
+                116.3144,
+                91.8223,
+                68.0364
+              ],
+              "PA": [
+                118.1149,
+                89.4151,
+                65.1685
+              ],
+              "O1A": [
+                118.9085,
+                88.4052,
+                65.9186
+              ],
+              "O2A": [
+                116.9634,
+                88.9245,
+                64.5575
+              ],
+              "O3A": [
+                117.6814,
+                90.5425,
+                66.2614
+              ],
+              "O5'": [
+                119.0204,
+                90.1008,
+                64.1736
+              ],
+              "C5'": [
+                120.3656,
+                90.4433,
+                64.4723
+              ],
+              "C4'": [
+                121.0466,
+                91.0386,
+                63.2985
+              ],
+              "O4'": [
+                120.1499,
+                90.8062,
+                62.2109
+              ],
+              "C3'": [
+                121.137,
+                92.4969,
+                63.4852
+              ],
+              "O3'": [
+                122.4299,
+                93.088,
+                63.5946
+              ],
+              "C2'": [
+                120.4078,
+                93.0939,
+                62.2973
+              ],
+              "O2'": [
+                121.2155,
+                94.1098,
+                61.7689
+              ],
+              "C1'": [
+                119.9726,
+                91.9664,
+                61.4487
+              ],
+              "N9": [
+                118.6258,
+                92.1321,
+                60.8594
+              ],
+              "C8": [
+                117.4787,
+                91.8736,
+                61.5649
+              ],
+              "N7": [
+                116.4027,
+                91.9873,
+                60.6885
+              ],
+              "C5": [
+                116.9483,
+                92.3092,
+                59.4358
+              ],
+              "C6": [
+                116.3949,
+                92.5028,
+                58.1767
+              ],
+              "N6": [
+                115.0842,
+                92.3992,
+                57.9615
+              ],
+              "N1": [
+                117.2576,
+                92.7958,
+                57.1536
+              ],
+              "C2": [
+                118.6242,
+                92.8926,
+                57.329
+              ],
+              "N3": [
+                119.1787,
+                92.6952,
+                58.5534
+              ],
+              "C4": [
+                118.3288,
+                92.4044,
+                59.586
+              ]
+            },
+            "comparisons": {
+              "shared_27_heavy_atom_core_of_7JM7_ATP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.745131206901507,
+                "P_displacements_A": {
+                  "PB": 2.1715943668839035,
+                  "PA": 1.9036217472027077
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O2B": "O2B",
+                  "O3B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.08822941035032272,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.08358602970838547,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 2,
+            "heavy_atoms_at_contour": 19,
+            "total_heavy": 27,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.517790366571442,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "N6",
+              "prepared_protein_atom": [
+                "B",
+                "660",
+                "GLY",
+                "O"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.0980801501110014,
+              "C2'": -2.1661573404610523,
+              "C3'": -2.2785740655869966,
+              "C4'": 2.601950447574981
+            }
+          },
+          {
+            "rank": 5,
+            "sample_index": 32,
+            "sdf_index": 32,
+            "self_ranking": 2.367201954126358,
+            "block_sha256": "3faa318a4541449666645e868643b5fb5e0c64d874d07234d2f0363caadc2401",
+            "model_xyz_by_CCD_atom_name": {
+              "PB": [
+                117.006,
+                90.4142,
+                67.5279
+              ],
+              "O1B": [
+                118.2824,
+                89.9766,
+                68.3052
+              ],
+              "O2B": [
+                116.9006,
+                91.8661,
+                67.4042
+              ],
+              "O3B": [
+                115.8014,
+                89.8557,
+                68.3386
+              ],
+              "PA": [
+                118.2003,
+                89.2875,
+                65.0617
+              ],
+              "O1A": [
+                118.6761,
+                87.9315,
+                65.5063
+              ],
+              "O2A": [
+                117.7603,
+                89.3286,
+                63.7341
+              ],
+              "O3A": [
+                117.0055,
+                89.7002,
+                66.0347
+              ],
+              "O5'": [
+                119.3536,
+                90.2693,
+                65.3142
+              ],
+              "C5'": [
+                120.5793,
+                90.1224,
+                64.5323
+              ],
+              "C4'": [
+                120.8335,
+                91.3403,
+                63.7016
+              ],
+              "O4'": [
+                119.6081,
+                91.8535,
+                63.2182
+              ],
+              "C3'": [
+                121.6494,
+                90.9917,
+                62.4919
+              ],
+              "O3'": [
+                123.0743,
+                91.1265,
+                62.6549
+              ],
+              "C2'": [
+                121.0744,
+                91.9632,
+                61.4489
+              ],
+              "O2'": [
+                122.1691,
+                92.8108,
+                61.1474
+              ],
+              "C1'": [
+                119.7714,
+                92.5216,
+                61.9567
+              ],
+              "N9": [
+                118.627,
+                92.5632,
+                60.9648
+              ],
+              "C8": [
+                117.3931,
+                92.1528,
+                61.4046
+              ],
+              "N7": [
+                116.5713,
+                92.1252,
+                60.2896
+              ],
+              "C5": [
+                117.3399,
+                92.5671,
+                59.1938
+              ],
+              "C6": [
+                117.1479,
+                92.7364,
+                57.7988
+              ],
+              "N6": [
+                115.9902,
+                92.422,
+                57.2808
+              ],
+              "N1": [
+                118.1624,
+                93.1943,
+                57.0099
+              ],
+              "C2": [
+                119.3744,
+                93.5126,
+                57.5546
+              ],
+              "N3": [
+                119.604,
+                93.3667,
+                58.8656
+              ],
+              "C4": [
+                118.6024,
+                92.874,
+                59.656
+              ]
+            },
+            "comparisons": {
+              "shared_27_heavy_atom_core_of_7JM7_ATP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.8919038821729417,
+                "P_displacements_A": {
+                  "PB": 2.021643860959222,
+                  "PA": 1.7755399655219593
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O3B": "O2B",
+                  "O2B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.08333510160446167,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.08571206778287888,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 2,
+            "heavy_atoms_at_contour": 15,
+            "total_heavy": 27,
+            "ribose_CIP": {
+              "C1'": "S",
+              "C2'": "S",
+              "C3'": "R",
+              "C4'": "S"
+            },
+            "ribose_matches_CCD": {
+              "C1'": false,
+              "C2'": false,
+              "C3'": false,
+              "C4'": false
+            },
+            "frozen_receptor": {
+              "closest_A": 2.674388819898861,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O1B",
+              "prepared_protein_atom": [
+                "B",
+                "95",
+                "GLU",
+                "OE1"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": -2.0833919255540536,
+              "C2'": 2.2921583134800008,
+              "C3'": 2.4976604937250007,
+              "C4'": -2.4933923690440105
+            }
+          }
+        ]
+      }
+    },
+    "ca2": {
+      "0": {
+        "target_pocket": "A",
+        "predicted_ccd": "ATP",
+        "model_ranking": "successful candidate_metrics ordered by decreasing self_ranking, then sample_index",
+        "successful_samples": 50,
+        "model_center_xyz_A": [
+          96.98271604938272,
+          125.15555555555555,
+          63.74074074074073
+        ],
+        "prepared_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+        "top_five": [
+          {
+            "rank": 1,
+            "sample_index": 2,
+            "sdf_index": 2,
+            "self_ranking": 2.2854015231132507,
+            "block_sha256": "15120b9c7cce804af5198630553f86d2744c25e90aa7ce9d5851e20bf4da66d3",
+            "model_xyz_by_CCD_atom_name": {
+              "PG": [
+                98.1606,
+                124.6719,
+                68.2577
+              ],
+              "O1G": [
+                99.5374,
+                125.1704,
+                68.7613
+              ],
+              "O2G": [
+                97.8745,
+                123.301,
+                68.9031
+              ],
+              "O3G": [
+                97.0375,
+                125.5998,
+                68.5708
+              ],
+              "PB": [
+                98.7636,
+                125.6321,
+                65.6372
+              ],
+              "O1B": [
+                98.7055,
+                126.9634,
+                66.3089
+              ],
+              "O2B": [
+                100.1374,
+                125.3384,
+                65.274
+              ],
+              "O3B": [
+                98.2702,
+                124.5211,
+                66.636
+              ],
+              "PA": [
+                96.2922,
+                126.0525,
+                64.3966
+              ],
+              "O1A": [
+                96.1274,
+                127.5724,
+                64.4135
+              ],
+              "O2A": [
+                95.6241,
+                125.4594,
+                65.5526
+              ],
+              "O3A": [
+                97.8321,
+                125.6259,
+                64.3715
+              ],
+              "O5'": [
+                95.6866,
+                125.5607,
+                63.0772
+              ],
+              "C5'": [
+                94.2809,
+                125.6037,
+                62.8777
+              ],
+              "C4'": [
+                93.7642,
+                124.4231,
+                62.1467
+              ],
+              "O4'": [
+                94.4003,
+                124.1545,
+                60.9033
+              ],
+              "C3'": [
+                93.9793,
+                123.2141,
+                62.9843
+              ],
+              "O3'": [
+                92.9176,
+                122.2806,
+                62.967
+              ],
+              "C2'": [
+                95.1679,
+                122.5023,
+                62.3195
+              ],
+              "O2'": [
+                95.001,
+                121.0895,
+                62.4275
+              ],
+              "C1'": [
+                95.2022,
+                123.0074,
+                60.8832
+              ],
+              "N9": [
+                96.5116,
+                123.2397,
+                60.2293
+              ],
+              "C8": [
+                97.7468,
+                123.3326,
+                60.8488
+              ],
+              "N7": [
+                98.6426,
+                123.6961,
+                59.8929
+              ],
+              "C5": [
+                97.9698,
+                123.8005,
+                58.7038
+              ],
+              "C6": [
+                98.3564,
+                124.1556,
+                57.435
+              ],
+              "N6": [
+                99.6306,
+                124.5034,
+                57.1828
+              ],
+              "N1": [
+                97.4324,
+                124.1946,
+                56.4524
+              ],
+              "C2": [
+                96.1234,
+                123.8903,
+                56.7012
+              ],
+              "N3": [
+                95.7003,
+                123.5307,
+                57.9472
+              ],
+              "C4": [
+                96.6326,
+                123.4919,
+                58.9331
+              ]
+            },
+            "comparisons": {
+              "same_CCD_full_7JM7_transferred_ATP": {
+                "n_matched": 31,
+                "equivalent_atom_maps": 24,
+                "fixed_world_rmsd_A": 0.9172563639872174,
+                "P_displacements_A": {
+                  "PG": 0.8621865390460679,
+                  "PB": 0.7178217907584251,
+                  "PA": 0.7081701804239139
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PG": "PG",
+                  "O1G": "O1G",
+                  "O2G": "O2G",
+                  "O3G": "O3G",
+                  "O3B": "O3B",
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O2B": "O2B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              },
+              "shared_27_heavy_atom_core_of_same_map_author_ADP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.8491958653746015,
+                "P_displacements_A": {
+                  "PB": 2.273361214149655,
+                  "PA": 1.9124169132278697
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O3B": "O1B",
+                  "O2B": "O2B",
+                  "O1B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.06728411465883255,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.08044121414422989,
+                "above_0_035": true
+              },
+              "PG": {
+                "value": 0.06820859014987946,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 3,
+            "heavy_atoms_at_contour": 20,
+            "total_heavy": 31,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.7134130389603377,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O2B",
+              "prepared_protein_atom": [
+                "Cb",
+                "768",
+                "HIS",
+                "CE1"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.1474468768399704,
+              "C2'": -2.538896230570008,
+              "C3'": -2.5713901776419865,
+              "C4'": 2.3577027601919855
+            }
+          },
+          {
+            "rank": 2,
+            "sample_index": 49,
+            "sdf_index": 49,
+            "self_ranking": 2.2820337414741516,
+            "block_sha256": "abedadbc409478c996b9734b584ae50c4ff3d6036027d4551a125f36e2d6962b",
+            "model_xyz_by_CCD_atom_name": {
+              "PG": [
+                98.098,
+                124.5312,
+                68.2765
+              ],
+              "O1G": [
+                96.633,
+                124.6312,
+                67.8002
+              ],
+              "O2G": [
+                98.391,
+                125.6117,
+                69.3461
+              ],
+              "O3G": [
+                98.3782,
+                123.1779,
+                68.8598
+              ],
+              "PB": [
+                98.774,
+                125.894,
+                65.9097
+              ],
+              "O1B": [
+                98.5332,
+                127.2092,
+                66.6899
+              ],
+              "O2B": [
+                99.8651,
+                126.0729,
+                64.9977
+              ],
+              "O3B": [
+                99.0695,
+                124.7947,
+                67.0015
+              ],
+              "PA": [
+                96.2935,
+                126.1876,
+                64.588
+              ],
+              "O1A": [
+                95.744,
+                127.0652,
+                65.702
+              ],
+              "O2A": [
+                96.6798,
+                126.9433,
+                63.4045
+              ],
+              "O3A": [
+                97.5133,
+                125.3136,
+                65.105
+              ],
+              "O5'": [
+                95.1844,
+                125.2404,
+                64.2524
+              ],
+              "C5'": [
+                94.3978,
+                125.4562,
+                63.1257
+              ],
+              "C4'": [
+                93.9929,
+                124.145,
+                62.556
+              ],
+              "O4'": [
+                94.6919,
+                124.0489,
+                61.3155
+              ],
+              "C3'": [
+                94.5527,
+                123.0672,
+                63.4495
+              ],
+              "O3'": [
+                93.5572,
+                122.1831,
+                63.9311
+              ],
+              "C2'": [
+                95.4101,
+                122.2931,
+                62.4935
+              ],
+              "O2'": [
+                95.0316,
+                120.9587,
+                62.4332
+              ],
+              "C1'": [
+                95.4877,
+                122.9324,
+                61.1592
+              ],
+              "N9": [
+                96.7453,
+                123.2127,
+                60.4151
+              ],
+              "C8": [
+                98.0226,
+                123.4126,
+                60.8786
+              ],
+              "N7": [
+                98.7794,
+                123.7619,
+                59.7937
+              ],
+              "C5": [
+                97.9785,
+                123.7713,
+                58.6986
+              ],
+              "C6": [
+                98.1928,
+                124.0889,
+                57.3843
+              ],
+              "N6": [
+                99.3845,
+                124.4388,
+                56.9006
+              ],
+              "N1": [
+                97.1465,
+                123.9805,
+                56.5188
+              ],
+              "C2": [
+                95.9207,
+                123.5729,
+                56.9423
+              ],
+              "N3": [
+                95.6863,
+                123.2456,
+                58.2376
+              ],
+              "C4": [
+                96.7041,
+                123.378,
+                59.1144
+              ]
+            },
+            "comparisons": {
+              "same_CCD_full_7JM7_transferred_ATP": {
+                "n_matched": 31,
+                "equivalent_atom_maps": 24,
+                "fixed_world_rmsd_A": 0.9574238254504481,
+                "P_displacements_A": {
+                  "PG": 0.9908936240434293,
+                  "PB": 0.5479339715177534,
+                  "PA": 0.624845608949369
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PG": "PG",
+                  "O2G": "O1G",
+                  "O3G": "O2G",
+                  "O1G": "O3G",
+                  "O3B": "O3B",
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O2B": "O2B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              },
+              "shared_27_heavy_atom_core_of_same_map_author_ADP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.6816819172307076,
+                "P_displacements_A": {
+                  "PB": 1.9748299395137838,
+                  "PA": 1.7931687622753272
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O3B": "O1B",
+                  "O2B": "O2B",
+                  "O1B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.07501429319381714,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.09177035838365555,
+                "above_0_035": true
+              },
+              "PG": {
+                "value": 0.06255655735731125,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 3,
+            "heavy_atoms_at_contour": 21,
+            "total_heavy": 31,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.6823646825142906,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O2'",
+              "prepared_protein_atom": [
+                "Cb",
+                "786",
+                "ASP",
+                "OD2"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 1.8503663723279908,
+              "C2'": -2.086547458117001,
+              "C3'": -2.6283739537310233,
+              "C4'": 2.7041339974789853
+            }
+          },
+          {
+            "rank": 3,
+            "sample_index": 5,
+            "sdf_index": 5,
+            "self_ranking": 2.278304010629654,
+            "block_sha256": "48efa13febf8b6e955e192e5d1bdb16200edae21244006059069e57d543a660f",
+            "model_xyz_by_CCD_atom_name": {
+              "PG": [
+                98.4741,
+                125.5561,
+                67.5471
+              ],
+              "O1G": [
+                99.5926,
+                125.3004,
+                68.5911
+              ],
+              "O2G": [
+                97.716,
+                124.2485,
+                67.3542
+              ],
+              "O3G": [
+                97.6181,
+                126.6679,
+                68.0022
+              ],
+              "PB": [
+                98.5451,
+                125.9472,
+                64.6759
+              ],
+              "O1B": [
+                97.8342,
+                124.6182,
+                64.3919
+              ],
+              "O2B": [
+                99.5801,
+                126.1916,
+                63.6723
+              ],
+              "O3B": [
+                99.2195,
+                125.9505,
+                66.132
+              ],
+              "PA": [
+                95.7745,
+                127.1565,
+                64.8371
+              ],
+              "O1A": [
+                95.315,
+                126.4026,
+                66.0799
+              ],
+              "O2A": [
+                95.3616,
+                128.5494,
+                64.9304
+              ],
+              "O3A": [
+                97.4166,
+                127.1071,
+                64.7228
+              ],
+              "O5'": [
+                95.2168,
+                126.518,
+                63.5098
+              ],
+              "C5'": [
+                93.9856,
+                125.7814,
+                63.5385
+              ],
+              "C4'": [
+                93.9959,
+                124.6242,
+                62.5625
+              ],
+              "O4'": [
+                94.923,
+                124.6226,
+                61.4923
+              ],
+              "C3'": [
+                94.3041,
+                123.3819,
+                63.2845
+              ],
+              "O3'": [
+                93.1625,
+                122.7095,
+                63.8341
+              ],
+              "C2'": [
+                95.0692,
+                122.4967,
+                62.2814
+              ],
+              "O2'": [
+                94.379,
+                121.2667,
+                62.2349
+              ],
+              "C1'": [
+                95.2308,
+                123.3323,
+                61.0128
+              ],
+              "N9": [
+                96.5219,
+                123.3622,
+                60.2933
+              ],
+              "C8": [
+                97.747,
+                123.413,
+                60.8947
+              ],
+              "N7": [
+                98.6603,
+                123.7023,
+                59.9125
+              ],
+              "C5": [
+                97.9814,
+                123.7581,
+                58.7218
+              ],
+              "C6": [
+                98.3547,
+                124.028,
+                57.4232
+              ],
+              "N6": [
+                99.596,
+                124.4207,
+                57.1506
+              ],
+              "N1": [
+                97.4289,
+                123.9035,
+                56.4329
+              ],
+              "C2": [
+                96.1357,
+                123.5543,
+                56.7428
+              ],
+              "N3": [
+                95.7144,
+                123.3538,
+                58.0085
+              ],
+              "C4": [
+                96.6418,
+                123.4702,
+                58.9812
+              ]
+            },
+            "comparisons": {
+              "same_CCD_full_7JM7_transferred_ATP": {
+                "n_matched": 31,
+                "equivalent_atom_maps": 24,
+                "fixed_world_rmsd_A": 1.1583794481973608,
+                "P_displacements_A": {
+                  "PG": 0.8805304637503043,
+                  "PB": 1.0476177990288291,
+                  "PA": 0.7181609645411138
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PG": "PG",
+                  "O3G": "O1G",
+                  "O1G": "O2G",
+                  "O2G": "O3G",
+                  "O3B": "O3B",
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O2B": "O2B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              },
+              "shared_27_heavy_atom_core_of_same_map_author_ADP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 2.102880758934346,
+                "P_displacements_A": {
+                  "PB": 3.191822811498163,
+                  "PA": 2.247273839566507
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O3B": "O2B",
+                  "O2B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.0720699280500412,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.06742019206285477,
+                "above_0_035": true
+              },
+              "PG": {
+                "value": 0.09080225229263306,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 3,
+            "heavy_atoms_at_contour": 19,
+            "total_heavy": 31,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.6435912808147926,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O2B",
+              "prepared_protein_atom": [
+                "Cb",
+                "659",
+                "ASN",
+                "N"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.304953942949998,
+              "C2'": -2.384430276635953,
+              "C3'": -2.3590857392720253,
+              "C4'": 2.2661838962099945
+            }
+          },
+          {
+            "rank": 4,
+            "sample_index": 1,
+            "sdf_index": 1,
+            "self_ranking": 2.273838758468628,
+            "block_sha256": "d8cf3b8edba357da23d820e66383cbd757fc894a0c34465076a7d3ace63f24ae",
+            "model_xyz_by_CCD_atom_name": {
+              "PG": [
+                98.2854,
+                125.06,
+                68.2341
+              ],
+              "O1G": [
+                98.4655,
+                123.6505,
+                68.801
+              ],
+              "O2G": [
+                99.4308,
+                125.9326,
+                68.8122
+              ],
+              "O3G": [
+                96.9475,
+                125.6214,
+                68.5806
+              ],
+              "PB": [
+                98.1586,
+                126.132,
+                65.6882
+              ],
+              "O1B": [
+                98.5598,
+                125.7511,
+                64.2785
+              ],
+              "O2B": [
+                98.9302,
+                127.2745,
+                66.224
+              ],
+              "O3B": [
+                98.3899,
+                124.9179,
+                66.634
+              ],
+              "PA": [
+                95.6471,
+                126.4861,
+                64.4657
+              ],
+              "O1A": [
+                94.4117,
+                127.307,
+                64.8254
+              ],
+              "O2A": [
+                96.3279,
+                127.0192,
+                63.2855
+              ],
+              "O3A": [
+                96.5945,
+                126.4616,
+                65.7607
+              ],
+              "O5'": [
+                95.1858,
+                125.0141,
+                64.212
+              ],
+              "C5'": [
+                93.8247,
+                124.7204,
+                63.9712
+              ],
+              "C4'": [
+                93.8181,
+                123.616,
+                62.9761
+              ],
+              "O4'": [
+                94.5122,
+                124.0688,
+                61.7902
+              ],
+              "C3'": [
+                94.7082,
+                122.5281,
+                63.5061
+              ],
+              "O3'": [
+                93.9901,
+                121.6125,
+                64.3235
+              ],
+              "C2'": [
+                95.2942,
+                121.9473,
+                62.2307
+              ],
+              "O2'": [
+                94.7032,
+                120.67,
+                62.1071
+              ],
+              "C1'": [
+                95.1672,
+                122.9888,
+                61.132
+              ],
+              "N9": [
+                96.4429,
+                123.3571,
+                60.5083
+              ],
+              "C8": [
+                97.6195,
+                123.7102,
+                61.157
+              ],
+              "N7": [
+                98.5148,
+                124.0844,
+                60.1896
+              ],
+              "C5": [
+                97.9134,
+                123.9188,
+                58.9797
+              ],
+              "C6": [
+                98.344,
+                124.1183,
+                57.6883
+              ],
+              "N6": [
+                99.5562,
+                124.525,
+                57.4204
+              ],
+              "N1": [
+                97.4566,
+                123.8904,
+                56.6985
+              ],
+              "C2": [
+                96.2156,
+                123.4206,
+                56.9463
+              ],
+              "N3": [
+                95.7602,
+                123.2065,
+                58.1948
+              ],
+              "C4": [
+                96.6006,
+                123.4548,
+                59.2163
+              ]
+            },
+            "comparisons": {
+              "same_CCD_full_7JM7_transferred_ATP": {
+                "n_matched": 31,
+                "equivalent_atom_maps": 24,
+                "fixed_world_rmsd_A": 0.9699691792333519,
+                "P_displacements_A": {
+                  "PG": 0.6294807414675404,
+                  "PB": 0.3855744859934329,
+                  "PA": 0.5182323541173965
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PG": "PG",
+                  "O2G": "O1G",
+                  "O1G": "O2G",
+                  "O3G": "O3G",
+                  "O3B": "O3B",
+                  "PB": "PB",
+                  "O2B": "O1B",
+                  "O1B": "O2B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              },
+              "shared_27_heavy_atom_core_of_same_map_author_ADP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 2.0030023594224398,
+                "P_displacements_A": {
+                  "PB": 2.2151948447032903,
+                  "PA": 2.3986719054510224
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O3B": "O1B",
+                  "O2B": "O2B",
+                  "O1B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.07105989009141922,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.0993749275803566,
+                "above_0_035": true
+              },
+              "PG": {
+                "value": 0.08221392333507538,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 3,
+            "heavy_atoms_at_contour": 22,
+            "total_heavy": 31,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.3995192247614936,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O3'",
+              "prepared_protein_atom": [
+                "Cb",
+                "783",
+                "THR",
+                "OG1"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.3441551073300166,
+              "C2'": -2.2577590663000255,
+              "C3'": -2.442675702102023,
+              "C4'": 2.731454771539026
+            }
+          },
+          {
+            "rank": 5,
+            "sample_index": 4,
+            "sdf_index": 4,
+            "self_ranking": 2.271294265985489,
+            "block_sha256": "74fbcf71fc9fe31423b15712006328a8ccc621a4904cb614b0c9e6afb55aa6c0",
+            "model_xyz_by_CCD_atom_name": {
+              "PG": [
+                98.694,
+                125.2763,
+                68.011
+              ],
+              "O1G": [
+                98.4468,
+                123.9438,
+                67.2819
+              ],
+              "O2G": [
+                100.1318,
+                125.3063,
+                68.6323
+              ],
+              "O3G": [
+                97.6929,
+                125.5019,
+                69.0908
+              ],
+              "PB": [
+                97.4728,
+                127.4704,
+                66.5512
+              ],
+              "O1B": [
+                96.7211,
+                127.8875,
+                67.8244
+              ],
+              "O2B": [
+                98.039,
+                128.6663,
+                65.8948
+              ],
+              "O3B": [
+                98.677,
+                126.4299,
+                66.889
+              ],
+              "PA": [
+                96.8877,
+                125.9681,
+                64.1943
+              ],
+              "O1A": [
+                98.1249,
+                126.7186,
+                63.6641
+              ],
+              "O2A": [
+                97.1543,
+                124.5589,
+                64.3049
+              ],
+              "O3A": [
+                96.5017,
+                126.6489,
+                65.5849
+              ],
+              "O5'": [
+                95.6323,
+                126.1769,
+                63.3132
+              ],
+              "C5'": [
+                94.4907,
+                125.4231,
+                63.7867
+              ],
+              "C4'": [
+                94.1996,
+                124.4179,
+                62.7154
+              ],
+              "O4'": [
+                95.112,
+                124.487,
+                61.6196
+              ],
+              "C3'": [
+                94.268,
+                123.0162,
+                63.2036
+              ],
+              "O3'": [
+                93.0373,
+                122.337,
+                63.1418
+              ],
+              "C2'": [
+                95.2811,
+                122.3093,
+                62.3044
+              ],
+              "O2'": [
+                94.7793,
+                121.0044,
+                62.1322
+              ],
+              "C1'": [
+                95.4609,
+                123.2207,
+                61.0896
+              ],
+              "N9": [
+                96.716,
+                123.2502,
+                60.3164
+              ],
+              "C8": [
+                97.9739,
+                123.2358,
+                60.8393
+              ],
+              "N7": [
+                98.8174,
+                123.5043,
+                59.8157
+              ],
+              "C5": [
+                98.1053,
+                123.6535,
+                58.6703
+              ],
+              "C6": [
+                98.4297,
+                123.9672,
+                57.367
+              ],
+              "N6": [
+                99.6712,
+                124.0733,
+                56.9321
+              ],
+              "N1": [
+                97.4146,
+                124.1676,
+                56.5018
+              ],
+              "C2": [
+                96.113,
+                123.9539,
+                56.8589
+              ],
+              "N3": [
+                95.7582,
+                123.5335,
+                58.1014
+              ],
+              "C4": [
+                96.7661,
+                123.46,
+                59.0076
+              ]
+            },
+            "comparisons": {
+              "same_CCD_full_7JM7_transferred_ATP": {
+                "n_matched": 31,
+                "equivalent_atom_maps": 24,
+                "fixed_world_rmsd_A": 1.3583070393898802,
+                "P_displacements_A": {
+                  "PG": 0.31937868705791905,
+                  "PB": 1.7953983419400517,
+                  "PA": 1.1141805004291143
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PG": "PG",
+                  "O2G": "O1G",
+                  "O1G": "O2G",
+                  "O3G": "O3G",
+                  "O3B": "O3B",
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O2B": "O2B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              },
+              "shared_27_heavy_atom_core_of_same_map_author_ADP": {
+                "n_matched": 27,
+                "equivalent_atom_maps": 12,
+                "fixed_world_rmsd_A": 1.7194373167685701,
+                "P_displacements_A": {
+                  "PB": 2.2339583792004714,
+                  "PA": 1.6200354903519851
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O3B": "O2B",
+                  "O2B": "O3B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.0560426190495491,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.08353530615568161,
+                "above_0_035": true
+              },
+              "PG": {
+                "value": 0.08809391409158707,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 3,
+            "heavy_atoms_at_contour": 20,
+            "total_heavy": 31,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.77717062673506,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O2'",
+              "prepared_protein_atom": [
+                "Cb",
+                "632",
+                "SER",
+                "OG"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.124769465024013,
+              "C2'": -2.4180304733399733,
+              "C3'": -2.438385335251996,
+              "C4'": 2.335557747119989
+            }
+          }
+        ]
+      },
+      "1": {
+        "target_pocket": "B",
+        "predicted_ccd": "ATP",
+        "model_ranking": "successful candidate_metrics ordered by decreasing self_ranking, then sample_index",
+        "successful_samples": 50,
+        "model_center_xyz_A": [
+          119.05527638190955,
+          90.89698492462311,
+          63.841708542713576
+        ],
+        "prepared_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+        "top_five": [
+          {
+            "rank": 1,
+            "sample_index": 5,
+            "sdf_index": 5,
+            "self_ranking": 2.2677206695079803,
+            "block_sha256": "ae43545ecb255cb3e5b882f9051c6d1a5ab23f7055a4344a978bbd568ad7953c",
+            "model_xyz_by_CCD_atom_name": {
+              "PG": [
+                116.704,
+                90.3279,
+                67.678
+              ],
+              "O1G": [
+                115.9959,
+                89.809,
+                68.9595
+              ],
+              "O2G": [
+                118.0649,
+                90.9038,
+                68.0906
+              ],
+              "O3G": [
+                115.8686,
+                91.3779,
+                67.0173
+              ],
+              "PB": [
+                118.1056,
+                88.1145,
+                66.3481
+              ],
+              "O1B": [
+                117.6526,
+                86.8741,
+                65.6167
+              ],
+              "O2B": [
+                118.7518,
+                87.7502,
+                67.5831
+              ],
+              "O3B": [
+                116.8288,
+                89.0562,
+                66.6806
+              ],
+              "PA": [
+                118.3303,
+                89.6453,
+                64.0715
+              ],
+              "O1A": [
+                118.031,
+                91.1103,
+                64.3395
+              ],
+              "O2A": [
+                117.141,
+                88.9437,
+                63.679
+              ],
+              "O3A": [
+                118.9795,
+                88.9766,
+                65.3897
+              ],
+              "O5'": [
+                119.4589,
+                89.608,
+                62.9775
+              ],
+              "C5'": [
+                120.8174,
+                89.9463,
+                63.4052
+              ],
+              "C4'": [
+                121.3034,
+                91.0534,
+                62.5429
+              ],
+              "O4'": [
+                120.3946,
+                91.2486,
+                61.4601
+              ],
+              "C3'": [
+                121.3156,
+                92.3515,
+                63.3171
+              ],
+              "O3'": [
+                122.5271,
+                93.0859,
+                63.3694
+              ],
+              "C2'": [
+                120.325,
+                93.2405,
+                62.6195
+              ],
+              "O2'": [
+                120.7947,
+                94.5811,
+                62.6085
+              ],
+              "C1'": [
+                120.0395,
+                92.5986,
+                61.272
+              ],
+              "N9": [
+                118.7259,
+                92.6224,
+                60.5486
+              ],
+              "C8": [
+                117.4879,
+                92.4641,
+                61.1532
+              ],
+              "N7": [
+                116.5949,
+                92.171,
+                60.16
+              ],
+              "C5": [
+                117.2695,
+                92.2249,
+                58.9562
+              ],
+              "C6": [
+                116.9123,
+                91.9997,
+                57.6304
+              ],
+              "N6": [
+                115.7106,
+                91.5796,
+                57.2916
+              ],
+              "N1": [
+                117.8279,
+                92.202,
+                56.673
+              ],
+              "C2": [
+                119.0949,
+                92.5964,
+                56.9589
+              ],
+              "N3": [
+                119.4696,
+                92.808,
+                58.2299
+              ],
+              "C4": [
+                118.5889,
+                92.5841,
+                59.2325
+              ]
+            },
+            "comparisons": {
+              "same_CCD_full_7JM7_transferred_ATP": {
+                "n_matched": 31,
+                "equivalent_atom_maps": 24,
+                "fixed_world_rmsd_A": 1.55359238296104,
+                "P_displacements_A": {
+                  "PG": 0.8242104917724007,
+                  "PB": 1.817739579089411,
+                  "PA": 1.5956160898741805
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PG": "PG",
+                  "O1G": "O1G",
+                  "O3G": "O2G",
+                  "O2G": "O3G",
+                  "O3B": "O3B",
+                  "PB": "PB",
+                  "O2B": "O1B",
+                  "O1B": "O2B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.052469708025455475,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.06658133119344711,
+                "above_0_035": true
+              },
+              "PG": {
+                "value": 0.08174578845500946,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 3,
+            "heavy_atoms_at_contour": 19,
+            "total_heavy": 31,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.523256485179428,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O2A",
+              "prepared_protein_atom": [
+                "Ca",
+                "659",
+                "ASN",
+                "N"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.0943910826980425,
+              "C2'": -2.305257137978021,
+              "C3'": -2.420068875642002,
+              "C4'": 2.540202443655985
+            }
+          },
+          {
+            "rank": 2,
+            "sample_index": 4,
+            "sdf_index": 4,
+            "self_ranking": 2.2628825306892395,
+            "block_sha256": "bf1183deb32449b2309e6e5891f371f16a5fe8e0133d8a744e2112cfa5344bfe",
+            "model_xyz_by_CCD_atom_name": {
+              "PG": [
+                116.8666,
+                89.788,
+                67.7195
+              ],
+              "O1G": [
+                115.9722,
+                88.8808,
+                68.6355
+              ],
+              "O2G": [
+                115.9898,
+                91.0186,
+                67.3385
+              ],
+              "O3G": [
+                118.0798,
+                90.2438,
+                68.4464
+              ],
+              "PB": [
+                118.4365,
+                87.82,
+                66.07
+              ],
+              "O1B": [
+                117.8278,
+                86.4406,
+                65.7746
+              ],
+              "O2B": [
+                119.4016,
+                87.7257,
+                67.1232
+              ],
+              "O3B": [
+                117.2804,
+                88.8962,
+                66.4044
+              ],
+              "PA": [
+                118.8902,
+                89.79,
+                64.0674
+              ],
+              "O1A": [
+                117.4862,
+                89.8203,
+                63.3995
+              ],
+              "O2A": [
+                119.0281,
+                90.874,
+                65.0259
+              ],
+              "O3A": [
+                119.077,
+                88.3466,
+                64.7205
+              ],
+              "O5'": [
+                119.9508,
+                89.9189,
+                62.9459
+              ],
+              "C5'": [
+                121.3123,
+                90.271,
+                63.2969
+              ],
+              "C4'": [
+                121.6663,
+                91.5541,
+                62.6166
+              ],
+              "O4'": [
+                120.9957,
+                91.6173,
+                61.3438
+              ],
+              "C3'": [
+                121.1815,
+                92.7173,
+                63.4247
+              ],
+              "O3'": [
+                122.1553,
+                93.5344,
+                64.0685
+              ],
+              "C2'": [
+                120.3608,
+                93.5373,
+                62.4446
+              ],
+              "O2'": [
+                120.9389,
+                94.8227,
+                62.4448
+              ],
+              "C1'": [
+                120.2746,
+                92.8234,
+                61.0892
+              ],
+              "N9": [
+                118.9696,
+                92.6014,
+                60.3463
+              ],
+              "C8": [
+                117.7871,
+                92.334,
+                60.9695
+              ],
+              "N7": [
+                116.8476,
+                92.0135,
+                59.9918
+              ],
+              "C5": [
+                117.4904,
+                92.0894,
+                58.7765
+              ],
+              "C6": [
+                117.144,
+                91.8342,
+                57.4621
+              ],
+              "N6": [
+                115.9326,
+                91.4488,
+                57.1104
+              ],
+              "N1": [
+                118.0951,
+                92.0047,
+                56.5169
+              ],
+              "C2": [
+                119.3461,
+                92.4531,
+                56.787
+              ],
+              "N3": [
+                119.7023,
+                92.7413,
+                58.0391
+              ],
+              "C4": [
+                118.8106,
+                92.5111,
+                59.0198
+              ]
+            },
+            "comparisons": {
+              "same_CCD_full_7JM7_transferred_ATP": {
+                "n_matched": 31,
+                "equivalent_atom_maps": 24,
+                "fixed_world_rmsd_A": 1.4874646094105073,
+                "P_displacements_A": {
+                  "PG": 1.2069227935463873,
+                  "PB": 2.1398543624372817,
+                  "PA": 1.1433627235164672
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PG": "PG",
+                  "O1G": "O1G",
+                  "O2G": "O2G",
+                  "O3G": "O3G",
+                  "O3B": "O3B",
+                  "PB": "PB",
+                  "O2B": "O1B",
+                  "O1B": "O2B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.05531525984406471,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.057666704058647156,
+                "above_0_035": true
+              },
+              "PG": {
+                "value": 0.08242355287075043,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 3,
+            "heavy_atoms_at_contour": 21,
+            "total_heavy": 31,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.4352424376229966,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O1G",
+              "prepared_protein_atom": [
+                "Ca",
+                "95",
+                "GLU",
+                "OE1"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.122971332821052,
+              "C2'": -2.36813054167703,
+              "C3'": -2.3269553852690246,
+              "C4'": 2.539070817518042
+            }
+          },
+          {
+            "rank": 3,
+            "sample_index": 41,
+            "sdf_index": 41,
+            "self_ranking": 2.26205313205719,
+            "block_sha256": "388d3afb335dee1a67382768936b5857cf67f589d851171bd12d90d45fcf68e1",
+            "model_xyz_by_CCD_atom_name": {
+              "PG": [
+                116.8144,
+                90.7116,
+                68.5642
+              ],
+              "O1G": [
+                117.7118,
+                91.0074,
+                69.7754
+              ],
+              "O2G": [
+                115.8969,
+                89.5176,
+                68.9453
+              ],
+              "O3G": [
+                116.0096,
+                91.9593,
+                68.2202
+              ],
+              "PB": [
+                117.3135,
+                89.5613,
+                66.004
+              ],
+              "O1B": [
+                116.1183,
+                90.2633,
+                65.4697
+              ],
+              "O2B": [
+                117.0497,
+                88.191,
+                66.4172
+              ],
+              "O3B": [
+                117.7546,
+                90.3702,
+                67.3003
+              ],
+              "PA": [
+                119.8617,
+                89.0554,
+                65.1838
+              ],
+              "O1A": [
+                120.174,
+                89.1003,
+                66.6954
+              ],
+              "O2A": [
+                120.1113,
+                87.715,
+                64.6879
+              ],
+              "O3A": [
+                118.4073,
+                89.6088,
+                64.9273
+              ],
+              "O5'": [
+                120.7105,
+                90.1105,
+                64.4685
+              ],
+              "C5'": [
+                120.8875,
+                89.963,
+                63.1019
+              ],
+              "C4'": [
+                121.3544,
+                91.1975,
+                62.4984
+              ],
+              "O4'": [
+                120.6708,
+                91.2973,
+                61.3036
+              ],
+              "C3'": [
+                121.0616,
+                92.3769,
+                63.4004
+              ],
+              "O3'": [
+                122.1103,
+                93.2717,
+                63.8608
+              ],
+              "C2'": [
+                120.1898,
+                93.1846,
+                62.4589
+              ],
+              "O2'": [
+                120.7252,
+                94.5029,
+                62.3865
+              ],
+              "C1'": [
+                120.0559,
+                92.5237,
+                61.1143
+              ],
+              "N9": [
+                118.7612,
+                92.3255,
+                60.4123
+              ],
+              "C8": [
+                117.6117,
+                91.8165,
+                60.9647
+              ],
+              "N7": [
+                116.7295,
+                91.5959,
+                59.9162
+              ],
+              "C5": [
+                117.3425,
+                91.9657,
+                58.7617
+              ],
+              "C6": [
+                117.0248,
+                91.9098,
+                57.4281
+              ],
+              "N6": [
+                115.8846,
+                91.4003,
+                57.0264
+              ],
+              "N1": [
+                117.9289,
+                92.3605,
+                56.5406
+              ],
+              "C2": [
+                119.0954,
+                92.942,
+                56.931
+              ],
+              "N3": [
+                119.4475,
+                93.0176,
+                58.2134
+              ],
+              "C4": [
+                118.6085,
+                92.4883,
+                59.1152
+              ]
+            },
+            "comparisons": {
+              "same_CCD_full_7JM7_transferred_ATP": {
+                "n_matched": 31,
+                "equivalent_atom_maps": 24,
+                "fixed_world_rmsd_A": 1.0012053855117788,
+                "P_displacements_A": {
+                  "PG": 0.46875311750102966,
+                  "PB": 0.3470255080087667,
+                  "PA": 0.8193860310556474
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PG": "PG",
+                  "O2G": "O1G",
+                  "O3G": "O2G",
+                  "O1G": "O3G",
+                  "O3B": "O3B",
+                  "PB": "PB",
+                  "O2B": "O1B",
+                  "O1B": "O2B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.0771515890955925,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.10251415520906448,
+                "above_0_035": true
+              },
+              "PG": {
+                "value": 0.0689486488699913,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 3,
+            "heavy_atoms_at_contour": 24,
+            "total_heavy": 31,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.495777403936481,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O1A",
+              "prepared_protein_atom": [
+                "Ca",
+                "785",
+                "LYS",
+                "NZ"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.0552446713809744,
+              "C2'": -2.3432999058869575,
+              "C3'": -2.514314520245976,
+              "C4'": 2.3619662470480005
+            }
+          },
+          {
+            "rank": 4,
+            "sample_index": 44,
+            "sdf_index": 44,
+            "self_ranking": 2.2579911649227142,
+            "block_sha256": "91ded3a5b8c76441a16b203481518e03ef5b8893d6adcc0e5cf62ac8493f55cc",
+            "model_xyz_by_CCD_atom_name": {
+              "PG": [
+                117.1078,
+                90.2978,
+                68.2979
+              ],
+              "O1G": [
+                115.5771,
+                90.2051,
+                68.5056
+              ],
+              "O2G": [
+                117.8397,
+                88.9296,
+                68.3288
+              ],
+              "O3G": [
+                117.6417,
+                91.1683,
+                69.3714
+              ],
+              "PB": [
+                116.9137,
+                90.1089,
+                65.5129
+              ],
+              "O1B": [
+                116.9706,
+                91.0629,
+                64.3269
+              ],
+              "O2B": [
+                115.5768,
+                89.5998,
+                65.7687
+              ],
+              "O3B": [
+                117.3756,
+                90.9023,
+                66.8229
+              ],
+              "PA": [
+                119.5345,
+                88.9064,
+                65.2443
+              ],
+              "O1A": [
+                120.0012,
+                87.5091,
+                65.5706
+              ],
+              "O2A": [
+                119.9991,
+                89.8755,
+                66.2339
+              ],
+              "O3A": [
+                117.9304,
+                88.9095,
+                65.1685
+              ],
+              "O5'": [
+                120.0957,
+                89.2848,
+                63.8611
+              ],
+              "C5'": [
+                121.4664,
+                89.717,
+                63.7938
+              ],
+              "C4'": [
+                121.6239,
+                90.9887,
+                63.0234
+              ],
+              "O4'": [
+                120.7206,
+                90.9097,
+                61.8906
+              ],
+              "C3'": [
+                121.0265,
+                92.1389,
+                63.8069
+              ],
+              "O3'": [
+                121.9876,
+                92.8754,
+                64.6063
+              ],
+              "C2'": [
+                120.5728,
+                93.0198,
+                62.6506
+              ],
+              "O2'": [
+                121.5937,
+                93.9539,
+                62.4571
+              ],
+              "C1'": [
+                120.3181,
+                92.1919,
+                61.4255
+              ],
+              "N9": [
+                118.9749,
+                92.2821,
+                60.7156
+              ],
+              "C8": [
+                117.7593,
+                92.2133,
+                61.3705
+              ],
+              "N7": [
+                116.7463,
+                92.2785,
+                60.4063
+              ],
+              "C5": [
+                117.3744,
+                92.3828,
+                59.166
+              ],
+              "C6": [
+                116.9324,
+                92.4406,
+                57.8617
+              ],
+              "N6": [
+                115.6516,
+                92.3581,
+                57.5093
+              ],
+              "N1": [
+                117.8382,
+                92.5303,
+                56.8724
+              ],
+              "C2": [
+                119.1692,
+                92.6071,
+                57.1389
+              ],
+              "N3": [
+                119.6283,
+                92.5443,
+                58.3922
+              ],
+              "C4": [
+                118.7586,
+                92.4107,
+                59.397
+              ]
+            },
+            "comparisons": {
+              "same_CCD_full_7JM7_transferred_ATP": {
+                "n_matched": 31,
+                "equivalent_atom_maps": 24,
+                "fixed_world_rmsd_A": 1.2407697559989583,
+                "P_displacements_A": {
+                  "PG": 0.6064276793035839,
+                  "PB": 0.701500469461951,
+                  "PA": 0.9712536380149931
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PG": "PG",
+                  "O2G": "O1G",
+                  "O1G": "O2G",
+                  "O3G": "O3G",
+                  "O3B": "O3B",
+                  "PB": "PB",
+                  "O2B": "O1B",
+                  "O1B": "O2B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O1A": "O1A",
+                  "O2A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.0785301923751831,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.08059491962194443,
+                "above_0_035": true
+              },
+              "PG": {
+                "value": 0.07543515413999557,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 3,
+            "heavy_atoms_at_contour": 24,
+            "total_heavy": 31,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.6384668237444227,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O1G",
+              "prepared_protein_atom": [
+                "Ca",
+                "767",
+                "ARG",
+                "NE"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 2.124948325984993,
+              "C2'": -2.4392482155999855,
+              "C3'": -2.7156589601040113,
+              "C4'": 2.7928817951130265
+            }
+          },
+          {
+            "rank": 5,
+            "sample_index": 29,
+            "sdf_index": 29,
+            "self_ranking": 2.2563098073005676,
+            "block_sha256": "beca02369d72c9eb8268b84688c40222744b623043f00be7a3b1395a86362728",
+            "model_xyz_by_CCD_atom_name": {
+              "PG": [
+                117.5408,
+                91.0401,
+                68.8595
+              ],
+              "O1G": [
+                119.0062,
+                90.6202,
+                68.5619
+              ],
+              "O2G": [
+                116.8551,
+                90.0298,
+                69.8006
+              ],
+              "O3G": [
+                117.5784,
+                92.3684,
+                69.5036
+              ],
+              "PB": [
+                116.7941,
+                89.8952,
+                66.4664
+              ],
+              "O1B": [
+                116.6235,
+                88.6596,
+                67.3673
+              ],
+              "O2B": [
+                115.8024,
+                89.9804,
+                65.4598
+              ],
+              "O3B": [
+                116.738,
+                91.1272,
+                67.4812
+              ],
+              "PA": [
+                118.8659,
+                88.735,
+                65.0305
+              ],
+              "O1A": [
+                119.8259,
+                87.948,
+                65.8801
+              ],
+              "O2A": [
+                117.757,
+                87.8993,
+                64.5817
+              ],
+              "O3A": [
+                118.2442,
+                89.9496,
+                65.8329
+              ],
+              "O5'": [
+                119.6642,
+                89.3092,
+                63.8752
+              ],
+              "C5'": [
+                121.0208,
+                89.6486,
+                64.0606
+              ],
+              "C4'": [
+                121.3506,
+                90.6915,
+                63.0687
+              ],
+              "O4'": [
+                120.3861,
+                90.6481,
+                62.0071
+              ],
+              "C3'": [
+                121.209,
+                92.0342,
+                63.7429
+              ],
+              "O3'": [
+                122.4479,
+                92.7369,
+                63.871
+              ],
+              "C2'": [
+                120.3646,
+                92.8084,
+                62.7344
+              ],
+              "O2'": [
+                121.0595,
+                93.9946,
+                62.4296
+              ],
+              "C1'": [
+                120.0568,
+                91.9177,
+                61.5423
+              ],
+              "N9": [
+                118.7841,
+                91.9402,
+                60.7625
+              ],
+              "C8": [
+                117.5776,
+                91.5798,
+                61.3288
+              ],
+              "N7": [
+                116.671,
+                91.5936,
+                60.2721
+              ],
+              "C5": [
+                117.3166,
+                92.001,
+                59.1116
+              ],
+              "C6": [
+                116.976,
+                92.2302,
+                57.7842
+              ],
+              "N6": [
+                115.7164,
+                92.0561,
+                57.38
+              ],
+              "N1": [
+                117.9202,
+                92.6717,
+                56.9388
+              ],
+              "C2": [
+                119.2116,
+                92.8763,
+                57.339
+              ],
+              "N3": [
+                119.5806,
+                92.6306,
+                58.6041
+              ],
+              "C4": [
+                118.6595,
+                92.2238,
+                59.4788
+              ]
+            },
+            "comparisons": {
+              "same_CCD_full_7JM7_transferred_ATP": {
+                "n_matched": 31,
+                "equivalent_atom_maps": 24,
+                "fixed_world_rmsd_A": 1.2969628130293807,
+                "P_displacements_A": {
+                  "PG": 0.858512825107298,
+                  "PB": 1.0237549468753222,
+                  "PA": 1.27449397781674
+                },
+                "selected_reference_name_by_model_CCD_name": {
+                  "PG": "PG",
+                  "O2G": "O1G",
+                  "O3G": "O2G",
+                  "O1G": "O3G",
+                  "O3B": "O3B",
+                  "PB": "PB",
+                  "O1B": "O1B",
+                  "O2B": "O2B",
+                  "O3A": "O3A",
+                  "PA": "PA",
+                  "O2A": "O1A",
+                  "O1A": "O2A",
+                  "O5'": "O5'",
+                  "C5'": "C5'",
+                  "C4'": "C4'",
+                  "O4'": "O4'",
+                  "C3'": "C3'",
+                  "O3'": "O3'",
+                  "C2'": "C2'",
+                  "O2'": "O2'",
+                  "C1'": "C1'",
+                  "N9": "N9",
+                  "C8": "C8",
+                  "N7": "N7",
+                  "C5": "C5",
+                  "C6": "C6",
+                  "N6": "N6",
+                  "N1": "N1",
+                  "C2": "C2",
+                  "N3": "N3",
+                  "C4": "C4"
+                }
+              }
+            },
+            "EMD30238_phosphorus": {
+              "PA": {
+                "value": 0.07779993861913681,
+                "above_0_035": true
+              },
+              "PB": {
+                "value": 0.09137267619371414,
+                "above_0_035": true
+              },
+              "PG": {
+                "value": 0.06452307850122452,
+                "above_0_035": true
+              }
+            },
+            "phosphate_n_at_contour": 3,
+            "heavy_atoms_at_contour": 24,
+            "total_heavy": 31,
+            "ribose_CIP": {
+              "C1'": "R",
+              "C2'": "R",
+              "C3'": "S",
+              "C4'": "R"
+            },
+            "ribose_matches_CCD": {
+              "C1'": true,
+              "C2'": true,
+              "C3'": true,
+              "C4'": true
+            },
+            "frozen_receptor": {
+              "closest_A": 2.4401217551589447,
+              "pairs_lt_2_A": 0,
+              "ligand_atom": "O2A",
+              "prepared_protein_atom": [
+                "Ca",
+                "657",
+                "ASN",
+                "O"
+              ]
+            },
+            "ribose_signed_A3": {
+              "C1'": 1.914046086057009,
+              "C2'": -2.3932480111330405,
+              "C3'": -2.6934715785709975,
+              "C4'": 2.5860240234469902
+            }
+          }
+        ]
+      }
+    }
+  },
+  "independent_ribose_check": {
+    "definition": "Determinant of three neighbor-minus-central-carbon vectors in listed order in Å^3. Absolute magnitude and sign are recorded independently of RDKit CIP. Source reference ATP residue and author ADP have consistent signs.",
+    "neighbor_order": {
+      "C1'": [
+        "O4'",
+        "C2'",
+        "N9"
+      ],
+      "C2'": [
+        "C1'",
+        "C3'",
+        "O2'"
+      ],
+      "C3'": [
+        "C2'",
+        "C4'",
+        "O3'"
+      ],
+      "C4'": [
+        "C3'",
+        "O4'",
+        "C5'"
+      ]
+    },
+    "independent_ATP_signed_A3": {
+      "A": {
+        "C1'": 2.416938297999928,
+        "C2'": -2.550444949999985,
+        "C3'": -2.563968253000051,
+        "C4'": 2.5630647480000013
+      },
+      "B": {
+        "C1'": 2.4152632710000455,
+        "C2'": -2.5505669639999895,
+        "C3'": -2.5611201780000297,
+        "C4'": 2.56091222999992
+      }
+    },
+    "author_ADP_signed_A3": {
+      "C1'": 2.660096457000006,
+      "C2'": -2.680965642000015,
+      "C3'": -2.770428319999972,
+      "C4'": 2.6291419059999814
+    }
+  }
+}

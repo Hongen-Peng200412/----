@@ -1,0 +1,5 @@
+open "../../findings-build-7ocf-a-1408-glu-build-only-ca2-3tkd-top5/ChimeraX/sources.cxc"
+open "../../findings-build-7ocf-a-1408-glu-build-only-ca2-3tkd-top5/ChimeraX/earlier.cxc"
+open "../../findings-build-7ocf-a-1408-glu-build-only-ca2-3tkd-top5/ChimeraX/later.cxc"
+open "../../findings-build-7ocf-a-1408-glu-build-only-ca2-3tkd-top5/ChimeraX/upper.cxc"
+open "./lower.cxc"

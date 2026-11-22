@@ -1,0 +1,31 @@
+{
+  "models": [
+    {
+      "name": "Complete receptor (hidden)",
+      "id": "1"
+    },
+    {
+      "name": "Pocket residues, original coordinates",
+      "id": "2"
+    },
+    {
+      "name": "Experimental density, local native grid",
+      "id": "3"
+    },
+    {
+      "name": "Comparison coordinate model",
+      "id": "5"
+    }
+  ],
+  "volumes": 1,
+  "structures": 3,
+  "embedded_maps": true,
+  "embedded_reopened": true,
+  "image_size": [
+    960,
+    680
+  ],
+  "reopen_mean_absolute_difference_255": 0.08789,
+  "png_sha256": "6b99c0e2c56e304816a6f21a31856b343bad140a018db852c1aa56497f8a3e14",
+  "cxs_sha256": "9cfc23a57d1797d48a1a4b899efa6fbc63b9c20546547cb0deb7203c97df4793"
+}

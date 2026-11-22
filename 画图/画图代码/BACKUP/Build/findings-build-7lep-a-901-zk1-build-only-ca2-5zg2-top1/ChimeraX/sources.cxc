@@ -1,0 +1,9 @@
+open "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7lep/old.cif" id #80
+open "材料/pdb_00005zg2_xyz_v1-3.cif" id #81
+view matrix models #81,-0.284328674,-0.664239496,0.691334287,204.436250240,0.256035226,-0.747514820,-0.612917251,215.041307432,0.923906472,0.002735981,0.382608607,215.172345700
+camera ortho
+set bgColor white
+lighting soft
+lighting depthCue false
+set silhouettes false
+graphics quality atomTriangles 80 bondSides 16

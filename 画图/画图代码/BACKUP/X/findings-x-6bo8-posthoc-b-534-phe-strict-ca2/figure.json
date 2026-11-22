@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-x-6bo8-posthoc-b-534-phe-strict-ca2"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-X.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "case": "9e1t",
+  "id": "findings-x-9e1t-posthoc-4-strict-ca2",
+  "receptor": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/prepared/receptor.cif",
+  "map": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/experiment.map.gz",
+  "raw_mask": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/predictions/find/blobs/F2_blobs.npz",
+  "grid": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/predictions/find/inputs/density/9e1t/exp.npz",
+  "blob": 2,
+  "center": null,
+  "atoms": {
+    "name": "NAG",
+    "labels": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "N2",
+      "O3",
+      "O4",
+      "O5",
+      "O6",
+      "O7"
+    ],
+    "xyz": [
+      [
+        120.604,
+        124.5244,
+        103.7179
+      ],
+      [
+        120.7918,
+        126.0181,
+        103.9686
+      ],
+      [
+        120.1371,
+        126.4182,
+        105.2912
+      ],
+      [
+        118.6751,
+        125.9842,
+        105.3246
+      ],
+      [
+        118.5735,
+        124.4877,
+        105.0395
+      ],
+      [
+        117.1486,
+        123.9847,
+        104.9562
+      ],
+      [
+        122.8352,
+        126.7989,
+        102.8619
+      ],
+      [
+        124.2784,
+        127.1589,
+        103.0397
+      ],
+      [
+        122.197,
+        126.3906,
+        103.9624
+      ],
+      [
+        120.2589,
+        127.8238,
+        105.4747
+      ],
+      [
+        118.095,
+        126.2741,
+        106.5928
+      ],
+      [
+        119.1949,
+        124.1957,
+        103.7777
+      ],
+      [
+        116.9354,
+        122.8249,
+        105.7551
+      ],
+      [
+        122.2729,
+        126.8714,
+        101.7722
+      ]
+    ],
+    "elements": [
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "N",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  "highlight": [
+    [
+      "B",
+      148
+    ]
+  ],
+  "contour": 0.0078,
+  "camera": {
+    "place": [
+      [
+        0.9063077853785766,
+        -0.11648938195453691,
+        -0.40624674549654405,
+        111.94137671737377
+      ],
+      [
+        -1.3650445773727427e-09,
+        0.9612616915149456,
+        -0.2756373629286289,
+        119.37262985510641
+      ],
+      [
+        0.4226182606582624,
+        0.24981228899735633,
+        0.8711989564886037,
+        123.01438055672749
+      ]
+    ],
+    "field_width": 34.70066344227362
+  }
+}

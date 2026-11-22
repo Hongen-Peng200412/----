@@ -1,0 +1,49 @@
+{
+  "models": [
+    {
+      "name": "7BSP deposited",
+      "id": "1"
+    },
+    {
+      "name": "EMERALD Fig4f same-map alternative",
+      "id": "2"
+    },
+    {
+      "name": "GT given receptor",
+      "id": "3"
+    },
+    {
+      "name": "CA2 given receptor",
+      "id": "4"
+    },
+    {
+      "name": "old center gt rank 1",
+      "id": "5"
+    },
+    {
+      "name": "old center gt rank 5",
+      "id": "6"
+    },
+    {
+      "name": "old center ca2 rank 1",
+      "id": "7"
+    },
+    {
+      "name": "old center ca2 rank 5",
+      "id": "8"
+    },
+    {
+      "name": "EMD-30163 primary map",
+      "id": "9"
+    }
+  ],
+  "volumes": 1,
+  "structures": 8,
+  "image_size": [
+    1200,
+    900
+  ],
+  "reopen_mean_absolute_difference_255": 0.0634,
+  "png_sha256": "4588b28d31e446c97717b7f4a6ea788dc3a89f8b7170fde7d03cc88e0f74800e",
+  "cxs_sha256": "3ff191c3a47a74535d823226fdd68c61712fa336426bff8ee8059e3a5eeac1f5"
+}

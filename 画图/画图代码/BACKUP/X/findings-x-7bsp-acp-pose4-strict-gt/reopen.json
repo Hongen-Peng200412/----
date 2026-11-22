@@ -1,0 +1,53 @@
+{
+  "models": [
+    {
+      "name": "2D labels",
+      "id": "10"
+    },
+    {
+      "name": "7BSP deposited coordinates",
+      "id": "1"
+    },
+    {
+      "name": "EMERALD Fig 4f authors",
+      "id": "2"
+    },
+    {
+      "name": "GT prepared receptor",
+      "id": "3"
+    },
+    {
+      "name": "CryoAtom2 prepared receptor",
+      "id": "4"
+    },
+    {
+      "name": "GT rank 1",
+      "id": "5"
+    },
+    {
+      "name": "GT rank 4",
+      "id": "6"
+    },
+    {
+      "name": "CryoAtom2 rank 1",
+      "id": "7"
+    },
+    {
+      "name": "CryoAtom2 rank 5",
+      "id": "8"
+    },
+    {
+      "name": "Original EMD-30163",
+      "id": "9"
+    }
+  ],
+  "volumes": 1,
+  "structures": 8,
+  "image_size": [
+    1200,
+    900
+  ],
+  "reopen_mean_absolute_difference_255": 2.59644,
+  "png_sha256": "f3e1ee6b3e01f9dbfa8d0e19094aa49131ca9dea106a4f6dfc57ac782bbf716b",
+  "cxs_sha256": "eb22925481cbb6a7f6d3c3246becf81c499694aad3389bb1a2528c0c4c6e6826"
+}

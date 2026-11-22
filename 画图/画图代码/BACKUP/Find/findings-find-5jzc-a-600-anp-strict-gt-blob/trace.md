@@ -1,0 +1,34 @@
+# findings-find-5jzc-a-600-anp-strict-gt-blob 数据追溯
+
+5JZC v1.2 的早期公开坐标在此处缺少ATP 类似物 ANP（ANP），5NP7 v1.5 在 A 链 600 处列出这一份配体。LigandSeek 用从早版坐标取出的去配体受体搜索 EMD-8183 全图（4.2 Å）。与该实例配对的区域编号为 1，在全图排第 2，首次进入 100% 检查预算。区域中被参考实例覆盖的体素占 47.6%，参考实例中被区域覆盖的体素占 31.1%，两者均达到 30%。该区域通过 Find 的默认前景阈值。匹配集合只包含 ANP，身份由这个单候选集合限定。中下图青绿色表面为这一预测区域的完整体素掩码，蓝色为后版沉积配体。该页展示模型找回的位置。
+
+## 服务器原件
+
+本地镜像位于 `D:/AdaLigand_LigandFinding/server`，下接服务器原路径。原始结果中的实例键为 `5jzc-A-600-ANP`，Find 区域编号为 `1`。图中青绿色曲面由该区域的全部体素生成。
+
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/sites.json`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/sites.json`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/provenance.json`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions/find.json`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/experiment.map.gz`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/old.cif`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/reference.cif`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/prepared/receptor.cif`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/prepared/sim.npy`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions/find/blobs/F2_blobs.npz`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions/find/inputs/density/5jzc/exp.npz`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions/run.json`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions/match.json`
+
+## 已登记的服务器追溯报告
+
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/figures/5jzc/trace.md`
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/5jzc/trace.md`
+
+## 模型、图面和实验记录
+
+[逐图相机和本地输入](native.json)登记了模型编号、可见对象、视角、相机尺度和框选坐标。[页面声明](page.json)记录服务器证据和每幅最终会话。[早版存档](https://files-versioned.wwpdb.org/pdb_versioned/data/entries/jz/pdb_00005jzc/pdb_00005jzc_xyz_v1-2.cif.gz) · [后版存档](https://files-versioned.wwpdb.org/pdb_versioned/data/entries/np/pdb_00005np7/pdb_00005np7_xyz_v1-5.cif.gz)
+
+## 本地同文的实验说明
+
+服务器上的原始说明在本地逐字节保存。[5JZC-七拷贝ANP与F600受体占位](<../../../../../追溯文档/source/Findings/5JZC/5JZC-七拷贝ANP与F600受体占位.md>) · [历史配体简图-5JZC](<../../../../../追溯文档/source/Findings/5JZC/历史配体简图-5JZC.md>)。

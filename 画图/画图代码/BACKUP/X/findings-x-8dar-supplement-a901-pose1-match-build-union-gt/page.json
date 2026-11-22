@@ -1,0 +1,39 @@
+{
+  "id": "findings-x-8dar-supplement-a901-pose1-match-build-union-gt",
+  "title": "X — 预测姿态与同图替代身份相容 | 8DAR · A 链 901 位 ADP · 旧中心 M+B GT · 姿态 1",
+  "notes_zh": "本页考察 8DAR 的A 链 901 位 ADP。实验在早版配体中心以早版去配体受体（GT）从候选中选身份，并以实际所选身份建模。沉积模型与 EMERALD-ID 针对同图的解释在配体身份上有分歧。Match 实际选中的分子交给 Build。图中橙色为 原排名第 1，为模型首选的实际姿态（样本 19），蓝色为作者替代坐标。全部重原子按对称等价关系在本图固定坐标系比较，RMSD 为 1.055 Å，小于 2 Å。原排名前五的评价使用了参照坐标。同图的另一组 902 口袋在原沉积中是 ADP，提供内部对照。901 与 902 不能混为一次独立验证。",
+  "notes_en": "8DAR, A901 ADP. MATCH-BUILD-UNION-GT. The actual selected identity was passed to Build. Orange is model rank 1, sample 19; blue is the same-map author alternative. Symmetry-aware full-heavy-atom RMSD in the original map frame is 1.055 Å.",
+  "case": "8DAR",
+  "site": "A901 ADP",
+  "condition": "match-build-union-gt",
+  "reference": "EMERALD-ID author same-map alternative; Figure3/Fig3D.pdb",
+  "outcome": "X",
+  "rank": 1,
+  "rmsd": 1.0547672876569076,
+  "panels": [
+    "画图/Chimera/BACKUP/X/8DAR/findings-x-8dar-supplement-a901-pose1-match-build-union-gt/view.png"
+  ],
+  "panel_labels": [
+    "Actual rank 1 (orange) and same-map reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/8DAR/findings-x-8dar-supplement-a901-pose1-match-build-union-gt/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/8dar/scientific_analysis/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8dar/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/strict/gt/attempts/487455-cM0IxQaL/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/8dar/match-build-union/gt/attempts/489825-01/predictions/build/0/scientific_input.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/8dar/match-build-union/gt/attempts/489825-01/predictions/build/0/ranking.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/8dar/match-build-union/gt/attempts/489825-01/predictions/build/0/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8dar/external_reference.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-8dar-a901-identity-match-only-ca2/frozen_records/补充实验/原件/match-build-union-gt/位点与姿态.json"
+  ],
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 1.055 Å。小于 2 Å。",
+  "science_recipe": "scene.json",
+  "display_site_zh": "A 链 901 位 ADP"
+}

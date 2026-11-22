@@ -1,0 +1,7 @@
+# 7LRD · DNMDP 的严格整图预测与同研究晶体
+
+稳定图名 `@@backup-7lrd-dnmdp-crystal`。位点为 7LRD v1.2 的 B2003，CCD X5M。主晶体 7KWE v1.2 B1101 与另三份晶体同属一次 2.00 Å 晶体实验，对照四个拷贝而非四个独立实验。目标电镜位点来自含 PDE3A 和 SLFN12 的复合物，晶体是单独的 PDE3A 催化结构域。全部公共原件与正式记录位于服务器 `/storage/penghongen/LigandSeek/ligand_finding_v1`，D 镜像在 `D:/AdaLigand_LigandFinding/server` 后接对应绝对路径。[原始研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC8285493/) · [原件逐项大小及哈希](<C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/7LRD/source_reads.json>)
+
+#1 为 EMD-23495 完整主图，推荐等值 0.0175。#2 为完整沉积，#3 和 #4 为 GT 和 CA2 的实际受体。相应正式根为 `experiments/7lrd/strict/gt/attempts/487455-HzOeQe41`、`experiments/7lrd/strict/ca2/attempts/487455-wJJDlxfs`。每个运行都只有 X5M 一个候选身份。#9 与 #10 为各自完整 Find 体素区域 1、4，沿用实际 Find 网格、体素中心和原始排序（2/6、5/6）。#5 以 76 对受体 Cα 将晶体 B1101 的 22 个重原子引入电镜世界坐标（Cα RMSD 0.283 Å）。#6 为 GT 首选，取区域 1 的 SDF 零基索引 6。#7 和 #8 分别为 CA2 首选及第五名，取区域 4 的 SDF 索引 19、7。各 SDF 文件直接截取正式原件。第 5 名相对 7KWE B/C/A/D 为 1.215/1.052/1.254/1.195 Å，原沉积 1.517/1.371/1.636/1.453 Å。首选对四份参照均比旧版更远。原图达到阈值的原子由旧 13/22 降为第 5 名 11/22。
+
+图中红球为硝基 N12，金球为 C21 手性中心；蓝色晶体单独显示。C21 在原沉积、所有晶体及全部十个严格前五中均为 R，已从三维坐标有向体积独立核验。第 5 名的 C10–C09–C15–N16 两环二面角为 −2.3°，原沉积为 −26.5°，晶体 B1101 为 −1.3°。2026 年 v2.0 对配体化学名称的修改未改变两结构内任何一枚 X5M 重原子的坐标。公开 EMERALD 图 3c 同图重拟合仅列为文献对照。旧中心提示的阴性另行保留。[病例完整分析](<C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/7lrd/DNMDP与独立晶体比较.md>) · [逐图源数据与复现](<C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/7LRD/README.md>)

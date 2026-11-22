@@ -1,0 +1,517 @@
+{
+  "reference": "alternative_in_same_map_author_computation",
+  "conditions": {
+    "match-only-union_ca2": {
+      "source": "results/match-only-union/ca2.json",
+      "sha256": "061d008613148d27e9af754e4d1e322d6ad585a917f4ce940f5592511372d508",
+      "sites": [
+        {
+          "site": "7xde-A-601-NAD",
+          "role": "displayed",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7xde/match-only-union/ca2/attempts/487453-BpVDLOnu/density_only-106/nxu/7xde/0.json",
+              "selected_smiles": "NC(=O)c1ccc[n+](C2OC(COP(=O)([O-])OP(=O)(O)OCC3OC(n4cnc5c(N)ncnc54)C(O)C3O)C(O)C2O)c1",
+              "center_xyz_A": [
+                112.429341,
+                141.143591,
+                140.75575
+              ],
+              "deposited": {
+                "logit": 1.6875,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -1.84375,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -3.53125,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "NAD"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "7xde-D-601-NAD",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7xde/match-only-union/ca2/attempts/487453-BpVDLOnu/density_only-106/nxu/7xde/1.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                112.433545,
+                130.473318,
+                130.861477
+              ],
+              "deposited": {
+                "logit": -4.84375,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -1.546875,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 3.296875,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "AMP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "7xde-B-601-NAD",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7xde/match-only-union/ca2/attempts/487453-BpVDLOnu/density_only-106/nxu/7xde/2.json",
+              "selected_smiles": "NC(=O)c1ccc[n+](C2OC(COP(=O)([O-])OP(=O)(O)OCC3OC(n4cnc5c(N)ncnc54)C(O)C3O)C(O)C2O)c1",
+              "center_xyz_A": [
+                159.185364,
+                141.146591,
+                130.859909
+              ],
+              "deposited": {
+                "logit": -3.125,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -3.921875,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -0.796875,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "NAD"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "7xde-C-601-NAD",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7xde/match-only-union/ca2/attempts/487453-BpVDLOnu/density_only-106/nxu/7xde/3.json",
+              "selected_smiles": "NC(=O)c1ccc[n+](C2OC(COP(=O)([O-])OP(=O)(O)OCC3OC(n4cnc5c(N)ncnc54)C(O)C3O)C(O)C2O)c1",
+              "center_xyz_A": [
+                159.186091,
+                130.472955,
+                140.752841
+              ],
+              "deposited": {
+                "logit": 3.03125,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -5.375,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -8.40625,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "NAD"
+              ],
+              "n_scored": 2
+            }
+          ]
+        }
+      ]
+    },
+    "match-only-union_gt": {
+      "source": "results/match-only-union/gt.json",
+      "sha256": "a8b7ab4e9e83aa9d62448b01ca21464000c7364fdf092767aef60731dd191199",
+      "sites": [
+        {
+          "site": "7xde-A-601-NAD",
+          "role": "displayed",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7xde/match-only-union/gt/attempts/487453-qHRhy8vb/density_only-106/nxu/7xde/0.json",
+              "selected_smiles": "NC(=O)c1ccc[n+](C2OC(COP(=O)([O-])OP(=O)(O)OCC3OC(n4cnc5c(N)ncnc54)C(O)C3O)C(O)C2O)c1",
+              "center_xyz_A": [
+                112.429341,
+                141.143591,
+                140.75575
+              ],
+              "deposited": {
+                "logit": 1.859375,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -2.25,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -4.109375,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "NAD"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "7xde-D-601-NAD",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7xde/match-only-union/gt/attempts/487453-qHRhy8vb/density_only-106/nxu/7xde/1.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                112.433545,
+                130.473318,
+                130.861477
+              ],
+              "deposited": {
+                "logit": -5.25,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -1.9375,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 3.3125,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "AMP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "7xde-B-601-NAD",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7xde/match-only-union/gt/attempts/487453-qHRhy8vb/density_only-106/nxu/7xde/2.json",
+              "selected_smiles": "NC(=O)c1ccc[n+](C2OC(COP(=O)([O-])OP(=O)(O)OCC3OC(n4cnc5c(N)ncnc54)C(O)C3O)C(O)C2O)c1",
+              "center_xyz_A": [
+                159.185364,
+                141.146591,
+                130.859909
+              ],
+              "deposited": {
+                "logit": -2.703125,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -3.96875,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -1.265625,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "NAD"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "7xde-C-601-NAD",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7xde/match-only-union/gt/attempts/487453-qHRhy8vb/density_only-106/nxu/7xde/3.json",
+              "selected_smiles": "NC(=O)c1ccc[n+](C2OC(COP(=O)([O-])OP(=O)(O)OCC3OC(n4cnc5c(N)ncnc54)C(O)C3O)C(O)C2O)c1",
+              "center_xyz_A": [
+                159.186091,
+                130.472955,
+                140.752841
+              ],
+              "deposited": {
+                "logit": 3.3125,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -5.40625,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -8.71875,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "NAD"
+              ],
+              "n_scored": 2
+            }
+          ]
+        }
+      ]
+    },
+    "strict_ca2": {
+      "source": "results/strict/ca2.json",
+      "sha256": "22fefe401e7f599cdcffdc790d625697cfe333f74a273eb9154c6dd9f7f05a78",
+      "sites": [
+        {
+          "site": "7xde-A-601-NAD",
+          "role": "displayed",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "blob": 2,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)O)C(O)C1O",
+              "full_rank": 3,
+              "candidate_coverage": 0.7391304347826086,
+              "occurrence_coverage": 0.49440715883668906,
+              "deposited": {
+                "logit": 4.96875,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 6.03125,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.0625,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "AMP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "7xde-D-601-NAD",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "blob": 0,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)O)C(O)C1O",
+              "full_rank": 1,
+              "candidate_coverage": 0.7165109034267912,
+              "occurrence_coverage": 0.5133928571428571,
+              "deposited": {
+                "logit": 4.625,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 5.8125,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.1875,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "AMP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "7xde-B-601-NAD",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "blob": 3,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)O)C(O)C1O",
+              "full_rank": 4,
+              "candidate_coverage": 0.749185667752443,
+              "occurrence_coverage": 0.5133928571428571,
+              "deposited": {
+                "logit": 4.96875,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 6.0625,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.09375,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "AMP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "7xde-C-601-NAD",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "blob": 1,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)O)C(O)C1O",
+              "full_rank": 2,
+              "candidate_coverage": 0.7258064516129032,
+              "occurrence_coverage": 0.5033557046979866,
+              "deposited": {
+                "logit": 4.65625,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 5.875,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.21875,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "AMP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        }
+      ]
+    },
+    "strict_gt": {
+      "source": "results/strict/gt.json",
+      "sha256": "d5564cd1d5e1d9a696c64cad1ea6455f9ef8781152b749433c87a48ee8000f98",
+      "sites": [
+        {
+          "site": "7xde-A-601-NAD",
+          "role": "displayed",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "blob": 3,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)O)C(O)C1O",
+              "full_rank": 4,
+              "candidate_coverage": 0.729903536977492,
+              "occurrence_coverage": 0.5078299776286354,
+              "deposited": {
+                "logit": 5.3125,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 6.625,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.3125,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "AMP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "7xde-D-601-NAD",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "blob": 0,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)O)C(O)C1O",
+              "full_rank": 1,
+              "candidate_coverage": 0.696319018404908,
+              "occurrence_coverage": 0.5066964285714286,
+              "deposited": {
+                "logit": 4.40625,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 6.28125,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.875,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "AMP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "7xde-B-601-NAD",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "blob": 2,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)O)C(O)C1O",
+              "full_rank": 3,
+              "candidate_coverage": 0.73125,
+              "occurrence_coverage": 0.5223214285714286,
+              "deposited": {
+                "logit": 4.5,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 6.46875,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.96875,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "AMP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "7xde-C-601-NAD",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "NAD",
+          "alternative_ccd": "AMP",
+          "regions": [
+            {
+              "blob": 1,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)O)C(O)C1O",
+              "full_rank": 2,
+              "candidate_coverage": 0.6897590361445783,
+              "occurrence_coverage": 0.5123042505592841,
+              "deposited": {
+                "logit": 4.4375,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 5.84375,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.40625,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "AMP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+open "../../findings-build-9u9v-r-401-b40-build-only-ca2-archive-top1/ChimeraX/sources.cxc"
+open "../../findings-build-9u9v-r-401-b40-build-only-ca2-archive-top1/ChimeraX/earlier.cxc"
+open "../../findings-build-9u9v-r-401-b40-build-only-ca2-archive-top1/ChimeraX/later.cxc"
+open "../../findings-build-9u9v-r-401-b40-build-only-ca2-archive-top1/ChimeraX/upper.cxc"
+open "./lower.cxc"

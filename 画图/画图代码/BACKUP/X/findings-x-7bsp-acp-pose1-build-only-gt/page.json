@@ -1,0 +1,39 @@
+{
+  "id": "findings-x-7bsp-acp-pose1-build-only-gt",
+  "title": "X — ACP 姿态更接近同图重拟合 | 7BSP · A 链 1101 位 ACP · 旧中心 Build GT · 姿态 1",
+  "notes_zh": "本页考察 7BSP 的A 链 1101 位 ACP。实验提供早版位点和身份，用早版去配体受体（GT）生成姿态。7BSP 原沉积 ACP 与作者在同一张 EMD-30163 上重新对接的 ACP 相差 1.915 Å。图中是本次正式排名第 1 的实际姿态（样本 47），全分子 31 个重原子的固定坐标对称 RMSD 为 1.283 Å，改善 0.632 Å。变化主要位于末端 γ 磷酸。参照属于同图拟合，4 Å 地图仍允许多种解释。 该首选同时是原排名前五中距参照最近的一份，两个结果共用本页。",
+  "notes_en": "7BSP, A1101 ACP. BUILD-ONLY-GT. Original ACP is 1.915 Å from the EMERALD same-map alternative. Model rank 1 reaches 1.283 Å, improving by 0.632 Å. The terminal phosphate contributes most of this change. The author model is not an independent experimental ground truth. This first-ranked pose is also the closest to the reference among the original top five.",
+  "case": "7BSP",
+  "site": "A1101 ACP",
+  "condition": "build-only-gt",
+  "reference": "EMERALD, same-map ACP re-docking",
+  "outcome": "X",
+  "rank": 1,
+  "rmsd": 1.2832336176313939,
+  "panels": [
+    "画图/Chimera/BACKUP/X/Native/7BSP-oldcenter/gt-first.png"
+  ],
+  "panel_labels": [
+    "Deposited ACP, author re-docking and actual model rank 1"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/Native/7BSP-oldcenter/gt-first.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/7bsp-oldcenter/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7bsp/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/strict/gt/attempts/489825-Js4RVCrv/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/build-only/gt/attempts/487453-CMvlj73u/predictions/build.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/build-only/gt/attempts/487453-CMvlj73u/poses.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-7bsp-acp-pose1-build-only-gt/frozen_records/external_pose_comparison.json",
+    "画图/画图代码/BACKUP/X/findings-x-7bsp-acp-pose1-build-only-gt/frozen_records/旧中心末端磷酸与构型.md"
+  ],
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 1.283 Å。小于 2 Å。",
+  "rebuild_owner": "findings-x-7bsp-acp-pose1-build-only-gt",
+  "science_recipe": "archived-scene.json",
+  "display_site_zh": "A 链 1101 位 ACP"
+}

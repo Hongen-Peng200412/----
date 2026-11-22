@@ -1,0 +1,30 @@
+{
+  "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/8wjx/initial.cxs",
+  "sha256": "6f687422ff1bee0674df929b1e1b6cb91fec9592493d13bd4d184e0a8fe0a10f",
+  "restored_model_count": 20,
+  "models": [
+    "EMD-37591 primary map",
+    "surface",
+    "Find input - deposited receptor",
+    "missing structure",
+    "Find input - CryoAtom2 receptor",
+    "missing structure",
+    "8WJX v1.1",
+    "missing structure",
+    "8WJX v2.0",
+    "missing structure",
+    "GT - model rank 1",
+    "CA2 - model rank 1",
+    "GT - rank 2, chosen using reference",
+    "CA2 - rank 5, chosen using reference",
+    "GT Find region 0",
+    "surface",
+    "CA2 Find region 0",
+    "surface",
+    "Same receptor simulated density",
+    "surface"
+  ],
+  "server_original": "/home/penghongen/manuscript_full_history/LigandSeek/runs/sync-20261122T045647Z-c658aa19/project/画图/Chimera/BACKUP/历史配体简图/8wjx/initial.cxs",
+  "server_sha256": "6f687422ff1bee0674df929b1e1b6cb91fec9592493d13bd4d184e0a8fe0a10f",
+  "source_verification": "在服务器全面库的历史快照上运行 sha256sum；将输出与实际重开后的本地会话逐字节摘要对照。"
+}

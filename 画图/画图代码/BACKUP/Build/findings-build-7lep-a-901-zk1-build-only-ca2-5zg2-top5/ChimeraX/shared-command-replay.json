@@ -1,0 +1,57 @@
+{
+  "command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "method": "使用独立输出位置重新执行共用命令；各输入、采样记录和相机参数与生产版一致。",
+  "page": "findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top5",
+  "commands": [
+    {
+      "path": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/sources.cxc",
+      "sha256": "164aa3ec54c547844d81976ed6711bed569745171244c283c7d6de7bdd6203f5"
+    },
+    {
+      "path": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/earlier.cxc",
+      "sha256": "725cd4d0e4fb001ab4a884fc8762bde83ba3b43f74201b0a96d6beeed567cb47"
+    },
+    {
+      "path": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/upper.cxc",
+      "sha256": "1b7c85ad31309595847a9aaf8a67ffc23a5671ce7ccdd520027b04465a5f058a"
+    },
+    {
+      "path": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top5/ChimeraX/lower.cxc",
+      "sha256": "99ea88bda428f018abb13bd6200c1a5e7dab340b65a929b1537838428520f033"
+    },
+    {
+      "path": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/later.cxc",
+      "sha256": "b9978385d4777977b6c87998ef3ba969ed015fe8f01d7bbbaab4a8be48e3741d"
+    }
+  ],
+  "panels": [
+    {
+      "source": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.png",
+      "source_sha256": "b6dea72c4246968dcee245705389618db65de4e5f5b7b3b45977a3b0f1781c53",
+      "replay_sha256": "9b309a8d2e24964bf6774c2820a9c49002d91f6d58eed9fc15774fa46fbf662f",
+      "mean_abs_rgb": 0.0,
+      "changed_by_over_three_fraction": 0.0
+    },
+    {
+      "source": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.png",
+      "source_sha256": "1ba3a8db30c450d7570d9b2b40775ba79eb6616135b12eb1fc3c52777bc9a6ff",
+      "replay_sha256": "e86cf4f7b425d4fec1247ae0238bf8ea0916929d5dd542bf505e9c8ff7b565c6",
+      "mean_abs_rgb": 0.0,
+      "changed_by_over_three_fraction": 0.0
+    },
+    {
+      "source": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top5/lower.png",
+      "source_sha256": "a093e2d27b997b4a4e02bf4b4544694c301213c0933db7788c4ca9af30e18f70",
+      "replay_sha256": "0aa7ad2c5226e6a98e3a738adbb021924538c125949297486f8267d40ce9f286",
+      "mean_abs_rgb": 0.0,
+      "changed_by_over_three_fraction": 0.0
+    },
+    {
+      "source": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.png",
+      "source_sha256": "35de6a72abe71a10a1a8e0bc93e4cefee5ac7e33accb96a942153640795c0e97",
+      "replay_sha256": "fc107090c40d696a0de2107387c7f1a6a89ec6ad32d19b97fcd25138b5b21852",
+      "mean_abs_rgb": 0.00036213991769547325,
+      "changed_by_over_three_fraction": 1.7429193899782134e-05
+    }
+  ]
+}

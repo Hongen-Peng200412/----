@@ -1,0 +1,33 @@
+{
+  "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/9ouk/initial.cxs",
+  "sha256": "66a277c677456f8728c8e10c1f4b72a71cdc8ceb2084e0aee8ce3884ef162182",
+  "restored_model_count": 23,
+  "models": [
+    "EMD-70867 primary",
+    "surface",
+    "Strict early receptor",
+    "missing structure",
+    "Strict CryoAtom2 receptor",
+    "missing structure",
+    "9OUK v1.3 B502",
+    "metal coordination bonds",
+    "missing structure",
+    "labels",
+    "9OUK v2.0 D1",
+    "missing structure",
+    "labels",
+    "GT rank 1 C17 S",
+    "GT rank 5 C17 S",
+    "CA2 rank 1 C17 S",
+    "CA2 rank 12 C17 S",
+    "Strict early-receptor Find region 1",
+    "surface",
+    "Strict CryoAtom2 Find region 0",
+    "surface",
+    "Same receptor simulated density",
+    "surface"
+  ],
+  "server_original": "/home/penghongen/manuscript_full_history/LigandSeek/runs/sync-20261122T045647Z-c658aa19/project/画图/Chimera/BACKUP/历史配体简图/9ouk/initial.cxs",
+  "server_sha256": "66a277c677456f8728c8e10c1f4b72a71cdc8ceb2084e0aee8ce3884ef162182",
+  "source_verification": "在服务器全面库的历史快照上运行 sha256sum；将输出与实际重开后的本地会话逐字节摘要对照。"
+}

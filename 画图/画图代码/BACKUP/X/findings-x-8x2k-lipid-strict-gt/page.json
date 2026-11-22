@@ -1,0 +1,38 @@
+{
+  "id": "findings-x-8x2k-lipid-strict-gt",
+  "title": "X — 脂肪链位置与头基归属 | 8X2K · GPR3 脂质口袋 · 整图 GT",
+  "notes_zh": "本页考察 8X2K 的GPR3 脂质口袋。LigandSeek 用早版去配体受体（GT）搜索整张图。整图区域与本图油酰乙醇胺的预测侧/参照侧覆盖为 80.6% / 92.4%。两种候选同为 8.5 分，程序按原候选顺序使用油酸。本样品羟乙基的三个原子均达到主图推荐等值 0.5，辅助区分两个头基。油酸尾链可与参考酰链重合，无法因此确认头基。",
+  "notes_en": "8X2K, GPR3 lipid pocket. STRICT-GT. Find locates the lipid pocket; the two independently prepared samples distinguish tail density from head-group chemistry. The actual poses do not establish chemical identity.",
+  "case": "8X2K",
+  "site": "GPR3 lipid pocket",
+  "condition": "strict-gt",
+  "reference": "8WW2 oleate and 8X2K oleoylethanolamide; separate preparations",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/Native/8X2K/both-receptors/gt-rank1.png"
+  ],
+  "panel_labels": [
+    "Original first-ranked oleate and head-group evidence"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/Native/8X2K/both-receptors/gt-rank1.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/8x2k/strict_gt_ca2_headgroup_20261122/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8x2k/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8x2k/strict/gt/attempts/487453-NnUgYqmc/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8x2k/strict/gt/attempts/487453-NnUgYqmc/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8x2k/strict/gt/attempts/487453-NnUgYqmc/predictions/find/inputs/density/8x2k/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8x2k/strict/gt/attempts/487453-NnUgYqmc/predictions/match.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-8x2k-lipid-strict-ca2/frozen_records/科学分析.md"
+  ],
+  "rebuild_owner": "findings-x-8x2k-lipid-strict-ca2",
+  "science_recipe": "archived-scene.json",
+  "display_site_zh": "GPR3 脂质口袋"
+}

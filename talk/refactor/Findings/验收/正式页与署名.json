@@ -1,0 +1,147 @@
+{
+  "official_decks": {
+    "画图/PPT/BACKUP-E2E/BACKUP-E2E-testset.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 3,
+      "sha256": "3dc0b961cb7d26615966c884c69b61c3a05c2d8a39fb0e9555445ca340ba70bd"
+    },
+    "画图/PPT/BACKUP-Findings/BACKUP-Build.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 100,
+      "sha256": "25db79629ac79cddb4ae78a8c01d77af3ca9a7edcf20f42de866d82034499773"
+    },
+    "画图/PPT/BACKUP-Findings/BACKUP-Find.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 107,
+      "sha256": "3b48ad26d4ff90c0a16449e43f95ef3add0c0f033faa97f7e66576650f0cda45"
+    },
+    "画图/PPT/BACKUP-Findings/BACKUP-Match.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 18,
+      "sha256": "e84b485e9e3f5a5847a1ead2d470b62923ae803744268ea690a312d3046a8572"
+    },
+    "画图/PPT/BACKUP-Findings/BACKUP-X.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 194,
+      "sha256": "52ba437921b7e8cc26d4323327156ed8c9da8ceb5abd21b28b75e528e3b29e2b"
+    },
+    "画图/PPT/E2E结果.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 7,
+      "sha256": "713851875e17302bd73d9d5ad176c2fc2baaa2a49d771d7dcc1126bdab27ec5a"
+    },
+    "画图/PPT/E2E评价计费规则.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 1,
+      "sha256": "12a4b17ece9f6d76434f847b59e4a1a844eccee0c2153250a0c62f6cc4157779"
+    },
+    "画图/PPT/Method总图.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 1,
+      "sha256": "f78458288ff1e5064bd2adf93c6641832768faf960c7a23a3e299ef070c80ae3"
+    },
+    "画图/PPT/stage1可视化.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 1,
+      "sha256": "858ab12e17147339779b8f5f5ea7553da050f72e1c9e9d973e412aa3f5cc4485"
+    },
+    "画图/PPT/stage1结果.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 3,
+      "sha256": "0678941f14109e34c15a01c04739139059a102f459abea0f806a4ae7e2724f2a"
+    },
+    "画图/PPT/stage2-stage3结果.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 3,
+      "sha256": "6acc10dfa6f6800386e4da6700ff769f5404711e39c563de461375e26ad4b04c"
+    },
+    "画图/PPT/全流程小分子案例_作者9BJJ.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 1,
+      "sha256": "fbe6ff797588f2accff828135b42b617a1516d0ac5e988b3d42fbf8f1d95020e"
+    },
+    "画图/PPT/全流程小分子案例_作者9UJF.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 1,
+      "sha256": "916fe5befbbc5d884e3c803527547fe0069e153402ac4cfb40bee1f357875400"
+    },
+    "画图/PPT/总览图.pptx": {
+      "authors": [
+        "Hongen Peng"
+      ],
+      "slides": 1,
+      "sha256": "e49a5c1aee8886d2d67b25c99b5e9f938e468d47976ae0f2584bcecbee1bf0f9"
+    }
+  },
+  "main_scientific_pages": 19,
+  "backup_pages": 422,
+  "main_table": "补充材料/Table1-Find-Ablation",
+  "source_root": [
+    "Build.md",
+    "CryoAtom2受体.md",
+    "E2E-作者构象.md",
+    "E2E-受控身份.md",
+    "E2E-实际计费.md",
+    "Emap2lig-level.md",
+    "Emap2lig-nolevel.md",
+    "EMERALD-ID.md",
+    "Find.md",
+    "Findings",
+    "Match.md",
+    "README.md",
+    "原始输入.md",
+    "重原子统计.md"
+  ],
+  "native_assets": {
+    "Find": {
+      "distinct_PNG": 195,
+      "distinct_CXS": 195,
+      "pages": 107,
+      "unique_source_pairs": 195
+    },
+    "Match": {
+      "distinct_PNG": 31,
+      "distinct_CXS": 35,
+      "pages": 18,
+      "unique_source_pairs": 31
+    },
+    "Build": {
+      "distinct_PNG": 151,
+      "distinct_CXS": 163,
+      "pages": 100,
+      "unique_source_pairs": 151
+    },
+    "X": {
+      "distinct_PNG": 194,
+      "distinct_CXS": 194,
+      "pages": 194,
+      "unique_source_pairs": 194
+    }
+  }
+}

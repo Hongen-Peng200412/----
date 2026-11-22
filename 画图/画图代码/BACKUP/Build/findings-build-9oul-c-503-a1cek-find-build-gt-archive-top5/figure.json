@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-build-9oul-c-503-a1cek-find-build-gt-archive-top5"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-Build.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

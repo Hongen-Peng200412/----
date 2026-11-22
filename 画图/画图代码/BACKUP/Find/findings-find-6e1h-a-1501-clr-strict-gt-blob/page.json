@@ -1,0 +1,74 @@
+{
+  "id": "findings-find-6e1h-a-1501-clr-strict-gt-blob",
+  "title": "Refine — 用早版受体全图 — F+M｜6E1H · A1501 · 胆固醇",
+  "case": "6E1H",
+  "site": "6e1h-A-1501-CLR",
+  "condition": "strict-gt",
+  "reference": "6RVD v1.2",
+  "outcome": "F+M",
+  "rank": null,
+  "rmsd": null,
+  "notes_zh": "6E1H v1.3 的早期公开坐标在此处缺少胆固醇（CLR），6RVD v1.2 在 A 链 1501 处列出这一份配体。LigandSeek 用从早版坐标取出的去配体受体搜索 EMD-8955 全图（3.5 Å）。与该实例配对的区域编号为 5，在全图排第 6，首次进入 100% 检查预算。区域中被参考实例覆盖的体素占 59.9%，参考实例中被区域覆盖的体素占 79.5%，两者均达到 30%。该区域通过 Find 的默认前景阈值。Match 在此预测区域比较候选并选出 CLR，各候选得分（由高到低）为 CLR 5.28125, PLM 2.35938, NAG 2.15625。首选与后版的化学骨架一致。中下图青绿色表面为这一预测区域的完整体素掩码，蓝色为后版沉积配体。该页展示模型找回的位置。",
+  "notes_en": "The early public model 6E1H v1.3 lacks the copy of cholesterol (CLR) deposited in 6RVD v1.2 at chain A, residue 1501. LigandSeek searched the whole EMD-8955 map (3.5 Å) using the ligand-stripped early receptor. Region 5 ranked 6 and was first included at the 100% inspection budget. The reference covered 59.9% of the region, and the region covered 79.5% of the reference, meeting the 30% threshold in each direction. The region passed the default Find foreground threshold. Match selected CLR at this predicted region. Candidate scores in descending order were CLR 5.28125, PLM 2.35938, NAG 2.15625. The reference identity was CLR. In the lower inset, the teal surface shows the complete voxel mask of the detected region against the later ligand in blue. The spatial prediction displayed here is localization.",
+  "panel_labels": [
+    "6E1H v1.3",
+    "",
+    "",
+    "6RVD v1.2"
+  ],
+  "panels": [
+    "画图/Chimera/BACKUP/Find/6e1h/gt/early.png",
+    "画图/Chimera/BACKUP/Find/6e1h/gt/A1501/early.png",
+    "画图/Chimera/BACKUP/Find/6e1h/gt/A1501/strict-gt-blob.png",
+    "画图/Chimera/BACKUP/Find/6e1h/gt/late.png"
+  ],
+  "boxes": [
+    [
+      0.2514738515892319,
+      0.3833710827701787,
+      0.31232401483048056,
+      0.15747429319183895
+    ],
+    [
+      0.2514738515892319,
+      0.3833710827701787,
+      0.31232401483048056,
+      0.15747429319183895
+    ]
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Find/6e1h/gt/early.cxs",
+    "画图/Chimera/BACKUP/Find/6e1h/gt/A1501/early.cxs",
+    "画图/Chimera/BACKUP/Find/6e1h/gt/A1501/strict-gt-blob.cxs",
+    "画图/Chimera/BACKUP/Find/6e1h/gt/late.cxs"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/gt/attempts/487455-Z1RFebm8/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6e1h/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6e1h/provenance.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/gt/attempts/487455-Z1RFebm8/predictions/find.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6e1h/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6e1h/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6e1h/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/gt/attempts/487455-Z1RFebm8/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/gt/attempts/487455-Z1RFebm8/prepared/sim.npy",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/gt/attempts/487455-Z1RFebm8/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/gt/attempts/487455-Z1RFebm8/predictions/find/inputs/density/6e1h/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/gt/attempts/487455-Z1RFebm8/predictions/run.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/gt/attempts/487455-Z1RFebm8/predictions/match.json"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/6e1h/trace.md",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/6e1h/trace.md"
+  ],
+  "sdf_index": null,
+  "find_blob": 5,
+  "find_rank": 6,
+  "coverage": [
+    0.5990783410138248,
+    0.7951070336391437
+  ],
+  "default_selected": true,
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  Find 预测区域"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "findings-x-5wj9-a220-strict-gt",
+  "title": "X — 定位潜在糖基化位点 | 5WJ9 · A 链 Asn220 的侧链氮 · 整图 GT",
+  "notes_zh": "本页考察 5WJ9 的A 链 Asn220 的侧链氮。LigandSeek 用早版去配体受体（GT）搜索整张图。绿色区域 9 距潜在糖基化天冬酰胺的侧链氮原子 ND2 最近 0.44 Å。其 134 个体素位于距 ND2 3–7 Å 且距沉积重原子至少 3 Å 的外侧壳层。另一份人源同蛋白结构含连接在该位点的 N-连接糖。四条链共享同一重建，不能作为独立重复计数。 蓝色糖基来自 9EB9，按距该 Asn 12 Å 内的同名蛋白 Cα 刚体配准。 橙色标出沉积受体的参照侧链。",
+  "notes_en": "5WJ9, A220 Asn ND2. STRICT-GT. The selected region approaches the Asn side-chain N atom to 0.44 Å. The four chains share a map. The geometry is compatible with an N-glycosylation site; occupancy remains unresolved. A blue NAG from 9EB9 was transferred by fitting same-numbered protein Cα atoms around this Asn.",
+  "case": "5WJ9",
+  "site": "A220 Asn ND2",
+  "condition": "strict-gt",
+  "reference": "Deposited Asn ND2; glycosylation and structural comparisons",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/5WJ9/findings-x-5wj9-a220-strict-gt/view.png"
+  ],
+  "panel_labels": [
+    "Asn220 (orange), Find region (green), transferred NAG (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/5WJ9/findings-x-5wj9-a220-strict-gt/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/5wj9/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5wj9/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5wj9/strict/gt/attempts/489825-5XPephac/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5wj9/strict/gt/attempts/489825-5XPephac/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5wj9/strict/gt/attempts/489825-5XPephac/predictions/find/inputs/density/5wj9/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5wj9/strict/gt/attempts/489825-5XPephac/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5wj9/old.cif"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-5wj9-a179-strict-ca2/frozen_records/逐链糖基化区域核查.json",
+    "画图/画图代码/BACKUP/X/findings-x-5wj9-a179-strict-ca2/frozen_records/糖基化位点与孔道对照.md",
+    "画图/画图代码/BACKUP/X/findings-x-5wj9-a179-strict-ca2/frozen_records/人源糖基结构独立配准.json"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "A 链 Asn220 的侧链氮"
+}

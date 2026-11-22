@@ -1,0 +1,22 @@
+hide models
+hide atoms
+hide cartoons
+hide pseudobonds
+show #80 models
+cartoon #80
+show #80 cartoons
+color #80 #acb9bf target c
+transparency #80 55 target c
+show (#80/A:907 & ~H) atoms
+style #80/A:907 stick
+size #80/A:907 stickRadius 0.24
+color #80/A:907 #db813c
+windowsize 720 850
+view matrix camera -0.552519130,0.804726182,-0.217113756,30.793049783,-0.384635131,-0.015078541,0.922945531,657.033177041,0.739444675,0.593454640,0.317857143,315.158773625
+zoom pixelSize 0.203074730
+clip off
+wait 2
+cd "../../../../.."
+cd "Chimera/BACKUP/Match/7wdb/a-907-a1l8m-archive"
+save "earlier.png" supersample 2
+save "earlier.cxs" includeMaps true

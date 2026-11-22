@@ -1,0 +1,24 @@
+{
+  "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7ocf/initial.cxs",
+  "sha256": "c360ce19feb628b6e5fcaa3c8c18b51657ba5c11d40b2f2b65229c78fb7ed32a",
+  "restored_model_count": 14,
+  "models": [
+    "EMD-12806 full primary map",
+    "surface",
+    "7OCF v1.3 complete deposition - GLU A1408",
+    "missing structure",
+    "CryoAtom2 receptor used for prediction",
+    "missing structure",
+    "3TKD GLU B264 after pocket CA registration",
+    "LigandSeek strict CA2 rank 1 - R",
+    "LigandSeek strict CA2 rank 4 - S",
+    "Whole-map Find CA2 blob 19",
+    "surface",
+    "3TKD complete independent crystal in EM coordinates",
+    "Full simulated density from the actual CA2 receptor",
+    "surface"
+  ],
+  "server_original": "/home/penghongen/manuscript_full_history/LigandSeek/runs/sync-20261122T045647Z-c658aa19/project/画图/Chimera/BACKUP/历史配体简图/7ocf/initial.cxs",
+  "server_sha256": "c360ce19feb628b6e5fcaa3c8c18b51657ba5c11d40b2f2b65229c78fb7ed32a",
+  "source_verification": "在服务器全面库的历史快照上运行 sha256sum；将输出与实际重开后的本地会话逐字节摘要对照。"
+}

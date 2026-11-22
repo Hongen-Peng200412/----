@@ -1,0 +1,38 @@
+{
+  "id": "findings-x-8ww2-lipid-strict-ca2",
+  "title": "X — 同一区域覆盖相邻脂质 | 8WW2 · GPR3 脂质口袋 · 整图 CA2",
+  "notes_zh": "本页考察 8WW2 的GPR3 脂质口袋。LigandSeek 用 CryoAtom2 受体（CA2）搜索整张图。整图区域 0 同时覆盖沉积油酸和棕榈酸两份相邻脂质。与油酸的预测侧/参照侧覆盖为 50.5% / 91.3%，与棕榈酸为 34.5% / 72.0%。该区域低于默认阈值，由第一个预算位置进入姿态预测。Match 对油酰乙醇胺的评分稍高。模型将两段脂质合并，首选姿态不能判定头基身份。",
+  "notes_en": "8WW2, GPR3 lipid pocket. STRICT-CA2. Find locates the lipid pocket; the two independently prepared samples distinguish tail density from head-group chemistry. The actual poses do not establish chemical identity.",
+  "case": "8WW2",
+  "site": "GPR3 lipid pocket",
+  "condition": "strict-ca2",
+  "reference": "8WW2 oleate and 8X2K oleoylethanolamide; separate preparations",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/Native/8WW2/ca2-pose.png"
+  ],
+  "panel_labels": [
+    "Original first-ranked pose and adjacent deposited fatty acids"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/Native/8WW2/ca2-pose.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/8ww2/scientific_analysis/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8ww2/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8ww2/strict/ca2/attempts/489825-4bnKprTW/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8ww2/strict/ca2/attempts/489825-4bnKprTW/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8ww2/strict/ca2/attempts/489825-4bnKprTW/predictions/find/inputs/density/8ww2/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8ww2/strict/ca2/attempts/489825-4bnKprTW/predictions/match.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-8ww2-lipid-strict-ca2/frozen_records/科学分析.md"
+  ],
+  "rebuild_owner": "findings-x-8ww2-lipid-strict-ca2",
+  "science_recipe": "archived-scene.json",
+  "display_site_zh": "GPR3 脂质口袋"
+}

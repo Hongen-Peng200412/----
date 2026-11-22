@@ -1,0 +1,90 @@
+{
+  "id": "findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1",
+  "title": "Refine — 用早版已知位点 — B｜7LEP · A901 · ZK1",
+  "notes_zh": "早版 7LEP v1.3 在这里建有 ZK1 A901。图中以5ZG2 · 独立晶体 的 ZK1 B901 为参照。ZK1 为MPQX。本次使用CryoAtom2 重建受体。右侧为独立晶体结构。使用 63 对口袋受体 Cα 配准后，在固定地图坐标系内比较 27/27 个共有重原子。晶体和电镜实验的样品与构象条件可有差异。查询中心取自早版 ZK1 A901 的已建配体。Build 使用给定身份 ZK1。下图绿色是模型原排名第 1 位的姿态。它与参照的重原子 RMSD 为 0.802 Å，早版为 1.318 Å，相对改善 0.516 Å。这一姿态低于 2 Å。展示原排名首选姿态。",
+  "notes_en": "7LEP v1.3 models ZK1 A901 at this site. The reference is ZK1 B901 in 5ZG2 · 独立晶体. The experiment uses the CryoAtom2 receptor. The complete independent crystal is aligned using 63 pocket receptor Cα pairs. RMSD uses 27/27 common heavy atoms. The center comes from the early modeled ligand. Build received the ligand identity ZK1. The green prediction is original model rank 1. Its fixed-frame heavy-atom RMSD is 0.802 Å. The early pose is 1.318 Å from this reference, an improvement of 0.516 Å. Shown as Top-1.",
+  "case": "7LEP",
+  "site": "A901",
+  "condition": "build-only-ca2",
+  "reference": "5ZG2 · 独立晶体",
+  "outcome": "B",
+  "rank": 1,
+  "rmsd": 0.8021731246001801,
+  "panels": [
+    "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.png",
+    "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.png",
+    "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/lower.png",
+    "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.png"
+  ],
+  "boxes": [
+    [
+      0.4974950165469979,
+      0.604806641004262,
+      0.15984121452709066,
+      0.08059220900525577
+    ],
+    [
+      0.4974950165469979,
+      0.604806641004262,
+      0.15984121452709066,
+      0.08059220900525577
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/7lep/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7lep/build-only/ca2/attempts/487453-FpXXExvr/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7lep/build-only/ca2/attempts/487453-FpXXExvr/poses.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7lep/build-only/ca2/attempts/487453-FpXXExvr/predictions/build/0/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7lep/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/7lep/external/pdb_00005zg2_xyz_v1-3.cif.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7lep/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7lep/external_reference.json"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.cxs",
+    "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.cxs",
+    "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/lower.cxs",
+    "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.cxs",
+    "画图/Chimera/BACKUP/Build/7lep/initial.cxs"
+  ],
+  "panel_labels": [
+    "7LEP v1.3",
+    "",
+    "",
+    "5ZG2 · 独立晶体"
+  ],
+  "top_scope": "top1",
+  "sdf_index": 5,
+  "site_id": "7lep-A-901-ZK1",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/7lep/external_pose_comparison.json",
+  "reference_label": "独立晶体结构",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  LigandSeek 预测姿态",
+  "native_inputs": {
+    "derived": [
+      {
+        "file": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/材料/selected.sdf",
+        "sha256": "ea3d1917a95d89e3b48264f78cf529ee3061782ccb276bc439ebe3b2bc6aa470",
+        "server": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7lep/build-only/ca2/attempts/487453-FpXXExvr/predictions/build/0/poses.sdf",
+        "source_sha256": "531e8f29e30d926c4f264f2384723d18af1bb9158fb884fae39bc21e982b1620",
+        "sdf_index": 5,
+        "model_rank": 1
+      }
+    ],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/initial.cxs"
+  },
+  "early_ccd": "ZK1",
+  "reference_ccd": "ZK1",
+  "native_reopening": "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Build/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 0.802 Å。小于 2 Å。"
+}

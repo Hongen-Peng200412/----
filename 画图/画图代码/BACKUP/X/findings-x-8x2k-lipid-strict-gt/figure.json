@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-x-8x2k-lipid-strict-gt"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-X.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

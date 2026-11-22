@@ -1,0 +1,93 @@
+{
+  "models": [
+    {
+      "name": "Deposited zebrafish NKCC1 v1.3",
+      "id": "1"
+    },
+    {
+      "name": "gt official input receptor",
+      "id": "2"
+    },
+    {
+      "name": "ca2 official input receptor",
+      "id": "3"
+    },
+    {
+      "name": "B same-map author ADP",
+      "id": "4"
+    },
+    {
+      "name": "A ADP transferred from B by dimer",
+      "id": "5"
+    },
+    {
+      "name": "B transferred human 9C0E ATP",
+      "id": "6"
+    },
+    {
+      "name": "A transferred human 9C0E ATP",
+      "id": "7"
+    },
+    {
+      "name": "gt Find 0 top-1 native SDF",
+      "id": "8"
+    },
+    {
+      "name": "ca2 Find 0 top-1 native SDF",
+      "id": "9"
+    },
+    {
+      "name": "gt Find 1 top-1 native SDF",
+      "id": "10"
+    },
+    {
+      "name": "ca2 Find 1 top-1 native SDF",
+      "id": "11"
+    },
+    {
+      "name": "EMD-0473 B pocket native grid",
+      "id": "12"
+    },
+    {
+      "name": "EMD-0473 A pocket native grid",
+      "id": "13"
+    },
+    {
+      "name": "EMD-0473 POV native grid",
+      "id": "14"
+    },
+    {
+      "name": "gt Find 0 voxel mask",
+      "id": "15"
+    },
+    {
+      "name": "ca2 Find 0 voxel mask",
+      "id": "16"
+    },
+    {
+      "name": "gt Find 1 voxel mask",
+      "id": "17"
+    },
+    {
+      "name": "ca2 Find 1 voxel mask",
+      "id": "18"
+    },
+    {
+      "name": "gt Find 4 voxel mask",
+      "id": "19"
+    },
+    {
+      "name": "ca2 Find 4 voxel mask",
+      "id": "20"
+    }
+  ],
+  "volumes": 9,
+  "structures": 11,
+  "image_size": [
+    1200,
+    900
+  ],
+  "reopen_mean_absolute_difference_255": 0.07148,
+  "png_sha256": "e71324c105c633331e4cf7449a42686e02bb1569b5d81235fdc22bf05cae4523",
+  "cxs_sha256": "322493b7fb69c9778c67903d1360d1a8aa2fb52d5341ce99dbf11c71b88cb7ce"
+}

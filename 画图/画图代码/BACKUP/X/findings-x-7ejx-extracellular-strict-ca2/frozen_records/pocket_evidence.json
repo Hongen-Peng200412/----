@@ -1,0 +1,747 @@
+{
+  "method": {
+    "native_density": "raw EMDB map interpolated trilinearly at world XYZ. threshold uses depositor recommended map contour.",
+    "raw_mask": "blob 0 original thresholded voxel list, world coordinate = corner + (XYZ index + 0.5) * spacing",
+    "controls": "1-A integer world grid in 12-A sphere about frozen 4-CA pocket. Per-sample outside-blob controls exclude positions within 1.5 A of any blob voxel center; control density is descriptive, not an independent test.",
+    "registration": "matching auth residue IDs of receptor chain R CAs within 15 A of frozen 7wz4 4-CA centroid; same transform used for maps and both inference conditions."
+  },
+  "samples": {
+    "7wz4": {
+      "emdb": "32904",
+      "contour": 0.14,
+      "raw_MRC_header": {
+        "shape_zyx": [
+          320,
+          320,
+          320
+        ],
+        "voxel_size_xyz": [
+          0.8500000238418579,
+          0.8500000238418579,
+          0.8500000238418579
+        ],
+        "first_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "original_map_url": "https://ftp.ebi.ac.uk/pub/databases/emdb/structures/EMD-32904/map/",
+      "half_maps_in_public_entry": false,
+      "conditions": {
+        "gt": {
+          "n_voxels": 282,
+          "source_mask_sha256": "37535899668a06275bbf35839533d8f8138486694f486cd6c3f1f3c2f35f74a5",
+          "grid_origin_xyz_corner": [
+            -0.5,
+            -0.5,
+            -0.5
+          ],
+          "grid_spacing": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "center_xyz": [
+            130.9362,
+            121.3688,
+            173.2376
+          ],
+          "pocket_center_distance_A": 5.987958769033684,
+          "nearby_voxels_within_12A": 267,
+          "selected": false,
+          "find_probability_mean": 0.5768683552742004,
+          "identity_scores": {
+            "CLR": 3.765625,
+            "J5F": 2.171875,
+            "OLA": 5.96875,
+            "PLM": 5.09375,
+            "Y01": 2.421875
+          },
+          "chosen_smiles": "CCCCCCCCC=CCCCCCCCC(=O)O",
+          "action": "dock",
+          "foreground_probability": 0.46875,
+          "raw_above_contour_n": 146,
+          "raw_density_q10_q50_q90": [
+            0.0301,
+            0.1425,
+            0.3064
+          ],
+          "closest_protein_distance_q10_q50_q90": [
+            2.8759,
+            3.7335,
+            4.6524
+          ],
+          "closest_residue_counts": {
+            "R:TRP322": 72,
+            "R:PRO178": 42,
+            "R:GLY121": 35,
+            "R:GLY117": 30,
+            "R:THR125": 19,
+            "R:ALA197": 17,
+            "R:LEU201": 15,
+            "R:ALA200": 8,
+            "R:LEU172": 8,
+            "R:LEU176": 8,
+            "R:TRP179": 6,
+            "R:LEU114": 6
+          },
+          "exposed_voxels": {
+            "2.5": {
+              "n": 265,
+              "raw_above_contour_n": 140,
+              "nearby_nonmask_n": 1906,
+              "nearby_nonmask_above_n": 60
+            },
+            "3.0": {
+              "n": 230,
+              "raw_above_contour_n": 130,
+              "nearby_nonmask_n": 1190,
+              "nearby_nonmask_above_n": 30
+            }
+          },
+          "source_dir": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7wz4/strict/gt/attempts/487455-XZBALMs0/predictions",
+          "self_ranked_top1_pose": {
+            "file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7wz4/strict/gt/attempts/487455-XZBALMs0/predictions/build/0/poses.sdf",
+            "props": {
+              "sample_index": "27"
+            },
+            "sample_index_flagged_top1": 27,
+            "heavy_atom_count": 20,
+            "all_above_contour": 16,
+            "oxygen_densities": [
+              0.011599999852478504,
+              0.2425999939441681
+            ],
+            "carbon_above_count": 15,
+            "min_to_older_protein_A": 3.4545911277602905,
+            "oxygen_min_to_protein_A": [
+              4.9034,
+              4.838
+            ],
+            "COO_center_xyz": [
+              124.9501,
+              121.7597,
+              176.2062
+            ],
+            "tail_methyl_xyz": [
+              140.6176,
+              125.3315,
+              166.776
+            ],
+            "tail_methyl_density": 0.1958494782447815,
+            "C8_C9_C10_C11_dihedral_deg": 144.18662172442706,
+            "sdf_C9_C10_bond_stereo": "STEREOANY"
+          }
+        },
+        "ca2": {
+          "n_voxels": 360,
+          "source_mask_sha256": "fd0491162bfd8bf589d9492a48cb3dd3aeb2c12709ce1269fc706dd213be86b6",
+          "grid_origin_xyz_corner": [
+            -0.5,
+            -0.5,
+            -0.5
+          ],
+          "grid_spacing": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "center_xyz": [
+            130.9611,
+            121.5722,
+            173.2722
+          ],
+          "pocket_center_distance_A": 5.916467919784005,
+          "nearby_voxels_within_12A": 324,
+          "selected": false,
+          "find_probability_mean": 0.8329305648803711,
+          "identity_scores": {
+            "CLR": 5.90625,
+            "J5F": 4.59375,
+            "OLA": 7.03125,
+            "PLM": 5.78125,
+            "Y01": 4.9375
+          },
+          "chosen_smiles": "CCCCCCCCC=CCCCCCCCC(=O)O",
+          "action": "dock",
+          "foreground_probability": 0.48828125,
+          "raw_above_contour_n": 157,
+          "raw_density_q10_q50_q90": [
+            0.0229,
+            0.127,
+            0.289
+          ],
+          "closest_protein_distance_q10_q50_q90": [
+            2.7721,
+            3.6871,
+            4.7245
+          ],
+          "closest_residue_counts": {
+            "R:TRP322": 91,
+            "R:PRO178": 51,
+            "R:GLY121": 36,
+            "R:GLY117": 35,
+            "R:THR125": 21,
+            "R:ALA197": 19,
+            "R:LEU201": 17,
+            "R:LEU129": 11,
+            "R:ALA200": 11,
+            "R:LEU172": 11,
+            "R:TRP179": 10,
+            "R:LEU114": 10
+          },
+          "exposed_voxels": {
+            "2.5": {
+              "n": 318,
+              "raw_above_contour_n": 141,
+              "nearby_nonmask_n": 1826,
+              "nearby_nonmask_above_n": 58
+            },
+            "3.0": {
+              "n": 272,
+              "raw_above_contour_n": 131,
+              "nearby_nonmask_n": 1129,
+              "nearby_nonmask_above_n": 29
+            }
+          },
+          "source_dir": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7wz4/strict/ca2/attempts/487455-iEeyBfI6/predictions",
+          "self_ranked_top1_pose": {
+            "file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7wz4/strict/ca2/attempts/487455-iEeyBfI6/predictions/build/0/poses.sdf",
+            "props": {
+              "sample_index": "27"
+            },
+            "sample_index_flagged_top1": 27,
+            "heavy_atom_count": 20,
+            "all_above_contour": 18,
+            "oxygen_densities": [
+              0.193900004029274,
+              0.24869999289512634
+            ],
+            "carbon_above_count": 16,
+            "min_to_older_protein_A": 2.978963945736847,
+            "oxygen_min_to_protein_A": [
+              5.7913,
+              3.689
+            ],
+            "COO_center_xyz": [
+              125.6618,
+              122.582,
+              177.0034
+            ],
+            "tail_methyl_xyz": [
+              139.7233,
+              125.0631,
+              166.4987
+            ],
+            "tail_methyl_density": 0.31862547993659973,
+            "C8_C9_C10_C11_dihedral_deg": 156.4208941950358,
+            "sdf_C9_C10_bond_stereo": "STEREOANY"
+          }
+        }
+      }
+    },
+    "7ejx": {
+      "emdb": "31164",
+      "contour": 0.1,
+      "raw_MRC_header": {
+        "shape_zyx": [
+          320,
+          320,
+          320
+        ],
+        "voxel_size_xyz": [
+          0.8299999833106995,
+          0.8299999833106995,
+          0.8299999833106995
+        ],
+        "first_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "original_map_url": "https://ftp.ebi.ac.uk/pub/databases/emdb/structures/EMD-31164/map/",
+      "half_maps_in_public_entry": false,
+      "conditions": {
+        "gt": {
+          "n_voxels": 375,
+          "source_mask_sha256": "c07a94d027747e6529926ade79a323013cd8b5426d2617ce0f54958bfc499905",
+          "grid_origin_xyz_corner": [
+            -0.4991999864578247,
+            -0.4991999864578247,
+            -0.4991999864578247
+          ],
+          "grid_spacing": [
+            0.9984999895095825,
+            0.9984999895095825,
+            0.9984999895095825
+          ],
+          "center_xyz": [
+            125.9676,
+            117.7187,
+            164.7466
+          ],
+          "pocket_center_distance_A": 6.890620752667036,
+          "nearby_voxels_within_12A": 310,
+          "selected": true,
+          "find_probability_mean": 0.8700486421585083,
+          "identity_scores": {
+            "CLR": 5.0625,
+            "J5F": 4.28125,
+            "OLA": 6.875,
+            "PLM": 5.375,
+            "Y01": 3.625
+          },
+          "chosen_smiles": "CCCCCCCCC=CCCCCCCCC(=O)O",
+          "action": "dock",
+          "foreground_probability": 0.66015625,
+          "raw_above_contour_n": 159,
+          "raw_density_q10_q50_q90": [
+            0.0308,
+            0.0894,
+            0.166
+          ],
+          "closest_protein_distance_q10_q50_q90": [
+            2.884,
+            3.696,
+            4.5855
+          ],
+          "closest_residue_counts": {
+            "R:TRP322": 84,
+            "R:PRO178": 45,
+            "R:LEU128": 28,
+            "R:GLY121": 27,
+            "R:GLY117": 25,
+            "R:THR125": 24,
+            "R:ALA197": 23,
+            "R:ALA200": 21,
+            "R:TRP84": 18,
+            "R:LEU120": 13,
+            "R:TRP315": 12,
+            "R:ALA180": 11
+          },
+          "exposed_voxels": {
+            "2.5": {
+              "n": 301,
+              "raw_above_contour_n": 139,
+              "nearby_nonmask_n": 1773,
+              "nearby_nonmask_above_n": 37
+            },
+            "3.0": {
+              "n": 273,
+              "raw_above_contour_n": 134,
+              "nearby_nonmask_n": 1183,
+              "nearby_nonmask_above_n": 27
+            }
+          },
+          "source_dir": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7ejx/strict/gt/attempts/487455-OnUbiQo4/predictions",
+          "min_to_old_J5F_A": 15.850265759405643,
+          "min_to_old_CLR_A": 13.431181798393974,
+          "min_to_old_HOH_A": 9.456507983161044,
+          "self_ranked_top1_pose": {
+            "file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7ejx/strict/gt/attempts/487455-OnUbiQo4/predictions/build/0/poses.sdf",
+            "props": {
+              "sample_index": "24"
+            },
+            "sample_index_flagged_top1": 24,
+            "heavy_atom_count": 20,
+            "all_above_contour": 18,
+            "oxygen_densities": [
+              0.13819999992847443,
+              0.08669999986886978
+            ],
+            "carbon_above_count": 17,
+            "min_to_older_protein_A": 3.5856482384639974,
+            "oxygen_min_to_protein_A": [
+              3.9766,
+              3.5891
+            ],
+            "COO_center_xyz": [
+              118.9447,
+              120.3868,
+              168.6042
+            ],
+            "tail_methyl_xyz": [
+              134.0348,
+              120.4668,
+              159.032
+            ],
+            "tail_methyl_density": 0.12256649881601334,
+            "C8_C9_C10_C11_dihedral_deg": 177.54026963556942,
+            "sdf_C9_C10_bond_stereo": "STEREOANY"
+          }
+        },
+        "ca2": {
+          "n_voxels": 380,
+          "source_mask_sha256": "8085e1409fe8d4c947a7c67bc662d61149a4cc66c2411be26d319444e841808e",
+          "grid_origin_xyz_corner": [
+            -0.4991999864578247,
+            -0.4991999864578247,
+            -0.4991999864578247
+          ],
+          "grid_spacing": [
+            0.9984999895095825,
+            0.9984999895095825,
+            0.9984999895095825
+          ],
+          "center_xyz": [
+            125.6739,
+            117.7359,
+            164.9332
+          ],
+          "pocket_center_distance_A": 6.643563259158772,
+          "nearby_voxels_within_12A": 320,
+          "selected": true,
+          "find_probability_mean": 0.9162152409553528,
+          "identity_scores": {
+            "CLR": 5.1875,
+            "J5F": 4.03125,
+            "OLA": 6.75,
+            "PLM": 5.40625,
+            "Y01": 3.875
+          },
+          "chosen_smiles": "CCCCCCCCC=CCCCCCCCC(=O)O",
+          "action": "dock",
+          "foreground_probability": 0.53125,
+          "raw_above_contour_n": 159,
+          "raw_density_q10_q50_q90": [
+            0.0281,
+            0.0878,
+            0.1659
+          ],
+          "closest_protein_distance_q10_q50_q90": [
+            2.9033,
+            3.7026,
+            4.6065
+          ],
+          "closest_residue_counts": {
+            "R:TRP322": 87,
+            "R:PRO178": 44,
+            "R:LEU128": 27,
+            "R:GLY121": 27,
+            "R:GLY117": 27,
+            "R:THR125": 24,
+            "R:ALA197": 24,
+            "R:TRP84": 23,
+            "R:ALA200": 21,
+            "R:LEU120": 13,
+            "R:TRP315": 13,
+            "R:ALA180": 10
+          },
+          "exposed_voxels": {
+            "2.5": {
+              "n": 313,
+              "raw_above_contour_n": 139,
+              "nearby_nonmask_n": 1764,
+              "nearby_nonmask_above_n": 37
+            },
+            "3.0": {
+              "n": 283,
+              "raw_above_contour_n": 134,
+              "nearby_nonmask_n": 1176,
+              "nearby_nonmask_above_n": 27
+            }
+          },
+          "source_dir": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7ejx/strict/ca2/attempts/487455-wiM1OI0G/predictions",
+          "min_to_old_J5F_A": 16.475957496914667,
+          "min_to_old_CLR_A": 13.431181798393974,
+          "min_to_old_HOH_A": 10.228590092350338,
+          "self_ranked_top1_pose": {
+            "file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7ejx/strict/ca2/attempts/487455-wiM1OI0G/predictions/build/0/poses.sdf",
+            "props": {
+              "sample_index": "44"
+            },
+            "sample_index_flagged_top1": 44,
+            "heavy_atom_count": 20,
+            "all_above_contour": 18,
+            "oxygen_densities": [
+              0.1362999975681305,
+              0.17720000445842743
+            ],
+            "carbon_above_count": 16,
+            "min_to_older_protein_A": 3.582188590791951,
+            "oxygen_min_to_protein_A": [
+              4.8353,
+              4.4616
+            ],
+            "COO_center_xyz": [
+              119.6484,
+              119.1625,
+              169.8508
+            ],
+            "tail_methyl_xyz": [
+              133.8562,
+              119.2191,
+              158.8327
+            ],
+            "tail_methyl_density": 0.07300148904323578,
+            "C8_C9_C10_C11_dihedral_deg": 143.59844651668539,
+            "sdf_C9_C10_bond_stereo": "STEREOANY"
+          }
+        }
+      }
+    }
+  },
+  "within_sample": {
+    "7wz4": {
+      "centroid_distance_A": 0.20785678104524402,
+      "a_to_b_median_A": 0.0,
+      "b_to_a_median_A": 0.0,
+      "within_1A_fraction_a_b": [
+        1.0,
+        0.9611
+      ],
+      "within_1p5A_fraction_a_b": [
+        1.0,
+        0.9778
+      ],
+      "intersection_voxels": 282,
+      "dice_exact": 0.8785046728971962
+    },
+    "7ejx": {
+      "centroid_distance_A": 0.348430547081332,
+      "a_to_b_median_A": 0.0,
+      "b_to_a_median_A": 0.0,
+      "within_1A_fraction_a_b": [
+        1.0,
+        1.0
+      ],
+      "within_1p5A_fraction_a_b": [
+        1.0,
+        1.0
+      ],
+      "intersection_voxels": 360,
+      "dice_exact": 0.9536423841059603
+    }
+  },
+  "between_samples": {
+    "registration": {
+      "mapping": "7wz4 row-vector XYZ @ rotation + translation -> 7ejx XYZ",
+      "ca_residues_auth_R": [
+        "38",
+        "39",
+        "41",
+        "42",
+        "45",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "113",
+        "114",
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "169",
+        "170",
+        "172",
+        "173",
+        "174",
+        "176",
+        "177",
+        "178",
+        "179",
+        "180",
+        "194",
+        "197",
+        "296",
+        "297",
+        "300",
+        "301",
+        "304",
+        "318",
+        "319",
+        "320",
+        "321",
+        "322",
+        "323",
+        "324",
+        "325",
+        "326",
+        "327",
+        "328",
+        "329",
+        "330"
+      ],
+      "ca_n": 62,
+      "ca_rmsd_A": 1.5030456250224955,
+      "rotation": [
+        [
+          0.9918039275362287,
+          -0.1272321566767614,
+          -0.011702462607984541
+        ],
+        [
+          0.12775945432662106,
+          0.9864283399808411,
+          0.10313414523234542
+        ],
+        [
+          -0.0015783389608434565,
+          -0.10378395054160576,
+          0.9945986127358628
+        ]
+      ],
+      "translation": [
+        -20.19616055214493,
+        31.702623705184877,
+        -18.403199324128707
+      ]
+    },
+    "gt": {
+      "centroid_distance_A": 1.4249301854085932,
+      "a_to_b_median_A": 0.5028013340512749,
+      "b_to_a_median_A": 0.5697704351095741,
+      "within_1A_fraction_a_b": [
+        0.8972,
+        0.744
+      ],
+      "within_1p5A_fraction_a_b": [
+        0.9752,
+        0.9013
+      ]
+    },
+    "ca2": {
+      "centroid_distance_A": 1.0468394747710812,
+      "a_to_b_median_A": 0.5181413171757695,
+      "b_to_a_median_A": 0.5270612193927755,
+      "within_1A_fraction_a_b": [
+        0.8528,
+        0.8553
+      ],
+      "within_1p5A_fraction_a_b": [
+        0.9444,
+        0.9816
+      ]
+    },
+    "unmodeled_neighborhood_2.5": {
+      "n": 1715,
+      "pearson": 0.5865393088167149,
+      "above_in_7wz4": 166,
+      "above_in_7ejx": 153,
+      "above_in_both": 72,
+      "both_above_fraction_within_each": [
+        0.4337,
+        0.4706
+      ],
+      "above_in_both_within_1A_of_both_masks_gt": 72,
+      "above_in_both_within_1A_of_both_masks_ca2": 72
+    },
+    "unmodeled_neighborhood_3.0": {
+      "n": 1105,
+      "pearson": 0.49256102832115234,
+      "above_in_7wz4": 141,
+      "above_in_7ejx": 139,
+      "above_in_both": 70,
+      "both_above_fraction_within_each": [
+        0.4965,
+        0.5036
+      ],
+      "above_in_both_within_1A_of_both_masks_gt": 70,
+      "above_in_both_within_1A_of_both_masks_ca2": 70
+    }
+  },
+  "top1_pose_comparison": {
+    "7wz4_gt_to_7wz4_ca2": {
+      "pose_symmetry_rmsd_A": 0.8383339018553418,
+      "carboxyl_oxygen_midpoint_separation_A": 1.3483291224697267,
+      "terminal_methyl_separation_A": 0.9740155748241532,
+      "head_tail_vector_angle_deg": 6.389231438027026
+    },
+    "7ejx_gt_to_7ejx_ca2": {
+      "pose_symmetry_rmsd_A": 1.2522610275018573,
+      "carboxyl_oxygen_midpoint_separation_A": 1.8837285386965892,
+      "terminal_methyl_separation_A": 1.2760774819735778,
+      "head_tail_vector_angle_deg": 5.405737754372642
+    },
+    "7wz4_gt_to_7ejx_gt": {
+      "pose_symmetry_rmsd_A": 1.8299142077046961,
+      "carboxyl_oxygen_midpoint_separation_A": 2.839936770716562,
+      "terminal_methyl_separation_A": 1.0751696977324505,
+      "head_tail_vector_angle_deg": 7.892131943907667
+    },
+    "7wz4_ca2_to_7ejx_ca2": {
+      "pose_symmetry_rmsd_A": 1.6724430729578879,
+      "carboxyl_oxygen_midpoint_separation_A": 1.3817332977603327,
+      "terminal_methyl_separation_A": 0.908244995659849,
+      "head_tail_vector_angle_deg": 5.780740214846668
+    }
+  },
+  "registration_sensitivity": {
+    "10": {
+      "ca_count": 18,
+      "rmsd_A": 1.1494768216123072,
+      "fraction_1p5A_forward_reverse": {
+        "gt": [
+          0.9433,
+          0.8453
+        ],
+        "ca2": [
+          0.9028,
+          0.9316
+        ]
+      }
+    },
+    "12": {
+      "ca_count": 36,
+      "rmsd_A": 1.1836176922020964,
+      "fraction_1p5A_forward_reverse": {
+        "gt": [
+          0.9539,
+          0.8853
+        ],
+        "ca2": [
+          0.9194,
+          0.9684
+        ]
+      }
+    },
+    "15": {
+      "ca_count": 62,
+      "rmsd_A": 1.5030456250224955,
+      "fraction_1p5A_forward_reverse": {
+        "gt": [
+          0.9752,
+          0.9013
+        ],
+        "ca2": [
+          0.9444,
+          0.9816
+        ]
+      }
+    },
+    "18": {
+      "ca_count": 98,
+      "rmsd_A": 1.3537013056742933,
+      "fraction_1p5A_forward_reverse": {
+        "gt": [
+          0.9787,
+          0.9093
+        ],
+        "ca2": [
+          0.9528,
+          0.9711
+        ]
+      }
+    }
+  }
+}

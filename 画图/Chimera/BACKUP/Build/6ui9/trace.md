@@ -1,0 +1,16 @@
+# 6UI9 原生图件追溯
+
+- Refine — 用早版已知位点 — B｜6UI9 · A1201 · ACO，[findings-build-6ui9-a-1201-aco-build-only-ca2-archive-top5](../../../../画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-build-only-ca2-archive-top5/trace.md)
+- Refine — 用早版已知受体与位点 — B｜6UI9 · A1201 · ACO，[findings-build-6ui9-a-1201-aco-build-only-gt-archive-top1](../../../../画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-build-only-gt-archive-top1/trace.md)
+- Refine — 用早版已知受体与位点 — B｜6UI9 · A1201 · ACO，[findings-build-6ui9-a-1201-aco-build-only-gt-archive-top5](../../../../画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-build-only-gt-archive-top5/trace.md)
+- De novo — 用CA2 — F+B｜6UI9 · A1201 · ACO，[findings-build-6ui9-a-1201-aco-find-build-ca2-archive-top1](../../../../画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-find-build-ca2-archive-top1/trace.md)
+- De novo — 用CA2 — F+B｜6UI9 · A1201 · ACO，[findings-build-6ui9-a-1201-aco-find-build-ca2-archive-top5](../../../../画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-find-build-ca2-archive-top5/trace.md)
+- Refine — 用早版已知受体与位点 — B｜6UI9 · A1202 · OAA，[findings-build-6ui9-a-1202-oaa-build-only-gt-archive-top5](../../../../画图代码/BACKUP/Build/findings-build-6ui9-a-1202-oaa-build-only-gt-archive-top5/trace.md)
+- Refine — 用早版已知位点 — B｜6UI9 · B1201 · OAA，[findings-build-6ui9-b-1201-oaa-build-only-ca2-archive-top1-top5](../../../../画图代码/BACKUP/Build/findings-build-6ui9-b-1201-oaa-build-only-ca2-archive-top1-top5/trace.md)
+- Refine — 用早版已知受体与位点 — B｜6UI9 · B1201 · OAA，[findings-build-6ui9-b-1201-oaa-build-only-gt-archive-top1](../../../../画图代码/BACKUP/Build/findings-build-6ui9-b-1201-oaa-build-only-gt-archive-top1/trace.md)
+- Refine — 用早版已知受体与位点 — B｜6UI9 · B1201 · OAA，[findings-build-6ui9-b-1201-oaa-build-only-gt-archive-top5](../../../../画图代码/BACKUP/Build/findings-build-6ui9-b-1201-oaa-build-only-gt-archive-top5/trace.md)
+- Refine — 用早版已知位点 — B｜6UI9 · C1201 · OAA，[findings-build-6ui9-c-1201-oaa-build-only-ca2-archive-top1-top5](../../../../画图代码/BACKUP/Build/findings-build-6ui9-c-1201-oaa-build-only-ca2-archive-top1-top5/trace.md)
+- Refine — 用早版已知受体与位点 — B｜6UI9 · C1201 · OAA，[findings-build-6ui9-c-1201-oaa-build-only-gt-archive-top1](../../../../画图代码/BACKUP/Build/findings-build-6ui9-c-1201-oaa-build-only-gt-archive-top1/trace.md)
+- Refine — 用早版已知受体与位点 — B｜6UI9 · C1201 · OAA，[findings-build-6ui9-c-1201-oaa-build-only-gt-archive-top5](../../../../画图代码/BACKUP/Build/findings-build-6ui9-c-1201-oaa-build-only-gt-archive-top5/trace.md)
+- Refine — 用早版已知受体与位点 — B｜6UI9 · D1202 · OAA，[findings-build-6ui9-d-1202-oaa-build-only-gt-archive-top1](../../../../画图代码/BACKUP/Build/findings-build-6ui9-d-1202-oaa-build-only-gt-archive-top1/trace.md)
+- Refine — 用早版已知受体与位点 — B｜6UI9 · D1202 · OAA，[findings-build-6ui9-d-1202-oaa-build-only-gt-archive-top5](../../../../画图代码/BACKUP/Build/findings-build-6ui9-d-1202-oaa-build-only-gt-archive-top5/trace.md)

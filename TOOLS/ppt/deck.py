@@ -137,6 +137,9 @@ class Deck:
                                 names.append(match.group(1))
             slide = Slide(part, page, comment_parts, names)
             self.slides.append(slide)
+            # 作者可复制原页并保留原图名；带有独立 drafting 批注的实页不参与正式图名定位。
+            if any(comment_text(node) == "drafting" for item in comment_parts for node in self.comments(item)):
+                continue
             if len(names) > 1:
                 raise ValueError(f"第 {page} 页含多个 @@ 图名: {names}")
             for name in names:

@@ -1,0 +1,56 @@
+{
+  "full_map_rank": 8,
+  "paired_region_id": 8,
+  "center_from_find_xyz_A": [
+    54.93088766259154,
+    57.32808354737014,
+    64.67002979360068
+  ],
+  "reference_center_for_display_xyz_A": [
+    50.4669,
+    50.25528,
+    61.0025
+  ],
+  "coverage": [
+    0.3719711853307138,
+    0.484228473998295
+  ],
+  "budget": {
+    "target_count": 19,
+    "rank": 8,
+    "within": {
+      "100": true,
+      "200": true,
+      "300": true
+    }
+  },
+  "default_find_foreground": true,
+  "actual_match_candidate_scores_descending": [
+    [
+      5.78125,
+      "CDL"
+    ],
+    [
+      5.1875,
+      "P5S"
+    ],
+    [
+      4.5625,
+      "LHG"
+    ],
+    [
+      3.5625,
+      "S12"
+    ],
+    [
+      -2.75,
+      "ADP"
+    ]
+  ],
+  "actual_match_winner": "CDL",
+  "supplied_identity": null,
+  "pose_rank": null,
+  "pose_sdf_index_zero_based": null,
+  "whole_ligand_symmetry_rmsd_A": null,
+  "top1_is_top5_best": false
+}

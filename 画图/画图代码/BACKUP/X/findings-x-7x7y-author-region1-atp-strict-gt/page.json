@@ -1,0 +1,39 @@
+{
+  "id": "findings-x-7x7y-author-region1-atp-strict-gt",
+  "title": "X — 预测区覆盖同图核苷酸假说 | 7X7Y · 作者区域 1 的 ATP 假说 · 整图 GT",
+  "notes_zh": "本页考察 7X7Y 的作者区域 1 的 ATP 假说。LigandSeek 用早版去配体受体（GT）搜索整张图。该口袋由 EMERALD-ID 在同一张图上报告。作者给出的 ATP 原子模型距论文标记中心 1.13 Å。绿色为 LigandSeek 全图第 16 位的实际区域 15，蓝色为作者假设。此叠合检验另一方法能否标出同一处密度。化学身份及原子取向仍有替代解释。",
+  "notes_en": "7X7Y, region 1 ATP. STRICT-GT. The actual region at map-wide rank 16 is compared with the published same-map ATP hypothesis. Localization can be compared without treating a computational model as independent chemical truth.",
+  "case": "7X7Y",
+  "site": "region 1 ATP",
+  "condition": "strict-gt",
+  "reference": "EMERALD-ID same-map ATP",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/7X7Y/findings-x-7x7y-author-region1-atp-strict-gt/view.png"
+  ],
+  "panel_labels": [
+    "Find region (green), density (grey) and reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/7X7Y/findings-x-7x7y-author-region1-atp-strict-gt/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/7x7y/scientific_analysis/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7x7y/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/predictions/find/inputs/density/7x7y/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/predictions/match.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-7x7y-author-gtp-p1-strict-ca2/frozen_records/published_alternatives.json",
+    "画图/画图代码/BACKUP/X/findings-x-7x7y-author-gtp-p1-strict-ca2/frozen_records/科学分析.md"
+  ],
+  "find_rank": 16,
+  "science_recipe": "scene.json",
+  "display_site_zh": "作者区域 1 的 ATP 假说"
+}

@@ -1,0 +1,717 @@
+{
+  "preregistered_marker_and_main_map": "independent_site_evidence.json",
+  "predictions": "pocket_comparison.json",
+  "method": "重复原图推荐等值 5.41、18 Å 球、距沉积重原子至少 2.6 Å 的八个连通成分。逐个原始图体素测至所有 Find 区域最近预测体素中心的世界距离。1 Å 邻近只比较两个不同采样格，不赋予文献编号或化学身份。",
+  "source_receptor_sha256": "315d6244b8b239ae131e3ee71645839d1dadd2dd677f19dcb4208f1ef652aba7",
+  "source_map_sha256": "87c04105d8b48e3972a5493c687029a06fcb631d834a1366197f0f320d64148c",
+  "components": {
+    "A": [
+      {
+        "voxels": 47,
+        "centroid_xyz_A": [
+          105.1696,
+          127.4132,
+          107.4049
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 7,
+              "within_1A": 0,
+              "closest_A": 5.137
+            },
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 11.581
+            },
+            {
+              "blob": 10,
+              "within_1A": 0,
+              "closest_A": 12.947
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 3,
+              "within_1A": 0,
+              "closest_A": 2.225
+            },
+            {
+              "blob": 12,
+              "within_1A": 0,
+              "closest_A": 7.323
+            },
+            {
+              "blob": 13,
+              "within_1A": 0,
+              "closest_A": 10.142
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 39,
+        "centroid_xyz_A": [
+          107.7803,
+          125.079,
+          95.9749
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 7,
+              "within_1A": 23,
+              "closest_A": 0.417
+            },
+            {
+              "blob": 10,
+              "within_1A": 0,
+              "closest_A": 6.372
+            },
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 11.082
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 3,
+              "within_1A": 39,
+              "closest_A": 0.388
+            },
+            {
+              "blob": 6,
+              "within_1A": 0,
+              "closest_A": 2.832
+            },
+            {
+              "blob": 0,
+              "within_1A": 0,
+              "closest_A": 11.082
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 35,
+        "centroid_xyz_A": [
+          98.056,
+          125.66,
+          110.1217
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 7,
+              "within_1A": 0,
+              "closest_A": 12.205
+            },
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 15.692
+            },
+            {
+              "blob": 10,
+              "within_1A": 0,
+              "closest_A": 18.423
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 12,
+              "within_1A": 0,
+              "closest_A": 3.621
+            },
+            {
+              "blob": 3,
+              "within_1A": 0,
+              "closest_A": 8.778
+            },
+            {
+              "blob": 13,
+              "within_1A": 0,
+              "closest_A": 10.489
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 34,
+        "centroid_xyz_A": [
+          101.1218,
+          123.4788,
+          115.1176
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 13.573
+            },
+            {
+              "blob": 7,
+              "within_1A": 0,
+              "closest_A": 14.797
+            },
+            {
+              "blob": 10,
+              "within_1A": 0,
+              "closest_A": 18.97
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 12,
+              "within_1A": 12,
+              "closest_A": 0.528
+            },
+            {
+              "blob": 3,
+              "within_1A": 0,
+              "closest_A": 11.649
+            },
+            {
+              "blob": 0,
+              "within_1A": 0,
+              "closest_A": 13.573
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 29,
+        "centroid_xyz_A": [
+          102.6803,
+          126.0507,
+          96.0741
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 7,
+              "within_1A": 0,
+              "closest_A": 2.56
+            },
+            {
+              "blob": 10,
+              "within_1A": 0,
+              "closest_A": 10.848
+            },
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 12.653
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 3,
+              "within_1A": 29,
+              "closest_A": 0.344
+            },
+            {
+              "blob": 13,
+              "within_1A": 0,
+              "closest_A": 5.245
+            },
+            {
+              "blob": 6,
+              "within_1A": 0,
+              "closest_A": 7.999
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 19,
+        "centroid_xyz_A": [
+          115.9563,
+          130.9184,
+          98.7174
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 10,
+              "within_1A": 8,
+              "closest_A": 0.434
+            },
+            {
+              "blob": 7,
+              "within_1A": 0,
+              "closest_A": 5.752
+            },
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 20.21
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 6,
+              "within_1A": 19,
+              "closest_A": 0.404
+            },
+            {
+              "blob": 3,
+              "within_1A": 0,
+              "closest_A": 4.748
+            },
+            {
+              "blob": 13,
+              "within_1A": 0,
+              "closest_A": 18.386
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 13,
+        "centroid_xyz_A": [
+          108.7046,
+          104.4262,
+          101.1777
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 2.217
+            },
+            {
+              "blob": 4,
+              "within_1A": 0,
+              "closest_A": 14.814
+            },
+            {
+              "blob": 7,
+              "within_1A": 0,
+              "closest_A": 19.033
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 0,
+              "within_1A": 13,
+              "closest_A": 0.153
+            },
+            {
+              "blob": 7,
+              "within_1A": 0,
+              "closest_A": 14.691
+            },
+            {
+              "blob": 3,
+              "within_1A": 0,
+              "closest_A": 15.941
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 8,
+        "centroid_xyz_A": [
+          112.9138,
+          129.6512,
+          104.1588
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 10,
+              "within_1A": 0,
+              "closest_A": 5.42
+            },
+            {
+              "blob": 7,
+              "within_1A": 0,
+              "closest_A": 8.613
+            },
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 20.716
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 6,
+              "within_1A": 0,
+              "closest_A": 3.127
+            },
+            {
+              "blob": 3,
+              "within_1A": 0,
+              "closest_A": 7.818
+            },
+            {
+              "blob": 12,
+              "within_1A": 0,
+              "closest_A": 15.211
+            }
+          ]
+        }
+      }
+    ],
+    "B": [
+      {
+        "voxels": 47,
+        "centroid_xyz_A": [
+          100.8304,
+          78.5868,
+          107.4049
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 11.581
+            },
+            {
+              "blob": 5,
+              "within_1A": 0,
+              "closest_A": 12.947
+            },
+            {
+              "blob": 2,
+              "within_1A": 0,
+              "closest_A": 25.394
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 5,
+              "within_1A": 0,
+              "closest_A": 2.225
+            },
+            {
+              "blob": 0,
+              "within_1A": 0,
+              "closest_A": 11.581
+            },
+            {
+              "blob": 4,
+              "within_1A": 0,
+              "closest_A": 11.625
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 39,
+        "centroid_xyz_A": [
+          98.2197,
+          80.921,
+          95.9749
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 5,
+              "within_1A": 0,
+              "closest_A": 5.289
+            },
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 11.356
+            },
+            {
+              "blob": 2,
+              "within_1A": 0,
+              "closest_A": 22.055
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 5,
+              "within_1A": 39,
+              "closest_A": 0.388
+            },
+            {
+              "blob": 4,
+              "within_1A": 0,
+              "closest_A": 2.528
+            },
+            {
+              "blob": 0,
+              "within_1A": 0,
+              "closest_A": 11.082
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 35,
+        "centroid_xyz_A": [
+          107.944,
+          80.34,
+          110.1217
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 15.655
+            },
+            {
+              "blob": 5,
+              "within_1A": 0,
+              "closest_A": 18.423
+            },
+            {
+              "blob": 4,
+              "within_1A": 0,
+              "closest_A": 30.081
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 5,
+              "within_1A": 0,
+              "closest_A": 9.181
+            },
+            {
+              "blob": 0,
+              "within_1A": 0,
+              "closest_A": 15.674
+            },
+            {
+              "blob": 4,
+              "within_1A": 0,
+              "closest_A": 17.519
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 34,
+        "centroid_xyz_A": [
+          104.8782,
+          82.5212,
+          115.1176
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 13.573
+            },
+            {
+              "blob": 5,
+              "within_1A": 0,
+              "closest_A": 18.97
+            },
+            {
+              "blob": 2,
+              "within_1A": 0,
+              "closest_A": 31.677
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 5,
+              "within_1A": 0,
+              "closest_A": 11.649
+            },
+            {
+              "blob": 0,
+              "within_1A": 0,
+              "closest_A": 13.573
+            },
+            {
+              "blob": 4,
+              "within_1A": 0,
+              "closest_A": 17.633
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 29,
+        "centroid_xyz_A": [
+          103.3197,
+          79.9493,
+          96.0741
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 5,
+              "within_1A": 0,
+              "closest_A": 10.103
+            },
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 12.967
+            },
+            {
+              "blob": 2,
+              "within_1A": 0,
+              "closest_A": 26.034
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 5,
+              "within_1A": 29,
+              "closest_A": 0.358
+            },
+            {
+              "blob": 4,
+              "within_1A": 0,
+              "closest_A": 7.984
+            },
+            {
+              "blob": 0,
+              "within_1A": 0,
+              "closest_A": 12.653
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 19,
+        "centroid_xyz_A": [
+          90.0437,
+          75.0816,
+          98.7174
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 5,
+              "within_1A": 7,
+              "closest_A": 0.434
+            },
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 20.471
+            },
+            {
+              "blob": 2,
+              "within_1A": 0,
+              "closest_A": 24.389
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 4,
+              "within_1A": 19,
+              "closest_A": 0.404
+            },
+            {
+              "blob": 5,
+              "within_1A": 0,
+              "closest_A": 5.15
+            },
+            {
+              "blob": 9,
+              "within_1A": 0,
+              "closest_A": 11.916
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 13,
+        "centroid_xyz_A": [
+          97.2954,
+          101.5738,
+          101.1777
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 2.217
+            },
+            {
+              "blob": 2,
+              "within_1A": 0,
+              "closest_A": 14.691
+            },
+            {
+              "blob": 0,
+              "within_1A": 0,
+              "closest_A": 21.79
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 0,
+              "within_1A": 13,
+              "closest_A": 0.153
+            },
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 14.032
+            },
+            {
+              "blob": 5,
+              "within_1A": 0,
+              "closest_A": 15.941
+            }
+          ]
+        }
+      },
+      {
+        "voxels": 8,
+        "centroid_xyz_A": [
+          93.0863,
+          76.3488,
+          104.1588
+        ],
+        "near_predicted_masks": {
+          "gt": [
+            {
+              "blob": 5,
+              "within_1A": 0,
+              "closest_A": 5.42
+            },
+            {
+              "blob": 1,
+              "within_1A": 0,
+              "closest_A": 20.716
+            },
+            {
+              "blob": 2,
+              "within_1A": 0,
+              "closest_A": 26.074
+            }
+          ],
+          "ca2": [
+            {
+              "blob": 4,
+              "within_1A": 0,
+              "closest_A": 3.575
+            },
+            {
+              "blob": 5,
+              "within_1A": 0,
+              "closest_A": 8.218
+            },
+            {
+              "blob": 9,
+              "within_1A": 0,
+              "closest_A": 15.752
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

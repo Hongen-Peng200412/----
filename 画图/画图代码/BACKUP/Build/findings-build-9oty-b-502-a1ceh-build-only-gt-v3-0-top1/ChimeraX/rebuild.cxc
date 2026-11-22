@@ -1,0 +1,5 @@
+open "../../findings-build-9oty-b-502-a1ceh-build-only-ca2-v3-0-top1/ChimeraX/sources.cxc"
+open "../../findings-build-9oty-b-502-a1ceh-build-only-ca2-v3-0-top1/ChimeraX/earlier.cxc"
+open "../../findings-build-9oty-b-502-a1ceh-build-only-ca2-v3-0-top1/ChimeraX/later.cxc"
+open "../../findings-build-9oty-b-502-a1ceh-build-only-ca2-v3-0-top1/ChimeraX/upper.cxc"
+open "./lower.cxc"

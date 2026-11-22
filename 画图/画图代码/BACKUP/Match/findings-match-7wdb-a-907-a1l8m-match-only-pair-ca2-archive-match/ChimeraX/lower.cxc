@@ -1,0 +1,22 @@
+hide models
+hide atoms
+hide cartoons
+hide pseudobonds
+show #81 models
+cartoon #81
+show #81 cartoons
+color #81 #acb9bf target c
+transparency #81 55 target c
+show (#81/A:907 & ~H) atoms
+style #81/A:907 stick
+size #81/A:907 stickRadius 0.24
+color #81/A:907 #447db8
+windowsize 840 500
+view matrix camera -0.552519130,0.804726182,-0.217113756,27.222377866,-0.384635131,-0.015078541,0.922945531,672.588293470,0.739444675,0.593454640,0.317857143,339.511452939
+zoom pixelSize 0.028065170
+clip off
+wait 2
+cd "../../../../.."
+cd "Chimera/BACKUP/Match/7wdb/a-907-a1l8m-archive"
+save "lower-reference.png" supersample 2
+save "lower-reference.cxs" includeMaps true

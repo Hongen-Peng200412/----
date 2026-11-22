@@ -1,0 +1,40 @@
+{
+  "id": "findings-x-8sur-posthoc-7-strict-gt",
+  "title": "X — 糖基化位点有独立支持 | 8SUR · B 链 Asn785 的起始糖 · 整图 GT",
+  "notes_zh": "本页考察 8SUR 的B 链 Asn785 的起始糖。LigandSeek 用早版去配体受体（GT）搜索整张图。检查登记配体以外的区域时，区域 7 与按邻近蛋白配准的 8SUR 的 A 链 1004 位 NAG 相邻。排除蛋白附近的体素后，原图两半之间的密度相关为 0.794。蓝色是参照坐标，绿色是这一条件的正式区域。Asn 侧链和 N-糖基化序列一起支持连接起始糖，无法决定整条糖链。 这里的蓝色 NAG 来自同一 8SUR 的 A 链，B 链 Asn785 的修饰另有组织糖蛋白组学支持。",
+  "notes_en": "8SUR, B785 N-glycan. STRICT-GT. Post-hoc region 7 overlaps protein-registered comparison coordinates from 8SUR chain A residue 1004 (NAG). The half-map correlation outside the protein is 0.794. This tests spatial recurrence and does not chemically identify every feature.",
+  "case": "8SUR",
+  "site": "B785 N-glycan",
+  "condition": "strict-gt",
+  "reference": "8SUR chain A residue 1004 (NAG)",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/8SUR/findings-x-8sur-posthoc-7-strict-gt/view.png"
+  ],
+  "panel_labels": [
+    "Find region (green), density (grey) and reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/8SUR/findings-x-8sur-posthoc-7-strict-gt/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/8sur/posthoc_foreground_20261122/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8sur/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8sur/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/gt/attempts/487453-DIcyp6fP/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/gt/attempts/487453-DIcyp6fP/predictions/find/inputs/density/8sur/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/gt/attempts/487453-DIcyp6fP/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/gt/attempts/487453-DIcyp6fP/evaluation/reference.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/gt/attempts/487453-DIcyp6fP/evaluation/accounting.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-8sur-posthoc-10-strict-ca2/frozen_records/事后位点原图与独立结构.json",
+    "画图/画图代码/BACKUP/X/findings-x-8sur-posthoc-10-strict-ca2/frozen_records/事后位点科学补充.md"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "B 链 Asn785 的起始糖"
+}

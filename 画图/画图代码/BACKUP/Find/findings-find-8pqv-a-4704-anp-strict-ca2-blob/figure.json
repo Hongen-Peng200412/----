@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-find-8pqv-a-4704-anp-strict-ca2-blob"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-Find.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

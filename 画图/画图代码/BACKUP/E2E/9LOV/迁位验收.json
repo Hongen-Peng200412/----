@@ -1,0 +1,135 @@
+{
+  "原页像素比对": {
+    "width": 1600,
+    "height": 1508,
+    "rgb_pixels_different": 0,
+    "raw_rgb_sha256": "87fe778e4ae06ccac8c16c20266c5c2f51045a0db2e7fd64206e6afbba95c434"
+  },
+  "单页重建与正式页": {
+    "width": 1600,
+    "height": 1508,
+    "rgb_pixels_different": 0,
+    "raw_rgb_sha256": "87fe778e4ae06ccac8c16c20266c5c2f51045a0db2e7fd64206e6afbba95c434"
+  },
+  "CXS_SHA256": "a33d166d9df8a2d8838b6fad98bea3da07d306c717266aa7362d16af9a719832",
+  "CXS重开": [
+    {
+      "source": "C:\\Users\\15919\\Desktop\\论文草稿\\画图\\Chimera\\BACKUP\\E2E\\9LOV\\complex.cxs",
+      "models": 13,
+      "maps": [],
+      "camera_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          118.62950134277344
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          124.60399627685547
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          371.88797772958776
+        ]
+      ],
+      "camera_name": "orthographic"
+    }
+  ],
+  "独立科学读取": [
+    {
+      "remote": "/storage/penghongen/Matcher/manifests/test_smallmolecule_v1/identities.jsonl",
+      "sha256": "59bf62e2c361445ad545d17fe90ff87974afd9a40c4943c7b451bf7ab7662bca",
+      "bytes": 82146
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/evaluation/CA2/evaluation.json",
+      "sha256": "bc0fa7df9ab73839b8f55878d56936f202aef8466247ac5a3a941d463b8303e9",
+      "bytes": 1035264
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/actual_display_20261101/CA2/display_results.jsonl",
+      "sha256": "d48c8a503fa84188a69ac9509ebe39bd923ff4bf6a4fa0b99cf9b088dad6ea88",
+      "bytes": 759287
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/9lov/1/ranking.json",
+      "sha256": "1e02e70f4128bcf686f0d1993e8d1482575e4329c83b51e8212d71bb14126a8b",
+      "bytes": 35647
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/9lov/1/evaluation_metrics.json",
+      "sha256": "2a44df77b723ba0c3cff595390dd4340d0314d2da21a575a7bbf836936fabd57",
+      "bytes": 31300
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/9lov/3/ranking.json",
+      "sha256": "cc01720ef32f6dbd33816cd2df494469607ed9dcb4f88a268edcc002637ba3f3",
+      "bytes": 35800
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/9lov/3/evaluation_metrics.json",
+      "sha256": "a67deb29ec16208c105684cfe44d4f763ab96fa4cfa697e9f37775b6bb1d0024",
+      "bytes": 31462
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/9lov/4/ranking.json",
+      "sha256": "81b90fa42e1548cc64711436ac510f0a05d5d588daa0afa4fd34e5545b41a5a2",
+      "bytes": 35711
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/9lov/4/evaluation_metrics.json",
+      "sha256": "55792cb2741754fc10dce1c7eccd2399f64a8f08e3ea1a16e53211a8072e236a",
+      "bytes": 31359
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/parse/9lov/occurrences.jsonl",
+      "sha256": "92cd159de6fff1dbea197004c0b65692e4db88eeaad69edb90d50a03cc451224",
+      "bytes": 2943
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_infered_receptor_data/cryoatom2/test_0_chain06/Ori_Data/parse/9lov/receptor_tokens.npz",
+      "sha256": "6968c5728484d193efc1e604f5d1f590334dbb5570b091a77f7331136d818fa9",
+      "bytes": 4856059
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/parse/9lov/ligand_coords.npz",
+      "sha256": "4fee3929be88d11b9349683055e197f175789a44e4193a61726ebe74a926ad7a",
+      "bytes": 8101
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/ligand_objects/CCD_ADP.npz",
+      "sha256": "6ad3184b276c54f95e1888a73a3d0b1d3eaffc6648ce8865e9d2a1e83c2885e3",
+      "bytes": 4951
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/ligand_objects/CCD_ZN.npz",
+      "sha256": "71dd022d0181c7772433a4849e350e83f9b2a558634c507a59a473b80912861a",
+      "bytes": 2506
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/ligand_objects/CCD_MG.npz",
+      "sha256": "1e6725e495bfb8f4350febc26adba872549711e1cea4dd67d47e9749e58511f7",
+      "bytes": 2506
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/9lov/1/poses.sdf",
+      "sha256": "7c3ee8845c93cd18aebea8b1121cb239396148fb18dc22646873d34ee2d616ad",
+      "bytes": 126586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/9lov/3/poses.sdf",
+      "sha256": "20388e37ff297ba65ad4627a1d59bc918e8a3e556a6762cede7180ba9a6e889f",
+      "bytes": 126586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/9lov/4/poses.sdf",
+      "sha256": "13947953ce66117c5dc036983ccf8273c0be083a6cccf9612f35a93b2f2e657c",
+      "bytes": 126586
+    }
+  ]
+}

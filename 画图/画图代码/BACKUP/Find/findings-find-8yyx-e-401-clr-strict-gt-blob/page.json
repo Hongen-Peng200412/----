@@ -1,0 +1,74 @@
+{
+  "id": "findings-find-8yyx-e-401-clr-strict-gt-blob",
+  "title": "Refine — 用早版受体全图 — F｜8YYX · E401 · 胆固醇",
+  "case": "8YYX",
+  "site": "8yyx-E-401-CLR",
+  "condition": "strict-gt",
+  "reference": "8YYX v2.1",
+  "outcome": "F",
+  "rank": null,
+  "rmsd": null,
+  "notes_zh": "8YYX v1.0 的早期公开坐标在此处缺少胆固醇（CLR），8YYX v2.1 在 E 链 401 处列出这一份配体。早版编号同为 E401 的白三烯与该胆固醇相隔 12.51 Å（最近重原子）。LigandSeek 用从早版坐标取出的去配体受体搜索 EMD-39682 全图（2.84 Å）。与该实例配对的区域编号为 0，在全图排第 1，首次进入 100% 检查预算。区域中被参考实例覆盖的体素占 81.4%，参考实例中被区域覆盖的体素占 62.2%，两者均达到 30%。该区域低于 Find 默认前景阈值，在按排名扩查候选时找到。Match 在此预测区域比较候选并选出 A1D7P，各候选得分（由高到低）为 A1D7P 5.125, CLR 4.3125。参照为 CLR。中下图青绿色表面为这一预测区域的完整体素掩码，蓝色为后版沉积配体。该页展示模型找回的位置。",
+  "notes_en": "The early public model 8YYX v1.0 lacks the copy of cholesterol (CLR) deposited in 8YYX v2.1 at chain E, residue 401. The leukotriene numbered E401 in the earlier model is 12.51 Å away at its nearest heavy atom. LigandSeek searched the whole EMD-39682 map (2.84 Å) using the ligand-stripped early receptor. Region 0 ranked 1 and was first included at the 100% inspection budget. The reference covered 81.4% of the region, and the region covered 62.2% of the reference, meeting the 30% threshold in each direction. It fell below the default Find foreground threshold and was recovered during ranked inspection. Match selected A1D7P at this predicted region. Candidate scores in descending order were A1D7P 5.125, CLR 4.3125. The reference identity was CLR. In the lower inset, the teal surface shows the complete voxel mask of the detected region against the later ligand in blue. The spatial prediction displayed here is localization.",
+  "panel_labels": [
+    "8YYX v1.0",
+    "",
+    "",
+    "8YYX v2.1"
+  ],
+  "panels": [
+    "画图/Chimera/BACKUP/Find/8yyx/gt/early.png",
+    "画图/Chimera/BACKUP/Find/8yyx/gt/E401/early.png",
+    "画图/Chimera/BACKUP/Find/8yyx/gt/E401/strict-gt-blob.png",
+    "画图/Chimera/BACKUP/Find/8yyx/gt/late.png"
+  ],
+  "boxes": [
+    [
+      0.1615365781703058,
+      0.33281880829501864,
+      0.3454747440125455,
+      0.17418894656094733
+    ],
+    [
+      0.1615365781703058,
+      0.33281880829501864,
+      0.3454747440125455,
+      0.17418894656094733
+    ]
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Find/8yyx/gt/early.cxs",
+    "画图/Chimera/BACKUP/Find/8yyx/gt/E401/early.cxs",
+    "画图/Chimera/BACKUP/Find/8yyx/gt/E401/strict-gt-blob.cxs",
+    "画图/Chimera/BACKUP/Find/8yyx/gt/late.cxs"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8yyx/strict/gt/attempts/489825-t7423RMi/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8yyx/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8yyx/provenance.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8yyx/strict/gt/attempts/489825-t7423RMi/predictions/find.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8yyx/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8yyx/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8yyx/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8yyx/strict/gt/attempts/489825-t7423RMi/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8yyx/strict/gt/attempts/489825-t7423RMi/prepared/sim.npy",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8yyx/strict/gt/attempts/489825-t7423RMi/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8yyx/strict/gt/attempts/489825-t7423RMi/predictions/find/inputs/density/8yyx/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8yyx/strict/gt/attempts/489825-t7423RMi/predictions/run.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8yyx/strict/gt/attempts/489825-t7423RMi/predictions/match.json"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/8yyx/trace.md",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/8yyx/trace.md"
+  ],
+  "sdf_index": null,
+  "find_blob": 0,
+  "find_rank": 1,
+  "coverage": [
+    0.8142292490118577,
+    0.622356495468278
+  ],
+  "default_selected": false,
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  Find 预测区域"
+}

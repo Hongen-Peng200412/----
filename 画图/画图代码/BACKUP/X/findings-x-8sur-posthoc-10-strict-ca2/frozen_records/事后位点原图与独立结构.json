@@ -1,0 +1,5548 @@
+{
+  "methods": {
+    "selection": "两份受体均自动选中的未归属前景按 0.30 双向体素重合配对。另列未配对前景并保留实际交集。",
+    "registration": "以未经修改的 Find 区域中心为基准，选距其 17 Å 内的受体 Cα，按同编号同种残基匹配。每条参与链至少3个局部Cα，整体至少9个对应位置。刚体最小二乘，不对配体再拟合。",
+    "map": "只在真实主图/半图计算。对 Find 体素中心三线性插值；排除距目标沉积蛋白重原子不足 2.6 Å 后，在同组位置上求两张半图 Pearson r。半图共享坐标系，未以模型结果改变原图阈值。",
+    "external_maps": "同蛋白独立模型按 UniProt 交叉引用检索。不同链的对应位置与所有被检索的非蛋白分子未强制按名称预筛。距裸掩膜最近的原子超过 3.5 Å、质心超过 18 Å 或局部 Cα RMSD 超过 2 Å 的外部比较从初筛中排除。"
+  },
+  "original_sources": {
+    "8sur/gt/match": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/gt/attempts/487453-DIcyp6fP/predictions/match.json",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\8sur\\strict\\gt\\attempts\\487453-DIcyp6fP\\predictions\\match.json",
+      "sha256": "e2365486c96ae3558a950126262beb2689ebefd81c985c273b6c0ea82a3262fd"
+    },
+    "8sur/gt/reference": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/gt/attempts/487453-DIcyp6fP/evaluation/reference.json",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\8sur\\strict\\gt\\attempts\\487453-DIcyp6fP\\evaluation\\reference.json",
+      "sha256": "d648c62e3fda3382175bd7de07a544a145acfd80ff8b77add141e5d9c751dff7"
+    },
+    "8sur/gt/voxel": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/gt/attempts/487453-DIcyp6fP/predictions/find/blobs/F2_blobs.npz",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\8sur\\strict\\gt\\attempts\\487453-DIcyp6fP\\predictions\\find\\blobs\\F2_blobs.npz",
+      "sha256": "150089fe1b5e7e5b41b33d702ddf2e775e73e3d4ad25aefe07e3330c5241309f"
+    },
+    "8sur/gt/grid": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/gt/attempts/487453-DIcyp6fP/predictions/find/inputs/density/8sur/exp.npz",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\8sur\\strict\\gt\\attempts\\487453-DIcyp6fP\\predictions\\find\\inputs\\density\\8sur\\exp.npz",
+      "sha256": "859fbd2a99c632d0e6a52055a8d0ce94bfe3d6573b954321a3829edf3cffb8a4"
+    },
+    "8sur/gt/account": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/gt/attempts/487453-DIcyp6fP/evaluation/accounting.json",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\8sur\\strict\\gt\\attempts\\487453-DIcyp6fP\\evaluation\\accounting.json",
+      "sha256": "4dd300e30756f3dddf5fa871913c0d26ce457476443c0aa826ec03874defdff5"
+    },
+    "8sur/ca2/match": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/ca2/attempts/487453-IxNuZ2Q5/predictions/match.json",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\8sur\\strict\\ca2\\attempts\\487453-IxNuZ2Q5\\predictions\\match.json",
+      "sha256": "42ce016109854aa6bab5062e19f004bcb11f28bf816d99f9956ff24f0569fe79"
+    },
+    "8sur/ca2/reference": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/ca2/attempts/487453-IxNuZ2Q5/evaluation/reference.json",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\8sur\\strict\\ca2\\attempts\\487453-IxNuZ2Q5\\evaluation\\reference.json",
+      "sha256": "5271441fc3dd3a7e7d441d8b82bb19133798cbb490e02e2bd2ddd83059540150"
+    },
+    "8sur/ca2/voxel": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/ca2/attempts/487453-IxNuZ2Q5/predictions/find/blobs/F2_blobs.npz",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\8sur\\strict\\ca2\\attempts\\487453-IxNuZ2Q5\\predictions\\find\\blobs\\F2_blobs.npz",
+      "sha256": "92a99320c2831a02784b749bf8113f0d6b618660dbd4069cdee08c2e247cd736"
+    },
+    "8sur/ca2/grid": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/ca2/attempts/487453-IxNuZ2Q5/predictions/find/inputs/density/8sur/exp.npz",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\8sur\\strict\\ca2\\attempts\\487453-IxNuZ2Q5\\predictions\\find\\inputs\\density\\8sur\\exp.npz",
+      "sha256": "859fbd2a99c632d0e6a52055a8d0ce94bfe3d6573b954321a3829edf3cffb8a4"
+    },
+    "8sur/ca2/account": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/ca2/attempts/487453-IxNuZ2Q5/evaluation/accounting.json",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\8sur\\strict\\ca2\\attempts\\487453-IxNuZ2Q5\\evaluation\\accounting.json",
+      "sha256": "a980536753f6938407c71b24f09155f7804f5a7dd3295f75e6790713d45de910"
+    },
+    "8sur/experiment.map.gz": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8sur/experiment.map.gz",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\inputs\\8sur\\experiment.map.gz",
+      "sha256": "b8403b12a0979b9ed6912952b2d9992c74d66bb4f3f34f0c744f4b542c3dcc72"
+    },
+    "8sur/old.cif": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8sur/old.cif",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\inputs\\8sur\\old.cif",
+      "sha256": "1f516830e5cdc2ee26dcf7754e5c8d4d30d85881e5cb492cb6fd3a4e2bc090be"
+    },
+    "8sur/reference.cif": {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8sur/reference.cif",
+      "local": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\inputs\\8sur\\reference.cif",
+      "sha256": "801827e261a264adc0a386b190949eb505ecff0ba94ef2ce1a0cc1cdb3e40d86"
+    }
+  },
+  "maps": [
+    {
+      "name": "experiment.map.gz",
+      "sha256": "b8403b12a0979b9ed6912952b2d9992c74d66bb4f3f34f0c744f4b542c3dcc72",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "voxel_xyz": [
+        0.839,
+        0.839,
+        0.839
+      ],
+      "origin_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "emd_40776_half_map_1.map.gz",
+      "sha256": "876279d18f3de22a254eef73210e70a47717c78f8b851f6038501d7da58d3d50",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "voxel_xyz": [
+        0.839,
+        0.839,
+        0.839
+      ],
+      "origin_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "emd_40776_half_map_2.map.gz",
+      "sha256": "9b5c4f0166a4ca487811a921c9431704582fed21c4be27888cf25927ec181809",
+      "shape_zyx": [
+        256,
+        256,
+        256
+      ],
+      "voxel_xyz": [
+        0.839,
+        0.839,
+        0.839
+      ],
+      "origin_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "threshold": 2.3,
+  "screened_PDBs": [
+    "6p46",
+    "6p47",
+    "6p48",
+    "6p49",
+    "6qp6",
+    "6qpb",
+    "6qpc",
+    "6qpi",
+    "8b8g",
+    "8b8j",
+    "8b8k",
+    "8b8m",
+    "8b8q",
+    "8bc0",
+    "8bc1",
+    "8sun",
+    "8sur",
+    "8tag",
+    "8tai",
+    "8tal",
+    "9hqp",
+    "9o1i",
+    "9o1l",
+    "9o1m",
+    "9o1n",
+    "9o1o",
+    "9o1p",
+    "9o1q"
+  ],
+  "sites": {
+    "7": {
+      "selection": {
+        "gt_blob": 7,
+        "ca2_blob": 5,
+        "gt_rank": 8,
+        "ca2_rank": 6,
+        "gt_center_xyz_A": [
+          92.22388752535278,
+          98.41314602131936,
+          54.81282106801575
+        ],
+        "ca2_center_xyz_A": [
+          92.19078314364256,
+          98.37415751500346,
+          55.08044984472457
+        ],
+        "gt_fraction": 0.9117647058823529,
+        "ca2_fraction": 0.9346733668341709,
+        "gt_predicted_smiles": "CC(=O)NC1C(O)OC(CO)C(O)C1O",
+        "ca2_predicted_smiles": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+      },
+      "original_map": {
+        "gt": {
+          "voxels": 204,
+          "n_free_protein_2p6": 176,
+          "n_free_above_threshold": 94,
+          "half_r_in_free_voxels": 0.7939,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              10.970430056315092,
+              "('C', 1, 'NAG')"
+            ],
+            [
+              11.292825395843664,
+              "('C', 2, 'NAG')"
+            ],
+            [
+              22.888645466429256,
+              "('D', 1, 'NAG')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              0.6630193496317638,
+              [
+                "B",
+                785,
+                "ASN"
+              ]
+            ],
+            [
+              2.207192937915889,
+              [
+                "B",
+                787,
+                "THR"
+              ]
+            ],
+            [
+              2.6005512726237052,
+              [
+                "B",
+                806,
+                "LEU"
+              ]
+            ],
+            [
+              2.7566655146946397,
+              [
+                "B",
+                788,
+                "ASP"
+              ]
+            ],
+            [
+              3.2825416993121084,
+              [
+                "B",
+                805,
+                "THR"
+              ]
+            ],
+            [
+              4.119040932916175,
+              [
+                "B",
+                816,
+                "PRO"
+              ]
+            ],
+            [
+              4.219147813834459,
+              [
+                "B",
+                786,
+                "ILE"
+              ]
+            ],
+            [
+              5.394425715164285,
+              [
+                "B",
+                783,
+                "VAL"
+              ]
+            ],
+            [
+              5.697949690519064,
+              [
+                "B",
+                822,
+                "TYR"
+              ]
+            ],
+            [
+              5.7458170465866605,
+              [
+                "B",
+                784,
+                "PHE"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "B:785": [
+              [
+                785,
+                "ASN"
+              ],
+              [
+                786,
+                "ILE"
+              ],
+              [
+                787,
+                "THR"
+              ]
+            ],
+            "B:787": [
+              [
+                787,
+                "THR"
+              ],
+              [
+                788,
+                "ASP"
+              ],
+              [
+                789,
+                "PHE"
+              ]
+            ],
+            "B:806": [
+              [
+                806,
+                "LEU"
+              ],
+              [
+                807,
+                "CYS"
+              ],
+              [
+                808,
+                "ARG"
+              ]
+            ],
+            "B:788": [
+              [
+                788,
+                "ASP"
+              ],
+              [
+                789,
+                "PHE"
+              ],
+              [
+                790,
+                "LYS"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 0,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        },
+        "ca2": {
+          "voxels": 199,
+          "n_free_protein_2p6": 166,
+          "n_free_above_threshold": 91,
+          "half_r_in_free_voxels": 0.7965,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              10.970430056315092,
+              "('C', 1, 'NAG')"
+            ],
+            [
+              11.292825395843664,
+              "('C', 2, 'NAG')"
+            ],
+            [
+              22.888645466429256,
+              "('D', 1, 'NAG')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              0.6630193496317638,
+              [
+                "B",
+                785,
+                "ASN"
+              ]
+            ],
+            [
+              2.207192937915889,
+              [
+                "B",
+                787,
+                "THR"
+              ]
+            ],
+            [
+              2.6005512726237052,
+              [
+                "B",
+                806,
+                "LEU"
+              ]
+            ],
+            [
+              2.7566655146946397,
+              [
+                "B",
+                788,
+                "ASP"
+              ]
+            ],
+            [
+              3.2825416993121084,
+              [
+                "B",
+                805,
+                "THR"
+              ]
+            ],
+            [
+              4.119040932916175,
+              [
+                "B",
+                816,
+                "PRO"
+              ]
+            ],
+            [
+              4.219147813834459,
+              [
+                "B",
+                786,
+                "ILE"
+              ]
+            ],
+            [
+              5.394425715164285,
+              [
+                "B",
+                783,
+                "VAL"
+              ]
+            ],
+            [
+              5.697949690519064,
+              [
+                "B",
+                822,
+                "TYR"
+              ]
+            ],
+            [
+              5.7458170465866605,
+              [
+                "B",
+                784,
+                "PHE"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "B:785": [
+              [
+                785,
+                "ASN"
+              ],
+              [
+                786,
+                "ILE"
+              ],
+              [
+                787,
+                "THR"
+              ]
+            ],
+            "B:787": [
+              [
+                787,
+                "THR"
+              ],
+              [
+                788,
+                "ASP"
+              ],
+              [
+                789,
+                "PHE"
+              ]
+            ],
+            "B:806": [
+              [
+                806,
+                "LEU"
+              ],
+              [
+                807,
+                "CYS"
+              ],
+              [
+                808,
+                "ARG"
+              ]
+            ],
+            "B:788": [
+              [
+                788,
+                "ASP"
+              ],
+              [
+                789,
+                "PHE"
+              ],
+              [
+                790,
+                "LYS"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 0,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        }
+      },
+      "comparison": {
+        "pdb": "8sur",
+        "coordinate_version": "2.1",
+        "mapping_target_to_source": {
+          "B": "A"
+        },
+        "source_ligand": [
+          "A",
+          1004,
+          "NAG"
+        ],
+        "n_fit_CA": 31,
+        "fit_CA_RMSD_A": 1.141,
+        "centroid_to_GT_center_A": 0.819,
+        "n_atoms": 14,
+        "n_within_1p5A_of_F2_world_voxels": {
+          "gt": 14,
+          "ca2": 14
+        },
+        "n_within_2A_of_F2_world_voxels": {
+          "gt": 14,
+          "ca2": 14
+        },
+        "n_primary_atom_values_above_contour": 12,
+        "n_clear_of_deposited_protein_2A": 12,
+        "minimum_atom_to_gt_voxel_A": 0.197,
+        "source_atom_names": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "N2",
+          "O3",
+          "O4",
+          "O5",
+          "O6",
+          "O7"
+        ],
+        "transferred_xyz": [
+          [
+            92.0575,
+            97.5344,
+            57.3287
+          ],
+          [
+            92.103,
+            98.6883,
+            56.3289
+          ],
+          [
+            91.7507,
+            98.1892,
+            54.9308
+          ],
+          [
+            92.6401,
+            97.0159,
+            54.5466
+          ],
+          [
+            92.5722,
+            95.9321,
+            55.616
+          ],
+          [
+            93.5251,
+            94.7893,
+            55.3549
+          ],
+          [
+            91.372,
+            101.0319,
+            56.3507
+          ],
+          [
+            90.3564,
+            102.0073,
+            56.8624
+          ],
+          [
+            91.2074,
+            99.7609,
+            56.7316
+          ],
+          [
+            91.9168,
+            99.2502,
+            53.9964
+          ],
+          [
+            92.219,
+            96.4657,
+            53.3027
+          ],
+          [
+            92.9272,
+            96.4852,
+            56.8923
+          ],
+          [
+            93.6975,
+            94.5711,
+            53.9603
+          ],
+          [
+            92.2997,
+            101.3794,
+            55.6288
+          ]
+        ],
+        "rotation_row_vector": [
+          [
+            -0.9973,
+            -0.0597,
+            0.0417
+          ],
+          [
+            0.0622,
+            -0.9962,
+            0.0603
+          ],
+          [
+            0.0379,
+            0.0627,
+            0.9973
+          ]
+        ],
+        "translation_xyz": [
+          207.0579,
+          216.6367,
+          -11.4202
+        ],
+        "source_file_sha256": "cf576e4ae59cc3035c6ed5c9c124c19168de9576b72e3c7109e688e0f75dd6df",
+        "source_bond_connections": {},
+        "atom_names_within_1p5A_of_F2": {
+          "gt": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "N2",
+            "O3",
+            "O4",
+            "O5",
+            "O6",
+            "O7"
+          ],
+          "ca2": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "N2",
+            "O3",
+            "O4",
+            "O5",
+            "O6",
+            "O7"
+          ]
+        },
+        "primary_values": [
+          4.359300136566162,
+          8.482799530029297,
+          8.289999961853027,
+          6.095399856567383,
+          4.064199924468994,
+          2.6475000381469727,
+          7.117800235748291,
+          2.2330000400543213,
+          8.730999946594238,
+          6.1149001121521,
+          3.042799949645996,
+          2.6786999702453613,
+          1.2705999612808228,
+          4.088099956512451
+        ]
+      },
+      "other_comparisons": [
+        {
+          "pdb": "8sun",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            902,
+            "NAG"
+          ],
+          "n_fit_CA": 31,
+          "fit_CA_RMSD_A": 1.194,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 9
+        },
+        {
+          "pdb": "8tag",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            903,
+            "NAG"
+          ],
+          "n_fit_CA": 31,
+          "fit_CA_RMSD_A": 0.7,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 10
+        },
+        {
+          "pdb": "8sur",
+          "coordinate_version": "2.1",
+          "mapping_target_to_source": {
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            1004,
+            "NAG"
+          ],
+          "n_fit_CA": 31,
+          "fit_CA_RMSD_A": 1.141,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 12
+        },
+        {
+          "pdb": "8sun",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            903,
+            "NAG"
+          ],
+          "n_fit_CA": 31,
+          "fit_CA_RMSD_A": 0.762,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 9
+        },
+        {
+          "pdb": "8tag",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            902,
+            "NAG"
+          ],
+          "n_fit_CA": 31,
+          "fit_CA_RMSD_A": 1.288,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 10
+        },
+        {
+          "pdb": "8tal",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            903,
+            "NAG"
+          ],
+          "n_fit_CA": 31,
+          "fit_CA_RMSD_A": 0.641,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 11
+        },
+        {
+          "pdb": "8tal",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            902,
+            "NAG"
+          ],
+          "n_fit_CA": 31,
+          "fit_CA_RMSD_A": 1.089,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 11
+        },
+        {
+          "pdb": "8tai",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            903,
+            "NAG"
+          ],
+          "n_fit_CA": 31,
+          "fit_CA_RMSD_A": 0.651,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 9
+        },
+        {
+          "pdb": "8tai",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            902,
+            "NAG"
+          ],
+          "n_fit_CA": 31,
+          "fit_CA_RMSD_A": 1.1,
+          "n_atoms": 14,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 7
+        }
+      ],
+      "sequon": [
+        {
+          "chain": "B",
+          "author_id": 785,
+          "comp": "ASN"
+        },
+        {
+          "chain": "B",
+          "author_id": 786,
+          "comp": "ILE"
+        },
+        {
+          "chain": "B",
+          "author_id": 787,
+          "comp": "THR"
+        }
+      ],
+      "ND2_to_transferred_sugar_C1_A": 1.654,
+      "same_sample_deposited_site": "A785: old A902 NAG, revised A1004 NAG. B785 has no covalent NAG in either version.",
+      "source_N_glycosidic_links": [
+        [
+          "A",
+          "785",
+          "ASN",
+          "ND2",
+          "A",
+          "1004",
+          "NAG",
+          "C1"
+        ]
+      ]
+    },
+    "9": {
+      "selection": {
+        "gt_blob": 9,
+        "ca2_blob": 9,
+        "gt_rank": 10,
+        "ca2_rank": 10,
+        "gt_center_xyz_A": [
+          112.8471268451095,
+          115.01450658240589,
+          86.9919537943463
+        ],
+        "ca2_center_xyz_A": [
+          112.81518413252749,
+          115.115104651047,
+          86.77777033337091
+        ],
+        "gt_fraction": 0.9634551495016611,
+        "ca2_fraction": 0.9830508474576272,
+        "gt_predicted_smiles": "O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O",
+        "ca2_predicted_smiles": "O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O"
+      },
+      "original_map": {
+        "gt": {
+          "voxels": 301,
+          "n_free_protein_2p6": 299,
+          "n_free_above_threshold": 147,
+          "half_r_in_free_voxels": 0.8562,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              29.112033605886342,
+              "('A', 1005, 'NAG')"
+            ],
+            [
+              29.740444526390878,
+              "('C', 2, 'NAG')"
+            ],
+            [
+              30.788066425141935,
+              "('B', 1003, 'CA')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              2.3109084344198627,
+              [
+                "A",
+                828,
+                "TYR"
+              ]
+            ],
+            [
+              2.58608615484073,
+              [
+                "A",
+                824,
+                "HIS"
+              ]
+            ],
+            [
+              2.7219250071490646,
+              [
+                "B",
+                841,
+                "VAL"
+              ]
+            ],
+            [
+              2.745386691357034,
+              [
+                "A",
+                836,
+                "LEU"
+              ]
+            ],
+            [
+              2.759665292475737,
+              [
+                "B",
+                840,
+                "ILE"
+              ]
+            ],
+            [
+              2.7913504703439767,
+              [
+                "A",
+                832,
+                "ILE"
+              ]
+            ],
+            [
+              2.851042651199434,
+              [
+                "B",
+                844,
+                "HIS"
+              ]
+            ],
+            [
+              2.8789968887289237,
+              [
+                "A",
+                829,
+                "TRP"
+              ]
+            ],
+            [
+              2.954086599209686,
+              [
+                "B",
+                837,
+                "ALA"
+              ]
+            ],
+            [
+              3.050820967060084,
+              [
+                "A",
+                746,
+                "PHE"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "A:828": [
+              [
+                828,
+                "TYR"
+              ],
+              [
+                829,
+                "TRP"
+              ],
+              [
+                830,
+                "HIS"
+              ]
+            ],
+            "A:824": [
+              [
+                824,
+                "HIS"
+              ],
+              [
+                825,
+                "ASN"
+              ],
+              [
+                826,
+                "ILE"
+              ]
+            ],
+            "B:841": [
+              [
+                841,
+                "VAL"
+              ],
+              [
+                842,
+                "MET"
+              ],
+              [
+                843,
+                "GLU"
+              ]
+            ],
+            "A:836": [
+              [
+                836,
+                "LEU"
+              ],
+              [
+                837,
+                "ALA"
+              ],
+              [
+                838,
+                "PHE"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 1,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        },
+        "ca2": {
+          "voxels": 295,
+          "n_free_protein_2p6": 293,
+          "n_free_above_threshold": 148,
+          "half_r_in_free_voxels": 0.8594,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              29.112033605886342,
+              "('A', 1005, 'NAG')"
+            ],
+            [
+              29.740444526390878,
+              "('C', 2, 'NAG')"
+            ],
+            [
+              30.788066425141935,
+              "('B', 1003, 'CA')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              2.3109084344198627,
+              [
+                "A",
+                828,
+                "TYR"
+              ]
+            ],
+            [
+              2.58608615484073,
+              [
+                "A",
+                824,
+                "HIS"
+              ]
+            ],
+            [
+              2.7219250071490646,
+              [
+                "B",
+                841,
+                "VAL"
+              ]
+            ],
+            [
+              2.745386691357034,
+              [
+                "A",
+                836,
+                "LEU"
+              ]
+            ],
+            [
+              2.759665292475737,
+              [
+                "B",
+                840,
+                "ILE"
+              ]
+            ],
+            [
+              2.7913504703439767,
+              [
+                "A",
+                832,
+                "ILE"
+              ]
+            ],
+            [
+              2.851042651199434,
+              [
+                "B",
+                844,
+                "HIS"
+              ]
+            ],
+            [
+              2.8789968887289237,
+              [
+                "A",
+                829,
+                "TRP"
+              ]
+            ],
+            [
+              2.954086599209686,
+              [
+                "B",
+                837,
+                "ALA"
+              ]
+            ],
+            [
+              3.050820967060084,
+              [
+                "A",
+                746,
+                "PHE"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "A:828": [
+              [
+                828,
+                "TYR"
+              ],
+              [
+                829,
+                "TRP"
+              ],
+              [
+                830,
+                "HIS"
+              ]
+            ],
+            "A:824": [
+              [
+                824,
+                "HIS"
+              ],
+              [
+                825,
+                "ASN"
+              ],
+              [
+                826,
+                "ILE"
+              ]
+            ],
+            "B:841": [
+              [
+                841,
+                "VAL"
+              ],
+              [
+                842,
+                "MET"
+              ],
+              [
+                843,
+                "GLU"
+              ]
+            ],
+            "A:836": [
+              [
+                836,
+                "LEU"
+              ],
+              [
+                837,
+                "ALA"
+              ],
+              [
+                838,
+                "PHE"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 0,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        }
+      },
+      "comparison": {
+        "pdb": "6qp6",
+        "coordinate_version": "1.2",
+        "mapping_target_to_source": {
+          "A": "A",
+          "B": "B"
+        },
+        "source_ligand": [
+          "A",
+          1003,
+          "P1O"
+        ],
+        "n_fit_CA": 72,
+        "fit_CA_RMSD_A": 0.486,
+        "centroid_to_GT_center_A": 4.715,
+        "n_atoms": 38,
+        "n_within_1p5A_of_F2_world_voxels": {
+          "gt": 12,
+          "ca2": 12
+        },
+        "n_within_2A_of_F2_world_voxels": {
+          "gt": 12,
+          "ca2": 12
+        },
+        "n_primary_atom_values_above_contour": 23,
+        "n_clear_of_deposited_protein_2A": 38,
+        "minimum_atom_to_gt_voxel_A": 0.161,
+        "source_atom_names": [
+          "O1",
+          "O2",
+          "P1",
+          "O3",
+          "C1",
+          "C2",
+          "N1",
+          "C3",
+          "C4",
+          "C5",
+          "O4",
+          "C6",
+          "C7",
+          "C8",
+          "O5",
+          "C9",
+          "O6",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C18",
+          "O7",
+          "C19",
+          "O8",
+          "C20",
+          "C21",
+          "C22",
+          "C23",
+          "C24",
+          "C25",
+          "C26",
+          "C27",
+          "C28"
+        ],
+        "transferred_xyz": [
+          [
+            120.0607,
+            110.6049,
+            82.755
+          ],
+          [
+            118.6896,
+            110.1833,
+            80.5865
+          ],
+          [
+            119.0277,
+            111.0164,
+            81.7681
+          ],
+          [
+            119.6749,
+            112.5002,
+            81.0375
+          ],
+          [
+            120.4822,
+            112.3899,
+            79.9536
+          ],
+          [
+            121.9329,
+            111.9394,
+            80.3886
+          ],
+          [
+            122.7883,
+            111.5171,
+            79.1757
+          ],
+          [
+            122.7832,
+            112.6226,
+            78.1431
+          ],
+          [
+            122.2404,
+            110.2437,
+            78.6036
+          ],
+          [
+            124.2001,
+            111.2474,
+            79.5522
+          ],
+          [
+            117.7151,
+            111.6325,
+            82.6306
+          ],
+          [
+            117.8157,
+            112.2859,
+            83.8409
+          ],
+          [
+            116.7722,
+            113.4253,
+            83.9804
+          ],
+          [
+            117.2952,
+            114.5652,
+            84.9311
+          ],
+          [
+            118.1747,
+            114.0454,
+            85.9575
+          ],
+          [
+            117.6718,
+            114.0847,
+            87.2451
+          ],
+          [
+            116.4926,
+            114.1926,
+            87.4006
+          ],
+          [
+            118.6479,
+            113.991,
+            88.4469
+          ],
+          [
+            118.0805,
+            114.6946,
+            89.721
+          ],
+          [
+            118.0986,
+            113.8633,
+            91.0377
+          ],
+          [
+            117.6451,
+            114.6045,
+            92.3339
+          ],
+          [
+            118.4286,
+            114.2565,
+            93.6332
+          ],
+          [
+            117.7052,
+            114.5326,
+            94.9871
+          ],
+          [
+            118.1576,
+            113.6559,
+            96.2015
+          ],
+          [
+            117.4705,
+            113.9503,
+            97.5641
+          ],
+          [
+            116.1721,
+            114.7825,
+            97.5099
+          ],
+          [
+            115.5368,
+            112.898,
+            84.5699
+          ],
+          [
+            114.2984,
+            113.4676,
+            84.2142
+          ],
+          [
+            114.2194,
+            114.1868,
+            83.2646
+          ],
+          [
+            113.0323,
+            113.131,
+            85.102
+          ],
+          [
+            112.8029,
+            114.1112,
+            86.2929
+          ],
+          [
+            112.4405,
+            113.4962,
+            87.6807
+          ],
+          [
+            113.3653,
+            113.91,
+            88.8617
+          ],
+          [
+            112.7252,
+            114.0384,
+            90.2821
+          ],
+          [
+            113.6257,
+            113.5801,
+            91.4658
+          ],
+          [
+            113.6806,
+            114.4419,
+            92.7786
+          ],
+          [
+            112.7082,
+            115.6333,
+            92.889
+          ],
+          [
+            112.5696,
+            116.2082,
+            94.3098
+          ]
+        ],
+        "rotation_row_vector": [
+          [
+            0.5509,
+            -0.834,
+            0.0301
+          ],
+          [
+            -0.8345,
+            -0.55,
+            0.0341
+          ],
+          [
+            -0.0119,
+            -0.0439,
+            -0.999
+          ]
+        ],
+        "translation_xyz": [
+          141.5324,
+          267.7035,
+          211.8009
+        ],
+        "source_file_sha256": "a0c0a40767dc2890b635d0f081ca7aaa1e2ff92d74908bc646b6b9dec25a3fd8",
+        "source_bond_connections": {},
+        "atom_names_within_1p5A_of_F2": {
+          "gt": [
+            "O7",
+            "C19",
+            "O8",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25",
+            "C26",
+            "C27",
+            "C28"
+          ],
+          "ca2": [
+            "O7",
+            "C19",
+            "O8",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25",
+            "C26",
+            "C27",
+            "C28"
+          ]
+        },
+        "primary_values": [
+          0.4368000030517578,
+          -1.1058000326156616,
+          0.6980999708175659,
+          2.6510000228881836,
+          0.5101000070571899,
+          -0.4325000047683716,
+          1.3035999536514282,
+          0.7124000191688538,
+          -0.3747999966144562,
+          0.8258000016212463,
+          1.9666999578475952,
+          4.362500190734863,
+          3.3445000648498535,
+          4.607100009918213,
+          11.097000122070312,
+          10.420700073242188,
+          2.2123000621795654,
+          9.556300163269043,
+          10.312600135803223,
+          6.007900238037109,
+          5.867199897766113,
+          6.641900062561035,
+          2.942199945449829,
+          2.282599925994873,
+          -0.16940000653266907,
+          -1.2756999731063843,
+          -1.226699948310852,
+          4.203800201416016,
+          4.563300132751465,
+          6.391200065612793,
+          10.488800048828125,
+          7.834700107574463,
+          6.691199779510498,
+          7.364200115203857,
+          4.165299892425537,
+          4.064700126647949,
+          3.247299909591675,
+          3.343600034713745
+        ]
+      },
+      "other_comparisons": [
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1001,
+            "PGW"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.355,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 13,
+            "ca2": 13
+          },
+          "n_primary_atom_values_above_contour": 18
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1001,
+            "PGW"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.348,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 13,
+            "ca2": 13
+          },
+          "n_primary_atom_values_above_contour": 18
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1001,
+            "PGW"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.304,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 12,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 19
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1001,
+            "PGW"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.299,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 12,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 19
+        },
+        {
+          "pdb": "9o1o",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.485,
+          "n_atoms": 42,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 15,
+            "ca2": 15
+          },
+          "n_primary_atom_values_above_contour": 30
+        },
+        {
+          "pdb": "9o1o",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.482,
+          "n_atoms": 42,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 15,
+            "ca2": 15
+          },
+          "n_primary_atom_values_above_contour": 29
+        },
+        {
+          "pdb": "9o1m",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.409,
+          "n_atoms": 43,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 15,
+            "ca2": 15
+          },
+          "n_primary_atom_values_above_contour": 29
+        },
+        {
+          "pdb": "9o1m",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.407,
+          "n_atoms": 43,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 15,
+            "ca2": 15
+          },
+          "n_primary_atom_values_above_contour": 29
+        },
+        {
+          "pdb": "6qpb",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1001,
+            "P1O"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.449,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 12,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 23
+        },
+        {
+          "pdb": "6qpb",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1001,
+            "P1O"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.442,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 12,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 22
+        },
+        {
+          "pdb": "6qp6",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.486,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 12,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 23
+        },
+        {
+          "pdb": "6qp6",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.477,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 12,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 25
+        },
+        {
+          "pdb": "8b8k",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.457,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 11,
+            "ca2": 11
+          },
+          "n_primary_atom_values_above_contour": 23
+        },
+        {
+          "pdb": "8b8k",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.459,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 11,
+            "ca2": 11
+          },
+          "n_primary_atom_values_above_contour": 23
+        },
+        {
+          "pdb": "6qpc",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.608,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 11,
+            "ca2": 11
+          },
+          "n_primary_atom_values_above_contour": 22
+        },
+        {
+          "pdb": "6qpc",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.603,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 11,
+            "ca2": 11
+          },
+          "n_primary_atom_values_above_contour": 22
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.304,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 2,
+            "ca2": 3
+          },
+          "n_primary_atom_values_above_contour": 17
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.299,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 2,
+            "ca2": 3
+          },
+          "n_primary_atom_values_above_contour": 16
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.355,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 0,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 16
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 72,
+          "fit_CA_RMSD_A": 0.348,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 0,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 16
+        }
+      ]
+    },
+    "10": {
+      "selection": {
+        "gt_blob": 10,
+        "ca2_blob": 11,
+        "gt_rank": 11,
+        "ca2_rank": 11,
+        "gt_center_xyz_A": [
+          118.60556861088408,
+          114.82630134017148,
+          90.3264493274378
+        ],
+        "ca2_center_xyz_A": [
+          118.59804030952104,
+          114.72764360066218,
+          90.48011465539261
+        ],
+        "gt_fraction": 0.9641693811074918,
+        "ca2_fraction": 0.9051987767584098,
+        "gt_predicted_smiles": "O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O",
+        "ca2_predicted_smiles": "O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O"
+      },
+      "original_map": {
+        "gt": {
+          "voxels": 307,
+          "n_free_protein_2p6": 284,
+          "n_free_above_threshold": 131,
+          "half_r_in_free_voxels": 0.8931,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              29.63853820397638,
+              "('B', 1003, 'CA')"
+            ],
+            [
+              30.46913846171196,
+              "('A', 1005, 'NAG')"
+            ],
+            [
+              32.89027316408933,
+              "('A', 1002, 'CA')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              2.1850911124653662,
+              [
+                "A",
+                576,
+                "LYS"
+              ]
+            ],
+            [
+              2.2052890295346184,
+              [
+                "A",
+                828,
+                "TYR"
+              ]
+            ],
+            [
+              2.3465647172697186,
+              [
+                "A",
+                573,
+                "PHE"
+              ]
+            ],
+            [
+              2.360677719525809,
+              [
+                "A",
+                577,
+                "PHE"
+              ]
+            ],
+            [
+              2.3799542158452374,
+              [
+                "A",
+                742,
+                "MET"
+              ]
+            ],
+            [
+              2.3831533910891642,
+              [
+                "A",
+                572,
+                "PHE"
+              ]
+            ],
+            [
+              2.428870400986175,
+              [
+                "A",
+                746,
+                "PHE"
+              ]
+            ],
+            [
+              2.6915099068735358,
+              [
+                "A",
+                735,
+                "LEU"
+              ]
+            ],
+            [
+              2.9822895220305523,
+              [
+                "A",
+                832,
+                "ILE"
+              ]
+            ],
+            [
+              3.615192976978901,
+              [
+                "A",
+                568,
+                "PHE"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "A:576": [
+              [
+                576,
+                "LYS"
+              ],
+              [
+                577,
+                "PHE"
+              ],
+              [
+                578,
+                "VAL"
+              ]
+            ],
+            "A:828": [
+              [
+                828,
+                "TYR"
+              ],
+              [
+                829,
+                "TRP"
+              ],
+              [
+                830,
+                "HIS"
+              ]
+            ],
+            "A:573": [
+              [
+                573,
+                "PHE"
+              ],
+              [
+                574,
+                "LYS"
+              ],
+              [
+                575,
+                "GLY"
+              ]
+            ],
+            "A:577": [
+              [
+                577,
+                "PHE"
+              ],
+              [
+                578,
+                "VAL"
+              ],
+              [
+                579,
+                "GLY"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 9,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        },
+        "ca2": {
+          "voxels": 327,
+          "n_free_protein_2p6": 287,
+          "n_free_above_threshold": 131,
+          "half_r_in_free_voxels": 0.899,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              29.63853820397638,
+              "('B', 1003, 'CA')"
+            ],
+            [
+              30.46913846171196,
+              "('A', 1005, 'NAG')"
+            ],
+            [
+              32.89027316408933,
+              "('A', 1002, 'CA')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              2.1850911124653662,
+              [
+                "A",
+                576,
+                "LYS"
+              ]
+            ],
+            [
+              2.2052890295346184,
+              [
+                "A",
+                828,
+                "TYR"
+              ]
+            ],
+            [
+              2.3465647172697186,
+              [
+                "A",
+                573,
+                "PHE"
+              ]
+            ],
+            [
+              2.360677719525809,
+              [
+                "A",
+                577,
+                "PHE"
+              ]
+            ],
+            [
+              2.3799542158452374,
+              [
+                "A",
+                742,
+                "MET"
+              ]
+            ],
+            [
+              2.3831533910891642,
+              [
+                "A",
+                572,
+                "PHE"
+              ]
+            ],
+            [
+              2.428870400986175,
+              [
+                "A",
+                746,
+                "PHE"
+              ]
+            ],
+            [
+              2.6915099068735358,
+              [
+                "A",
+                735,
+                "LEU"
+              ]
+            ],
+            [
+              2.9822895220305523,
+              [
+                "A",
+                832,
+                "ILE"
+              ]
+            ],
+            [
+              3.615192976978901,
+              [
+                "A",
+                568,
+                "PHE"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "A:576": [
+              [
+                576,
+                "LYS"
+              ],
+              [
+                577,
+                "PHE"
+              ],
+              [
+                578,
+                "VAL"
+              ]
+            ],
+            "A:828": [
+              [
+                828,
+                "TYR"
+              ],
+              [
+                829,
+                "TRP"
+              ],
+              [
+                830,
+                "HIS"
+              ]
+            ],
+            "A:573": [
+              [
+                573,
+                "PHE"
+              ],
+              [
+                574,
+                "LYS"
+              ],
+              [
+                575,
+                "GLY"
+              ]
+            ],
+            "A:577": [
+              [
+                577,
+                "PHE"
+              ],
+              [
+                578,
+                "VAL"
+              ],
+              [
+                579,
+                "GLY"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 6,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        }
+      },
+      "comparison": {
+        "pdb": "6qp6",
+        "coordinate_version": "1.2",
+        "mapping_target_to_source": {
+          "A": "A",
+          "B": "B"
+        },
+        "source_ligand": [
+          "A",
+          1003,
+          "P1O"
+        ],
+        "n_fit_CA": 78,
+        "fit_CA_RMSD_A": 1.163,
+        "centroid_to_GT_center_A": 3.894,
+        "n_atoms": 38,
+        "n_within_1p5A_of_F2_world_voxels": {
+          "gt": 21,
+          "ca2": 22
+        },
+        "n_within_2A_of_F2_world_voxels": {
+          "gt": 21,
+          "ca2": 22
+        },
+        "n_primary_atom_values_above_contour": 22,
+        "n_clear_of_deposited_protein_2A": 38,
+        "minimum_atom_to_gt_voxel_A": 0.218,
+        "source_atom_names": [
+          "O1",
+          "O2",
+          "P1",
+          "O3",
+          "C1",
+          "C2",
+          "N1",
+          "C3",
+          "C4",
+          "C5",
+          "O4",
+          "C6",
+          "C7",
+          "C8",
+          "O5",
+          "C9",
+          "O6",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C18",
+          "O7",
+          "C19",
+          "O8",
+          "C20",
+          "C21",
+          "C22",
+          "C23",
+          "C24",
+          "C25",
+          "C26",
+          "C27",
+          "C28"
+        ],
+        "transferred_xyz": [
+          [
+            120.0436,
+            110.6352,
+            82.9343
+          ],
+          [
+            118.6865,
+            110.2094,
+            80.758
+          ],
+          [
+            119.0063,
+            111.0374,
+            81.9482
+          ],
+          [
+            119.6289,
+            112.5392,
+            81.2333
+          ],
+          [
+            120.4411,
+            112.4535,
+            80.1509
+          ],
+          [
+            121.8984,
+            112.0249,
+            80.5861
+          ],
+          [
+            122.7647,
+            111.6291,
+            79.3719
+          ],
+          [
+            122.7428,
+            112.744,
+            78.3496
+          ],
+          [
+            122.2413,
+            110.3516,
+            78.7864
+          ],
+          [
+            124.18,
+            111.3812,
+            79.7501
+          ],
+          [
+            117.6804,
+            111.622,
+            82.8124
+          ],
+          [
+            117.7659,
+            112.2657,
+            84.029
+          ],
+          [
+            116.7018,
+            113.385,
+            84.1759
+          ],
+          [
+            117.2017,
+            114.5252,
+            85.1387
+          ],
+          [
+            118.0874,
+            114.0116,
+            86.1629
+          ],
+          [
+            117.5802,
+            114.0299,
+            87.4493
+          ],
+          [
+            116.3988,
+            114.1154,
+            87.6022
+          ],
+          [
+            118.5544,
+            113.9425,
+            88.653
+          ],
+          [
+            117.9709,
+            114.624,
+            89.9319
+          ],
+          [
+            118.0001,
+            113.7809,
+            91.2409
+          ],
+          [
+            117.5298,
+            114.5019,
+            92.5425
+          ],
+          [
+            118.3156,
+            114.1558,
+            93.8409
+          ],
+          [
+            117.5835,
+            114.4063,
+            95.1951
+          ],
+          [
+            118.0481,
+            113.5266,
+            96.4027
+          ],
+          [
+            117.352,
+            113.796,
+            97.7659
+          ],
+          [
+            116.0391,
+            114.6054,
+            97.7155
+          ],
+          [
+            115.4743,
+            112.8303,
+            84.7568
+          ],
+          [
+            114.227,
+            113.381,
+            84.4026
+          ],
+          [
+            114.1379,
+            114.1075,
+            83.4595
+          ],
+          [
+            112.9646,
+            113.0136,
+            85.2834
+          ],
+          [
+            112.7143,
+            113.9785,
+            86.4827
+          ],
+          [
+            112.359,
+            113.3443,
+            87.8636
+          ],
+          [
+            113.2729,
+            113.7634,
+            89.0512
+          ],
+          [
+            112.6266,
+            113.8672,
+            90.4708
+          ],
+          [
+            113.5317,
+            113.414,
+            91.6529
+          ],
+          [
+            113.5675,
+            114.2645,
+            92.9738
+          ],
+          [
+            112.5737,
+            115.4372,
+            93.0922
+          ],
+          [
+            112.4208,
+            115.9963,
+            94.5179
+          ]
+        ],
+        "rotation_row_vector": [
+          [
+            0.5656,
+            -0.8243,
+            0.0241
+          ],
+          [
+            -0.8246,
+            -0.565,
+            0.0265
+          ],
+          [
+            -0.0083,
+            -0.0348,
+            -0.9994
+          ]
+        ],
+        "translation_xyz": [
+          138.3392,
+          266.8842,
+          213.4922
+        ],
+        "source_file_sha256": "a0c0a40767dc2890b635d0f081ca7aaa1e2ff92d74908bc646b6b9dec25a3fd8",
+        "source_bond_connections": {},
+        "atom_names_within_1p5A_of_F2": {
+          "gt": [
+            "O1",
+            "O2",
+            "P1",
+            "O3",
+            "C1",
+            "O4",
+            "C6",
+            "C7",
+            "C8",
+            "O5",
+            "C9",
+            "O6",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C15",
+            "C16",
+            "C17",
+            "O7"
+          ],
+          "ca2": [
+            "O1",
+            "O2",
+            "P1",
+            "O3",
+            "C1",
+            "O4",
+            "C6",
+            "C7",
+            "C8",
+            "O5",
+            "C9",
+            "O6",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C15",
+            "C16",
+            "C17",
+            "C18",
+            "O7"
+          ]
+        },
+        "primary_values": [
+          0.27459999918937683,
+          -0.977400004863739,
+          0.718500018119812,
+          2.829200029373169,
+          0.7382000088691711,
+          -0.964900016784668,
+          1.488800048828125,
+          1.2639000415802002,
+          -0.3725999891757965,
+          1.0963000059127808,
+          1.8911000490188599,
+          4.18779993057251,
+          3.051300048828125,
+          4.485400199890137,
+          11.113200187683105,
+          9.681699752807617,
+          1.8286999464035034,
+          9.260700225830078,
+          9.314000129699707,
+          5.067500114440918,
+          5.103300094604492,
+          6.361800193786621,
+          1.8138999938964844,
+          1.819200038909912,
+          -0.3433000147342682,
+          -1.1324000358581543,
+          -1.4163000583648682,
+          4.701499938964844,
+          5.272900104522705,
+          5.275100231170654,
+          10.028400421142578,
+          6.9558000564575195,
+          7.010900020599365,
+          6.724999904632568,
+          3.9869000911712646,
+          4.653299808502197,
+          3.9686999320983887,
+          4.045100212097168
+        ]
+      },
+      "other_comparisons": [
+        {
+          "pdb": "6qp6",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 1.161,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 21,
+            "ca2": 22
+          },
+          "n_primary_atom_values_above_contour": 22
+        },
+        {
+          "pdb": "6qp6",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 1.163,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 21,
+            "ca2": 22
+          },
+          "n_primary_atom_values_above_contour": 22
+        },
+        {
+          "pdb": "8b8k",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 1.267,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 21,
+            "ca2": 21
+          },
+          "n_primary_atom_values_above_contour": 24
+        },
+        {
+          "pdb": "8b8k",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 1.256,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 21,
+            "ca2": 22
+          },
+          "n_primary_atom_values_above_contour": 22
+        },
+        {
+          "pdb": "9o1m",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.5,
+          "n_atoms": 43,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 23,
+            "ca2": 23
+          },
+          "n_primary_atom_values_above_contour": 27
+        },
+        {
+          "pdb": "9o1m",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.504,
+          "n_atoms": 43,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 23,
+            "ca2": 23
+          },
+          "n_primary_atom_values_above_contour": 27
+        },
+        {
+          "pdb": "6qpb",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1001,
+            "P1O"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 1.239,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 20,
+            "ca2": 21
+          },
+          "n_primary_atom_values_above_contour": 22
+        },
+        {
+          "pdb": "6qpb",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1001,
+            "P1O"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 1.236,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 20,
+            "ca2": 21
+          },
+          "n_primary_atom_values_above_contour": 22
+        },
+        {
+          "pdb": "6qpc",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.858,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 20,
+            "ca2": 21
+          },
+          "n_primary_atom_values_above_contour": 23
+        },
+        {
+          "pdb": "9o1o",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.616,
+          "n_atoms": 42,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 22,
+            "ca2": 22
+          },
+          "n_primary_atom_values_above_contour": 28
+        },
+        {
+          "pdb": "9o1o",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.611,
+          "n_atoms": 42,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 22,
+            "ca2": 22
+          },
+          "n_primary_atom_values_above_contour": 28
+        },
+        {
+          "pdb": "6qpc",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.865,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 19,
+            "ca2": 20
+          },
+          "n_primary_atom_values_above_contour": 23
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1001,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.482,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 19
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1001,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.477,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 19
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1001,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.526,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 13,
+            "ca2": 13
+          },
+          "n_primary_atom_values_above_contour": 18
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1001,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.52,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 13,
+            "ca2": 13
+          },
+          "n_primary_atom_values_above_contour": 18
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.52,
+          "n_atoms": 36,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 4,
+            "ca2": 4
+          },
+          "n_primary_atom_values_above_contour": 8
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.526,
+          "n_atoms": 36,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 4,
+            "ca2": 4
+          },
+          "n_primary_atom_values_above_contour": 8
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.477,
+          "n_atoms": 36,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 4,
+            "ca2": 4
+          },
+          "n_primary_atom_values_above_contour": 12
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.482,
+          "n_atoms": 36,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 4,
+            "ca2": 4
+          },
+          "n_primary_atom_values_above_contour": 13
+        },
+        {
+          "pdb": "9o1o",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1005,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.611,
+          "n_atoms": 39,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 17
+        },
+        {
+          "pdb": "9o1o",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1005,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.616,
+          "n_atoms": 39,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 17
+        },
+        {
+          "pdb": "9o1m",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1007,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.504,
+          "n_atoms": 41,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 0,
+            "ca2": 0
+          },
+          "n_primary_atom_values_above_contour": 14
+        },
+        {
+          "pdb": "9o1m",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1007,
+            "PGW"
+          ],
+          "n_fit_CA": 78,
+          "fit_CA_RMSD_A": 0.5,
+          "n_atoms": 41,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 0,
+            "ca2": 0
+          },
+          "n_primary_atom_values_above_contour": 15
+        }
+      ]
+    },
+    "12": {
+      "selection": {
+        "gt_blob": 12,
+        "ca2_blob": 8,
+        "gt_rank": 12,
+        "ca2_rank": 9,
+        "gt_center_xyz_A": [
+          101.1325702894753,
+          101.0747049959232,
+          88.01710220264867
+        ],
+        "ca2_center_xyz_A": [
+          103.77962270728972,
+          100.82958331474892,
+          86.8026742471857
+        ],
+        "gt_fraction": 0.47514910536779326,
+        "ca2_fraction": 0.9676113360323887,
+        "gt_predicted_smiles": "O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O",
+        "ca2_predicted_smiles": "O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O"
+      },
+      "original_map": {
+        "gt": {
+          "voxels": 503,
+          "n_free_protein_2p6": 474,
+          "n_free_above_threshold": 247,
+          "half_r_in_free_voxels": 0.8603,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              25.89742320601419,
+              "('B', 1004, 'VUT')"
+            ],
+            [
+              30.140800880253117,
+              "('C', 2, 'NAG')"
+            ],
+            [
+              30.14741316053173,
+              "('C', 1, 'NAG')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              1.7355377849740223,
+              [
+                "B",
+                828,
+                "TYR"
+              ]
+            ],
+            [
+              2.0572151699731127,
+              [
+                "B",
+                742,
+                "MET"
+              ]
+            ],
+            [
+              2.1760398649759725,
+              [
+                "B",
+                576,
+                "LYS"
+              ]
+            ],
+            [
+              2.2720867585112074,
+              [
+                "A",
+                844,
+                "HIS"
+              ]
+            ],
+            [
+              2.4515746036596036,
+              [
+                "B",
+                746,
+                "PHE"
+              ]
+            ],
+            [
+              2.4852233370479238,
+              [
+                "A",
+                840,
+                "ILE"
+              ]
+            ],
+            [
+              2.5073030035720683,
+              [
+                "B",
+                577,
+                "PHE"
+              ]
+            ],
+            [
+              2.689502338676834,
+              [
+                "B",
+                573,
+                "PHE"
+              ]
+            ],
+            [
+              2.728577790073279,
+              [
+                "B",
+                836,
+                "LEU"
+              ]
+            ],
+            [
+              2.740944298111995,
+              [
+                "B",
+                572,
+                "PHE"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "B:828": [
+              [
+                828,
+                "TYR"
+              ],
+              [
+                829,
+                "TRP"
+              ],
+              [
+                830,
+                "HIS"
+              ]
+            ],
+            "B:742": [
+              [
+                742,
+                "MET"
+              ],
+              [
+                743,
+                "ILE"
+              ],
+              [
+                744,
+                "ILE"
+              ]
+            ],
+            "B:576": [
+              [
+                576,
+                "LYS"
+              ],
+              [
+                577,
+                "PHE"
+              ],
+              [
+                578,
+                "VAL"
+              ]
+            ],
+            "A:844": [
+              [
+                844,
+                "HIS"
+              ],
+              [
+                845,
+                "ILE"
+              ],
+              [
+                846,
+                "ILE"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 4,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        },
+        "ca2": {
+          "voxels": 247,
+          "n_free_protein_2p6": 244,
+          "n_free_above_threshold": 138,
+          "half_r_in_free_voxels": 0.8348,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              25.89742320601419,
+              "('B', 1004, 'VUT')"
+            ],
+            [
+              30.140800880253117,
+              "('C', 2, 'NAG')"
+            ],
+            [
+              30.14741316053173,
+              "('C', 1, 'NAG')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              1.7355377849740223,
+              [
+                "B",
+                828,
+                "TYR"
+              ]
+            ],
+            [
+              2.0572151699731127,
+              [
+                "B",
+                742,
+                "MET"
+              ]
+            ],
+            [
+              2.1760398649759725,
+              [
+                "B",
+                576,
+                "LYS"
+              ]
+            ],
+            [
+              2.2720867585112074,
+              [
+                "A",
+                844,
+                "HIS"
+              ]
+            ],
+            [
+              2.4515746036596036,
+              [
+                "B",
+                746,
+                "PHE"
+              ]
+            ],
+            [
+              2.4852233370479238,
+              [
+                "A",
+                840,
+                "ILE"
+              ]
+            ],
+            [
+              2.5073030035720683,
+              [
+                "B",
+                577,
+                "PHE"
+              ]
+            ],
+            [
+              2.689502338676834,
+              [
+                "B",
+                573,
+                "PHE"
+              ]
+            ],
+            [
+              2.728577790073279,
+              [
+                "B",
+                836,
+                "LEU"
+              ]
+            ],
+            [
+              2.740944298111995,
+              [
+                "B",
+                572,
+                "PHE"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "B:828": [
+              [
+                828,
+                "TYR"
+              ],
+              [
+                829,
+                "TRP"
+              ],
+              [
+                830,
+                "HIS"
+              ]
+            ],
+            "B:742": [
+              [
+                742,
+                "MET"
+              ],
+              [
+                743,
+                "ILE"
+              ],
+              [
+                744,
+                "ILE"
+              ]
+            ],
+            "B:576": [
+              [
+                576,
+                "LYS"
+              ],
+              [
+                577,
+                "PHE"
+              ],
+              [
+                578,
+                "VAL"
+              ]
+            ],
+            "A:844": [
+              [
+                844,
+                "HIS"
+              ],
+              [
+                845,
+                "ILE"
+              ],
+              [
+                846,
+                "ILE"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 0,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        }
+      },
+      "comparison": {
+        "pdb": "6qp6",
+        "coordinate_version": "1.2",
+        "mapping_target_to_source": {
+          "A": "A",
+          "B": "B"
+        },
+        "source_ligand": [
+          "B",
+          1003,
+          "P1O"
+        ],
+        "n_fit_CA": 76,
+        "fit_CA_RMSD_A": 0.433,
+        "centroid_to_GT_center_A": 2.275,
+        "n_atoms": 38,
+        "n_within_1p5A_of_F2_world_voxels": {
+          "gt": 33,
+          "ca2": 12
+        },
+        "n_within_2A_of_F2_world_voxels": {
+          "gt": 34,
+          "ca2": 12
+        },
+        "n_primary_atom_values_above_contour": 23,
+        "n_clear_of_deposited_protein_2A": 38,
+        "minimum_atom_to_gt_voxel_A": 0.038,
+        "source_atom_names": [
+          "O1",
+          "O2",
+          "P1",
+          "O3",
+          "C1",
+          "C2",
+          "N1",
+          "C3",
+          "C4",
+          "C5",
+          "O4",
+          "C6",
+          "C7",
+          "C8",
+          "O5",
+          "C9",
+          "O6",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C18",
+          "O7",
+          "C19",
+          "O8",
+          "C20",
+          "C21",
+          "C22",
+          "C23",
+          "C24",
+          "C25",
+          "C26",
+          "C27",
+          "C28"
+        ],
+        "transferred_xyz": [
+          [
+            96.5431,
+            104.5852,
+            82.8879
+          ],
+          [
+            97.9464,
+            104.865,
+            80.7165
+          ],
+          [
+            97.5913,
+            104.1111,
+            81.9471
+          ],
+          [
+            96.957,
+            102.5805,
+            81.3069
+          ],
+          [
+            96.1651,
+            102.6168,
+            80.2069
+          ],
+          [
+            94.7074,
+            103.0917,
+            80.5893
+          ],
+          [
+            93.8705,
+            103.4314,
+            79.3386
+          ],
+          [
+            93.8932,
+            102.2586,
+            78.3811
+          ],
+          [
+            94.4256,
+            104.6632,
+            78.6901
+          ],
+          [
+            92.4524,
+            103.7212,
+            79.6755
+          ],
+          [
+            98.8921,
+            103.5571,
+            82.8683
+          ],
+          [
+            98.7739,
+            102.9865,
+            84.1169
+          ],
+          [
+            99.816,
+            101.8608,
+            84.3476
+          ],
+          [
+            99.2804,
+            100.7857,
+            85.365
+          ],
+          [
+            98.386,
+            101.371,
+            86.3412
+          ],
+          [
+            98.8682,
+            101.4191,
+            87.6349
+          ],
+          [
+            100.0463,
+            101.3251,
+            87.8151
+          ],
+          [
+            97.8753,
+            101.5907,
+            88.8137
+          ],
+          [
+            98.4239,
+            100.9743,
+            90.1404
+          ],
+          [
+            98.3853,
+            101.8922,
+            91.3979
+          ],
+          [
+            98.8211,
+            101.2407,
+            92.7474
+          ],
+          [
+            98.017,
+            101.6732,
+            94.009
+          ],
+          [
+            98.7217,
+            101.49,
+            95.3884
+          ],
+          [
+            98.2497,
+            102.4442,
+            96.5351
+          ],
+          [
+            98.9167,
+            102.2433,
+            97.925
+          ],
+          [
+            100.2173,
+            101.412,
+            97.9463
+          ],
+          [
+            101.042,
+            102.4286,
+            84.9192
+          ],
+          [
+            102.2861,
+            101.84,
+            84.6209
+          ],
+          [
+            102.3804,
+            101.0593,
+            83.7219
+          ],
+          [
+            103.5391,
+            102.2377,
+            85.5036
+          ],
+          [
+            103.7512,
+            101.3398,
+            86.76
+          ],
+          [
+            104.0938,
+            102.0467,
+            88.1089
+          ],
+          [
+            103.151,
+            101.7109,
+            89.3005
+          ],
+          [
+            103.7702,
+            101.6787,
+            90.7359
+          ],
+          [
+            102.8515,
+            102.2134,
+            91.8728
+          ],
+          [
+            102.7783,
+            101.4418,
+            93.2396
+          ],
+          [
+            103.7501,
+            100.2616,
+            93.4437
+          ],
+          [
+            103.8688,
+            99.7835,
+            94.9025
+          ]
+        ],
+        "rotation_row_vector": [
+          [
+            0.5583,
+            -0.8289,
+            0.0353
+          ],
+          [
+            -0.8292,
+            -0.5589,
+            -0.0088
+          ],
+          [
+            0.027,
+            -0.0244,
+            -0.9993
+          ]
+        ],
+        "translation_xyz": [
+          134.7375,
+          265.4959,
+          216.1483
+        ],
+        "source_file_sha256": "a0c0a40767dc2890b635d0f081ca7aaa1e2ff92d74908bc646b6b9dec25a3fd8",
+        "source_bond_connections": {},
+        "atom_names_within_1p5A_of_F2": {
+          "gt": [
+            "O1",
+            "O2",
+            "P1",
+            "O3",
+            "C1",
+            "O4",
+            "C6",
+            "C7",
+            "C8",
+            "O5",
+            "C9",
+            "O6",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C15",
+            "C16",
+            "C17",
+            "C18",
+            "O7",
+            "C19",
+            "O8",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25",
+            "C26",
+            "C27",
+            "C28"
+          ],
+          "ca2": [
+            "O7",
+            "C19",
+            "O8",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25",
+            "C26",
+            "C27",
+            "C28"
+          ]
+        },
+        "primary_values": [
+          1.061900019645691,
+          -1.0509999990463257,
+          1.7583999633789062,
+          3.5406999588012695,
+          1.329800009727478,
+          0.6819000244140625,
+          1.039199948310852,
+          0.4666999876499176,
+          0.05429999902844429,
+          0.5094000101089478,
+          2.164099931716919,
+          4.672599792480469,
+          4.873799800872803,
+          7.029399871826172,
+          10.746999740600586,
+          11.121100425720215,
+          3.5129001140594482,
+          7.85890007019043,
+          9.378000259399414,
+          7.578800201416016,
+          7.912899971008301,
+          6.5030999183654785,
+          4.929599761962891,
+          3.0764999389648438,
+          -0.32350000739097595,
+          -0.3614000082015991,
+          -0.5796999931335449,
+          3.1772000789642334,
+          2.9079999923706055,
+          6.626299858093262,
+          9.089300155639648,
+          8.53380012512207,
+          6.282899856567383,
+          5.25600004196167,
+          3.789900064468384,
+          4.391900062561035,
+          1.8753000497817993,
+          1.7375999689102173
+        ]
+      },
+      "other_comparisons": [
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            1001,
+            "PGW"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.379,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 29,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 21
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            1001,
+            "PGW"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.379,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 29,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 22
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            1001,
+            "PGW"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.425,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 29,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 20
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            1001,
+            "PGW"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.422,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 29,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 20
+        },
+        {
+          "pdb": "6qpb",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            1001,
+            "P1O"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.459,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 34,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 23
+        },
+        {
+          "pdb": "6qpb",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            1001,
+            "P1O"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.454,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 34,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 23
+        },
+        {
+          "pdb": "6qpc",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.513,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 34,
+            "ca2": 11
+          },
+          "n_primary_atom_values_above_contour": 24
+        },
+        {
+          "pdb": "6qpc",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.507,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 34,
+            "ca2": 11
+          },
+          "n_primary_atom_values_above_contour": 24
+        },
+        {
+          "pdb": "8b8k",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.425,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 34,
+            "ca2": 11
+          },
+          "n_primary_atom_values_above_contour": 22
+        },
+        {
+          "pdb": "9o1o",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.47,
+          "n_atoms": 42,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 37,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 27
+        },
+        {
+          "pdb": "9o1o",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.469,
+          "n_atoms": 42,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 37,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 27
+        },
+        {
+          "pdb": "6qp6",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.441,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 33,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 23
+        },
+        {
+          "pdb": "6qp6",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.433,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 33,
+            "ca2": 12
+          },
+          "n_primary_atom_values_above_contour": 23
+        },
+        {
+          "pdb": "8b8k",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            1003,
+            "P1O"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.421,
+          "n_atoms": 38,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 33,
+            "ca2": 11
+          },
+          "n_primary_atom_values_above_contour": 24
+        },
+        {
+          "pdb": "9o1m",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "B",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.423,
+          "n_atoms": 43,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 37,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 28
+        },
+        {
+          "pdb": "9o1m",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "A",
+            1004,
+            "PGW"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.424,
+          "n_atoms": 43,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 37,
+            "ca2": 14
+          },
+          "n_primary_atom_values_above_contour": 28
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.379,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 2
+          },
+          "n_primary_atom_values_above_contour": 13
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.379,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 12
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.425,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 9
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 76,
+          "fit_CA_RMSD_A": 0.422,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 1,
+            "ca2": 1
+          },
+          "n_primary_atom_values_above_contour": 9
+        }
+      ]
+    },
+    "8": {
+      "selection": {
+        "gt_blob": 8,
+        "ca2_blob": 8,
+        "gt_center_xyz_A": [
+          111.73301904351561,
+          96.72017770213681,
+          86.96428734939416
+        ],
+        "ca2_center_xyz_A": [
+          103.77962270728972,
+          100.82958331474892,
+          86.8026742471857
+        ],
+        "pair_confirmed": false,
+        "gt_fraction": 0.0,
+        "ca2_fraction": 0.0,
+        "gt_predicted_smiles": "O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O",
+        "ca2_predicted_smiles": "O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O",
+        "intersection_voxels": 0
+      },
+      "original_map": {
+        "gt": {
+          "voxels": 286,
+          "n_free_protein_2p6": 281,
+          "n_free_above_threshold": 168,
+          "half_r_in_free_voxels": 0.8554,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              26.398055098395716,
+              "('A', 1005, 'NAG')"
+            ],
+            [
+              30.253968022102768,
+              "('A', 1002, 'CA')"
+            ],
+            [
+              33.91624866196356,
+              "('C', 2, 'NAG')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              2.386804921640497,
+              [
+                "A",
+                838,
+                "PHE"
+              ]
+            ],
+            [
+              2.54650020148548,
+              [
+                "A",
+                758,
+                "TRP"
+              ]
+            ],
+            [
+              2.5608919325460215,
+              [
+                "A",
+                830,
+                "HIS"
+              ]
+            ],
+            [
+              3.004079201147417,
+              [
+                "A",
+                759,
+                "SER"
+              ]
+            ],
+            [
+              3.0251114576466103,
+              [
+                "A",
+                384,
+                "VAL"
+              ]
+            ],
+            [
+              3.0759563431684818,
+              [
+                "A",
+                755,
+                "VAL"
+              ]
+            ],
+            [
+              3.1056314920949757,
+              [
+                "A",
+                841,
+                "VAL"
+              ]
+            ],
+            [
+              3.135365252343863,
+              [
+                "A",
+                834,
+                "ALA"
+              ]
+            ],
+            [
+              3.141235686045793,
+              [
+                "A",
+                751,
+                "ILE"
+              ]
+            ],
+            [
+              3.1951777596720077,
+              [
+                "A",
+                845,
+                "ILE"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "A:838": [
+              [
+                838,
+                "PHE"
+              ],
+              [
+                839,
+                "ILE"
+              ],
+              [
+                840,
+                "ILE"
+              ]
+            ],
+            "A:758": [
+              [
+                758,
+                "TRP"
+              ],
+              [
+                759,
+                "SER"
+              ],
+              [
+                760,
+                "PHE"
+              ]
+            ],
+            "A:830": [
+              [
+                830,
+                "HIS"
+              ],
+              [
+                831,
+                "VAL"
+              ],
+              [
+                832,
+                "ILE"
+              ]
+            ],
+            "A:759": [
+              [
+                759,
+                "SER"
+              ],
+              [
+                760,
+                "PHE"
+              ],
+              [
+                761,
+                "SER"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 0,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        },
+        "ca2": {
+          "voxels": 247,
+          "n_free_protein_2p6": 244,
+          "n_free_above_threshold": 138,
+          "half_r_in_free_voxels": 0.8348,
+          "nearest_deposited_nonprotein_to_center": [
+            [
+              26.398055098395716,
+              "('A', 1005, 'NAG')"
+            ],
+            [
+              30.253968022102768,
+              "('A', 1002, 'CA')"
+            ],
+            [
+              33.91624866196356,
+              "('C', 2, 'NAG')"
+            ]
+          ],
+          "closest_residues_to_mask": [
+            [
+              2.386804921640497,
+              [
+                "A",
+                838,
+                "PHE"
+              ]
+            ],
+            [
+              2.54650020148548,
+              [
+                "A",
+                758,
+                "TRP"
+              ]
+            ],
+            [
+              2.5608919325460215,
+              [
+                "A",
+                830,
+                "HIS"
+              ]
+            ],
+            [
+              3.004079201147417,
+              [
+                "A",
+                759,
+                "SER"
+              ]
+            ],
+            [
+              3.0251114576466103,
+              [
+                "A",
+                384,
+                "VAL"
+              ]
+            ],
+            [
+              3.0759563431684818,
+              [
+                "A",
+                755,
+                "VAL"
+              ]
+            ],
+            [
+              3.1056314920949757,
+              [
+                "A",
+                841,
+                "VAL"
+              ]
+            ],
+            [
+              3.135365252343863,
+              [
+                "A",
+                834,
+                "ALA"
+              ]
+            ],
+            [
+              3.141235686045793,
+              [
+                "A",
+                751,
+                "ILE"
+              ]
+            ],
+            [
+              3.1951777596720077,
+              [
+                "A",
+                845,
+                "ILE"
+              ]
+            ]
+          ],
+          "close_sequence": {
+            "A:838": [
+              [
+                838,
+                "PHE"
+              ],
+              [
+                839,
+                "ILE"
+              ],
+              [
+                840,
+                "ILE"
+              ]
+            ],
+            "A:758": [
+              [
+                758,
+                "TRP"
+              ],
+              [
+                759,
+                "SER"
+              ],
+              [
+                760,
+                "PHE"
+              ]
+            ],
+            "A:830": [
+              [
+                830,
+                "HIS"
+              ],
+              [
+                831,
+                "VAL"
+              ],
+              [
+                832,
+                "ILE"
+              ]
+            ],
+            "A:759": [
+              [
+                759,
+                "SER"
+              ],
+              [
+                760,
+                "PHE"
+              ],
+              [
+                761,
+                "SER"
+              ]
+            ]
+          },
+          "n_free_explained_by_transferred_protein_2A": 0,
+          "n_free_explained_by_transferred_missing_protein_atoms_2A": 0
+        }
+      },
+      "comparison": {
+        "pdb": "9o1i",
+        "coordinate_version": "1.2",
+        "mapping_target_to_source": {
+          "A": "A",
+          "B": "B"
+        },
+        "source_ligand": [
+          "A",
+          1006,
+          "PGW"
+        ],
+        "n_fit_CA": 64,
+        "fit_CA_RMSD_A": 0.527,
+        "centroid_to_GT_center_A": 5.028,
+        "n_atoms": 32,
+        "n_within_1p5A_of_F2_world_voxels": {
+          "gt": 14,
+          "ca2": 2
+        },
+        "n_within_2A_of_F2_world_voxels": {
+          "gt": 14,
+          "ca2": 4
+        },
+        "n_primary_atom_values_above_contour": 15,
+        "n_clear_of_deposited_protein_2A": 32,
+        "minimum_atom_to_gt_voxel_A": 0.244,
+        "source_atom_names": [
+          "P",
+          "C01",
+          "C1",
+          "O01",
+          "C02",
+          "C2",
+          "O02",
+          "C03",
+          "C3",
+          "O03",
+          "C4",
+          "O04",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "O11",
+          "O12",
+          "O13",
+          "O14",
+          "C15",
+          "C16",
+          "C17",
+          "C19",
+          "C20",
+          "C21",
+          "C22",
+          "C23",
+          "C24",
+          "C25",
+          "C26",
+          "C27"
+        ],
+        "transferred_xyz": [
+          [
+            106.1729,
+            96.2478,
+            76.4741
+          ],
+          [
+            108.0947,
+            96.9593,
+            80.2023
+          ],
+          [
+            105.2336,
+            96.1847,
+            82.1883
+          ],
+          [
+            106.0028,
+            97.0628,
+            81.3795
+          ],
+          [
+            106.6698,
+            96.4179,
+            80.3133
+          ],
+          [
+            105.899,
+            94.9509,
+            82.8396
+          ],
+          [
+            104.084,
+            96.3995,
+            82.3646
+          ],
+          [
+            105.9332,
+            96.6796,
+            79.0176
+          ],
+          [
+            106.7105,
+            95.3956,
+            84.0728
+          ],
+          [
+            108.936,
+            96.2155,
+            81.0292
+          ],
+          [
+            107.2181,
+            94.1514,
+            84.8306
+          ],
+          [
+            110.6035,
+            97.556,
+            80.356
+          ],
+          [
+            107.6982,
+            94.5678,
+            86.2237
+          ],
+          [
+            108.2742,
+            93.3462,
+            86.9557
+          ],
+          [
+            108.7643,
+            93.7683,
+            88.3488
+          ],
+          [
+            109.0662,
+            92.5014,
+            89.1996
+          ],
+          [
+            106.7999,
+            96.4884,
+            77.9601
+          ],
+          [
+            106.1558,
+            97.6603,
+            75.652
+          ],
+          [
+            104.7628,
+            95.7226,
+            76.6056
+          ],
+          [
+            107.0168,
+            95.2438,
+            75.7337
+          ],
+          [
+            109.6843,
+            98.647,
+            88.1487
+          ],
+          [
+            109.007,
+            97.5256,
+            88.9113
+          ],
+          [
+            107.5108,
+            97.7249,
+            88.8681
+          ],
+          [
+            110.2874,
+            96.5717,
+            80.934
+          ],
+          [
+            111.3556,
+            95.695,
+            81.5808
+          ],
+          [
+            112.4051,
+            96.5858,
+            82.2321
+          ],
+          [
+            112.0522,
+            96.7903,
+            83.7009
+          ],
+          [
+            112.9014,
+            97.9337,
+            84.2716
+          ],
+          [
+            113.5953,
+            97.4633,
+            85.5577
+          ],
+          [
+            113.2545,
+            98.4141,
+            86.7265
+          ],
+          [
+            111.7486,
+            98.7169,
+            86.7491
+          ],
+          [
+            111.1907,
+            98.4181,
+            88.1495
+          ]
+        ],
+        "rotation_row_vector": [
+          [
+            -0.9903,
+            0.1367,
+            -0.0269
+          ],
+          [
+            0.1378,
+            0.9894,
+            -0.046
+          ],
+          [
+            0.0203,
+            -0.0493,
+            -0.9986
+          ]
+        ],
+        "translation_xyz": [
+          195.8382,
+          -5.1066,
+          216.1723
+        ],
+        "source_file_sha256": "1756e593211dab84820e08837f780e4e2e90dd0ec2d51681db6f113e6b3ea729",
+        "source_bond_connections": {},
+        "atom_names_within_1p5A_of_F2": {
+          "gt": [
+            "C01",
+            "O03",
+            "O04",
+            "C15",
+            "C16",
+            "C19",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25",
+            "C26",
+            "C27"
+          ],
+          "ca2": [
+            "O01",
+            "O02"
+          ]
+        },
+        "primary_values": [
+          3.714200019836426,
+          1.0865999460220337,
+          0.17479999363422394,
+          1.4732999801635742,
+          1.1505000591278076,
+          1.5898000001907349,
+          -0.20010000467300415,
+          0.8610000014305115,
+          2.4837000370025635,
+          0.9010999798774719,
+          3.1085000038146973,
+          6.3979997634887695,
+          2.0945000648498535,
+          2.6010000705718994,
+          3.419600009918213,
+          0.8644999861717224,
+          3.513200044631958,
+          1.3136999607086182,
+          1.3382999897003174,
+          2.963599920272827,
+          -0.18690000474452972,
+          -1.36899995803833,
+          -1.049299955368042,
+          9.675399780273438,
+          6.061299800872803,
+          4.306099891662598,
+          8.453399658203125,
+          3.272900104522705,
+          1.4901000261306763,
+          2.2451999187469482,
+          4.152500152587891,
+          4.206699848175049
+        ]
+      },
+      "other_comparisons": [
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 64,
+          "fit_CA_RMSD_A": 0.527,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 2
+          },
+          "n_primary_atom_values_above_contour": 15
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 64,
+          "fit_CA_RMSD_A": 0.525,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 14,
+            "ca2": 2
+          },
+          "n_primary_atom_values_above_contour": 15
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 64,
+          "fit_CA_RMSD_A": 0.462,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 12,
+            "ca2": 3
+          },
+          "n_primary_atom_values_above_contour": 14
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 64,
+          "fit_CA_RMSD_A": 0.459,
+          "n_atoms": 32,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 12,
+            "ca2": 3
+          },
+          "n_primary_atom_values_above_contour": 14
+        },
+        {
+          "pdb": "9o1m",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 64,
+          "fit_CA_RMSD_A": 0.366,
+          "n_atoms": 40,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 9,
+            "ca2": 0
+          },
+          "n_primary_atom_values_above_contour": 16
+        },
+        {
+          "pdb": "9o1m",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1006,
+            "PGW"
+          ],
+          "n_fit_CA": 64,
+          "fit_CA_RMSD_A": 0.365,
+          "n_atoms": 40,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 9,
+            "ca2": 0
+          },
+          "n_primary_atom_values_above_contour": 16
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1002,
+            "PGW"
+          ],
+          "n_fit_CA": 64,
+          "fit_CA_RMSD_A": 0.525,
+          "n_atoms": 36,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 0,
+            "ca2": 0
+          },
+          "n_primary_atom_values_above_contour": 27
+        },
+        {
+          "pdb": "9o1i",
+          "coordinate_version": "1.2",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1002,
+            "PGW"
+          ],
+          "n_fit_CA": 64,
+          "fit_CA_RMSD_A": 0.527,
+          "n_atoms": 36,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 0,
+            "ca2": 0
+          },
+          "n_primary_atom_values_above_contour": 27
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "B",
+            "B": "A"
+          },
+          "source_ligand": [
+            "B",
+            1002,
+            "PGW"
+          ],
+          "n_fit_CA": 64,
+          "fit_CA_RMSD_A": 0.459,
+          "n_atoms": 36,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 0,
+            "ca2": 0
+          },
+          "n_primary_atom_values_above_contour": 27
+        },
+        {
+          "pdb": "9o1l",
+          "coordinate_version": "1.1",
+          "mapping_target_to_source": {
+            "A": "A",
+            "B": "B"
+          },
+          "source_ligand": [
+            "A",
+            1002,
+            "PGW"
+          ],
+          "n_fit_CA": 64,
+          "fit_CA_RMSD_A": 0.462,
+          "n_atoms": 36,
+          "n_within_1p5A_of_F2_world_voxels": {
+            "gt": 0,
+            "ca2": 0
+          },
+          "n_primary_atom_values_above_contour": 27
+        }
+      ]
+    }
+  },
+  "two_regions_one_external_P1O": {
+    "source": "6QP6 A1003",
+    "n_CA": 99,
+    "rmsd_A": 1.0604700047801163,
+    "atom_names": [
+      "O1",
+      "O2",
+      "P1",
+      "O3",
+      "C1",
+      "C2",
+      "N1",
+      "C3",
+      "C4",
+      "C5",
+      "O4",
+      "C6",
+      "C7",
+      "C8",
+      "O5",
+      "C9",
+      "O6",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "O7",
+      "C19",
+      "O8",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28"
+    ],
+    "transferred_xyz": [
+      [
+        120.0807,
+        110.6643,
+        82.8915
+      ],
+      [
+        118.7347,
+        110.2459,
+        80.7068
+      ],
+      [
+        119.0517,
+        111.0722,
+        81.8991
+      ],
+      [
+        119.6868,
+        112.5706,
+        81.1881
+      ],
+      [
+        120.5052,
+        112.4804,
+        80.1107
+      ],
+      [
+        121.9574,
+        112.044,
+        80.5548
+      ],
+      [
+        122.829,
+        111.6436,
+        79.3459
+      ],
+      [
+        122.8194,
+        112.7585,
+        78.3236
+      ],
+      [
+        122.3022,
+        110.3688,
+        78.7571
+      ],
+      [
+        124.2406,
+        111.3879,
+        79.7328
+      ],
+      [
+        117.7237,
+        111.6639,
+        82.7551
+      ],
+      [
+        117.8052,
+        112.3071,
+        83.9723
+      ],
+      [
+        116.7463,
+        113.4321,
+        84.1127
+      ],
+      [
+        117.2464,
+        114.5696,
+        85.0786
+      ],
+      [
+        118.123,
+        114.0512,
+        86.1082
+      ],
+      [
+        117.6081,
+        114.0722,
+        87.3915
+      ],
+      [
+        116.4262,
+        114.1641,
+        87.5371
+      ],
+      [
+        118.5743,
+        113.9795,
+        88.6012
+      ],
+      [
+        117.9867,
+        114.6641,
+        89.8765
+      ],
+      [
+        118.0033,
+        113.8208,
+        91.1856
+      ],
+      [
+        117.5289,
+        114.5443,
+        92.4843
+      ],
+      [
+        118.3049,
+        114.1939,
+        93.7875
+      ],
+      [
+        117.5659,
+        114.4484,
+        95.1372
+      ],
+      [
+        118.0183,
+        113.5661,
+        96.3475
+      ],
+      [
+        117.3152,
+        113.8393,
+        97.7065
+      ],
+      [
+        116.0071,
+        114.6558,
+        97.6481
+      ],
+      [
+        115.5123,
+        112.8841,
+        84.686
+      ],
+      [
+        114.2702,
+        113.4416,
+        84.3243
+      ],
+      [
+        114.1908,
+        114.1686,
+        83.3806
+      ],
+      [
+        113.0004,
+        113.081,
+        85.1973
+      ],
+      [
+        112.748,
+        114.0472,
+        86.395
+      ],
+      [
+        112.3808,
+        113.4149,
+        87.7737
+      ],
+      [
+        113.2897,
+        113.829,
+        88.9669
+      ],
+      [
+        112.6352,
+        113.9363,
+        90.3825
+      ],
+      [
+        113.5306,
+        113.4782,
+        91.5701
+      ],
+      [
+        113.5629,
+        114.3284,
+        92.8913
+      ],
+      [
+        112.5747,
+        115.5065,
+        93.0036
+      ],
+      [
+        112.4161,
+        116.0664,
+        94.4284
+      ]
+    ],
+    "rotation": [
+      [
+        0.561,
+        -0.8274,
+        0.0275
+      ],
+      [
+        -0.8278,
+        -0.5606,
+        0.0214
+      ],
+      [
+        -0.0023,
+        -0.0348,
+        -0.9994
+      ]
+    ],
+    "translation": [
+      138.4215,
+      266.8084,
+      213.5685
+    ],
+    "regional_atoms": {
+      "gt": [
+        12,
+        21,
+        32
+      ],
+      "ca2": [
+        12,
+        22,
+        33
+      ]
+    }
+  }
+}

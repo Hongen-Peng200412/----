@@ -1,0 +1,30 @@
+{
+  "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/initial.cxs",
+  "sha256": "28311165a8951bda71aa8ebb974ba9518f503aef54640f99977f10fb181e3c35",
+  "restored_model_count": 20,
+  "models": [
+    "Full experimental map",
+    "surface",
+    "7LEP complete deposition",
+    "missing structure",
+    "Actual GT inference receptor",
+    "missing structure",
+    "Actual CA2 inference receptor",
+    "missing structure",
+    "5ZG2 B901 pocket-aligned reference",
+    "GT strict rank 1 sample 21",
+    "GT strict rank 3 sample 34",
+    "CA2 strict rank 1 sample 16",
+    "GT full Find region 5",
+    "surface",
+    "CA2 full Find region 3",
+    "surface",
+    "5ZG2 complete independent crystal in EM coordinates",
+    "metal coordination bonds",
+    "Full simulated density from the actual CA2 receptor",
+    "surface"
+  ],
+  "server_original": "/home/penghongen/manuscript_full_history/LigandSeek/runs/sync-20261122T045647Z-c658aa19/project/画图/Chimera/BACKUP/历史配体简图/7lep/initial.cxs",
+  "server_sha256": "28311165a8951bda71aa8ebb974ba9518f503aef54640f99977f10fb181e3c35",
+  "source_verification": "在服务器全面库的历史快照上运行 sha256sum；将输出与实际重开后的本地会话逐字节摘要对照。"
+}

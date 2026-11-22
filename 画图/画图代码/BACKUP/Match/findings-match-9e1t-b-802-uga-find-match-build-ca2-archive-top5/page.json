@@ -1,0 +1,93 @@
+{
+  "id": "findings-match-9e1t-b-802-uga-find-match-build-ca2-archive-top5",
+  "title": "De novo — 用CA2 — F+M+B｜9E1T · B802 · UGA",
+  "notes_zh": "早版 9E1T v1.1 在这个位点建为 UDP B802，后来的 9E1T v2.0 建为 UGA B802。UDP 为尿苷二磷酸，UGA 为尿苷二磷酸葡萄糖醛酸。本次使用CryoAtom2 重建受体。先搜索整张电镜图。与该实例配对的区域编号为 0，考察顺位第 1，区域与配体的双向覆盖分别为 65.3% 和 81.0%。后续步骤使用该预测区域的中心。Match 对 2 个候选实际评分，原始分数为 UDP 3.5625、UGA 4.21875，UGA 唯一排第一。下图绿色是模型原排名第 5 位的姿态。它与参照的重原子 RMSD 为 2.642 Å。这一姿态位于 2 至 3 Å 之间。在原排名前五中按参照 RMSD 选出这份姿态，选择使用了参考坐标。已核查的 9 个碳立体中心中，0 个与参照不同。按全体沉积实例（4 份）折算，这个区域首次进入 100% 的检查预算。该区域通过了 Find 的默认前景阈值。",
+  "notes_en": "9E1T v1.1 models UDP B802 at this site. The reference is UGA B802 in 9E1T v2.0. The experiment uses the CryoAtom2 receptor. Whole-map region 0 ranked 1; region and occurrence coverage were 65.3% and 81.0%. The site is the predicted region center. Match uniquely selected UGA among 2 scored candidates (UDP, UGA). The green prediction is original model rank 5. Its fixed-frame heavy-atom RMSD is 2.642 Å. The best of the first five was selected using the reference. Using all 4 deposited instances as the budget denominator, this region first falls within the 100% inspection budget. It passes the default Find foreground threshold.",
+  "case": "9E1T",
+  "site": "B802",
+  "condition": "find-match-build-ca2",
+  "reference": "9E1T v2.0",
+  "outcome": "F+M+B",
+  "rank": 5,
+  "rmsd": 2.641549233814387,
+  "panels": [
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/earlier.png",
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/upper.png",
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/findings-match-9e1t-b-802-uga-find-match-build-ca2-archive-top5/lower.png",
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/later.png"
+  ],
+  "boxes": [
+    [
+      0.519686540775471,
+      0.35649308535601015,
+      0.19620942255831175,
+      0.09892912061763615
+    ],
+    [
+      0.519686540775471,
+      0.35649308535601015,
+      0.19620942255831175,
+      0.09892912061763615
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/9e1t/trace.md",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/figures/9E1T-find-match-build-ca2/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-rDc62wxC/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/9e1t/find-match-build/ca2/attempts/489825-01/site-science.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/9e1t/find-match-build/ca2/attempts/489825-01/predictions/build/0/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/experiment.map.gz"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/earlier.cxs",
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/upper.cxs",
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/findings-match-9e1t-b-802-uga-find-match-build-ca2-archive-top5/lower.cxs",
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/later.cxs",
+    "画图/Chimera/BACKUP/Match/9e1t/initial.cxs"
+  ],
+  "panel_labels": [
+    "9E1T v1.1",
+    "",
+    "",
+    "9E1T v2.0"
+  ],
+  "top_scope": "top5",
+  "sdf_index": 28,
+  "site_id": "9e1t-B-802-UGA",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Match/findings-match-9e1t-b-802-uga-find-match-build-ca2-archive-top1/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-9e1t-b-802-uga-find-match-build-ca2-archive-top1/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-9e1t-b-802-uga-find-match-build-ca2-archive-top5/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-9e1t-b-802-uga-find-match-build-ca2-archive-top1/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top1/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/9e1t/补充实验/原件/find-match-build-ca2/位点与姿态.json",
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  LigandSeek 预测姿态",
+  "native_inputs": {
+    "derived": [
+      {
+        "file": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Match/findings-match-9e1t-b-802-uga-find-match-build-ca2-archive-top5/ChimeraX/材料/selected.sdf",
+        "sha256": "371cf2719ddc28b46ba4509a459cd6101a6f08e3d3bf32b601ec87036d7f5bea",
+        "server": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/9e1t/find-match-build/ca2/attempts/489825-01/predictions/build/0/poses.sdf",
+        "source_sha256": "38381bb0909427a20d8eef8d5f83c104e1b42ec0e08e05cb69a91897f4c40e83",
+        "sdf_index": 28,
+        "model_rank": 5
+      }
+    ],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Match/9e1t/initial.cxs"
+  },
+  "early_ccd": "UDP",
+  "reference_ccd": "UGA",
+  "native_reopening": "画图/画图代码/BACKUP/Match/findings-match-9e1t-b-802-uga-find-match-build-ca2-archive-top5/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top1/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 2.642 Å。达到或超过 2 Å。",
+  "find_rank": 1,
+  "find_budget_percent": 100,
+  "default_selected": true
+}

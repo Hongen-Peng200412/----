@@ -1,0 +1,5 @@
+open "../../findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top1/ChimeraX/sources.cxc"
+open "../../findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top1/ChimeraX/earlier.cxc"
+open "../../findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top1/ChimeraX/later.cxc"
+open "../../findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top1/ChimeraX/upper.cxc"
+open "./lower.cxc"

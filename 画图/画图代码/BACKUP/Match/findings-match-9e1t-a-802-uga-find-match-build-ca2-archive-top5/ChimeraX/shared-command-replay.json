@@ -1,0 +1,57 @@
+{
+  "command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "method": "在空会话重放同一 sources 与面板命令。此次校验只替换图像和原生会话的输出目标，所有科学输入及摄像机设置保持一致。",
+  "page": "findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top5",
+  "commands": [
+    {
+      "path": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top1/ChimeraX/sources.cxc",
+      "sha256": "e0e53f9a08de5c5e1b043734bccd6e08c42c7718332ea00fc60ad96536d355c6"
+    },
+    {
+      "path": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top1/ChimeraX/earlier.cxc",
+      "sha256": "9e139ecb597dfd2ce836d59529f236b2a5eb481d4cd2551c69614c478d28ff6e"
+    },
+    {
+      "path": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top1/ChimeraX/upper.cxc",
+      "sha256": "d041a5cd25255df8b095a5fb5dcbe98efd146ddadb0b7ab2ba0ee5a068dba033"
+    },
+    {
+      "path": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top5/ChimeraX/lower.cxc",
+      "sha256": "3374b21390844fc98e4882dd5ba14cb0518ac473622ecc42398dbcdfac00dd82"
+    },
+    {
+      "path": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top1/ChimeraX/later.cxc",
+      "sha256": "d598e39228535ae5cd667d9d41ca51b07a5fc374c5cbcb643825077d5d8a5e29"
+    }
+  ],
+  "panels": [
+    {
+      "source": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Match/9e1t/a-802-uga-archive/earlier.png",
+      "source_sha256": "112fab9ec832191f98552b4fc6590b12bf2658c4f25f64d95672066568ab6093",
+      "replay_sha256": "5a7974dd7ee41e307ec662d4af84f67751bb2f6055f2ddf74d62e97a72fb685f",
+      "mean_abs_rgb": 0.0,
+      "changed_by_over_three_fraction": 0.0
+    },
+    {
+      "source": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Match/9e1t/a-802-uga-archive/upper.png",
+      "source_sha256": "3e18e74a88f68d2a03be5a95b8bf6671dcec59e7152fd5c13889bf0e26017f5f",
+      "replay_sha256": "e4e66d97e652116a01387ca4cf643a8fbeac60bea559ed4827b211c0c4bb6125",
+      "mean_abs_rgb": 0.0,
+      "changed_by_over_three_fraction": 0.0
+    },
+    {
+      "source": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Match/9e1t/a-802-uga-archive/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top5/lower.png",
+      "source_sha256": "6ec1a0f61c18c44012cb5957c037a486f403763bc6012569dc03716995a5387f",
+      "replay_sha256": "25a68d92df0d768955c2067e81741f38b1b303e45fe3dde4937bd0a2b09050a0",
+      "mean_abs_rgb": 0.0,
+      "changed_by_over_three_fraction": 0.0
+    },
+    {
+      "source": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Match/9e1t/a-802-uga-archive/later.png",
+      "source_sha256": "3978e7e55ab763ea06f602bb73614d21959881ebb5c734dc00df1cf12f3711df",
+      "replay_sha256": "98b160ea4f8d70b74e83f73ec3625fb39cfd7deb9aa9ac9042e063337e84c67b",
+      "mean_abs_rgb": 0.0,
+      "changed_by_over_three_fraction": 0.0
+    }
+  ]
+}

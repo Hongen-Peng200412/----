@@ -1,0 +1,30 @@
+{
+  "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/6ui9/initial.cxs",
+  "sha256": "9b222a41b3aa3c6507be52c5ce7305fc749f10b4fdf2ec78245dc76bef482a0b",
+  "restored_model_count": 20,
+  "models": [
+    "EMD-20783 primary",
+    "surface",
+    "v1.2 input receptor",
+    "missing structure",
+    "CryoAtom2 input receptor",
+    "missing structure",
+    "6UI9 v1.2",
+    "missing structure",
+    "labels",
+    "6UI9 v2.1",
+    "missing structure",
+    "labels",
+    "B-GT Build-only rank 1",
+    "B-CA2 Build-only rank 1",
+    "C-GT Build-only rank 1",
+    "C-CA2 Build-only rank 1",
+    "D-GT Build-only rank 1",
+    "D-CA2 Build-only rank 1",
+    "Same receptor simulated density",
+    "surface"
+  ],
+  "server_original": "/home/penghongen/manuscript_full_history/LigandSeek/runs/sync-20261122T045647Z-c658aa19/project/画图/Chimera/BACKUP/历史配体简图/6ui9/initial.cxs",
+  "server_sha256": "9b222a41b3aa3c6507be52c5ce7305fc749f10b4fdf2ec78245dc76bef482a0b",
+  "source_verification": "在服务器全面库的历史快照上运行 sha256sum；将输出与实际重开后的本地会话逐字节摘要对照。"
+}

@@ -1,0 +1,1678 @@
+{
+  "pdb": "6bo8",
+  "threshold": 0.0469,
+  "raw_map_xyz_step": [
+    0.9799999910242417,
+    0.9799999910242417,
+    0.9799999910242417
+  ],
+  "raw_map_xyz_first": [
+    0,
+    0,
+    0
+  ],
+  "sites": [
+    {
+      "site": "6bo8-A-site2",
+      "measured_native_voxels": 31,
+      "literature_level_voxels": 29,
+      "center_xyz_display_only": [
+        97.93520000000001,
+        77.8988,
+        96.8414
+      ],
+      "conditions": {
+        "ca2": {
+          "blob": 12,
+          "n_total": 388,
+          "covered_native": 31,
+          "covered_lit_level": 29,
+          "min_center_to_native_center_A": 0.47608204601041704,
+          "transferred_atoms_inside": null,
+          "selected": true,
+          "chosen_ccd": "CLR",
+          "scores": {
+            "CLR": 4.0625,
+            "Y01": 3.53125,
+            "KXP": 2.28125,
+            "POV": 1.9375,
+            "PEE": 2.0
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          },
+          "top5": [
+            {
+              "sample_index": 27,
+              "sdf_index": 27,
+              "heavy": 28,
+              "n_atoms_at_recommended": 19,
+              "min_distance_to_protein_A": 3.0390735331676275,
+              "n_native_target_centers_near_pose_2A": 31
+            },
+            {
+              "sample_index": 2,
+              "sdf_index": 2,
+              "heavy": 28,
+              "n_atoms_at_recommended": 18,
+              "min_distance_to_protein_A": 2.476485424952062,
+              "n_native_target_centers_near_pose_2A": 31
+            },
+            {
+              "sample_index": 34,
+              "sdf_index": 34,
+              "heavy": 28,
+              "n_atoms_at_recommended": 17,
+              "min_distance_to_protein_A": 2.5632394347777923,
+              "n_native_target_centers_near_pose_2A": 31
+            },
+            {
+              "sample_index": 35,
+              "sdf_index": 35,
+              "heavy": 28,
+              "n_atoms_at_recommended": 20,
+              "min_distance_to_protein_A": 3.1068206594523686,
+              "n_native_target_centers_near_pose_2A": 31
+            },
+            {
+              "sample_index": 1,
+              "sdf_index": 1,
+              "heavy": 28,
+              "n_atoms_at_recommended": 17,
+              "min_distance_to_protein_A": 2.2925445470044856,
+              "n_native_target_centers_near_pose_2A": 31
+            }
+          ],
+          "source_pose_sdf": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\6bo8\\strict\\ca2\\attempts\\487455-dKalcXgT\\predictions\\build\\12\\poses.sdf",
+          "ranking_sha256": "e635e74f3bfa77953939c410ca2e2039b7e39609f8030555c062ab8313111dc0",
+          "sdf_sha256": "d9a1b633335a4517819bb6bf60c48d3a7f09f68d7b9b770f3850a4c595eee573"
+        },
+        "gt": {
+          "blob": 11,
+          "n_total": 395,
+          "covered_native": 31,
+          "covered_lit_level": 29,
+          "min_center_to_native_center_A": 0.47608204601041704,
+          "transferred_atoms_inside": null,
+          "selected": true,
+          "chosen_ccd": "Y01",
+          "scores": {
+            "CLR": 4.5625,
+            "Y01": 4.8125,
+            "KXP": 3.921875,
+            "POV": 2.96875,
+            "PEE": 3.375
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          },
+          "top5": [
+            {
+              "sample_index": 19,
+              "sdf_index": 19,
+              "heavy": 35,
+              "n_atoms_at_recommended": 21,
+              "min_distance_to_protein_A": 2.653752818180324,
+              "n_native_target_centers_near_pose_2A": 31
+            },
+            {
+              "sample_index": 10,
+              "sdf_index": 10,
+              "heavy": 35,
+              "n_atoms_at_recommended": 21,
+              "min_distance_to_protein_A": 2.531986360547784,
+              "n_native_target_centers_near_pose_2A": 31
+            },
+            {
+              "sample_index": 30,
+              "sdf_index": 30,
+              "heavy": 35,
+              "n_atoms_at_recommended": 18,
+              "min_distance_to_protein_A": 2.6357458147552757,
+              "n_native_target_centers_near_pose_2A": 31
+            },
+            {
+              "sample_index": 23,
+              "sdf_index": 23,
+              "heavy": 35,
+              "n_atoms_at_recommended": 20,
+              "min_distance_to_protein_A": 2.681726102718166,
+              "n_native_target_centers_near_pose_2A": 31
+            },
+            {
+              "sample_index": 41,
+              "sdf_index": 41,
+              "heavy": 35,
+              "n_atoms_at_recommended": 19,
+              "min_distance_to_protein_A": 2.724562177671856,
+              "n_native_target_centers_near_pose_2A": 31
+            }
+          ],
+          "source_pose_sdf": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\6bo8\\strict\\gt\\attempts\\487455-XTRIyGsQ\\predictions\\build\\11\\poses.sdf",
+          "ranking_sha256": "d758481735e2006a3a4f2c2c50ddb1af7dcd70509934adbc3e4be95339eec47f",
+          "sdf_sha256": "13f4c1071ef655ca2efbf00e3fc62f182990144a7ff30f4ec704b3693400c3a3"
+        }
+      }
+    },
+    {
+      "site": "6bo8-A-site4",
+      "measured_native_voxels": 33,
+      "literature_level_voxels": 56,
+      "center_xyz_display_only": [
+        77.2896,
+        95.9616,
+        64.6904
+      ],
+      "conditions": {
+        "ca2": {
+          "blob": 18,
+          "n_total": 44,
+          "covered_native": 8,
+          "covered_lit_level": 11,
+          "min_center_to_native_center_A": 0.6444200045083448,
+          "transferred_atoms_inside": null,
+          "selected": false,
+          "chosen_ccd": "CLR",
+          "scores": {
+            "CLR": -1.1015625,
+            "Y01": -1.84375,
+            "KXP": -2.625,
+            "POV": -1.3984375,
+            "PEE": -1.359375
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          }
+        },
+        "gt": {
+          "blob": 14,
+          "n_total": 79,
+          "covered_native": 16,
+          "covered_lit_level": 24,
+          "min_center_to_native_center_A": 0.6204257771142376,
+          "transferred_atoms_inside": null,
+          "selected": false,
+          "chosen_ccd": "CLR",
+          "scores": {
+            "CLR": 0.0390625,
+            "Y01": -0.51953125,
+            "KXP": -1.5078125,
+            "POV": -0.123046875,
+            "PEE": 0.02685546875
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          }
+        }
+      }
+    },
+    {
+      "site": "6bo8-B-site2",
+      "measured_native_voxels": 28,
+      "literature_level_voxels": 26,
+      "center_xyz_display_only": [
+        122.1292,
+        97.82000000000001,
+        96.85920000000002
+      ],
+      "conditions": {
+        "ca2": {
+          "blob": 11,
+          "n_total": 382,
+          "covered_native": 28,
+          "covered_lit_level": 26,
+          "min_center_to_native_center_A": 0.4805000284729657,
+          "transferred_atoms_inside": null,
+          "selected": true,
+          "chosen_ccd": "CLR",
+          "scores": {
+            "CLR": 4.53125,
+            "Y01": 3.703125,
+            "KXP": 2.90625,
+            "POV": 3.078125,
+            "PEE": 3.078125
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          },
+          "top5": [
+            {
+              "sample_index": 21,
+              "sdf_index": 21,
+              "heavy": 28,
+              "n_atoms_at_recommended": 19,
+              "min_distance_to_protein_A": 3.1688570336952675,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 40,
+              "sdf_index": 40,
+              "heavy": 28,
+              "n_atoms_at_recommended": 20,
+              "min_distance_to_protein_A": 3.0224835499965903,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 19,
+              "sdf_index": 19,
+              "heavy": 28,
+              "n_atoms_at_recommended": 19,
+              "min_distance_to_protein_A": 2.944099718080215,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 24,
+              "sdf_index": 24,
+              "heavy": 28,
+              "n_atoms_at_recommended": 20,
+              "min_distance_to_protein_A": 3.076745446084213,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 39,
+              "sdf_index": 39,
+              "heavy": 28,
+              "n_atoms_at_recommended": 19,
+              "min_distance_to_protein_A": 2.742100009117096,
+              "n_native_target_centers_near_pose_2A": 28
+            }
+          ],
+          "source_pose_sdf": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\6bo8\\strict\\ca2\\attempts\\487455-dKalcXgT\\predictions\\build\\11\\poses.sdf",
+          "ranking_sha256": "38949b5e11d4733b0a643c6c179740f1b54bb9c8cb58f3932188f9229ee31162",
+          "sdf_sha256": "be5ea1cae36c551e54e23716cfcab1b3cb67d456aeb18458bdf86ad717447fcb"
+        },
+        "gt": {
+          "blob": 10,
+          "n_total": 370,
+          "covered_native": 28,
+          "covered_lit_level": 26,
+          "min_center_to_native_center_A": 0.4805000284729657,
+          "transferred_atoms_inside": null,
+          "selected": true,
+          "chosen_ccd": "CLR",
+          "scores": {
+            "CLR": 4.78125,
+            "Y01": 4.3125,
+            "KXP": 3.1875,
+            "POV": 3.0625,
+            "PEE": 3.171875
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          },
+          "top5": [
+            {
+              "sample_index": 10,
+              "sdf_index": 10,
+              "heavy": 28,
+              "n_atoms_at_recommended": 19,
+              "min_distance_to_protein_A": 3.0689206229552557,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 41,
+              "sdf_index": 41,
+              "heavy": 28,
+              "n_atoms_at_recommended": 19,
+              "min_distance_to_protein_A": 3.1280883075770136,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 20,
+              "sdf_index": 20,
+              "heavy": 28,
+              "n_atoms_at_recommended": 19,
+              "min_distance_to_protein_A": 3.3733487708803547,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 40,
+              "sdf_index": 40,
+              "heavy": 28,
+              "n_atoms_at_recommended": 19,
+              "min_distance_to_protein_A": 3.0438048902648256,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 27,
+              "sdf_index": 27,
+              "heavy": 28,
+              "n_atoms_at_recommended": 19,
+              "min_distance_to_protein_A": 3.161999084440087,
+              "n_native_target_centers_near_pose_2A": 28
+            }
+          ],
+          "source_pose_sdf": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\6bo8\\strict\\gt\\attempts\\487455-XTRIyGsQ\\predictions\\build\\10\\poses.sdf",
+          "ranking_sha256": "da82005e4c06070226264bd203c67cbd7eaa2bb9e743c9286dfc4799b21466e5",
+          "sdf_sha256": "796df3aea1ecec89fc2936de342e97dcc52a1a360ee69ab1d353c4a06a3c3ae8"
+        }
+      }
+    },
+    {
+      "site": "6bo8-B-site4",
+      "measured_native_voxels": 33,
+      "literature_level_voxels": 55,
+      "center_xyz_display_only": [
+        104.08160000000001,
+        77.0974,
+        64.751
+      ],
+      "conditions": {
+        "ca2": {
+          "blob": 15,
+          "n_total": 98,
+          "covered_native": 21,
+          "covered_lit_level": 29,
+          "min_center_to_native_center_A": 0.6041125822286756,
+          "transferred_atoms_inside": null,
+          "selected": false,
+          "chosen_ccd": "PEE",
+          "scores": {
+            "CLR": 0.16796875,
+            "Y01": -0.375,
+            "KXP": -1.3671875,
+            "POV": 0.1005859375,
+            "PEE": 0.234375
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          }
+        },
+        "gt": {
+          "blob": 16,
+          "n_total": 12,
+          "covered_native": 0,
+          "covered_lit_level": 2,
+          "min_center_to_native_center_A": 0.6993109060258317,
+          "transferred_atoms_inside": null,
+          "selected": false,
+          "chosen_ccd": "PEE",
+          "scores": {
+            "CLR": -1.734375,
+            "Y01": -2.4375,
+            "KXP": -2.859375,
+            "POV": -1.7890625,
+            "PEE": -1.71875
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          }
+        }
+      }
+    },
+    {
+      "site": "6bo8-C-site2",
+      "measured_native_voxels": 28,
+      "literature_level_voxels": 26,
+      "center_xyz_display_only": [
+        102.25720000000001,
+        121.7596,
+        96.81980000000001
+      ],
+      "conditions": {
+        "ca2": {
+          "blob": 7,
+          "n_total": 383,
+          "covered_native": 28,
+          "covered_lit_level": 26,
+          "min_center_to_native_center_A": 0.476082576049544,
+          "transferred_atoms_inside": null,
+          "selected": true,
+          "chosen_ccd": "CLR",
+          "scores": {
+            "CLR": 3.359375,
+            "Y01": 3.015625,
+            "KXP": 1.71875,
+            "POV": 1.4921875,
+            "PEE": 1.5859375
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          },
+          "top5": [
+            {
+              "sample_index": 48,
+              "sdf_index": 48,
+              "heavy": 28,
+              "n_atoms_at_recommended": 21,
+              "min_distance_to_protein_A": 2.911969342214979,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 15,
+              "sdf_index": 15,
+              "heavy": 28,
+              "n_atoms_at_recommended": 21,
+              "min_distance_to_protein_A": 2.874382253632949,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 24,
+              "sdf_index": 24,
+              "heavy": 28,
+              "n_atoms_at_recommended": 24,
+              "min_distance_to_protein_A": 2.9224862155363645,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 1,
+              "sdf_index": 1,
+              "heavy": 28,
+              "n_atoms_at_recommended": 25,
+              "min_distance_to_protein_A": 2.6230556951769084,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 47,
+              "sdf_index": 47,
+              "heavy": 28,
+              "n_atoms_at_recommended": 21,
+              "min_distance_to_protein_A": 2.54714116216594,
+              "n_native_target_centers_near_pose_2A": 28
+            }
+          ],
+          "source_pose_sdf": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\6bo8\\strict\\ca2\\attempts\\487455-dKalcXgT\\predictions\\build\\7\\poses.sdf",
+          "ranking_sha256": "f7d266b552831c7374924636bcc67916f904d2d9617c4f0dffd0a2b33904087a",
+          "sdf_sha256": "e924fe22ad5d74545d316506562cfcd0bdb7e96b13d967e8aae234c6775d147a"
+        },
+        "gt": {
+          "blob": 9,
+          "n_total": 391,
+          "covered_native": 28,
+          "covered_lit_level": 26,
+          "min_center_to_native_center_A": 0.476082576049544,
+          "transferred_atoms_inside": null,
+          "selected": true,
+          "chosen_ccd": "CLR",
+          "scores": {
+            "CLR": 2.921875,
+            "Y01": 2.375,
+            "KXP": 2.03125,
+            "POV": 1.3125,
+            "PEE": 1.2109375
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          },
+          "top5": [
+            {
+              "sample_index": 44,
+              "sdf_index": 44,
+              "heavy": 28,
+              "n_atoms_at_recommended": 22,
+              "min_distance_to_protein_A": 3.3508612892807106,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 13,
+              "sdf_index": 13,
+              "heavy": 28,
+              "n_atoms_at_recommended": 18,
+              "min_distance_to_protein_A": 2.6860528978409977,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 39,
+              "sdf_index": 39,
+              "heavy": 28,
+              "n_atoms_at_recommended": 21,
+              "min_distance_to_protein_A": 3.146838198891074,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 15,
+              "sdf_index": 15,
+              "heavy": 28,
+              "n_atoms_at_recommended": 20,
+              "min_distance_to_protein_A": 3.2482796077308427,
+              "n_native_target_centers_near_pose_2A": 28
+            },
+            {
+              "sample_index": 38,
+              "sdf_index": 38,
+              "heavy": 28,
+              "n_atoms_at_recommended": 22,
+              "min_distance_to_protein_A": 2.9957946024385618,
+              "n_native_target_centers_near_pose_2A": 28
+            }
+          ],
+          "source_pose_sdf": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\6bo8\\strict\\gt\\attempts\\487455-XTRIyGsQ\\predictions\\build\\9\\poses.sdf",
+          "ranking_sha256": "cece235fe29302cda872bccf66e36aa6e6334ac058a1c5fc7a826df84040f48d",
+          "sdf_sha256": "ce84fa69956e16a695be5ce36194909f003855d160bb76b8594558f6631e4528"
+        }
+      }
+    },
+    {
+      "site": "6bo8-C-site4",
+      "measured_native_voxels": 28,
+      "literature_level_voxels": 52,
+      "center_xyz_display_only": [
+        123.0726,
+        103.67360000000001,
+        64.80699999999999
+      ],
+      "conditions": {
+        "ca2": {
+          "blob": 19,
+          "n_total": 41,
+          "covered_native": 10,
+          "covered_lit_level": 14,
+          "min_center_to_native_center_A": 0.6204258486676434,
+          "transferred_atoms_inside": null,
+          "selected": false,
+          "chosen_ccd": "CLR",
+          "scores": {
+            "CLR": -0.419921875,
+            "Y01": -1.0703125,
+            "KXP": -1.90625,
+            "POV": -0.734375,
+            "PEE": -0.66015625
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          }
+        },
+        "gt": {
+          "blob": 15,
+          "n_total": 60,
+          "covered_native": 13,
+          "covered_lit_level": 19,
+          "min_center_to_native_center_A": 0.6204258486676434,
+          "transferred_atoms_inside": null,
+          "selected": false,
+          "chosen_ccd": "CLR",
+          "scores": {
+            "CLR": -0.5703125,
+            "Y01": -1.2421875,
+            "KXP": -2.234375,
+            "POV": -0.88671875,
+            "PEE": -0.80078125
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          }
+        }
+      }
+    },
+    {
+      "site": "6bo8-D-site2",
+      "measured_native_voxels": 30,
+      "literature_level_voxels": 29,
+      "center_xyz_display_only": [
+        77.9974,
+        101.9376,
+        96.77900000000001
+      ],
+      "conditions": {
+        "ca2": {
+          "blob": 9,
+          "n_total": 380,
+          "covered_native": 29,
+          "covered_lit_level": 28,
+          "min_center_to_native_center_A": 0.4760821441658554,
+          "transferred_atoms_inside": null,
+          "selected": true,
+          "chosen_ccd": "CLR",
+          "scores": {
+            "CLR": 3.5,
+            "Y01": 2.625,
+            "KXP": 1.421875,
+            "POV": 1.5546875,
+            "PEE": 1.5
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          },
+          "top5": [
+            {
+              "sample_index": 1,
+              "sdf_index": 1,
+              "heavy": 28,
+              "n_atoms_at_recommended": 21,
+              "min_distance_to_protein_A": 3.147171476103592,
+              "n_native_target_centers_near_pose_2A": 30
+            },
+            {
+              "sample_index": 49,
+              "sdf_index": 49,
+              "heavy": 28,
+              "n_atoms_at_recommended": 22,
+              "min_distance_to_protein_A": 2.8448639369924242,
+              "n_native_target_centers_near_pose_2A": 30
+            },
+            {
+              "sample_index": 30,
+              "sdf_index": 30,
+              "heavy": 28,
+              "n_atoms_at_recommended": 23,
+              "min_distance_to_protein_A": 3.202529647013426,
+              "n_native_target_centers_near_pose_2A": 30
+            },
+            {
+              "sample_index": 13,
+              "sdf_index": 13,
+              "heavy": 28,
+              "n_atoms_at_recommended": 24,
+              "min_distance_to_protein_A": 3.007627413759894,
+              "n_native_target_centers_near_pose_2A": 30
+            },
+            {
+              "sample_index": 46,
+              "sdf_index": 46,
+              "heavy": 28,
+              "n_atoms_at_recommended": 22,
+              "min_distance_to_protein_A": 3.083296868613219,
+              "n_native_target_centers_near_pose_2A": 30
+            }
+          ],
+          "source_pose_sdf": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\6bo8\\strict\\ca2\\attempts\\487455-dKalcXgT\\predictions\\build\\9\\poses.sdf",
+          "ranking_sha256": "ad90b78ad529ad910b14698e3139d549d8071caf930a55b30e70aadd3af80630",
+          "sdf_sha256": "7326692de86d85d3762c1d046bd3e41e112feece03beab1aed92f8b7bd460fe4"
+        },
+        "gt": {
+          "blob": 7,
+          "n_total": 371,
+          "covered_native": 30,
+          "covered_lit_level": 29,
+          "min_center_to_native_center_A": 0.4760821441658554,
+          "transferred_atoms_inside": null,
+          "selected": true,
+          "chosen_ccd": "CLR",
+          "scores": {
+            "CLR": 3.1875,
+            "Y01": 2.640625,
+            "KXP": 1.3125,
+            "POV": 0.8515625,
+            "PEE": 0.90625
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          },
+          "top5": [
+            {
+              "sample_index": 9,
+              "sdf_index": 9,
+              "heavy": 28,
+              "n_atoms_at_recommended": 22,
+              "min_distance_to_protein_A": 3.162493878254935,
+              "n_native_target_centers_near_pose_2A": 30
+            },
+            {
+              "sample_index": 40,
+              "sdf_index": 40,
+              "heavy": 28,
+              "n_atoms_at_recommended": 22,
+              "min_distance_to_protein_A": 3.2011032566913538,
+              "n_native_target_centers_near_pose_2A": 30
+            },
+            {
+              "sample_index": 47,
+              "sdf_index": 47,
+              "heavy": 28,
+              "n_atoms_at_recommended": 22,
+              "min_distance_to_protein_A": 3.1195854147626765,
+              "n_native_target_centers_near_pose_2A": 30
+            },
+            {
+              "sample_index": 27,
+              "sdf_index": 27,
+              "heavy": 28,
+              "n_atoms_at_recommended": 23,
+              "min_distance_to_protein_A": 3.139379699877034,
+              "n_native_target_centers_near_pose_2A": 30
+            },
+            {
+              "sample_index": 48,
+              "sdf_index": 48,
+              "heavy": 28,
+              "n_atoms_at_recommended": 23,
+              "min_distance_to_protein_A": 3.1632254503907853,
+              "n_native_target_centers_near_pose_2A": 30
+            }
+          ],
+          "source_pose_sdf": "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\experiments\\6bo8\\strict\\gt\\attempts\\487455-XTRIyGsQ\\predictions\\build\\7\\poses.sdf",
+          "ranking_sha256": "0fa54c0afd40e297b6fb36a9cd979ec856ed4d4e88d162e8fa58561bab586d74",
+          "sdf_sha256": "14efbb5e7a7021cb6a6747496a9513d4f42159c1d5912a8b75f541f4189631d7"
+        }
+      }
+    },
+    {
+      "site": "6bo8-D-site4",
+      "measured_native_voxels": 32,
+      "literature_level_voxels": 56,
+      "center_xyz_display_only": [
+        96.22919999999999,
+        122.5596,
+        64.71419999999999
+      ],
+      "conditions": {
+        "ca2": {
+          "blob": 13,
+          "n_total": 198,
+          "covered_native": 26,
+          "covered_lit_level": 41,
+          "min_center_to_native_center_A": 0.5883268129250437,
+          "transferred_atoms_inside": null,
+          "selected": false,
+          "chosen_ccd": "PEE",
+          "scores": {
+            "CLR": 1.6953125,
+            "Y01": 1.1328125,
+            "KXP": 0.1943359375,
+            "POV": 1.6796875,
+            "PEE": 1.8203125
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          }
+        },
+        "gt": {
+          "blob": 12,
+          "n_total": 232,
+          "covered_native": 26,
+          "covered_lit_level": 41,
+          "min_center_to_native_center_A": 0.5883268129250437,
+          "transferred_atoms_inside": null,
+          "selected": false,
+          "chosen_ccd": "PEE",
+          "scores": {
+            "CLR": 2.765625,
+            "Y01": 2.1875,
+            "KXP": 1.625,
+            "POV": 3.125,
+            "PEE": 3.296875
+          },
+          "other_raw_overlaps": [],
+          "positional_grid": {
+            "step": [
+              0.9995999932289124,
+              0.9995999932289124,
+              0.9995999932289124
+            ],
+            "origin_corner": [
+              -0.4997999966144562,
+              -0.4997999966144562,
+              -0.4997999966144562
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "raw_blobs": {
+    "ca2": [
+      {
+        "id": 0,
+        "n": 57,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 1,
+        "n": 363,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 2,
+        "n": 340,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 3,
+        "n": 334,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 4,
+        "n": 383,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 5,
+        "n": 344,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 6,
+        "n": 371,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 7,
+        "n": 383,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 8,
+        "n": 336,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 9,
+        "n": 380,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 10,
+        "n": 370,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 11,
+        "n": 382,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 12,
+        "n": 388,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 13,
+        "n": 198,
+        "fits": true,
+        "scored": true,
+        "selected": false
+      },
+      {
+        "id": 14,
+        "n": 62,
+        "fits": true,
+        "scored": true,
+        "selected": false
+      },
+      {
+        "id": 15,
+        "n": 98,
+        "fits": true,
+        "scored": true,
+        "selected": false
+      },
+      {
+        "id": 16,
+        "n": 58,
+        "fits": true,
+        "scored": true,
+        "selected": false
+      },
+      {
+        "id": 17,
+        "n": 47,
+        "fits": true,
+        "scored": true,
+        "selected": false
+      },
+      {
+        "id": 18,
+        "n": 44,
+        "fits": true,
+        "scored": true,
+        "selected": false
+      },
+      {
+        "id": 19,
+        "n": 41,
+        "fits": true,
+        "scored": true,
+        "selected": false
+      },
+      {
+        "id": 20,
+        "n": 1,
+        "fits": true,
+        "scored": false,
+        "selected": null
+      }
+    ],
+    "gt": [
+      {
+        "id": 0,
+        "n": 374,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 1,
+        "n": 371,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 2,
+        "n": 344,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 3,
+        "n": 375,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 4,
+        "n": 338,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 5,
+        "n": 338,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 6,
+        "n": 380,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 7,
+        "n": 371,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 8,
+        "n": 346,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 9,
+        "n": 391,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 10,
+        "n": 370,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 11,
+        "n": 395,
+        "fits": true,
+        "scored": true,
+        "selected": true
+      },
+      {
+        "id": 12,
+        "n": 232,
+        "fits": true,
+        "scored": true,
+        "selected": false
+      },
+      {
+        "id": 13,
+        "n": 24,
+        "fits": true,
+        "scored": true,
+        "selected": false
+      },
+      {
+        "id": 14,
+        "n": 79,
+        "fits": true,
+        "scored": true,
+        "selected": false
+      },
+      {
+        "id": 15,
+        "n": 60,
+        "fits": true,
+        "scored": true,
+        "selected": false
+      },
+      {
+        "id": 16,
+        "n": 12,
+        "fits": true,
+        "scored": true,
+        "selected": false
+      }
+    ]
+  },
+  "posthoc": [
+    {
+      "gt": 0,
+      "ca2": 4,
+      "gt_overlap": 0.9518716577540107,
+      "ca2_overlap": 0.9295039164490861,
+      "overlapping_sites": [],
+      "nearest_protein_by_gt_voxel_count": [
+        [
+          "C 534 PHE",
+          68
+        ],
+        [
+          "C 527 PRO",
+          48
+        ],
+        [
+          "C 531 PHE",
+          35
+        ],
+        [
+          "D 560 ALA",
+          33
+        ],
+        [
+          "D 564 ILE",
+          33
+        ],
+        [
+          "D 557 ILE",
+          32
+        ]
+      ],
+      "gt_n_native_contour_outside_3A": 112,
+      "gt_count": 374,
+      "ca2_count": 383,
+      "closest_deposited_nonpolymer_A": null
+    },
+    {
+      "gt": 1,
+      "ca2": 1,
+      "gt_overlap": 0.9110512129380054,
+      "ca2_overlap": 0.931129476584022,
+      "overlapping_sites": [],
+      "nearest_protein_by_gt_voxel_count": [
+        [
+          "B 534 PHE",
+          55
+        ],
+        [
+          "B 527 PRO",
+          48
+        ],
+        [
+          "C 556 SER",
+          42
+        ],
+        [
+          "C 560 ALA",
+          37
+        ],
+        [
+          "B 530 LEU",
+          31
+        ],
+        [
+          "B 531 PHE",
+          30
+        ]
+      ],
+      "gt_n_native_contour_outside_3A": 111,
+      "gt_count": 371,
+      "ca2_count": 363,
+      "closest_deposited_nonpolymer_A": null
+    },
+    {
+      "gt": 2,
+      "ca2": 2,
+      "gt_overlap": 0.9127906976744186,
+      "ca2_overlap": 0.9235294117647059,
+      "overlapping_sites": [],
+      "nearest_protein_by_gt_voxel_count": [
+        [
+          "B 332 LEU",
+          56
+        ],
+        [
+          "B 467 TYR",
+          38
+        ],
+        [
+          "B 335 ILE",
+          37
+        ],
+        [
+          "B 399 ILE",
+          35
+        ],
+        [
+          "B 398 ILE",
+          27
+        ],
+        [
+          "B 429 ILE",
+          23
+        ]
+      ],
+      "gt_n_native_contour_outside_3A": 88,
+      "gt_count": 344,
+      "ca2_count": 340,
+      "closest_deposited_nonpolymer_A": null
+    },
+    {
+      "gt": 3,
+      "ca2": 10,
+      "gt_overlap": 0.9466666666666667,
+      "ca2_overlap": 0.9594594594594594,
+      "overlapping_sites": [],
+      "nearest_protein_by_gt_voxel_count": [
+        [
+          "A 534 PHE",
+          65
+        ],
+        [
+          "A 527 PRO",
+          51
+        ],
+        [
+          "A 531 PHE",
+          36
+        ],
+        [
+          "B 560 ALA",
+          32
+        ],
+        [
+          "B 564 ILE",
+          30
+        ],
+        [
+          "B 556 SER",
+          28
+        ]
+      ],
+      "gt_n_native_contour_outside_3A": 112,
+      "gt_count": 375,
+      "ca2_count": 370,
+      "closest_deposited_nonpolymer_A": null
+    },
+    {
+      "gt": 4,
+      "ca2": 3,
+      "gt_overlap": 0.9378698224852071,
+      "ca2_overlap": 0.9491017964071856,
+      "overlapping_sites": [],
+      "nearest_protein_by_gt_voxel_count": [
+        [
+          "A 332 LEU",
+          50
+        ],
+        [
+          "A 467 TYR",
+          37
+        ],
+        [
+          "A 335 ILE",
+          33
+        ],
+        [
+          "A 398 ILE",
+          31
+        ],
+        [
+          "A 399 ILE",
+          31
+        ],
+        [
+          "A 429 ILE",
+          23
+        ]
+      ],
+      "gt_n_native_contour_outside_3A": 90,
+      "gt_count": 338,
+      "ca2_count": 334,
+      "closest_deposited_nonpolymer_A": null
+    },
+    {
+      "gt": 5,
+      "ca2": 8,
+      "gt_overlap": 0.9556213017751479,
+      "ca2_overlap": 0.9613095238095238,
+      "overlapping_sites": [],
+      "nearest_protein_by_gt_voxel_count": [
+        [
+          "D 332 LEU",
+          53
+        ],
+        [
+          "D 467 TYR",
+          41
+        ],
+        [
+          "D 335 ILE",
+          34
+        ],
+        [
+          "D 399 ILE",
+          32
+        ],
+        [
+          "D 398 ILE",
+          29
+        ],
+        [
+          "D 429 ILE",
+          24
+        ]
+      ],
+      "gt_n_native_contour_outside_3A": 88,
+      "gt_count": 338,
+      "ca2_count": 336,
+      "closest_deposited_nonpolymer_A": null
+    },
+    {
+      "gt": 6,
+      "ca2": 6,
+      "gt_overlap": 0.9421052631578948,
+      "ca2_overlap": 0.9649595687331537,
+      "overlapping_sites": [],
+      "nearest_protein_by_gt_voxel_count": [
+        [
+          "D 534 PHE",
+          59
+        ],
+        [
+          "D 527 PRO",
+          52
+        ],
+        [
+          "A 560 ALA",
+          36
+        ],
+        [
+          "A 556 SER",
+          34
+        ],
+        [
+          "A 564 ILE",
+          33
+        ],
+        [
+          "A 557 ILE",
+          31
+        ]
+      ],
+      "gt_n_native_contour_outside_3A": 112,
+      "gt_count": 380,
+      "ca2_count": 371,
+      "closest_deposited_nonpolymer_A": null
+    },
+    {
+      "gt": 7,
+      "ca2": 9,
+      "gt_overlap": 0.8975741239892183,
+      "ca2_overlap": 0.8763157894736842,
+      "overlapping_sites": [
+        "6bo8-D-site2"
+      ],
+      "nearest_protein_by_gt_voxel_count": [
+        [
+          "A 565 ILE",
+          43
+        ],
+        [
+          "D 460 LEU",
+          39
+        ],
+        [
+          "D 459 VAL",
+          30
+        ],
+        [
+          "A 561 ALA",
+          30
+        ],
+        [
+          "D 428 LEU",
+          29
+        ],
+        [
+          "D 425 PHE",
+          29
+        ]
+      ],
+      "gt_n_native_contour_outside_3A": 113,
+      "gt_count": 371,
+      "ca2_count": 380,
+      "closest_deposited_nonpolymer_A": null
+    },
+    {
+      "gt": 8,
+      "ca2": 5,
+      "gt_overlap": 0.9104046242774566,
+      "ca2_overlap": 0.9156976744186046,
+      "overlapping_sites": [],
+      "nearest_protein_by_gt_voxel_count": [
+        [
+          "C 332 LEU",
+          56
+        ],
+        [
+          "C 467 TYR",
+          36
+        ],
+        [
+          "C 335 ILE",
+          35
+        ],
+        [
+          "C 399 ILE",
+          32
+        ],
+        [
+          "C 398 ILE",
+          27
+        ],
+        [
+          "C 429 ILE",
+          26
+        ]
+      ],
+      "gt_n_native_contour_outside_3A": 82,
+      "gt_count": 346,
+      "ca2_count": 344,
+      "closest_deposited_nonpolymer_A": null
+    },
+    {
+      "gt": 9,
+      "ca2": 7,
+      "gt_overlap": 0.8746803069053708,
+      "ca2_overlap": 0.8929503916449086,
+      "overlapping_sites": [
+        "6bo8-C-site2"
+      ],
+      "nearest_protein_by_gt_voxel_count": [
+        [
+          "C 460 LEU",
+          46
+        ],
+        [
+          "D 565 ILE",
+          34
+        ],
+        [
+          "C 428 LEU",
+          34
+        ],
+        [
+          "D 561 ALA",
+          31
+        ],
+        [
+          "C 425 PHE",
+          31
+        ],
+        [
+          "C 463 CYS",
+          30
+        ]
+      ],
+      "gt_n_native_contour_outside_3A": 109,
+      "gt_count": 391,
+      "ca2_count": 383,
+      "closest_deposited_nonpolymer_A": null
+    },
+    {
+      "gt": 10,
+      "ca2": 11,
+      "gt_overlap": 0.8729729729729729,
+      "ca2_overlap": 0.8455497382198953,
+      "overlapping_sites": [
+        "6bo8-B-site2"
+      ],
+      "nearest_protein_by_gt_voxel_count": [
+        [
+          "B 460 LEU",
+          43
+        ],
+        [
+          "C 565 ILE",
+          38
+        ],
+        [
+          "B 428 LEU",
+          35
+        ],
+        [
+          "C 561 ALA",
+          33
+        ],
+        [
+          "B 425 PHE",
+          31
+        ],
+        [
+          "B 463 CYS",
+          27
+        ]
+      ],
+      "gt_n_native_contour_outside_3A": 108,
+      "gt_count": 370,
+      "ca2_count": 382,
+      "closest_deposited_nonpolymer_A": null
+    },
+    {
+      "gt": 11,
+      "ca2": 12,
+      "gt_overlap": 0.8784810126582279,
+      "ca2_overlap": 0.8943298969072165,
+      "overlapping_sites": [
+        "6bo8-A-site2"
+      ],
+      "nearest_protein_by_gt_voxel_count": [
+        [
+          "A 460 LEU",
+          47
+        ],
+        [
+          "B 565 ILE",
+          41
+        ],
+        [
+          "A 428 LEU",
+          37
+        ],
+        [
+          "A 425 PHE",
+          32
+        ],
+        [
+          "A 463 CYS",
+          30
+        ],
+        [
+          "B 561 ALA",
+          26
+        ]
+      ],
+      "gt_n_native_contour_outside_3A": 113,
+      "gt_count": 395,
+      "ca2_count": 388,
+      "closest_deposited_nonpolymer_A": null
+    }
+  ]
+}

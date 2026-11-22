@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-find-7u6y-e-1601-atp-strict-gt-pose3"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-Find.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

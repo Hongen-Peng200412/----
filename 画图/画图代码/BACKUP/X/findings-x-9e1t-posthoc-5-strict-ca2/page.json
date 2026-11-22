@@ -1,0 +1,41 @@
+{
+  "id": "findings-x-9e1t-posthoc-5-strict-ca2",
+  "title": "X — 独立结构支持糖基化候选 | 9E1T · A 链 Asn148 的起始糖 · 整图 CA2",
+  "notes_zh": "本页考察 9E1T 的A 链 Asn148 的起始糖。LigandSeek 用 CryoAtom2 受体（CA2）搜索整张图。检查登记配体以外的区域时，区域 4 与按邻近蛋白配准的 7ZVJ 的 A 链 801 位 NAG 相邻。排除蛋白附近的体素后，原图两半之间的密度相关为 0.859。蓝色是参照坐标，绿色是这一条件的正式区域。Asn 侧链和 N-糖基化序列一起支持连接起始糖，无法决定整条糖链。",
+  "notes_en": "9E1T, A148 N-glycan. STRICT-CA2. Post-hoc region 4 overlaps protein-registered comparison coordinates from 7ZVJ chain A residue 801 (NAG). The half-map correlation outside the protein is 0.859. This tests spatial recurrence and does not chemically identify every feature.",
+  "case": "9E1T",
+  "site": "A148 N-glycan",
+  "condition": "strict-ca2",
+  "reference": "7ZVJ chain A residue 801 (NAG)",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/9E1T/findings-x-9e1t-posthoc-5-strict-ca2/view.png"
+  ],
+  "panel_labels": [
+    "Find region (green), density (grey) and reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/9E1T/findings-x-9e1t-posthoc-5-strict-ca2/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/9e1t/trace.md",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/9e1t/posthoc_foreground_20261122/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/predictions/find/inputs/density/9e1t/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/evaluation/reference.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/evaluation/accounting.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-9e1t-posthoc-2-strict-ca2/frozen_records/事后位点原图与独立结构.json",
+    "画图/画图代码/BACKUP/X/findings-x-9e1t-posthoc-2-strict-ca2/frozen_records/事后位点科学补充.md"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "A 链 Asn148 的起始糖"
+}

@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-x-5wj9-d230-strict-ca2"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-X.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

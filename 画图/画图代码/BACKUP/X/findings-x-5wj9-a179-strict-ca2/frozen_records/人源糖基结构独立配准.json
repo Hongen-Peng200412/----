@@ -1,0 +1,3074 @@
+{
+  "9eb9": {
+    "source_url": "https://files.rcsb.org/download/9EB9.cif.gz",
+    "sha256_compressed": "f9be9a48aca3cba69da780ceae626dc326f568e35499e664413a011a128cacb8",
+    "resolution": [
+      "3.0"
+    ],
+    "result": {
+      "A": {
+        "10": {
+          "n_ca": 7,
+          "ca_fit_rmsd_A": 0.5849231018365304,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.5034619164701133,
+          "projected_C1_to_deposited_ND2_A": 2.64534857499804,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 13,
+          "native_density_at_sugar": {
+            "C1": 1.3490493297576904,
+            "C2": 1.0290147066116333,
+            "C3": 0.5430768728256226,
+            "C4": 0.32938817143440247,
+            "C5": 0.372368186712265,
+            "C6": 0.046087075024843216,
+            "C7": 0.8735993504524231,
+            "C8": 1.3194308280944824,
+            "N2": 0.7757003903388977,
+            "O3": 0.6184128522872925,
+            "O4": -0.038954030722379684,
+            "O5": 0.788408637046814,
+            "O6": 0.2580302953720093,
+            "O7": 0.6629555225372314
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 9,
+              "covered_n": 3,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C5",
+                "O5"
+              ],
+              "C1_to_nearest_blob_center_A": 0.32497757030739566,
+              "min_heavy_to_any_of_blob_voxels_A": 0.32497757030739566,
+              "best_blob_any_by_covered_atoms": [
+                9,
+                3
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 4,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 23.91742824164953,
+              "min_heavy_to_any_of_blob_voxels_A": 23.91742824164953,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "12": {
+          "n_ca": 11,
+          "ca_fit_rmsd_A": 0.8387876086683373,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 1.3740814017081855,
+          "projected_C1_to_deposited_ND2_A": 1.741845213803456,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 13,
+          "native_density_at_sugar": {
+            "C1": 1.6043131351470947,
+            "C2": 0.7070267200469971,
+            "C3": 0.07809934765100479,
+            "C4": 0.19887444376945496,
+            "C5": 0.41478288173675537,
+            "C6": 0.06331390887498856,
+            "C7": 0.9692952036857605,
+            "C8": 1.1644487380981445,
+            "N2": 0.973092257976532,
+            "O3": -0.2956717014312744,
+            "O4": 0.27245327830314636,
+            "O5": 1.005690574645996,
+            "O6": 0.3134039044380188,
+            "O7": 0.8227527141571045
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 9,
+              "covered_n": 6,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C5",
+                "C8",
+                "N2",
+                "O5"
+              ],
+              "C1_to_nearest_blob_center_A": 0.5824118054896666,
+              "min_heavy_to_any_of_blob_voxels_A": 0.23107066898366607,
+              "best_blob_any_by_covered_atoms": [
+                9,
+                6
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 4,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 24.51915651274041,
+              "min_heavy_to_any_of_blob_voxels_A": 24.51915651274041,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            }
+          },
+          "rotation": [
+            [
+              0.9304106740706554,
+              0.3392983578379263,
+              -0.13860953049439317
+            ],
+            [
+              -0.3471908265742261,
+              0.9370777688962001,
+              -0.03665767291067264
+            ],
+            [
+              0.11745002136268445,
+              0.08223064762609439,
+              0.9896684359283665
+            ]
+          ],
+          "translation": [
+            50.855719755167996,
+            -39.402242547464596,
+            52.4123654262045
+          ],
+          "aligned_atom_xyz": {
+            "C1": [
+              180.30826799244292,
+              149.05843567019528,
+              198.50932737139945
+            ],
+            "C2": [
+              180.48292577295507,
+              147.79705000735046,
+              199.36437232301083
+            ],
+            "C3": [
+              180.3741068562343,
+              148.15507343921018,
+              200.84500991053963
+            ],
+            "C4": [
+              181.2557117423599,
+              149.3426948787105,
+              201.22169829793543
+            ],
+            "C5": [
+              180.98333100536814,
+              150.49713623408658,
+              200.24971687264312
+            ],
+            "C6": [
+              181.82683348619668,
+              151.73472286549756,
+              200.46409479732037
+            ],
+            "C7": [
+              179.73958075234785,
+              145.55423998031935,
+              198.63860764834888
+            ],
+            "C8": [
+              178.51759799933478,
+              144.71784240557787,
+              198.351945393587
+            ],
+            "N2": [
+              179.48581933725717,
+              146.81491147580638,
+              199.03281891743902
+            ],
+            "O3": [
+              180.69833215608455,
+              147.00866448822384,
+              201.58585366737066
+            ],
+            "O4": [
+              180.91325690231903,
+              149.67429499101704,
+              202.54835840815613
+            ],
+            "O5": [
+              181.21806028342854,
+              150.04182570803223,
+              198.93601580661425
+            ],
+            "O6": [
+              181.56611823134318,
+              152.6696492770984,
+              199.4443001313322
+            ],
+            "O7": [
+              180.8659326770277,
+              145.10021340848007,
+              198.51537934870188
+            ]
+          },
+          "linked_source_ND2_xyz": [
+            180.48256382773735,
+            148.807612786421,
+            197.10295158848288
+          ],
+          "source_channel_chain": "A",
+          "source_glycan_label_asym_id": "I",
+          "source_glycan_auth_seq_id": "1",
+          "paired_CA": [
+            [
+              "126",
+              "TYR"
+            ],
+            [
+              "130",
+              "PHE"
+            ],
+            [
+              "193",
+              "ILE"
+            ],
+            [
+              "216",
+              "SER"
+            ],
+            [
+              "217",
+              "SER"
+            ],
+            [
+              "218",
+              "TYR"
+            ],
+            [
+              "219",
+              "LYS"
+            ],
+            [
+              "220",
+              "ASN"
+            ],
+            [
+              "221",
+              "LEU"
+            ],
+            [
+              "222",
+              "THR"
+            ],
+            [
+              "223",
+              "LEU"
+            ]
+          ]
+        },
+        "15": {
+          "n_ca": 28,
+          "ca_fit_rmsd_A": 0.7368639054230434,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 1.2651586070507257,
+          "projected_C1_to_deposited_ND2_A": 1.8720352272977072,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 13,
+          "native_density_at_sugar": {
+            "C1": 1.542466640472412,
+            "C2": 0.5299895405769348,
+            "C3": -0.01355656050145626,
+            "C4": 0.19927723705768585,
+            "C5": 0.5245093703269958,
+            "C6": -0.02949482575058937,
+            "C7": 1.1665081977844238,
+            "C8": 1.0128450393676758,
+            "N2": 1.0118104219436646,
+            "O3": -0.27944058179855347,
+            "O4": 0.3482794761657715,
+            "O5": 0.9818644523620605,
+            "O6": 0.21372047066688538,
+            "O7": 1.0846583843231201
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 9,
+              "covered_n": 7,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C5",
+                "C7",
+                "C8",
+                "N2",
+                "O5",
+                "O6"
+              ],
+              "C1_to_nearest_blob_center_A": 0.5133280149474837,
+              "min_heavy_to_any_of_blob_voxels_A": 0.17865576333971295,
+              "best_blob_any_by_covered_atoms": [
+                9,
+                7
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 4,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 24.82830677569999,
+              "min_heavy_to_any_of_blob_voxels_A": 24.82830677569999,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "B": {
+        "10": {
+          "n_ca": 7,
+          "ca_fit_rmsd_A": 0.5840677512687718,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.50434872168884,
+          "projected_C1_to_deposited_ND2_A": 2.645973636688684,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 13,
+          "native_density_at_sugar": {
+            "C1": 1.3440265655517578,
+            "C2": 1.0363267660140991,
+            "C3": 0.5515828132629395,
+            "C4": 0.3271988332271576,
+            "C5": 0.37149059772491455,
+            "C6": 0.04488988220691681,
+            "C7": 0.8733200430870056,
+            "C8": 1.319718837738037,
+            "N2": 0.7863481640815735,
+            "O3": 0.6272907853126526,
+            "O4": -0.046776942908763885,
+            "O5": 0.7822209596633911,
+            "O6": 0.2515889108181,
+            "O7": 0.662449061870575
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 2,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 1.7406320318565176,
+              "min_heavy_to_any_of_blob_voxels_A": 1.0702549936086503,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 3,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 23.90444801969106,
+              "min_heavy_to_any_of_blob_voxels_A": 23.90444801969106,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "12": {
+          "n_ca": 11,
+          "ca_fit_rmsd_A": 0.8375008560007859,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 1.3761226338293178,
+          "projected_C1_to_deposited_ND2_A": 1.7422324449289737,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 13,
+          "native_density_at_sugar": {
+            "C1": 1.6036196947097778,
+            "C2": 0.7130568623542786,
+            "C3": 0.08339520543813705,
+            "C4": 0.19754350185394287,
+            "C5": 0.41538307070732117,
+            "C6": 0.06931867450475693,
+            "C7": 0.9673930406570435,
+            "C8": 1.169007420539856,
+            "N2": 0.9732356071472168,
+            "O3": -0.2924112379550934,
+            "O4": 0.2671809792518616,
+            "O5": 1.0045744180679321,
+            "O6": 0.3184731602668762,
+            "O7": 0.8194214105606079
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 2,
+              "covered_n": 6,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C5",
+                "C7",
+                "C8",
+                "N2",
+                "O5"
+              ],
+              "C1_to_nearest_blob_center_A": 0.597977399317348,
+              "min_heavy_to_any_of_blob_voxels_A": 0.25541023088385323,
+              "best_blob_any_by_covered_atoms": [
+                2,
+                6
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 3,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 24.49777816265201,
+              "min_heavy_to_any_of_blob_voxels_A": 24.49777816265201,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            }
+          },
+          "rotation": [
+            [
+              0.9369290699591343,
+              0.34758067846725865,
+              0.03676397450972334
+            ],
+            [
+              -0.3396033292780906,
+              0.9301746844430436,
+              -0.13944402161627809
+            ],
+            [
+              -0.08266496603004221,
+              0.11816398934330372,
+              0.9895472575949702
+            ]
+          ],
+          "translation": [
+            82.84949508980355,
+            -44.36520167872507,
+            42.50141249040635
+          ],
+          "aligned_atom_xyz": {
+            "C1": [
+              150.93360644349582,
+              180.3281123929926,
+              198.495490790342
+            ],
+            "C2": [
+              152.19458838798562,
+              180.50390222240273,
+              199.350899155713
+            ],
+            "C3": [
+              151.83602515092858,
+              180.39606070155645,
+              200.83147762759913
+            ],
+            "C4": [
+              150.64783254439905,
+              181.27760807288715,
+              201.20802451961737
+            ],
+            "C5": [
+              149.4938786071767,
+              181.00404855301812,
+              200.23579538003244
+            ],
+            "C6": [
+              148.25588199320958,
+              181.84723373203414,
+              200.4490514179162
+            ],
+            "C7": [
+              154.43797052565506,
+              179.76087779236087,
+              198.62657582960333
+            ],
+            "C8": [
+              155.27495279195475,
+              178.5390028712158,
+              198.3411632107922
+            ],
+            "N2": [
+              153.17724234250733,
+              179.50692606370845,
+              199.02048313815627
+            ],
+            "O3": [
+              152.98201749241946,
+              180.72128747595696,
+              201.57252695015282
+            ],
+            "O4": [
+              150.3162656796193,
+              180.9349765549308,
+              202.53396194539698
+            ],
+            "O5": [
+              149.9496146658548,
+              181.23796381144632,
+              198.92209667153992
+            ],
+            "O6": [
+              147.3214572501335,
+              181.58538854095508,
+              199.4290864697754
+            ],
+            "O7": [
+              154.89161025157233,
+              180.88731201309162,
+              198.50267689725774
+            ]
+          },
+          "linked_source_ND2_xyz": [
+            151.184914663716,
+            180.50144531954126,
+            197.08908264367054
+          ],
+          "source_channel_chain": "B",
+          "source_glycan_label_asym_id": "J",
+          "source_glycan_auth_seq_id": "1",
+          "paired_CA": [
+            [
+              "126",
+              "TYR"
+            ],
+            [
+              "130",
+              "PHE"
+            ],
+            [
+              "193",
+              "ILE"
+            ],
+            [
+              "216",
+              "SER"
+            ],
+            [
+              "217",
+              "SER"
+            ],
+            [
+              "218",
+              "TYR"
+            ],
+            [
+              "219",
+              "LYS"
+            ],
+            [
+              "220",
+              "ASN"
+            ],
+            [
+              "221",
+              "LEU"
+            ],
+            [
+              "222",
+              "THR"
+            ],
+            [
+              "223",
+              "LEU"
+            ]
+          ]
+        },
+        "15": {
+          "n_ca": 28,
+          "ca_fit_rmsd_A": 0.7357461022035839,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 1.2675106899527626,
+          "projected_C1_to_deposited_ND2_A": 1.8716619111619939,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 13,
+          "native_density_at_sugar": {
+            "C1": 1.5450164079666138,
+            "C2": 0.5303784608840942,
+            "C3": -0.02271389029920101,
+            "C4": 0.19884830713272095,
+            "C5": 0.5229438543319702,
+            "C6": -0.0276128351688385,
+            "C7": 1.1629241704940796,
+            "C8": 1.019546389579773,
+            "N2": 1.0171548128128052,
+            "O3": -0.28895431756973267,
+            "O4": 0.34797072410583496,
+            "O5": 0.9828519225120544,
+            "O6": 0.21954801678657532,
+            "O7": 1.078362226486206
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 2,
+              "covered_n": 7,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C5",
+                "C7",
+                "C8",
+                "N2",
+                "O5",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.5044296089441761,
+              "min_heavy_to_any_of_blob_voxels_A": 0.2972750966298314,
+              "best_blob_any_by_covered_atoms": [
+                2,
+                7
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 3,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 24.78486600426089,
+              "min_heavy_to_any_of_blob_voxels_A": 24.78486600426089,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "C": {
+        "10": {
+          "n_ca": 7,
+          "ca_fit_rmsd_A": 0.5847930608810281,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.5042831165758477,
+          "projected_C1_to_deposited_ND2_A": 2.645673903159315,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 13,
+          "native_density_at_sugar": {
+            "C1": 1.3418309688568115,
+            "C2": 1.0382643938064575,
+            "C3": 0.5559902191162109,
+            "C4": 0.33141618967056274,
+            "C5": 0.3736729919910431,
+            "C6": 0.04491514712572098,
+            "C7": 0.8734285235404968,
+            "C8": 1.322459101676941,
+            "N2": 0.790216863155365,
+            "O3": 0.632881224155426,
+            "O4": -0.0462656170129776,
+            "O5": 0.7825441956520081,
+            "O6": 0.24981626868247986,
+            "O7": 0.6616032719612122
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 4,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 1.3464097444957148,
+              "min_heavy_to_any_of_blob_voxels_A": 0.9823350506647639,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 14,
+              "covered_n": 2,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2"
+              ],
+              "C1_to_nearest_blob_center_A": 0.30812794134727084,
+              "min_heavy_to_any_of_blob_voxels_A": 0.30812794134727084,
+              "best_blob_any_by_covered_atoms": [
+                14,
+                2
+              ]
+            }
+          }
+        },
+        "12": {
+          "n_ca": 11,
+          "ca_fit_rmsd_A": 0.8382879109406822,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 1.3759288503096319,
+          "projected_C1_to_deposited_ND2_A": 1.7421954372866202,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 13,
+          "native_density_at_sugar": {
+            "C1": 1.6046366691589355,
+            "C2": 0.7115780115127563,
+            "C3": 0.08094989508390427,
+            "C4": 0.1968846172094345,
+            "C5": 0.4169021546840668,
+            "C6": 0.07201990485191345,
+            "C7": 0.9693649411201477,
+            "C8": 1.1718244552612305,
+            "N2": 0.971564769744873,
+            "O3": -0.2943110167980194,
+            "O4": 0.26487401127815247,
+            "O5": 1.0061007738113403,
+            "O6": 0.3225923180580139,
+            "O7": 0.820300281047821
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 4,
+              "covered_n": 5,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C5",
+                "C8",
+                "N2",
+                "O5"
+              ],
+              "C1_to_nearest_blob_center_A": 0.5970869753809488,
+              "min_heavy_to_any_of_blob_voxels_A": 0.26336547369400887,
+              "best_blob_any_by_covered_atoms": [
+                4,
+                5
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 14,
+              "covered_n": 4,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C5",
+                "O5"
+              ],
+              "C1_to_nearest_blob_center_A": 0.5970869753809488,
+              "min_heavy_to_any_of_blob_voxels_A": 0.26336547369400887,
+              "best_blob_any_by_covered_atoms": [
+                14,
+                4
+              ]
+            }
+          },
+          "rotation": [
+            [
+              0.9302867831639031,
+              0.3392615028854897,
+              0.13952825423703935
+            ],
+            [
+              -0.34724339332848886,
+              0.9370541467125403,
+              0.03676345901229941
+            ],
+            [
+              -0.11827310286059747,
+              -0.08265082448900024,
+              0.9895354032832859
+            ]
+          ],
+          "translation": [
+            89.52775217749227,
+            -10.160180199854949,
+            4.301163189645166
+          ],
+          "aligned_atom_xyz": {
+            "C1": [
+              119.66345364299298,
+              150.9408442803759,
+              198.48964273362384
+            ],
+            "C2": [
+              119.48770606375146,
+              152.20280215545733,
+              199.3451105061967
+            ],
+            "C3": [
+              119.59529902266917,
+              151.84415673879718,
+              200.82568715747146
+            ],
+            "C4": [
+              118.71340844945175,
+              150.65635600731852,
+              201.20113947024777
+            ],
+            "C5": [
+              118.9874386835141,
+              149.50258769310918,
+              200.230027680624
+            ],
+            "C6": [
+              118.14413424007759,
+              148.26395407053198,
+              200.44314352870086
+            ],
+            "C7": [
+              120.23079090706288,
+              154.44567879750093,
+              198.61978279804256
+            ],
+            "C8": [
+              121.45299246935946,
+              155.28222563913496,
+              198.3344922043107
+            ],
+            "N2": [
+              120.48425335666937,
+              153.18484703491845,
+              199.0136737132751
+            ],
+            "O3": [
+              119.26926988425927,
+              152.99092599374367,
+              201.56565153284174
+            ],
+            "O4": [
+              119.05441775063171,
+              150.3251413458574,
+              202.52798139924377
+            ],
+            "O5": [
+              118.75425945516825,
+              149.95759244764548,
+              198.91529724406394
+            ],
+            "O6": [
+              118.40572165987074,
+              147.32946396659224,
+              199.4231723195755
+            ],
+            "O7": [
+              119.1048786293884,
+              154.8987940536173,
+              198.49577026780292
+            ]
+          },
+          "linked_source_ND2_xyz": [
+            119.49032440918221,
+            151.1922563110776,
+            197.08322805110004
+          ],
+          "source_channel_chain": "C",
+          "source_glycan_label_asym_id": "K",
+          "source_glycan_auth_seq_id": "1",
+          "paired_CA": [
+            [
+              "126",
+              "TYR"
+            ],
+            [
+              "130",
+              "PHE"
+            ],
+            [
+              "193",
+              "ILE"
+            ],
+            [
+              "216",
+              "SER"
+            ],
+            [
+              "217",
+              "SER"
+            ],
+            [
+              "218",
+              "TYR"
+            ],
+            [
+              "219",
+              "LYS"
+            ],
+            [
+              "220",
+              "ASN"
+            ],
+            [
+              "221",
+              "LEU"
+            ],
+            [
+              "222",
+              "THR"
+            ],
+            [
+              "223",
+              "LEU"
+            ]
+          ]
+        },
+        "15": {
+          "n_ca": 28,
+          "ca_fit_rmsd_A": 0.7361414705125443,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 1.2678376327982055,
+          "projected_C1_to_deposited_ND2_A": 1.8717629202691053,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 13,
+          "native_density_at_sugar": {
+            "C1": 1.5444170236587524,
+            "C2": 0.5266621112823486,
+            "C3": -0.03007776290178299,
+            "C4": 0.19435866177082062,
+            "C5": 0.5217418670654297,
+            "C6": -0.02538258023560047,
+            "C7": 1.1629589796066284,
+            "C8": 1.0218478441238403,
+            "N2": 1.0169035196304321,
+            "O3": -0.2909184992313385,
+            "O4": 0.3470296561717987,
+            "O5": 0.9840638041496277,
+            "O6": 0.2241564244031906,
+            "O7": 1.078831672668457
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 4,
+              "covered_n": 7,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C5",
+                "C7",
+                "C8",
+                "N2",
+                "O5",
+                "O6"
+              ],
+              "C1_to_nearest_blob_center_A": 0.5094159663038963,
+              "min_heavy_to_any_of_blob_voxels_A": 0.21048816500975143,
+              "best_blob_any_by_covered_atoms": [
+                4,
+                7
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 14,
+              "covered_n": 2,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "O5"
+              ],
+              "C1_to_nearest_blob_center_A": 0.5094159663038963,
+              "min_heavy_to_any_of_blob_voxels_A": 0.5094159663038963,
+              "best_blob_any_by_covered_atoms": [
+                14,
+                2
+              ]
+            }
+          }
+        }
+      },
+      "D": {
+        "10": {
+          "n_ca": 7,
+          "ca_fit_rmsd_A": 0.5844953602645485,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.504907246180539,
+          "projected_C1_to_deposited_ND2_A": 2.6466725615189945,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 13,
+          "native_density_at_sugar": {
+            "C1": 1.3469390869140625,
+            "C2": 1.034226655960083,
+            "C3": 0.5496181845664978,
+            "C4": 0.33330997824668884,
+            "C5": 0.37475115060806274,
+            "C6": 0.046263180673122406,
+            "C7": 0.8743556141853333,
+            "C8": 1.3230849504470825,
+            "N2": 0.7840322256088257,
+            "O3": 0.6265583038330078,
+            "O4": -0.039999820291996,
+            "O5": 0.7874158024787903,
+            "O6": 0.2546939253807068,
+            "O7": 0.6621847748756409
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 6,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 1.1465857367182803,
+              "min_heavy_to_any_of_blob_voxels_A": 0.7401861868321212,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 1,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 23.905448778409564,
+              "min_heavy_to_any_of_blob_voxels_A": 23.905448778409564,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "12": {
+          "n_ca": 11,
+          "ca_fit_rmsd_A": 0.8378087001539886,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 1.3775173693797464,
+          "projected_C1_to_deposited_ND2_A": 1.7435872221304314,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 13,
+          "native_density_at_sugar": {
+            "C1": 1.6068280935287476,
+            "C2": 0.7086575627326965,
+            "C3": 0.07691330462694168,
+            "C4": 0.19864422082901,
+            "C5": 0.4182683825492859,
+            "C6": 0.0685543566942215,
+            "C7": 0.972324013710022,
+            "C8": 1.17049241065979,
+            "N2": 0.9724100828170776,
+            "O3": -0.2973456084728241,
+            "O4": 0.2686203122138977,
+            "O5": 1.0077110528945923,
+            "O6": 0.31940579414367676,
+            "O7": 0.8229207396507263
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 6,
+              "covered_n": 6,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C5",
+                "C8",
+                "N2",
+                "O5"
+              ],
+              "C1_to_nearest_blob_center_A": 0.595084706427259,
+              "min_heavy_to_any_of_blob_voxels_A": 0.24755096704722598,
+              "best_blob_any_by_covered_atoms": [
+                6,
+                6
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 1,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 24.49898417046229,
+              "min_heavy_to_any_of_blob_voxels_A": 24.49898417046229,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            }
+          },
+          "rotation": [
+            [
+              0.9368083102800133,
+              0.34797119059277665,
+              -0.036141946651400185
+            ],
+            [
+              -0.3401266247514681,
+              0.9300950073938664,
+              0.13869807625262404
+            ],
+            [
+              0.08187837886451686,
+              -0.11764067212682032,
+              0.9896749988435954
+            ]
+          ],
+          "translation": [
+            53.72510078647248,
+            -5.744312799965513,
+            14.371300469324808
+          ],
+          "aligned_atom_xyz": {
+            "C1": [
+              149.0517726098047,
+              119.67651679576835,
+              198.49679374118205
+            ],
+            "C2": [
+              147.790143401677,
+              119.50059814895964,
+              199.3512206666146
+            ],
+            "C3": [
+              148.146808902869,
+              119.60804699283665,
+              200.83194632189617
+            ],
+            "C4": [
+              149.33498435997325,
+              118.72732114751773,
+              201.208943760246
+            ],
+            "C5": [
+              150.4896419379906,
+              119.00090525773963,
+              200.23755732212715
+            ],
+            "C6": [
+              151.72782483107514,
+              118.15836527918266,
+              200.45227692487916
+            ],
+            "C7": [
+              145.54671178353362,
+              120.24321730606201,
+              198.62477083199485
+            ],
+            "C8": [
+              144.70952101692617,
+              121.46446869845882,
+              198.3390372902535
+            ],
+            "N2": [
+              146.80733525494387,
+              120.49698276736873,
+              199.0194815538879
+            ],
+            "O3": [
+              147.00033121797756,
+              119.282685283832,
+              201.57218525383607
+            ],
+            "O4": [
+              149.6660409616855,
+              119.0687722552449,
+              202.53570472873076
+            ],
+            "O5": [
+              150.03478046201337,
+              118.7670745137416,
+              198.92372734041976
+            ],
+            "O6": [
+              152.66299884669604,
+              118.42011580019886,
+              199.43297460208422
+            ],
+            "O7": [
+              145.0936680745055,
+              119.11652444571229,
+              198.50104292024085
+            ]
+          },
+          "linked_source_ND2_xyz": [
+            148.8013909940246,
+            119.50331189386048,
+            197.09039759911025
+          ],
+          "source_channel_chain": "D",
+          "source_glycan_label_asym_id": "L",
+          "source_glycan_auth_seq_id": "1",
+          "paired_CA": [
+            [
+              "126",
+              "TYR"
+            ],
+            [
+              "130",
+              "PHE"
+            ],
+            [
+              "193",
+              "ILE"
+            ],
+            [
+              "216",
+              "SER"
+            ],
+            [
+              "217",
+              "SER"
+            ],
+            [
+              "218",
+              "TYR"
+            ],
+            [
+              "219",
+              "LYS"
+            ],
+            [
+              "220",
+              "ASN"
+            ],
+            [
+              "221",
+              "LEU"
+            ],
+            [
+              "222",
+              "THR"
+            ],
+            [
+              "223",
+              "LEU"
+            ]
+          ]
+        },
+        "15": {
+          "n_ca": 28,
+          "ca_fit_rmsd_A": 0.7359802793456784,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 1.2686627803795898,
+          "projected_C1_to_deposited_ND2_A": 1.8727883019456724,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 13,
+          "native_density_at_sugar": {
+            "C1": 1.5432502031326294,
+            "C2": 0.5264167785644531,
+            "C3": -0.02737988531589508,
+            "C4": 0.19385135173797607,
+            "C5": 0.5232067108154297,
+            "C6": -0.025335676968097687,
+            "C7": 1.1665165424346924,
+            "C8": 1.0190831422805786,
+            "N2": 1.0141724348068237,
+            "O3": -0.28514906764030457,
+            "O4": 0.3470982611179352,
+            "O5": 0.9839479923248291,
+            "O6": 0.2211713343858719,
+            "O7": 1.0834410190582275
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 6,
+              "covered_n": 7,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C5",
+                "C7",
+                "C8",
+                "N2",
+                "O5",
+                "O6"
+              ],
+              "C1_to_nearest_blob_center_A": 0.5174425107112725,
+              "min_heavy_to_any_of_blob_voxels_A": 0.19127063653219642,
+              "best_blob_any_by_covered_atoms": [
+                6,
+                7
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 1,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 24.786379963914868,
+              "min_heavy_to_any_of_blob_voxels_A": 24.786379963914868,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "9hj8": {
+    "source_url": "https://files.rcsb.org/download/9HJ8.cif.gz",
+    "sha256_compressed": "7bd4f0e30cef6337918a09f0a284e919f5ea39bdd4b30c8c63c32395ff01be9c",
+    "resolution": [
+      "2.1"
+    ],
+    "result": {
+      "A": {
+        "10": {
+          "n_ca": 21,
+          "ca_fit_rmsd_A": 0.42583127596603126,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.1446952214133876,
+          "projected_C1_to_deposited_ND2_A": 2.8949180965805783,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 4,
+          "native_density_at_sugar": {
+            "C1": 3.5590054988861084,
+            "C2": 3.501725912094116,
+            "C3": 2.975404977798462,
+            "C4": 2.8396987915039062,
+            "C5": 2.69498610496521,
+            "C6": 0.7955021858215332,
+            "C7": 1.6517752408981323,
+            "C8": 1.3199714422225952,
+            "N2": 2.250117778778076,
+            "O3": 1.2505837678909302,
+            "O4": 2.177259683609009,
+            "O5": 3.0154337882995605,
+            "O6": 0.4009236693382263,
+            "O7": 0.7100488543510437
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 9,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 23.99656104082241,
+              "min_heavy_to_any_of_blob_voxels_A": 23.99656104082241,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 4,
+              "covered_n": 14,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C5",
+                "C6",
+                "C7",
+                "C8",
+                "N2",
+                "O3",
+                "O4",
+                "O5",
+                "O6",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.23344743116985175,
+              "min_heavy_to_any_of_blob_voxels_A": 0.1531995782712103,
+              "best_blob_any_by_covered_atoms": [
+                4,
+                14
+              ]
+            }
+          }
+        },
+        "12": {
+          "n_ca": 36,
+          "ca_fit_rmsd_A": 0.48406803959895844,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.0448929398657905,
+          "projected_C1_to_deposited_ND2_A": 2.7662213209105944,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 4,
+          "native_density_at_sugar": {
+            "C1": 3.4370718002319336,
+            "C2": 3.498990535736084,
+            "C3": 3.0404958724975586,
+            "C4": 3.0014100074768066,
+            "C5": 2.691904067993164,
+            "C6": 0.8004837036132812,
+            "C7": 1.6210428476333618,
+            "C8": 1.3585965633392334,
+            "N2": 2.147019147872925,
+            "O3": 1.364247441291809,
+            "O4": 2.259364128112793,
+            "O5": 3.0093541145324707,
+            "O6": 0.45737823843955994,
+            "O7": 0.6560209393501282
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 9,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 23.89622675369845,
+              "min_heavy_to_any_of_blob_voxels_A": 23.89622675369845,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 4,
+              "covered_n": 14,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C5",
+                "C6",
+                "C7",
+                "C8",
+                "N2",
+                "O3",
+                "O4",
+                "O5",
+                "O6",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.27825283753403823,
+              "min_heavy_to_any_of_blob_voxels_A": 0.1991382963950146,
+              "best_blob_any_by_covered_atoms": [
+                4,
+                14
+              ]
+            }
+          },
+          "rotation": [
+            [
+              0.08149933518646847,
+              -0.9966718719611289,
+              0.0017429875684167732
+            ],
+            [
+              -0.9965387724609144,
+              -0.08151694481423269,
+              -0.01629302581619614
+            ],
+            [
+              0.016380883561565775,
+              -0.0004090839196487893,
+              -0.9998657406392567
+            ]
+          ],
+          "translation": [
+            320.5192202415259,
+            354.4561419828965,
+            330.82648557826775
+          ],
+          "aligned_atom_xyz": {
+            "C1": [
+              180.8894507339858,
+              150.2118162922656,
+              173.1426091151025
+            ],
+            "C2": [
+              180.58524191077822,
+              149.41513606568938,
+              171.859779582988
+            ],
+            "C3": [
+              181.84063123516157,
+              149.1120141339401,
+              171.0413580908968
+            ],
+            "C4": [
+              182.71483258397615,
+              150.35015645850018,
+              170.91215443048503
+            ],
+            "C5": [
+              183.06607033320142,
+              150.8027578095083,
+              172.32891307633292
+            ],
+            "C6": [
+              184.01771731630865,
+              151.9723486039877,
+              172.40903419097796
+            ],
+            "C7": [
+              178.80127684913208,
+              147.6586813542577,
+              171.7352584782894
+            ],
+            "C8": [
+              178.0100730336517,
+              148.51739484382773,
+              170.78181856660134
+            ],
+            "N2": [
+              179.97178975891882,
+              148.15150544802404,
+              172.18729159723753
+            ],
+            "O3": [
+              181.43596030615598,
+              148.6292472332004,
+              169.79075881104418
+            ],
+            "O4": [
+              183.83660814016525,
+              150.06019727855,
+              170.0985394874689
+            ],
+            "O5": [
+              181.86742789644987,
+              151.20146514395228,
+              172.9421974885585
+            ],
+            "O6": [
+              183.63506041595326,
+              152.94877918762919,
+              171.47224071750585
+            ],
+            "O7": [
+              178.3805112390476,
+              146.56433729630552,
+              172.07385910468423
+            ]
+          },
+          "linked_source_ND2_xyz": [
+            179.72606876187655,
+            150.88713745193687,
+            173.65234406414115
+          ],
+          "source_channel_chain": "A",
+          "source_glycan_label_asym_id": "E",
+          "source_glycan_auth_seq_id": "1",
+          "paired_CA": [
+            [
+              "125",
+              "LEU"
+            ],
+            [
+              "165",
+              "LEU"
+            ],
+            [
+              "166",
+              "CYS"
+            ],
+            [
+              "167",
+              "GLN"
+            ],
+            [
+              "168",
+              "ARG"
+            ],
+            [
+              "169",
+              "TYR"
+            ],
+            [
+              "170",
+              "TYR"
+            ],
+            [
+              "188",
+              "VAL"
+            ],
+            [
+              "189",
+              "VAL"
+            ],
+            [
+              "190",
+              "THR"
+            ],
+            [
+              "191",
+              "ASP"
+            ],
+            [
+              "192",
+              "CYS"
+            ],
+            [
+              "223",
+              "LEU"
+            ],
+            [
+              "224",
+              "LYS"
+            ],
+            [
+              "225",
+              "PHE"
+            ],
+            [
+              "226",
+              "HIS"
+            ],
+            [
+              "227",
+              "LYS"
+            ],
+            [
+              "228",
+              "LEU"
+            ],
+            [
+              "229",
+              "VAL"
+            ],
+            [
+              "230",
+              "ASN"
+            ],
+            [
+              "231",
+              "VAL"
+            ],
+            [
+              "232",
+              "THR"
+            ],
+            [
+              "233",
+              "ILE"
+            ],
+            [
+              "260",
+              "ILE"
+            ],
+            [
+              "261",
+              "THR"
+            ],
+            [
+              "262",
+              "PHE"
+            ],
+            [
+              "263",
+              "ASP"
+            ],
+            [
+              "264",
+              "ASN"
+            ],
+            [
+              "265",
+              "LYS"
+            ],
+            [
+              "266",
+              "ALA"
+            ],
+            [
+              "267",
+              "HIS"
+            ],
+            [
+              "270",
+              "ARG"
+            ],
+            [
+              "271",
+              "ILE"
+            ],
+            [
+              "272",
+              "PRO"
+            ],
+            [
+              "273",
+              "ILE"
+            ],
+            [
+              "274",
+              "SER"
+            ]
+          ]
+        },
+        "15": {
+          "n_ca": 58,
+          "ca_fit_rmsd_A": 0.5042046673482842,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.031234148081802,
+          "projected_C1_to_deposited_ND2_A": 2.743369053719959,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 4,
+          "native_density_at_sugar": {
+            "C1": 3.4147870540618896,
+            "C2": 3.496821880340576,
+            "C3": 3.0413219928741455,
+            "C4": 3.027125120162964,
+            "C5": 2.713042974472046,
+            "C6": 0.8219273090362549,
+            "C7": 1.6134494543075562,
+            "C8": 1.372955560684204,
+            "N2": 2.111759662628174,
+            "O3": 1.3779746294021606,
+            "O4": 2.276792526245117,
+            "O5": 3.0089714527130127,
+            "O6": 0.4769333302974701,
+            "O7": 0.6266059875488281
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 9,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 23.88050050681562,
+              "min_heavy_to_any_of_blob_voxels_A": 23.88050050681562,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 4,
+              "covered_n": 14,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C5",
+                "C6",
+                "C7",
+                "C8",
+                "N2",
+                "O3",
+                "O4",
+                "O5",
+                "O6",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.2979869732203229,
+              "min_heavy_to_any_of_blob_voxels_A": 0.225080835477426,
+              "best_blob_any_by_covered_atoms": [
+                4,
+                14
+              ]
+            }
+          }
+        }
+      },
+      "B": {
+        "10": {
+          "n_ca": 21,
+          "ca_fit_rmsd_A": 0.4251518182416544,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.1466293989982748,
+          "projected_C1_to_deposited_ND2_A": 2.896163767241277,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 4,
+          "native_density_at_sugar": {
+            "C1": 3.574589729309082,
+            "C2": 3.501342535018921,
+            "C3": 2.961422920227051,
+            "C4": 2.8187849521636963,
+            "C5": 2.699824571609497,
+            "C6": 0.797292947769165,
+            "C7": 1.6557257175445557,
+            "C8": 1.3116469383239746,
+            "N2": 2.266113519668579,
+            "O3": 1.2327967882156372,
+            "O4": 2.16031813621521,
+            "O5": 3.0166115760803223,
+            "O6": 0.3970579504966736,
+            "O7": 0.7105622887611389
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 2,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 24.08918155534206,
+              "min_heavy_to_any_of_blob_voxels_A": 24.08918155534206,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 3,
+              "covered_n": 14,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C5",
+                "C6",
+                "C7",
+                "C8",
+                "N2",
+                "O3",
+                "O4",
+                "O5",
+                "O6",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.2343828098950502,
+              "min_heavy_to_any_of_blob_voxels_A": 0.1578123569023946,
+              "best_blob_any_by_covered_atoms": [
+                3,
+                14
+              ]
+            }
+          }
+        },
+        "12": {
+          "n_ca": 36,
+          "ca_fit_rmsd_A": 0.48365796134335465,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.047985229464235,
+          "projected_C1_to_deposited_ND2_A": 2.7675111900236327,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 4,
+          "native_density_at_sugar": {
+            "C1": 3.452315092086792,
+            "C2": 3.4961752891540527,
+            "C3": 3.0437850952148438,
+            "C4": 2.979328155517578,
+            "C5": 2.702796697616577,
+            "C6": 0.8069608807563782,
+            "C7": 1.6231037378311157,
+            "C8": 1.3475590944290161,
+            "N2": 2.1675381660461426,
+            "O3": 1.3421506881713867,
+            "O4": 2.250129222869873,
+            "O5": 3.0131518840789795,
+            "O6": 0.452572762966156,
+            "O7": 0.665483295917511
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 2,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 23.980373248193033,
+              "min_heavy_to_any_of_blob_voxels_A": 23.980373248193033,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 3,
+              "covered_n": 14,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C5",
+                "C6",
+                "C7",
+                "C8",
+                "N2",
+                "O3",
+                "O4",
+                "O5",
+                "O6",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.271266585873257,
+              "min_heavy_to_any_of_blob_voxels_A": 0.19245521381305664,
+              "best_blob_any_by_covered_atoms": [
+                3,
+                14
+              ]
+            }
+          },
+          "rotation": [
+            [
+              0.08215984258891779,
+              -0.9964994891085829,
+              -0.015444367002166684
+            ],
+            [
+              -0.9966190573170699,
+              -0.08214276023799436,
+              -0.0017382557117175844
+            ],
+            [
+              0.0004635279929799977,
+              0.01553496529821235,
+              -0.9998792177033098
+            ]
+          ],
+          "translation": [
+            323.58657992306985,
+            351.69119284163116,
+            331.3373312313529
+          ],
+          "aligned_atom_xyz": {
+            "C1": [
+              149.78487398388484,
+              180.89227316217676,
+              173.12530477331035
+            ],
+            "C2": [
+              150.58183336838914,
+              180.58749204366723,
+              171.84278451645258
+            ],
+            "C3": [
+              150.8841176995711,
+              181.8433797917061,
+              171.02333583139196
+            ],
+            "C4": [
+              149.6455031329457,
+              182.71567726653316,
+              170.89329710349276
+            ],
+            "C5": [
+              149.192583555413,
+              183.06782226173198,
+              172.3097288027441
+            ],
+            "C6": [
+              148.02229269638443,
+              184.01977963145623,
+              172.3889845375647
+            ],
+            "C7": [
+              152.3393631350543,
+              178.8055660474164,
+              171.7189020593745
+            ],
+            "C8": [
+              151.48130310129622,
+              178.01199063039718,
+              170.7670611924383
+            ],
+            "N2": [
+              151.84575585089013,
+              179.97614339692612,
+              172.1699126111745
+            ],
+            "O3": [
+              151.36722689860446,
+              181.43797723111126,
+              169.77211072547675
+            ],
+            "O4": [
+              149.93479262112038,
+              183.83695041151788,
+              170.0787517540077
+            ],
+            "O5": [
+              148.79460893006924,
+              181.86945822865283,
+              172.9230018592245
+            ],
+            "O6": [
+              147.04525382605894,
+              183.6345759471915,
+              171.45543477054537
+            ],
+            "O7": [
+              153.43403765861768,
+              178.38478010448404,
+              172.05891364401805
+            ]
+          },
+          "linked_source_ND2_xyz": [
+            149.11035177146243,
+            179.72790726384468,
+            173.63496528752543
+          ],
+          "source_channel_chain": "B",
+          "source_glycan_label_asym_id": "F",
+          "source_glycan_auth_seq_id": "1",
+          "paired_CA": [
+            [
+              "125",
+              "LEU"
+            ],
+            [
+              "165",
+              "LEU"
+            ],
+            [
+              "166",
+              "CYS"
+            ],
+            [
+              "167",
+              "GLN"
+            ],
+            [
+              "168",
+              "ARG"
+            ],
+            [
+              "169",
+              "TYR"
+            ],
+            [
+              "170",
+              "TYR"
+            ],
+            [
+              "188",
+              "VAL"
+            ],
+            [
+              "189",
+              "VAL"
+            ],
+            [
+              "190",
+              "THR"
+            ],
+            [
+              "191",
+              "ASP"
+            ],
+            [
+              "192",
+              "CYS"
+            ],
+            [
+              "223",
+              "LEU"
+            ],
+            [
+              "224",
+              "LYS"
+            ],
+            [
+              "225",
+              "PHE"
+            ],
+            [
+              "226",
+              "HIS"
+            ],
+            [
+              "227",
+              "LYS"
+            ],
+            [
+              "228",
+              "LEU"
+            ],
+            [
+              "229",
+              "VAL"
+            ],
+            [
+              "230",
+              "ASN"
+            ],
+            [
+              "231",
+              "VAL"
+            ],
+            [
+              "232",
+              "THR"
+            ],
+            [
+              "233",
+              "ILE"
+            ],
+            [
+              "260",
+              "ILE"
+            ],
+            [
+              "261",
+              "THR"
+            ],
+            [
+              "262",
+              "PHE"
+            ],
+            [
+              "263",
+              "ASP"
+            ],
+            [
+              "264",
+              "ASN"
+            ],
+            [
+              "265",
+              "LYS"
+            ],
+            [
+              "266",
+              "ALA"
+            ],
+            [
+              "267",
+              "HIS"
+            ],
+            [
+              "270",
+              "ARG"
+            ],
+            [
+              "271",
+              "ILE"
+            ],
+            [
+              "272",
+              "PRO"
+            ],
+            [
+              "273",
+              "ILE"
+            ],
+            [
+              "274",
+              "SER"
+            ]
+          ]
+        },
+        "15": {
+          "n_ca": 58,
+          "ca_fit_rmsd_A": 0.5026082380209181,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.033836643828964,
+          "projected_C1_to_deposited_ND2_A": 2.743511564065766,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 4,
+          "native_density_at_sugar": {
+            "C1": 3.428703784942627,
+            "C2": 3.4941911697387695,
+            "C3": 3.045099973678589,
+            "C4": 3.006014585494995,
+            "C5": 2.7243857383728027,
+            "C6": 0.8279639482498169,
+            "C7": 1.6156989336013794,
+            "C8": 1.3619219064712524,
+            "N2": 2.1320149898529053,
+            "O3": 1.3571869134902954,
+            "O4": 2.267214059829712,
+            "O5": 3.011756420135498,
+            "O6": 0.4718615710735321,
+            "O7": 0.6359894275665283
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 2,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 23.96212161482658,
+              "min_heavy_to_any_of_blob_voxels_A": 23.96212161482658,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 3,
+              "covered_n": 14,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C5",
+                "C6",
+                "C7",
+                "C8",
+                "N2",
+                "O3",
+                "O4",
+                "O5",
+                "O6",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.2916107194746174,
+              "min_heavy_to_any_of_blob_voxels_A": 0.21885470780816355,
+              "best_blob_any_by_covered_atoms": [
+                3,
+                14
+              ]
+            }
+          }
+        }
+      },
+      "C": {
+        "10": {
+          "n_ca": 21,
+          "ca_fit_rmsd_A": 0.4261716914418993,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.1472784330017083,
+          "projected_C1_to_deposited_ND2_A": 2.89719316775223,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 4,
+          "native_density_at_sugar": {
+            "C1": 3.5795295238494873,
+            "C2": 3.4973716735839844,
+            "C3": 2.953660726547241,
+            "C4": 2.8124794960021973,
+            "C5": 2.7098610401153564,
+            "C6": 0.8058518171310425,
+            "C7": 1.6538366079330444,
+            "C8": 1.3031437397003174,
+            "N2": 2.274369478225708,
+            "O3": 1.2217727899551392,
+            "O4": 2.155780076980591,
+            "O5": 3.0225536823272705,
+            "O6": 0.3990909457206726,
+            "O7": 0.7079898118972778
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 4,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 24.09650529696283,
+              "min_heavy_to_any_of_blob_voxels_A": 24.09650529696283,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 6,
+              "covered_n": 14,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C5",
+                "C6",
+                "C7",
+                "C8",
+                "N2",
+                "O3",
+                "O4",
+                "O5",
+                "O6",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.23465174431016356,
+              "min_heavy_to_any_of_blob_voxels_A": 0.15930810261416337,
+              "best_blob_any_by_covered_atoms": [
+                6,
+                14
+              ]
+            }
+          }
+        },
+        "12": {
+          "n_ca": 36,
+          "ca_fit_rmsd_A": 0.48547545830080185,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.0459699930133755,
+          "projected_C1_to_deposited_ND2_A": 2.7667893514604605,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 4,
+          "native_density_at_sugar": {
+            "C1": 3.455280065536499,
+            "C2": 3.4947381019592285,
+            "C3": 3.0441701412200928,
+            "C4": 2.975604295730591,
+            "C5": 2.7068889141082764,
+            "C6": 0.8109139204025269,
+            "C7": 1.622892141342163,
+            "C8": 1.3435434103012085,
+            "N2": 2.1707873344421387,
+            "O3": 1.3372540473937988,
+            "O4": 2.250415802001953,
+            "O5": 3.015265941619873,
+            "O6": 0.45407721400260925,
+            "O7": 0.666660487651825
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 4,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 23.98425337844949,
+              "min_heavy_to_any_of_blob_voxels_A": 23.98425337844949,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 6,
+              "covered_n": 14,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C5",
+                "C6",
+                "C7",
+                "C8",
+                "N2",
+                "O3",
+                "O4",
+                "O5",
+                "O6",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.2703116111476867,
+              "min_heavy_to_any_of_blob_voxels_A": 0.1896394257856226,
+              "best_blob_any_by_covered_atoms": [
+                6,
+                14
+              ]
+            }
+          },
+          "rotation": [
+            [
+              0.08182646795678934,
+              -0.9966452243736793,
+              -0.001651022366574716
+            ],
+            [
+              -0.9965277455086583,
+              -0.08184218029471932,
+              0.015307186418080045
+            ],
+            [
+              -0.015390957512373134,
+              0.0003927565977995587,
+              -0.9998814750604733
+            ]
+          ],
+          "translation": [
+            326.45350880508926,
+            354.7081587866455,
+            325.4867535399068
+          ],
+          "aligned_atom_xyz": {
+            "C1": [
+              119.10771819545226,
+              149.78386858997305,
+              173.12145933924376
+            ],
+            "C2": [
+              119.4128551173635,
+              150.58163067335866,
+              171.83892430377736
+            ],
+            "C3": [
+              118.158177882122,
+              150.8843336568693,
+              171.0192567253405
+            ],
+            "C4": [
+              117.28442741782015,
+              149.6469011554547,
+              170.88920315724243
+            ],
+            "C5": [
+              116.93200123526387,
+              149.19320443526965,
+              172.30461690309278
+            ],
+            "C6": [
+              115.97964543187959,
+              148.02322237414054,
+              172.38282432215513
+            ],
+            "C7": [
+              121.19535704028178,
+              152.33858502639484,
+              171.7151652792993
+            ],
+            "C8": [
+              121.98776951792217,
+              151.48011987381716,
+              170.76151909381454
+            ],
+            "N2": [
+              120.02565184185104,
+              151.84446849648194,
+              172.16702765174352
+            ],
+            "O3": [
+              118.56384744597051,
+              151.36821559084848,
+              169.76905495005155
+            ],
+            "O4": [
+              116.1632661994939,
+              149.93748211006405,
+              170.0734763455343
+            ],
+            "O5": [
+              118.13023238487628,
+              148.79389901873438,
+              172.9180908605059
+            ],
+            "O6": [
+              116.36457587314436,
+              147.0469875698771,
+              171.44840569951728
+            ],
+            "O7": [
+              121.61645710964461,
+              153.4331512008869,
+              172.05615445983207
+            ]
+          },
+          "linked_source_ND2_xyz": [
+            120.27081532197664,
+            149.10893296424118,
+            173.63235362908136
+          ],
+          "source_channel_chain": "C",
+          "source_glycan_label_asym_id": "G",
+          "source_glycan_auth_seq_id": "1",
+          "paired_CA": [
+            [
+              "125",
+              "LEU"
+            ],
+            [
+              "165",
+              "LEU"
+            ],
+            [
+              "166",
+              "CYS"
+            ],
+            [
+              "167",
+              "GLN"
+            ],
+            [
+              "168",
+              "ARG"
+            ],
+            [
+              "169",
+              "TYR"
+            ],
+            [
+              "170",
+              "TYR"
+            ],
+            [
+              "188",
+              "VAL"
+            ],
+            [
+              "189",
+              "VAL"
+            ],
+            [
+              "190",
+              "THR"
+            ],
+            [
+              "191",
+              "ASP"
+            ],
+            [
+              "192",
+              "CYS"
+            ],
+            [
+              "223",
+              "LEU"
+            ],
+            [
+              "224",
+              "LYS"
+            ],
+            [
+              "225",
+              "PHE"
+            ],
+            [
+              "226",
+              "HIS"
+            ],
+            [
+              "227",
+              "LYS"
+            ],
+            [
+              "228",
+              "LEU"
+            ],
+            [
+              "229",
+              "VAL"
+            ],
+            [
+              "230",
+              "ASN"
+            ],
+            [
+              "231",
+              "VAL"
+            ],
+            [
+              "232",
+              "THR"
+            ],
+            [
+              "233",
+              "ILE"
+            ],
+            [
+              "260",
+              "ILE"
+            ],
+            [
+              "261",
+              "THR"
+            ],
+            [
+              "262",
+              "PHE"
+            ],
+            [
+              "263",
+              "ASP"
+            ],
+            [
+              "264",
+              "ASN"
+            ],
+            [
+              "265",
+              "LYS"
+            ],
+            [
+              "266",
+              "ALA"
+            ],
+            [
+              "267",
+              "HIS"
+            ],
+            [
+              "270",
+              "ARG"
+            ],
+            [
+              "271",
+              "ILE"
+            ],
+            [
+              "272",
+              "PRO"
+            ],
+            [
+              "273",
+              "ILE"
+            ],
+            [
+              "274",
+              "SER"
+            ]
+          ]
+        },
+        "15": {
+          "n_ca": 58,
+          "ca_fit_rmsd_A": 0.5028235425883842,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.031474841450607,
+          "projected_C1_to_deposited_ND2_A": 2.7427685783795894,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 4,
+          "native_density_at_sugar": {
+            "C1": 3.431356906890869,
+            "C2": 3.494422674179077,
+            "C3": 3.046201467514038,
+            "C4": 3.0019419193267822,
+            "C5": 2.7261154651641846,
+            "C6": 0.8289833664894104,
+            "C7": 1.6173067092895508,
+            "C8": 1.3591197729110718,
+            "N2": 2.136557102203369,
+            "O3": 1.3549611568450928,
+            "O4": 2.2660064697265625,
+            "O5": 3.0108981132507324,
+            "O6": 0.47109872102737427,
+            "O7": 0.6384772062301636
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 4,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 23.965218796958357,
+              "min_heavy_to_any_of_blob_voxels_A": 23.965218796958357,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 6,
+              "covered_n": 14,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C5",
+                "C6",
+                "C7",
+                "C8",
+                "N2",
+                "O3",
+                "O4",
+                "O5",
+                "O6",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.2913167551011613,
+              "min_heavy_to_any_of_blob_voxels_A": 0.21602772885840232,
+              "best_blob_any_by_covered_atoms": [
+                6,
+                14
+              ]
+            }
+          }
+        }
+      },
+      "D": {
+        "10": {
+          "n_ca": 21,
+          "ca_fit_rmsd_A": 0.42441160623690544,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.1443963021746173,
+          "projected_C1_to_deposited_ND2_A": 2.8970719781045973,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 4,
+          "native_density_at_sugar": {
+            "C1": 3.56916880607605,
+            "C2": 3.4965157508850098,
+            "C3": 2.9629924297332764,
+            "C4": 2.8250999450683594,
+            "C5": 2.711942434310913,
+            "C6": 0.8038392663002014,
+            "C7": 1.6495143175125122,
+            "C8": 1.3055886030197144,
+            "N2": 2.2698211669921875,
+            "O3": 1.2311733961105347,
+            "O4": 2.160365343093872,
+            "O5": 3.020622730255127,
+            "O6": 0.40188851952552795,
+            "O7": 0.70591801404953
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 6,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 24.08869879757519,
+              "min_heavy_to_any_of_blob_voxels_A": 24.08869879757519,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 1,
+              "covered_n": 14,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C5",
+                "C6",
+                "C7",
+                "C8",
+                "N2",
+                "O3",
+                "O4",
+                "O5",
+                "O6",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.23435779047235106,
+              "min_heavy_to_any_of_blob_voxels_A": 0.16430525316752403,
+              "best_blob_any_by_covered_atoms": [
+                1,
+                14
+              ]
+            }
+          }
+        },
+        "12": {
+          "n_ca": 36,
+          "ca_fit_rmsd_A": 0.48538386290830493,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.0447593089607103,
+          "projected_C1_to_deposited_ND2_A": 2.7670154749615787,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 4,
+          "native_density_at_sugar": {
+            "C1": 3.4454236030578613,
+            "C2": 3.4947891235351562,
+            "C3": 3.0476527214050293,
+            "C4": 2.987544298171997,
+            "C5": 2.710805892944336,
+            "C6": 0.8080384135246277,
+            "C7": 1.6198383569717407,
+            "C8": 1.3440015316009521,
+            "N2": 2.165149211883545,
+            "O3": 1.3472440242767334,
+            "O4": 2.2494869232177734,
+            "O5": 3.0114758014678955,
+            "O6": 0.45630189776420593,
+            "O7": 0.662442147731781
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 6,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 23.977432561338155,
+              "min_heavy_to_any_of_blob_voxels_A": 23.977432561338155,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 1,
+              "covered_n": 14,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C5",
+                "C6",
+                "C7",
+                "C8",
+                "N2",
+                "O3",
+                "O4",
+                "O5",
+                "O6",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.27743112555945176,
+              "min_heavy_to_any_of_blob_voxels_A": 0.20255199040826183,
+              "best_blob_any_by_covered_atoms": [
+                1,
+                14
+              ]
+            }
+          },
+          "rotation": [
+            [
+              0.08193156167180259,
+              -0.9965168718238917,
+              0.015535230038396571
+            ],
+            [
+              -0.9966379428144287,
+              -0.0819243216759315,
+              0.0011029327099078992
+            ],
+            [
+              0.00017362212906540098,
+              -0.015573364705958471,
+              -0.999878712728245
+            ]
+          ],
+          "translation": [
+            323.34098965616295,
+            357.55422772753707,
+            324.9237076584277
+          ],
+          "aligned_atom_xyz": {
+            "C1": [
+              150.21622697624906,
+              119.11815299247277,
+              173.12749037038577
+            ],
+            "C2": [
+              149.4202381172627,
+              119.42206282392075,
+              171.84446365565267
+            ],
+            "C3": [
+              149.11820343752223,
+              118.16622536026756,
+              171.02586954553513
+            ],
+            "C4": [
+              150.35670970261768,
+              117.29366707979108,
+              170.8976576954933
+            ],
+            "C5": [
+              150.8095593044422,
+              116.94255583624079,
+              172.3143761335677
+            ],
+            "C6": [
+              151.97950858273296,
+              115.99134163587411,
+              172.39440257449675
+            ],
+            "C7": [
+              147.6620996821101,
+              121.2053148381795,
+              171.72137224051178
+            ],
+            "C8": [
+              148.52193983667826,
+              121.99874749841806,
+              170.7700497282905
+            ],
+            "N2": [
+              148.15615821857443,
+              120.03471308072193,
+              172.1717428523239
+            ],
+            "O3": [
+              148.63506988152034,
+              118.57062271756683,
+              169.77533616154477
+            ],
+            "O4": [
+              150.06769656769177,
+              116.17241041063423,
+              170.08197032295922
+            ],
+            "O5": [
+              151.2064069220182,
+              118.14077432966229,
+              172.92785914918173
+            ],
+            "O6": [
+              152.95440434603253,
+              116.37399418379184,
+              171.45749901581388
+            ],
+            "O7": [
+              146.56738172777767,
+              121.62535720088374,
+              172.0606818542808
+            ]
+          },
+          "linked_source_ND2_xyz": [
+            150.88860230168018,
+            120.28323893374693,
+            173.63852478331378
+          ],
+          "source_channel_chain": "D",
+          "source_glycan_label_asym_id": "H",
+          "source_glycan_auth_seq_id": "1",
+          "paired_CA": [
+            [
+              "125",
+              "LEU"
+            ],
+            [
+              "165",
+              "LEU"
+            ],
+            [
+              "166",
+              "CYS"
+            ],
+            [
+              "167",
+              "GLN"
+            ],
+            [
+              "168",
+              "ARG"
+            ],
+            [
+              "169",
+              "TYR"
+            ],
+            [
+              "170",
+              "TYR"
+            ],
+            [
+              "188",
+              "VAL"
+            ],
+            [
+              "189",
+              "VAL"
+            ],
+            [
+              "190",
+              "THR"
+            ],
+            [
+              "191",
+              "ASP"
+            ],
+            [
+              "192",
+              "CYS"
+            ],
+            [
+              "223",
+              "LEU"
+            ],
+            [
+              "224",
+              "LYS"
+            ],
+            [
+              "225",
+              "PHE"
+            ],
+            [
+              "226",
+              "HIS"
+            ],
+            [
+              "227",
+              "LYS"
+            ],
+            [
+              "228",
+              "LEU"
+            ],
+            [
+              "229",
+              "VAL"
+            ],
+            [
+              "230",
+              "ASN"
+            ],
+            [
+              "231",
+              "VAL"
+            ],
+            [
+              "232",
+              "THR"
+            ],
+            [
+              "233",
+              "ILE"
+            ],
+            [
+              "260",
+              "ILE"
+            ],
+            [
+              "261",
+              "THR"
+            ],
+            [
+              "262",
+              "PHE"
+            ],
+            [
+              "263",
+              "ASP"
+            ],
+            [
+              "264",
+              "ASN"
+            ],
+            [
+              "265",
+              "LYS"
+            ],
+            [
+              "266",
+              "ALA"
+            ],
+            [
+              "267",
+              "HIS"
+            ],
+            [
+              "270",
+              "ARG"
+            ],
+            [
+              "271",
+              "ILE"
+            ],
+            [
+              "272",
+              "PRO"
+            ],
+            [
+              "273",
+              "ILE"
+            ],
+            [
+              "274",
+              "SER"
+            ]
+          ]
+        },
+        "15": {
+          "n_ca": 58,
+          "ca_fit_rmsd_A": 0.50581662358076,
+          "registration_center": "CA of corresponding Asn; all identical residue types with same author number, within radius around both CA centers. Ligand and side chains excluded from fit.",
+          "projected_ND2_offset_A": 2.0320119681597792,
+          "projected_C1_to_deposited_ND2_A": 2.7442369556787334,
+          "n_projected_sugar_at_least_2p5A_from_any_deposited_heavy_atom": 4,
+          "native_density_at_sugar": {
+            "C1": 3.4228062629699707,
+            "C2": 3.4934325218200684,
+            "C3": 3.0497827529907227,
+            "C4": 3.012359142303467,
+            "C5": 2.732680559158325,
+            "C6": 0.8309105038642883,
+            "C7": 1.6133724451065063,
+            "C8": 1.3584682941436768,
+            "N2": 2.131556749343872,
+            "O3": 1.3620764017105103,
+            "O4": 2.2651784420013428,
+            "O5": 3.008575677871704,
+            "O6": 0.47421199083328247,
+            "O7": 0.6339808106422424
+          },
+          "by_receptor": {
+            "gt": {
+              "neighbor_blob": 6,
+              "covered_n": 0,
+              "n_heavy": 14,
+              "covered_atom_names": [],
+              "C1_to_nearest_blob_center_A": 23.96027832790683,
+              "min_heavy_to_any_of_blob_voxels_A": 23.96027832790683,
+              "best_blob_any_by_covered_atoms": [
+                0,
+                0
+              ]
+            },
+            "ca2": {
+              "neighbor_blob": 1,
+              "covered_n": 14,
+              "n_heavy": 14,
+              "covered_atom_names": [
+                "C1",
+                "C2",
+                "C3",
+                "C4",
+                "C5",
+                "C6",
+                "C7",
+                "C8",
+                "N2",
+                "O3",
+                "O4",
+                "O5",
+                "O6",
+                "O7"
+              ],
+              "C1_to_nearest_blob_center_A": 0.2983972601452335,
+              "min_heavy_to_any_of_blob_voxels_A": 0.22853107911187845,
+              "best_blob_any_by_covered_atoms": [
+                1,
+                14
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

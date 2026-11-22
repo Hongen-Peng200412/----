@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-build-9u9v-r-401-b40-strict-ca2-archive-top1"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-Build.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

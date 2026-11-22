@@ -1,0 +1,78 @@
+{
+  "id": "findings-match-7wdb-a-907-a1l8m-match-only-pair-ca2-archive-match",
+  "title": "Refine — 用早版已知位点 — M｜7WDB · A907 · A1L8M",
+  "notes_zh": "早版 7WDB v1.2 在这个位点建为 7OC A907，后来的 7WDB v2.0 建为 A1L8M A907。7OC 为早版二酰甘油，A1L8M 为修订版二酰甘油。本次使用CryoAtom2 重建受体。查询中心取自早版 7OC A907 的已建配体。Match 对 2 个候选实际评分，原始分数为 7OC 10.125、A1L8M 10.1875，A1L8M 唯一排第一。中间两图以相同视角分别放大早版与后版的已建配体，蓝色配体来自后版坐标。本页的身份结论限于所列实际候选及其分数。",
+  "notes_en": "7WDB v1.2 models 7OC A907 at this site. The reference is A1L8M A907 in 7WDB v2.0. The experiment uses the CryoAtom2 receptor. The center comes from the early modeled ligand. Match uniquely selected A1L8M among 2 scored candidates (7OC, A1L8M). The two close-ups compare the early and later deposits in the same view.",
+  "case": "7WDB",
+  "site": "A907",
+  "condition": "match-only-pair-ca2",
+  "reference": "7WDB v2.0",
+  "outcome": "M",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/Match/7wdb/a-907-a1l8m-archive/earlier.png",
+    "画图/Chimera/BACKUP/Match/7wdb/a-907-a1l8m-archive/upper.png",
+    "画图/Chimera/BACKUP/Match/7wdb/a-907-a1l8m-archive/lower-reference.png",
+    "画图/Chimera/BACKUP/Match/7wdb/a-907-a1l8m-archive/later.png"
+  ],
+  "boxes": [
+    [
+      0.5151142224084042,
+      0.39363207847744375,
+      0.16123472509118297,
+      0.08129481937370564
+    ],
+    [
+      0.5151142224084042,
+      0.39363207847744375,
+      0.16123472509118297,
+      0.08129481937370564
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/7wdb/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7wdb/match-only-pair/ca2/attempts/489825-1Ki61dQ1/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7wdb/match-only-pair/ca2/attempts/489825-1Ki61dQ1/density_only-106/nxu/7wdb/0.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7wdb/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7wdb/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7wdb/experiment.map.gz"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Match/7wdb/a-907-a1l8m-archive/earlier.cxs",
+    "画图/Chimera/BACKUP/Match/7wdb/a-907-a1l8m-archive/upper.cxs",
+    "画图/Chimera/BACKUP/Match/7wdb/a-907-a1l8m-archive/lower-reference.cxs",
+    "画图/Chimera/BACKUP/Match/7wdb/a-907-a1l8m-archive/later.cxs",
+    "画图/Chimera/BACKUP/Match/7wdb/initial.cxs"
+  ],
+  "panel_labels": [
+    "7WDB v1.2",
+    "",
+    "",
+    "7WDB v2.0"
+  ],
+  "top_scope": null,
+  "sdf_index": null,
+  "site_id": "7wdb-A-907-A1L8M",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Match/findings-match-7wdb-a-907-a1l8m-match-build-pair-gt-archive-top5/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-7wdb-a-907-a1l8m-match-build-pair-gt-archive-top5/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-7wdb-a-907-a1l8m-match-only-pair-ca2-archive-match/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-7wdb-a-907-a1l8m-match-build-pair-gt-archive-top5/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Match/findings-match-7wdb-a-907-a1l8m-match-build-pair-gt-archive-top5/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/7wdb/results/match-only-pair/ca2.json",
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照",
+  "native_inputs": {
+    "derived": [],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Match/7wdb/initial.cxs"
+  },
+  "early_ccd": "7OC",
+  "reference_ccd": "A1L8M",
+  "native_reopening": "画图/画图代码/BACKUP/Match/findings-match-7wdb-a-907-a1l8m-match-only-pair-ca2-archive-match/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Match/findings-match-7wdb-a-907-a1l8m-match-build-pair-gt-archive-top5/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'"
+}

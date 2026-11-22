@@ -1,0 +1,12 @@
+# 6ffc-A-703-CLR 的四幅原生视图
+
+6FFC v1.3 的早期公开坐标在此处缺少胆固醇（CLR），6HIJ v1.2 在 A 链 703 处列出这一份配体。LigandSeek 用从早版坐标取出的去配体受体搜索 EMD-4256 全图（3.56 Å）。与该实例配对的区域编号为 5，在全图排第 6，首次进入 100% 检查预算。区域中被参考实例覆盖的体素占 91.2%，参考实例中被区域覆盖的体素占 58.1%，两者均达到 30%。该区域低于 Find 默认前景阈值，在按排名扩查候选时找到。Match 在此预测区域比较候选并选出 CLR，各候选得分（由高到低）为 CLR 3.20312, PEE 2.51562, BWQ 1.5625。首选与后版的化学骨架一致。中下图青绿色显示模型首选姿态。按完整配体的对称等价重原子在地图坐标系内比较，RMSD 为 1.131 Å，低于 2 Å。选图只依据原始排名和 RMSD。Build 的位点来自这次全图搜索的预测区域中心，进入 Build 的身份为实际匹配结果 CLR。在 8 个手性中心中，有 5 个与晚版参照相反（C3, C13, C14, C17, C20）。
+
+| 画面 | 原生会话 | 导出图 |
+|---|---|---|
+| 早版全景 | [打开会话](<../../../../../Chimera/BACKUP/Find/6ffc/gt/early.cxs>) | [导出图](<../../../../../Chimera/BACKUP/Find/6ffc/gt/early.png>) |
+| 早版定位框的放大 | [打开会话](<../../../../../Chimera/BACKUP/Find/6ffc/gt/A703/early.cxs>) | [导出图](<../../../../../Chimera/BACKUP/Find/6ffc/gt/A703/early.png>) |
+| 后版位点与实际预测 | [打开会话](<../../../../../Chimera/BACKUP/Find/6ffc/gt/A703/strict-gt-pose1.cxs>) | [导出图](<../../../../../Chimera/BACKUP/Find/6ffc/gt/A703/strict-gt-pose1.png>) |
+| 后版全景 | [打开会话](<../../../../../Chimera/BACKUP/Find/6ffc/gt/late.cxs>) | [导出图](<../../../../../Chimera/BACKUP/Find/6ffc/gt/late.png>) |
+
+[输入、显示命令和相机](../native.json) · [从原件复现](../README.md) · [实验来源](../trace.md)

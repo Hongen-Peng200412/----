@@ -1,0 +1,39 @@
+{
+  "id": "findings-x-7x7y-upper-z-strict-gt",
+  "title": "X — 与独立核苷酸口袋重合 | 7X7Y · Z 链核苷酸口袋 · 整图 GT",
+  "notes_zh": "本页考察 7X7Y 的Z 链核苷酸口袋。LigandSeek 用早版去配体受体（GT）搜索整张图。本位点来自运行后的对称位点检查。图中蓝色原子为独立结构 7X3J 的 ATP，以口袋周围 12 Å 的蛋白 Cα 配准至 7X7Y。绿色为全图第 11 位预测区域。交集占预测体素的 56.4%、占参照体素的 77.8%。两个样品的制备不同，16 个位置共用一张 7X7Y 重建；这些数据定位了核苷酸口袋，无法从该比较确定核苷酸种类。",
+  "notes_en": "7X7Y, chain Z nucleotide pocket. STRICT-GT. The region at map-wide rank 11 overlaps locally registered ATP from the separate ATP–AlFx reconstruction 7X3J. Prediction/reference coverage is 56.4%/77.8%. All 16 sites share a reconstruction. Nucleotide identity remains open.",
+  "case": "7X7Y",
+  "site": "chain Z nucleotide pocket",
+  "condition": "strict-gt",
+  "reference": "7X3J ATP; independent ATP–AlFx preparation",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/7X7Y/findings-x-7x7y-upper-z-strict-gt/view.png"
+  ],
+  "panel_labels": [
+    "Find region (green), density (grey) and reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/7X7Y/findings-x-7x7y-upper-z-strict-gt/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/7x7y/scientific_analysis/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7x7y/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/predictions/find/inputs/density/7x7y/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/predictions/match.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-7x7y-author-gtp-p1-strict-ca2/frozen_records/posthoc_symmetry.json",
+    "画图/画图代码/BACKUP/X/findings-x-7x7y-author-gtp-p1-strict-ca2/frozen_records/posthoc_symmetry.md"
+  ],
+  "find_rank": 11,
+  "science_recipe": "scene.json",
+  "display_site_zh": "Z 链核苷酸口袋"
+}

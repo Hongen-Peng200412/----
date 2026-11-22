@@ -1,0 +1,22 @@
+hide models
+hide atoms
+hide cartoons
+hide pseudobonds
+show #81 models
+cartoon #81
+show #81 cartoons
+color #81 #acb9bf target c
+transparency #81 55 target c
+show (#81/R:601 & ~H) atoms
+style #81/R:601 stick
+size #81/R:601 stickRadius 0.24
+color #81/R:601 #447db8
+windowsize 720 850
+view matrix camera 0.989911987,0.009201450,0.141384548,206.257694359,0.110326677,-0.676153159,-0.728453794,-280.166504146,0.088894777,0.736703630,-0.670347283,-228.990874782
+zoom pixelSize 0.132896326
+clip off
+wait 2
+cd "../../../../.."
+cd "Chimera/BACKUP/Build/8wjx/r-601-adp-archive"
+save "later.png" supersample 2
+save "later.cxs" includeMaps true

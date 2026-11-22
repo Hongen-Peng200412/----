@@ -1,0 +1,38 @@
+{
+  "id": "findings-x-7bxu-a-pi3p-strict-gt",
+  "title": "X — 与独立磷脂酰肌醇口袋重合 | 7BXU · A 链 PI3P 参照口袋 · 整图 GT",
+  "notes_zh": "本页考察 7BXU 的A 链 PI3P 参照口袋。LigandSeek 用早版去配体受体（GT）搜索整张图。把独立样品 7JM7 的受体与对应链局部配准，蓝色为随受体转移的 PI3P，绿色为区域 4。参照质心距配准标记 1.79 Å。本次 Match 从 ADP 与 ATP 中选出 ADP。这种比较支持口袋位置；脂质位点的候选集合缺少对应脂质，核苷酸种类也缺少本样品独立确认。",
+  "notes_en": "7BXU, A PI3P pocket. STRICT-GT. Locally transferred PI3P from 7JM7 supports the position of region 4. Match selected ADP from ADP and ATP. The limited candidate set and different preparation preclude a chemical assignment.",
+  "case": "7BXU",
+  "site": "A PI3P pocket",
+  "condition": "strict-gt",
+  "reference": "7JM7 0J1906; independent reconstruction",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/7BXU/findings-x-7bxu-a-pi3p-strict-gt/view.png"
+  ],
+  "panel_labels": [
+    "Find region (green), density (grey) and reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/7BXU/findings-x-7bxu-a-pi3p-strict-gt/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/7bxu/scientific_analysis/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7bxu/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/predictions/find/inputs/density/7bxu/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bxu/strict/gt/attempts/489825-Jtr4aLlL/predictions/match.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-7bxu-a-adp-pose-p1-strict-gt/frozen_records/cross_sample_regions.json",
+    "画图/画图代码/BACKUP/X/findings-x-7bxu-a-adp-pose-p1-strict-gt/frozen_records/科学分析.md"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "A 链 PI3P 参照口袋"
+}

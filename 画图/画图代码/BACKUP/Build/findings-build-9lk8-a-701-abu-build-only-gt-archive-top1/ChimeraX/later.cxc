@@ -1,0 +1,22 @@
+hide models
+hide atoms
+hide cartoons
+hide pseudobonds
+show #81 models
+cartoon #81
+show #81 cartoons
+color #81 #acb9bf target c
+transparency #81 55 target c
+show (#81/A:701 & ~H) atoms
+style #81/A:701 stick
+size #81/A:701 stickRadius 0.24
+color #81/A:701 #447db8
+windowsize 720 850
+view matrix camera -0.455088983,-0.423460096,0.783310644,543.226912307,0.680345138,0.402176989,0.612686023,446.507840553,-0.574477598,0.811748247,0.105072700,167.221563954
+zoom pixelSize 0.104514484
+clip off
+wait 2
+cd "../../../../.."
+cd "Chimera/BACKUP/Build/9lk8/a-701-abu-archive"
+save "later.png" supersample 2
+save "later.cxs" includeMaps true

@@ -1,0 +1,8 @@
+open "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8wjx/old.cif" id #80
+open "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8wjx/reference.cif" id #81
+camera ortho
+set bgColor white
+lighting soft
+lighting depthCue false
+set silhouettes false
+graphics quality atomTriangles 80 bondSides 16

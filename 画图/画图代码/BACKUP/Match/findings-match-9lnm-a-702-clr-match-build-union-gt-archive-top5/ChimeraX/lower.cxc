@@ -1,0 +1,29 @@
+open "材料/selected.sdf" id #90
+hide models
+hide atoms
+hide cartoons
+hide pseudobonds
+show #81 models
+cartoon #81
+show #81 cartoons
+color #81 #acb9bf target c
+transparency #81 55 target c
+show (#81/A:702 & ~H) atoms
+style #81/A:702 stick
+size #81/A:702 stickRadius 0.24
+color #81/A:702 #447db8
+show #90 models
+show (#90 & ~H) atoms
+style #90 stick
+size #90 stickRadius 0.24
+color #90 #228875
+windowsize 840 500
+view matrix camera 0.664685360,-0.281395863,0.692105296,502.883786171,0.208668798,0.959416400,0.189677368,230.821551842,-0.717391598,0.018345011,0.696428571,485.382353372
+zoom pixelSize 0.030162969
+clip off
+wait 2
+cd "../../../../.."
+cd "Chimera/BACKUP/Match/9lnm/a-702-clr-archive/findings-match-9lnm-a-702-clr-match-build-union-gt-archive-top5"
+save "lower.png" supersample 2
+save "lower.cxs" includeMaps true
+close #90

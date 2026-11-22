@@ -1,0 +1,78 @@
+{
+  "id": "findings-match-9lnm-a-702-clr-match-only-union-gt-archive-match",
+  "title": "Refine — 用早版已知受体与位点 — M｜9LNM · A702 · CLR",
+  "notes_zh": "早版 9LNM v1.0 在这个位点建为 Y01 A702，后来的 9LNM v2.0 建为 CLR A702。Y01 为胆固醇半琥珀酸酯，CLR 为胆固醇。本次使用早版人工受体。查询中心取自早版 Y01 A702 的已建配体。Match 对 3 个候选实际评分，原始分数为 ABU -0.117188、CLR 4.75、Y01 4.5625，CLR 唯一排第一。中间两图以相同视角分别放大早版与后版的已建配体，蓝色配体来自后版坐标。本页的身份结论限于所列实际候选及其分数。",
+  "notes_en": "9LNM v1.0 models Y01 A702 at this site. The reference is CLR A702 in 9LNM v2.0. The experiment uses the early deposited receptor. The center comes from the early modeled ligand. Match uniquely selected CLR among 3 scored candidates (ABU, CLR, Y01). The two close-ups compare the early and later deposits in the same view.",
+  "case": "9LNM",
+  "site": "A702",
+  "condition": "match-only-union-gt",
+  "reference": "9LNM v2.0",
+  "outcome": "M",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/Match/9lnm/a-702-clr-archive/earlier.png",
+    "画图/Chimera/BACKUP/Match/9lnm/a-702-clr-archive/upper.png",
+    "画图/Chimera/BACKUP/Match/9lnm/a-702-clr-archive/lower-reference.png",
+    "画图/Chimera/BACKUP/Match/9lnm/a-702-clr-archive/later.png"
+  ],
+  "boxes": [
+    [
+      0.5468596256256651,
+      0.31180368737868025,
+      0.2852987531477711,
+      0.14384811083080895
+    ],
+    [
+      0.5468596256256651,
+      0.31180368737868025,
+      0.2852987531477711,
+      0.14384811083080895
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/9lnm/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/9lnm/match-only-union/gt/attempts/489825-01/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/9lnm/match-only-union/gt/attempts/489825-01/density_only-106/nxu/9lnm/0.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lnm/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lnm/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lnm/experiment.map.gz"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Match/9lnm/a-702-clr-archive/earlier.cxs",
+    "画图/Chimera/BACKUP/Match/9lnm/a-702-clr-archive/upper.cxs",
+    "画图/Chimera/BACKUP/Match/9lnm/a-702-clr-archive/lower-reference.cxs",
+    "画图/Chimera/BACKUP/Match/9lnm/a-702-clr-archive/later.cxs",
+    "画图/Chimera/BACKUP/Match/9lnm/initial.cxs"
+  ],
+  "panel_labels": [
+    "9LNM v1.0",
+    "",
+    "",
+    "9LNM v2.0"
+  ],
+  "top_scope": null,
+  "sdf_index": null,
+  "site_id": "9lnm-A-702-CLR",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Match/findings-match-9lnm-a-702-clr-match-build-union-gt-archive-top5/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-9lnm-a-702-clr-match-build-union-gt-archive-top5/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-9lnm-a-702-clr-match-only-union-gt-archive-match/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-9lnm-a-702-clr-match-build-union-gt-archive-top5/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Match/findings-match-9lnm-a-702-clr-match-build-union-gt-archive-top5/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/9lnm/补充实验/原件/match-only-union-gt/result.json",
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照",
+  "native_inputs": {
+    "derived": [],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Match/9lnm/initial.cxs"
+  },
+  "early_ccd": "Y01",
+  "reference_ccd": "CLR",
+  "native_reopening": "画图/画图代码/BACKUP/Match/findings-match-9lnm-a-702-clr-match-only-union-gt-archive-match/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Match/findings-match-9lnm-a-702-clr-match-build-union-gt-archive-top5/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'"
+}

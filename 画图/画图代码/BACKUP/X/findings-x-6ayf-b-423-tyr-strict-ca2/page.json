@@ -1,0 +1,39 @@
+{
+  "id": "findings-x-6ayf-b-423-tyr-strict-ca2",
+  "title": "X — 定位 ML-SA1 候选口袋 | 6AYF · B 链 Tyr423 口袋 · 整图 CA2",
+  "notes_zh": "本页考察 6AYF 的B 链 Tyr423 口袋。LigandSeek 用 CryoAtom2 受体（CA2）搜索整张图。图中绿色区域 1 覆盖 49/49 个按文献侧链、蛋白排除范围及原图等值定义的体素。Match 给 AQV 最高分。同源 5WJ9 的 ML-SA1 为结构参照。该样品是否含该化合物及配体的具体构象仍无独立真值。四个亚基来自同一张图。 橙色标出沉积受体的参照侧链。",
+  "notes_en": "6AYF, B-423-TYR. STRICT-CA2. Region 1 covers 49/49 experimental grid points defined using the published pocket and density. Match ranks AQV first. The pocket position has support, while molecular identity and pose remain unresolved.",
+  "case": "6AYF",
+  "site": "B-423-TYR",
+  "condition": "strict-ca2",
+  "reference": "TRPML1 Tyr423 pocket; homologous 5WJ9 ML-SA1",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/6AYF/findings-x-6ayf-b-423-tyr-strict-ca2/view.png"
+  ],
+  "panel_labels": [
+    "Find region (green), density (grey) and pocket residues"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/6AYF/findings-x-6ayf-b-423-tyr-strict-ca2/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/6ayf/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6ayf/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/ca2/attempts/487453-btN6lQ8d/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/ca2/attempts/487453-btN6lQ8d/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/ca2/attempts/487453-btN6lQ8d/predictions/find/inputs/density/6ayf/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/ca2/attempts/487453-btN6lQ8d/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6ayf/old.cif"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-6ayf-a-423-tyr-strict-ca2/frozen_records/正式口袋体素证据.json",
+    "画图/画图代码/BACKUP/X/findings-x-6ayf-a-423-tyr-strict-ca2/frozen_records/严格整图与文献口袋.md"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "B 链 Tyr423 口袋"
+}

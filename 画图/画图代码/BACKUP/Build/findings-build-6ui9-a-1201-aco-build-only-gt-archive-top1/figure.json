@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-build-6ui9-a-1201-aco-build-only-gt-archive-top1"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-Build.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

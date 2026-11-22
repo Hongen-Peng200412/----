@@ -1,0 +1,74 @@
+{
+  "id": "findings-find-5jzc-e-600-anp-strict-gt-blob",
+  "title": "Refine — 用早版受体全图 — F｜5JZC · E600 · ATP 类似物 ANP",
+  "case": "5JZC",
+  "site": "5jzc-E-600-ANP",
+  "condition": "strict-gt",
+  "reference": "5NP7 v1.5",
+  "outcome": "F",
+  "rank": null,
+  "rmsd": null,
+  "notes_zh": "5JZC v1.2 的早期公开坐标在此处缺少ATP 类似物 ANP（ANP），5NP7 v1.5 在 E 链 600 处列出这一份配体。LigandSeek 用从早版坐标取出的去配体受体搜索 EMD-8183 全图（4.2 Å）。与该实例配对的区域编号为 4，在全图排第 5，首次进入 100% 检查预算。区域中被参考实例覆盖的体素占 47.2%，参考实例中被区域覆盖的体素占 31.8%，两者均达到 30%。该区域通过 Find 的默认前景阈值。匹配集合只包含 ANP，身份由这个单候选集合限定。中下图青绿色表面为这一预测区域的完整体素掩码，蓝色为后版沉积配体。该页展示模型找回的位置。",
+  "notes_en": "The early public model 5JZC v1.2 lacks the copy of ATP analogue ANP (ANP) deposited in 5NP7 v1.5 at chain E, residue 600. LigandSeek searched the whole EMD-8183 map (4.2 Å) using the ligand-stripped early receptor. Region 4 ranked 5 and was first included at the 100% inspection budget. The reference covered 47.2% of the region, and the region covered 31.8% of the reference, meeting the 30% threshold in each direction. The region passed the default Find foreground threshold. The candidate set contained only ANP, fixing the chemical identity. In the lower inset, the teal surface shows the complete voxel mask of the detected region against the later ligand in blue. The spatial prediction displayed here is localization.",
+  "panel_labels": [
+    "5JZC v1.2",
+    "",
+    "",
+    "5NP7 v1.5"
+  ],
+  "panels": [
+    "画图/Chimera/BACKUP/Find/5jzc/gt/early.png",
+    "画图/Chimera/BACKUP/Find/5jzc/gt/E600/early.png",
+    "画图/Chimera/BACKUP/Find/5jzc/gt/E600/strict-gt-blob.png",
+    "画图/Chimera/BACKUP/Find/5jzc/gt/late.png"
+  ],
+  "boxes": [
+    [
+      0.42749890368948945,
+      0.16329109958931462,
+      0.2468291351123876,
+      0.12445166476254838
+    ],
+    [
+      0.42749890368948945,
+      0.16329109958931462,
+      0.2468291351123876,
+      0.12445166476254838
+    ]
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Find/5jzc/gt/early.cxs",
+    "画图/Chimera/BACKUP/Find/5jzc/gt/E600/early.cxs",
+    "画图/Chimera/BACKUP/Find/5jzc/gt/E600/strict-gt-blob.cxs",
+    "画图/Chimera/BACKUP/Find/5jzc/gt/late.cxs"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/provenance.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions/find.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/prepared/sim.npy",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions/find/inputs/density/5jzc/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions/run.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions/match.json"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/5jzc/trace.md",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/5jzc/trace.md"
+  ],
+  "sdf_index": null,
+  "find_blob": 4,
+  "find_rank": 5,
+  "coverage": [
+    0.4719626168224299,
+    0.31761006289308175
+  ],
+  "default_selected": true,
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  Find 预测区域"
+}

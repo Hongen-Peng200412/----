@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-find-6za9-k-302-lhg-find-build-ca2-blob"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-Find.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

@@ -1,0 +1,23 @@
+# X — 同图 ADP 替代解释 | 8DAR · A 链 901 位核苷酸 · 整图 GT
+
+本页考察 8DAR 的A 链 901 位核苷酸。LigandSeek 用早版去配体受体（GT）搜索整张图。原沉积在这里建为 ATP。蓝色为 EMERALD-ID 针对本位点在同图提出的 ADP。在 ADP、ATP 同时参加匹配时，ADP 以 1.488 分优势排首。同图的另一组 902 口袋在原沉积中是 ADP，提供内部对照。901 与 902 不能混为一次独立验证。
+
+8DAR, A901 nucleotide. STRICT-GT. ADP ranks above ATP by 1.488 raw score units. The published computational alternative is available for chain A only. Repeated pockets and the same map do not independently establish chemical occupancy.
+
+## 重建科学图版
+
+在本目录运行以下命令。`重建输出/view.png` 是本页的原生图，`view.cxs` 是可编辑的会话。
+
+```powershell
+python -B "../findings-x-5wj9-a179-strict-ca2/native_tools/rebuild.py" . "重建输出"
+```
+
+[科学记录与原件](<trace.md>) · [生产声明](<scene.json>) · [原生会话](<../../../../Chimera/BACKUP/X/8DAR/findings-x-8dar-a901-identity-strict-gt/view.cxs>) · [出版图像](<../../../../Chimera/BACKUP/X/8DAR/findings-x-8dar-a901-identity-strict-gt/view.png>)
+
+## 生成候选 PPT
+
+从论文根目录执行下列命令，可依据该页的原生视图、图注和批注得到独立页。[本册目录与发布命令](../README.md)
+
+```powershell
+D:/Anaconda/python.exe -X utf8 -B TOOLS/figure_runner/run.py --figure findings-x-8dar-a901-identity-strict-gt
+```

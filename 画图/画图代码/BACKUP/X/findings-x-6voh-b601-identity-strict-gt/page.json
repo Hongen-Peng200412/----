@@ -1,0 +1,39 @@
+{
+  "id": "findings-x-6voh-b601-identity-strict-gt",
+  "title": "X — 同一重建的另一口袋也优先选择 ADP | 6VOH · B 链 601 位核苷酸 · 整图 GT",
+  "notes_zh": "本页考察 6VOH 的B 链 601 位核苷酸。LigandSeek 用早版去配体受体（GT）搜索整张图。原沉积在这里建为 ATP。蓝色为这个拷贝的沉积 ATP。作者替代坐标仅针对 A 链，本页用于比较同重建中的另一个口袋。在 ADP、ATP 同时参加匹配时，ADP 以 1.676 分优势排首。同批颗粒的聚焦重建 6VOI 沉积 ATP，这个结果允许部分占有和不同磷酸状态。",
+  "notes_en": "6VOH, B601 nucleotide. STRICT-GT. ADP ranks above ATP by 1.676 raw score units. The published computational alternative is available for chain A only. Repeated pockets and the same map do not independently establish chemical occupancy.",
+  "case": "6VOH",
+  "site": "B601 nucleotide",
+  "condition": "strict-gt",
+  "reference": "EMERALD-ID same-map alternative at chain A; deposited ATP",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/6VOH/findings-x-6voh-b601-identity-strict-gt/view.png"
+  ],
+  "panel_labels": [
+    "Find region (green), density (grey) and reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/6VOH/findings-x-6voh-b601-identity-strict-gt/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/6voh/scientific_analysis/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6voh/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/gt/attempts/487453-eludUGXt/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/gt/attempts/487453-eludUGXt/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/gt/attempts/487453-eludUGXt/predictions/find/inputs/density/6voh/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/gt/attempts/487453-eludUGXt/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6voh/external_reference.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-6voh-a601-identity-match-only-gt/frozen_records/identity_comparison.json"
+  ],
+  "find_rank": 3,
+  "science_recipe": "scene.json",
+  "display_site_zh": "B 链 601 位核苷酸"
+}

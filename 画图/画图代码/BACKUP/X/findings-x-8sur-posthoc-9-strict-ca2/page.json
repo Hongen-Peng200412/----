@@ -1,0 +1,40 @@
+{
+  "id": "findings-x-8sur-posthoc-9-strict-ca2",
+  "title": "X — 与其他结构的磷脂位置重合 | 8SUR · 外部结构 A1003 磷脂的另一条尾链 · 整图 CA2",
+  "notes_zh": "本页考察 8SUR 的外部结构 A1003 磷脂的另一条尾链。LigandSeek 用 CryoAtom2 受体（CA2）搜索整张图。检查登记配体以外的区域时，区域 9 与按邻近蛋白配准的 6QP6 的 A 链 1003 位 P1O 相邻。排除蛋白附近的体素后，原图两半之间的密度相关为 0.859。蓝色是参照坐标，绿色是这一条件的正式区域。这条酰基链与同一外部磷脂的相邻区域属于同一分子，不能把每个掩膜计为一份脂质。",
+  "notes_en": "8SUR, A1003 lipid tail. STRICT-CA2. Post-hoc region 9 overlaps protein-registered comparison coordinates from 6QP6 chain A residue 1003 (P1O). The half-map correlation outside the protein is 0.859. This tests spatial recurrence and does not chemically identify every feature.",
+  "case": "8SUR",
+  "site": "A1003 lipid tail",
+  "condition": "strict-ca2",
+  "reference": "6QP6 chain A residue 1003 (P1O)",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/8SUR/findings-x-8sur-posthoc-9-strict-ca2/view.png"
+  ],
+  "panel_labels": [
+    "Find region (green), density (grey) and reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/8SUR/findings-x-8sur-posthoc-9-strict-ca2/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/8sur/posthoc_foreground_20261122/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8sur/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/ca2/attempts/487453-IxNuZ2Q5/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/ca2/attempts/487453-IxNuZ2Q5/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/ca2/attempts/487453-IxNuZ2Q5/predictions/find/inputs/density/8sur/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/ca2/attempts/487453-IxNuZ2Q5/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/ca2/attempts/487453-IxNuZ2Q5/evaluation/reference.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/ca2/attempts/487453-IxNuZ2Q5/evaluation/accounting.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-8sur-posthoc-10-strict-ca2/frozen_records/事后位点原图与独立结构.json",
+    "画图/画图代码/BACKUP/X/findings-x-8sur-posthoc-10-strict-ca2/frozen_records/事后位点科学补充.md"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "外部结构 A1003 磷脂的另一条尾链"
+}

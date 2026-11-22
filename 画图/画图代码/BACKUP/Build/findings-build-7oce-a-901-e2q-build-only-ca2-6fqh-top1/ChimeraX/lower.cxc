@@ -1,0 +1,29 @@
+open "材料/selected.sdf" id #90
+hide models
+hide atoms
+hide cartoons
+hide pseudobonds
+show #81 models
+cartoon #81
+show #81 cartoons
+color #81 #acb9bf target c
+transparency #81 55 target c
+show (#81/A:301 & ~H) atoms
+style #81/A:301 stick
+size #81/A:301 stickRadius 0.24
+color #81/A:301 #447db8
+show #90 models
+show (#90 & ~H) atoms
+style #90 stick
+size #90 stickRadius 0.24
+color #90 #228875
+windowsize 840 500
+view matrix camera 0.089778610,0.899028000,-0.428588910,-42.594385529,0.227231090,0.400487350,0.887680070,641.193456852,0.969693680,-0.177083400,-0.168331910,117.148428925
+zoom pixelSize 0.022156299
+clip off
+wait 2
+cd "../../../../.."
+cd "Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top1"
+save "lower.png" supersample 2
+save "lower.cxs" includeMaps true
+close #90

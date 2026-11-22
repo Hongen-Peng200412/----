@@ -1,0 +1,40 @@
+{
+  "id": "findings-x-6voh-supplement-a601-identity-find-match-build-ca2",
+  "title": "X — 同图 ADP 替代解释 | 6VOH · A 链 601 位核苷酸 · 整图 F+M+B CA2",
+  "notes_zh": "本页考察 6VOH 的A 链 601 位核苷酸。实验以CryoAtom2 受体（CA2）从整图先找位置，再选身份和建模。完整运行从全图找回该位点并选出与 EMERALD-ID 同图解释一致的身份。首选姿态距作者参照 4.068 Å，原排名前五中最近也为 3.947 Å。空间定位和候选选择可讨论；姿态未达 3 Å 门槛。同批颗粒的聚焦重建 6VOI 沉积 ATP，这个结果允许部分占有和不同磷酸状态。",
+  "notes_en": "6VOH, A601 nucleotide. FIND-MATCH-BUILD-CA2. The full run selects the published alternative but its ranked poses do not reach the 3 Å cutoff.",
+  "case": "6VOH",
+  "site": "A601 nucleotide",
+  "condition": "find-match-build-ca2",
+  "reference": "Same-map author ADP",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/6VOH/findings-x-6voh-supplement-a601-identity-find-match-build-ca2/view.png"
+  ],
+  "panel_labels": [
+    "Find region (green), density (grey) and reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/6VOH/findings-x-6voh-supplement-a601-identity-find-match-build-ca2/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/6voh/scientific_analysis/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6voh/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/ca2/attempts/487453-CEmzPw6I/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/ca2/attempts/487453-CEmzPw6I/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/ca2/attempts/487453-CEmzPw6I/predictions/find/inputs/density/6voh/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/ca2/attempts/487453-CEmzPw6I/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/find-match-build/ca2/attempts/489825-01/predictions/build/4/scientific_input.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/find-match-build/ca2/attempts/489825-01/predictions/build/4/ranking.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/find-match-build/ca2/attempts/489825-01/predictions/build/4/poses.sdf"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-6voh-a601-identity-match-only-gt/frozen_records/补充实验/原件/find-match-build-ca2/位点与姿态.json"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "A 链 601 位核苷酸"
+}

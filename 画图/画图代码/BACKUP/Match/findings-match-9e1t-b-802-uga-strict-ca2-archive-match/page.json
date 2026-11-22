@@ -1,0 +1,92 @@
+{
+  "id": "findings-match-9e1t-b-802-uga-strict-ca2-archive-match",
+  "title": "De novo — 用CA2 — F+M｜9E1T · B802 · UGA",
+  "notes_zh": "早版 9E1T v1.1 在这个位点建为 UDP B802，后来的 9E1T v2.0 建为 UGA B802。UDP 为尿苷二磷酸，UGA 为尿苷二磷酸葡萄糖醛酸。本次使用CryoAtom2 重建受体。先搜索整张电镜图。与该实例配对的区域编号为 0，考察顺位第 1，区域与配体的双向覆盖分别为 65.3% 和 81.0%。后续步骤使用该预测区域的中心。Match 对 2 个候选实际评分，原始分数为 UDP 3.5625、UGA 4.21875，UGA 唯一排第一。下方蓝色是后版坐标，绿色体积是实际 Find 预测区域。本页的身份结论限于所列实际候选及其分数。按全体沉积实例（4 份）折算，这个区域首次进入 100% 的检查预算。该区域通过了 Find 的默认前景阈值。",
+  "notes_en": "9E1T v1.1 models UDP B802 at this site. The reference is UGA B802 in 9E1T v2.0. The experiment uses the CryoAtom2 receptor. Whole-map region 0 ranked 1; region and occurrence coverage were 65.3% and 81.0%. The site is the predicted region center. Match uniquely selected UGA among 2 scored candidates (UDP, UGA). The lower panel overlays the actual Find region on the reference ligand. Using all 4 deposited instances as the budget denominator, this region first falls within the 100% inspection budget. It passes the default Find foreground threshold.",
+  "case": "9E1T",
+  "site": "B802",
+  "condition": "strict-ca2",
+  "reference": "9E1T v2.0",
+  "outcome": "F+M",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/earlier.png",
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/upper.png",
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/findings-match-9e1t-b-802-uga-strict-ca2-archive-match/lower.png",
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/later.png"
+  ],
+  "boxes": [
+    [
+      0.519686540775471,
+      0.35649308535601015,
+      0.19620942255831175,
+      0.09892912061763615
+    ],
+    [
+      0.519686540775471,
+      0.35649308535601015,
+      0.19620942255831175,
+      0.09892912061763615
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/9e1t/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-rDc62wxC/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/predictions/find/inputs/density/9e1t/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9e1t/experiment.map.gz"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/earlier.cxs",
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/upper.cxs",
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/findings-match-9e1t-b-802-uga-strict-ca2-archive-match/lower.cxs",
+    "画图/Chimera/BACKUP/Match/9e1t/b-802-uga-archive/later.cxs",
+    "画图/Chimera/BACKUP/Match/9e1t/initial.cxs"
+  ],
+  "panel_labels": [
+    "9E1T v1.1",
+    "",
+    "",
+    "9E1T v2.0"
+  ],
+  "top_scope": null,
+  "sdf_index": null,
+  "site_id": "9e1t-B-802-UGA",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Match/findings-match-9e1t-b-802-uga-find-match-build-ca2-archive-top1/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-9e1t-b-802-uga-find-match-build-ca2-archive-top1/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-9e1t-b-802-uga-strict-ca2-archive-match/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-9e1t-b-802-uga-find-match-build-ca2-archive-top1/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top1/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/9e1t/results/strict/ca2.json",
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  Find 预测区域",
+  "native_inputs": {
+    "derived": [
+      {
+        "file": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Match/findings-match-9e1t-b-802-uga-strict-ca2-archive-match/ChimeraX/材料/predicted-blob.mrc",
+        "sha256": "c58d675a11b6e2cc791a06a2cf1cc108970e599241e06db44fee951acee2b2fa",
+        "server": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9e1t/strict/ca2/attempts/487455-8IJCt39e/predictions/find/blobs/F2_blobs.npz",
+        "source_sha256": "0f08407ece1feaf7a2e35f52d477db2016f016b69692aa5c9387d3969456566c",
+        "blob_index": 0,
+        "voxel_index": "voxel_index_global_zyx",
+        "membership": "F2_blobs.npz 中 blob_index 对应的两个 voxel_offsets 之间的体素。经 xyz 格距和登记中心转换为 MRC。MRC 数据是区域归属掩膜，等值为 0.5。"
+      }
+    ],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Match/9e1t/initial.cxs"
+  },
+  "early_ccd": "UDP",
+  "reference_ccd": "UGA",
+  "native_reopening": "画图/画图代码/BACKUP/Match/findings-match-9e1t-b-802-uga-strict-ca2-archive-match/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Match/findings-match-9e1t-a-802-uga-find-match-build-ca2-archive-top1/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "find_rank": 1,
+  "find_budget_percent": 100,
+  "default_selected": true
+}

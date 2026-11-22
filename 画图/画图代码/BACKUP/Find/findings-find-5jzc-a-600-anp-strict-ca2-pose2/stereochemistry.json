@@ -1,0 +1,91 @@
+{
+  "site": "5jzc-A-600-ANP",
+  "mode": "ca2",
+  "blob": 11,
+  "rank": 2,
+  "rmsd_A": 1.3251444515714497,
+  "source_sha256": "ca4c0c11ca10791dac92894abc91f1b1e07997aa73f8f384941705f8bb49138d",
+  "reference_cip": {
+    "PB": "R",
+    "PA": "S",
+    "C4'": "R",
+    "C3'": "S",
+    "C2'": "R",
+    "C1'": "R"
+  },
+  "ccd_cip": {
+    "C4'": "R",
+    "C3'": "S",
+    "C2'": "R",
+    "C1'": "R"
+  },
+  "predicted_cip": {
+    "PB": "R",
+    "PA": "S",
+    "C4'": "R",
+    "C3'": "S",
+    "C2'": "R",
+    "C1'": "R"
+  },
+  "n_compared_stereo": 4,
+  "wrong_vs_ref": {},
+  "ccd_differs_from_ref": {},
+  "ring_atom_names": [
+    "C4'",
+    "O4'",
+    "C3'",
+    "C2'",
+    "C1'",
+    "N9",
+    "C8",
+    "N7",
+    "C5",
+    "C6",
+    "N1",
+    "C2",
+    "N3",
+    "C4"
+  ],
+  "ring_rmsd_A": 1.2772435502071033,
+  "carbon_centers_compared": [
+    "C4'",
+    "C3'",
+    "C2'",
+    "C1'"
+  ],
+  "terminal_oxygen_exchange_groups": [
+    [
+      "O1G",
+      "O2G",
+      "O3G"
+    ],
+    [
+      "O1B",
+      "O2B"
+    ],
+    [
+      "O1A",
+      "O2A"
+    ]
+  ],
+  "remaining_atom_names": [
+    "PG",
+    "O1G",
+    "O2G",
+    "O3G",
+    "PB",
+    "O1B",
+    "O2B",
+    "N3B",
+    "PA",
+    "O1A",
+    "O2A",
+    "O3A",
+    "O5'",
+    "C5'",
+    "O3'",
+    "O2'",
+    "N6"
+  ],
+  "remainder_rmsd_A": 1.3633291245591241
+}

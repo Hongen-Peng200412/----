@@ -1,0 +1,22 @@
+hide models
+hide atoms
+hide cartoons
+hide pseudobonds
+show #81 models
+cartoon #81
+show #81 cartoons
+color #81 #acb9bf target c
+transparency #81 55 target c
+show (#81/B:502 & ~H) atoms
+style #81/B:502 stick
+size #81/B:502 stickRadius 0.24
+color #81/B:502 #447db8
+windowsize 720 850
+view matrix camera -0.333215546,0.496755186,0.801374871,557.248286790,-0.131248206,0.817235049,-0.561160211,-192.875929664,-0.933670878,-0.292166321,-0.207117196,-0.442167458
+zoom pixelSize 0.173063966
+clip off
+wait 2
+cd "../../../../.."
+cd "Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive"
+save "later.png" supersample 2
+save "later.cxs" includeMaps true

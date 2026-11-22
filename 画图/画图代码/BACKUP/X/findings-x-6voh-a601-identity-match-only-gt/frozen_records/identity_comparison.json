@@ -1,0 +1,517 @@
+{
+  "reference": "alternative_in_same_map_author_computation",
+  "conditions": {
+    "match-only-union_ca2": {
+      "source": "results/match-only-union/ca2.json",
+      "sha256": "0a75c64716ec788c7992eb23ba47cfdc7005ef63e20ae05d94c28f71fec5a866",
+      "sites": [
+        {
+          "site": "6voh-A-601-ATP",
+          "role": "displayed",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/match-only-union/ca2/attempts/489825-n83W0OC0/density_only-106/nxu/6voh/0.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                234.840161,
+                151.435258,
+                185.234161
+              ],
+              "deposited": {
+                "logit": -2.0625,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -3.0625,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -1.0,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "6voh-D-601-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/match-only-union/ca2/attempts/489825-n83W0OC0/density_only-106/nxu/6voh/1.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                210.192968,
+                133.854032,
+                182.756419
+              ],
+              "deposited": {
+                "logit": -8.375,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -5.46875,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 2.90625,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "6voh-C-601-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/match-only-union/ca2/attempts/489825-n83W0OC0/density_only-106/nxu/6voh/2.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                216.163903,
+                167.052161,
+                230.806387
+              ],
+              "deposited": {
+                "logit": 3.0,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -0.412109375,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -3.412109375,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "6voh-B-601-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/match-only-union/ca2/attempts/489825-n83W0OC0/density_only-106/nxu/6voh/3.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                187.672968,
+                132.161419,
+                201.079581
+              ],
+              "deposited": {
+                "logit": -0.484375,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -2.484375,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -2.0,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        }
+      ]
+    },
+    "match-only-union_gt": {
+      "source": "results/match-only-union/gt.json",
+      "sha256": "e8a3844872fc640444be49257208120614723b8a792d9a203fe5003c4372f2b9",
+      "sites": [
+        {
+          "site": "6voh-A-601-ATP",
+          "role": "displayed",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/match-only-union/gt/attempts/489825-G7Ky32Pp/density_only-106/nxu/6voh/0.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                234.840161,
+                151.435258,
+                185.234161
+              ],
+              "deposited": {
+                "logit": -5.875,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -5.40625,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 0.46875,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "6voh-D-601-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/match-only-union/gt/attempts/489825-G7Ky32Pp/density_only-106/nxu/6voh/1.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                210.192968,
+                133.854032,
+                182.756419
+              ],
+              "deposited": {
+                "logit": -6.28125,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -3.515625,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 2.765625,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "6voh-C-601-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/match-only-union/gt/attempts/489825-G7Ky32Pp/density_only-106/nxu/6voh/2.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                216.163903,
+                167.052161,
+                230.806387
+              ],
+              "deposited": {
+                "logit": 2.5625,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -0.59765625,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -3.16015625,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "6voh-B-601-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/match-only-union/gt/attempts/489825-G7Ky32Pp/density_only-106/nxu/6voh/3.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                187.672968,
+                132.161419,
+                201.079581
+              ],
+              "deposited": {
+                "logit": -3.328125,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -3.875,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -0.546875,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        }
+      ]
+    },
+    "strict_ca2": {
+      "source": "results/strict/ca2.json",
+      "sha256": "d0e1225a370629ab4b7785ede759650d8b20328045a99e17ce7f294f43398771",
+      "sites": [
+        {
+          "site": "6voh-A-601-ATP",
+          "role": "displayed",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 4,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 5,
+              "candidate_coverage": 0.6827586206896552,
+              "occurrence_coverage": 0.6111111111111112,
+              "deposited": {
+                "logit": 0.71875,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 1.3203125,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 0.6015625,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "6voh-D-601-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 1,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 2,
+              "candidate_coverage": 0.7492063492063492,
+              "occurrence_coverage": 0.7687296416938111,
+              "deposited": {
+                "logit": 0.2890625,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 2.390625,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 2.1015625,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "6voh-C-601-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 0,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 1,
+              "candidate_coverage": 0.7085427135678392,
+              "occurrence_coverage": 0.8730650154798761,
+              "deposited": {
+                "logit": -0.66015625,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -2.0625,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -1.40234375,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "6voh-B-601-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 3,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 4,
+              "candidate_coverage": 0.6624605678233438,
+              "occurrence_coverage": 0.6774193548387096,
+              "deposited": {
+                "logit": 0.21875,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 1.796875,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.578125,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        }
+      ]
+    },
+    "strict_gt": {
+      "source": "results/strict/gt.json",
+      "sha256": "2cb497d52b474513fb07dae9e7e7e9200c738f5f9f0f75c31c353d9c906081aa",
+      "sites": [
+        {
+          "site": "6voh-A-601-ATP",
+          "role": "displayed",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 4,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 5,
+              "candidate_coverage": 0.7485380116959064,
+              "occurrence_coverage": 0.7901234567901234,
+              "deposited": {
+                "logit": 0.65234375,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 1.59375,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 0.94140625,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "6voh-D-601-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 1,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 2,
+              "candidate_coverage": 0.7324324324324324,
+              "occurrence_coverage": 0.8827361563517915,
+              "deposited": {
+                "logit": 1.421875,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 3.53125,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 2.109375,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "6voh-C-601-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 0,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 1,
+              "candidate_coverage": 0.7075,
+              "occurrence_coverage": 0.8761609907120743,
+              "deposited": {
+                "logit": 0.12890625,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 0.296875,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 0.16796875,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "6voh-B-601-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 2,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 3,
+              "candidate_coverage": 0.6604774535809018,
+              "occurrence_coverage": 0.8032258064516129,
+              "deposited": {
+                "logit": 0.44921875,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 2.125,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.67578125,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

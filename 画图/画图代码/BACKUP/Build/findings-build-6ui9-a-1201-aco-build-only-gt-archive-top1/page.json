@@ -1,0 +1,89 @@
+{
+  "id": "findings-build-6ui9-a-1201-aco-build-only-gt-archive-top1",
+  "title": "Refine — 用早版已知受体与位点 — B｜6UI9 · A1201 · ACO",
+  "notes_zh": "早版 6UI9 v1.2 在这里建有 ACO A1202。图中以6UI9 v2.1 的 ACO A1201 为参照。ACO 为乙酰辅酶 A。本次使用早版人工受体。查询中心取自早版 ACO A1202 的已建配体。Build 使用给定身份 ACO。下图绿色是模型原排名第 1 位的姿态。它与参照的重原子 RMSD 为 1.286 Å，早版为 1.293 Å，相对改善 0.007 Å。这一姿态低于 2 Å。展示原排名首选姿态。橙色、蓝色和绿色分别标记整份乙酰辅酶 A 的对应坐标；图中延伸的长链和多磷酸部分属于该分子。",
+  "notes_en": "6UI9 v1.2 models ACO A1202 at this site. The reference is ACO A1201 in 6UI9 v2.1. The experiment uses the early deposited receptor. The center comes from the early modeled ligand. Build received the ligand identity ACO. The green prediction is original model rank 1. Its fixed-frame heavy-atom RMSD is 1.286 Å. The early pose is 1.293 Å from this reference, an improvement of 0.007 Å. Shown as Top-1.",
+  "case": "6UI9",
+  "site": "A1201",
+  "condition": "build-only-gt",
+  "reference": "6UI9 v2.1",
+  "outcome": "B",
+  "rank": 1,
+  "rmsd": 1.2856601622414696,
+  "panels": [
+    "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/earlier.png",
+    "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/upper.png",
+    "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/findings-build-6ui9-a-1201-aco-build-only-gt-archive-top1/lower.png",
+    "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/later.png"
+  ],
+  "boxes": [
+    [
+      0.498032746212155,
+      0.498703952053781,
+      0.23702866304127523,
+      0.1195102502729119
+    ],
+    [
+      0.498032746212155,
+      0.498703952053781,
+      0.23702866304127523,
+      0.1195102502729119
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/6ui9/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ui9/build-only/gt/attempts/489825-8ZE8X2Mn/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ui9/build-only/gt/attempts/489825-8ZE8X2Mn/poses.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ui9/build-only/gt/attempts/489825-8ZE8X2Mn/predictions/build/0/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6ui9/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6ui9/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6ui9/experiment.map.gz"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/earlier.cxs",
+    "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/upper.cxs",
+    "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/findings-build-6ui9-a-1201-aco-build-only-gt-archive-top1/lower.cxs",
+    "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/later.cxs",
+    "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+  ],
+  "panel_labels": [
+    "6UI9 v1.2",
+    "",
+    "",
+    "6UI9 v2.1"
+  ],
+  "top_scope": "top1",
+  "sdf_index": 16,
+  "site_id": "6ui9-A-1201-ACO",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-build-only-ca2-archive-top5/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-build-only-ca2-archive-top5/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-build-only-gt-archive-top1/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-build-only-ca2-archive-top5/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-build-only-ca2-archive-top5/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/6ui9/results/build-only/gt.json",
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  LigandSeek 预测姿态",
+  "native_inputs": {
+    "derived": [
+      {
+        "file": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-build-only-gt-archive-top1/ChimeraX/材料/selected.sdf",
+        "sha256": "b2857181f5b471fdb7ed173b1fde67b339185ac7df080f48a52368e0c631bb11",
+        "server": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ui9/build-only/gt/attempts/489825-8ZE8X2Mn/predictions/build/0/poses.sdf",
+        "source_sha256": "66b44c22e98b3d4ebad5a1329e9c8b792594b93b768cab3e1e2c0887d9ef3194",
+        "sdf_index": 16,
+        "model_rank": 1
+      }
+    ],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+  },
+  "early_ccd": "ACO",
+  "reference_ccd": "ACO",
+  "native_reopening": "画图/画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-build-only-gt-archive-top1/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Build/findings-build-6ui9-a-1201-aco-build-only-ca2-archive-top5/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 1.286 Å。小于 2 Å。"
+}

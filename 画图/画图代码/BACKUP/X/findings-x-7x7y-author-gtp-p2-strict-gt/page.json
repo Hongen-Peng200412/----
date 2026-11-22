@@ -1,0 +1,41 @@
+{
+  "id": "findings-x-7x7y-author-gtp-p2-strict-gt",
+  "title": "X — 预测姿态接近同图拟合 | 7X7Y · 作者区域 1 的 GTP 假说 · 整图 GT · 姿态 2",
+  "notes_zh": "本页考察 7X7Y 的作者区域 1 的 GTP 假说。LigandSeek 用早版去配体受体（GT）搜索整张图。原研究样品加入 ATP；EMERALD-ID 公开了 GTP 作为同图的另一种坐标解释。Match 在区域 1 首选 GTP。橙色为实际送交的第 2 名姿态（SDF 样本 35），蓝色为上述参照。以整分子全部重原子在目标地图固定坐标系进行对称等价比较，RMSD 为 2.078 Å，介于 2 和 3 Å。首选按模型排名，前五最近姿态的选择用到了参照。几何相近仍不足以证明本样品的化学身份和占有率。",
+  "notes_en": "7X7Y, region 1 GTP. STRICT-GT. Orange is actual model rank 2 (SDF sample 35); blue is EMERALD-ID same-map GTP. Fixed-frame, complete heavy-atom symmetric RMSD is 2.078 Å. A cross-sample or same-map computational comparison does not settle chemical identity or occupancy.",
+  "case": "7X7Y",
+  "site": "region 1 GTP",
+  "condition": "strict-gt",
+  "reference": "EMERALD-ID same-map GTP",
+  "outcome": "X",
+  "rank": 2,
+  "rmsd": 2.0784317610430474,
+  "panels": [
+    "画图/Chimera/BACKUP/X/7X7Y/findings-x-7x7y-author-gtp-p2-strict-gt/view.png"
+  ],
+  "panel_labels": [
+    "Actual rank 2 (orange) and same-map reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/7X7Y/findings-x-7x7y-author-gtp-p2-strict-gt/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/7x7y/scientific_analysis/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7x7y/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/predictions/find/inputs/density/7x7y/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/predictions/build/15/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7x7y/strict/gt/attempts/489825-hFUfa6xL/predictions/build/15/ranking.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-7x7y-author-gtp-p1-strict-ca2/frozen_records/gt_spatial_verification.json",
+    "画图/画图代码/BACKUP/X/findings-x-7x7y-author-gtp-p1-strict-ca2/frozen_records/published_alternatives.json"
+  ],
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 2.078 Å。达到或超过 2 Å。",
+  "science_recipe": "scene.json",
+  "display_site_zh": "作者区域 1 的 GTP 假说"
+}

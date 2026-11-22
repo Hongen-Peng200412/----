@@ -1,0 +1,1250 @@
+{
+  "原页像素比对": {
+    "width": 1600,
+    "height": 1508,
+    "rgb_pixels_different": 0,
+    "raw_rgb_sha256": "311062d3c7e7a2ee38ead283c38d5bb6b24346ca85662036827f2fd9a0b26cb2"
+  },
+  "单页重建与正式页": {
+    "width": 1600,
+    "height": 1508,
+    "rgb_pixels_different": 0,
+    "raw_rgb_sha256": "311062d3c7e7a2ee38ead283c38d5bb6b24346ca85662036827f2fd9a0b26cb2"
+  },
+  "CXS_SHA256": "dada44f8a329590b2285a5a29b52f769033d5919d006578164ba98925e30ef99",
+  "CXS重开": [
+    {
+      "source": "C:\\Users\\15919\\Desktop\\论文草稿\\画图\\Chimera\\BACKUP\\E2E\\11JB\\complex.cxs",
+      "models": 157,
+      "maps": [],
+      "camera_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          427.73297119140625
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          427.5885009765625
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1307.0092418465438
+        ]
+      ],
+      "camera_name": "orthographic"
+    }
+  ],
+  "独立科学读取": [
+    {
+      "remote": "/storage/penghongen/Matcher/manifests/test_smallmolecule_v1/identities.jsonl",
+      "sha256": "59bf62e2c361445ad545d17fe90ff87974afd9a40c4943c7b451bf7ab7662bca",
+      "bytes": 82146
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/evaluation/CA2/evaluation.json",
+      "sha256": "bc0fa7df9ab73839b8f55878d56936f202aef8466247ac5a3a941d463b8303e9",
+      "bytes": 1035264
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/actual_display_20261101/CA2/display_results.jsonl",
+      "sha256": "d48c8a503fa84188a69ac9509ebe39bd923ff4bf6a4fa0b99cf9b088dad6ea88",
+      "bytes": 759287
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/0/ranking.json",
+      "sha256": "dc1e782f0dbb0d596be6973f23df74d1d46d9f7493f316708484f31c78ac65d8",
+      "bytes": 37212
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/0/evaluation_metrics.json",
+      "sha256": "ef0518f88ad5e40d44f5840e5332e8f74a8fc250a62d1d614f0d1fb8c87472d5",
+      "bytes": 32100
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/1/ranking.json",
+      "sha256": "fa08ffdbaffe4516f22a97d13675ce50918cbf0bcb8397f847135b111135d275",
+      "bytes": 37101
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/1/evaluation_metrics.json",
+      "sha256": "a837589397d4c466a3991768cbc073fdb081a12c9f884dd874785423e77a1279",
+      "bytes": 32018
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/2/ranking.json",
+      "sha256": "79bce59226632cf6311a31ec804a95e84889981df79c52a0fc1505fc078985fa",
+      "bytes": 37148
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/2/evaluation_metrics.json",
+      "sha256": "a47211713370e2eb702a8bb248e32b115e65caab57d566bdb10c94e41391ca47",
+      "bytes": 32053
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/3/ranking.json",
+      "sha256": "8241c75b0061c5af277511735fcfa0fc534c0d9bbe6108d0270b868854b0ad82",
+      "bytes": 37095
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/3/evaluation_metrics.json",
+      "sha256": "79da6f8ca560cceeb7f5664bce57c16b9a803d785e505e4c2fd8748b971b3496",
+      "bytes": 32018
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/4/ranking.json",
+      "sha256": "99eb1f9034a0c649ce9f09bc8b65977e60a317a3fa6ce21d5a8d18b344160f58",
+      "bytes": 37049
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/4/evaluation_metrics.json",
+      "sha256": "2460791ce2345fe7ff40b8ca1435a3117dd2cb0f10731124a2ea385269b94323",
+      "bytes": 31966
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/5/ranking.json",
+      "sha256": "206e8868d0e02814d7513a5b998ac42e0fbbc07a22d017c110b1d2dd69245835",
+      "bytes": 37136
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/5/evaluation_metrics.json",
+      "sha256": "cd96605132b01fa959ae5f8aa200fbb28afea87deebed6003aac8dd3f8fa3d83",
+      "bytes": 32026
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/6/ranking.json",
+      "sha256": "6ffe0f93d5088ec78b4b03522827213e0c3f06be7b9348a9eeafca2297c6d3d0",
+      "bytes": 37126
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/6/evaluation_metrics.json",
+      "sha256": "ac6367121da8021f91a529e2db2fde60fc91e780fef8295e9648dbbbebd7b808",
+      "bytes": 32015
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/7/ranking.json",
+      "sha256": "ef77f055171e3e97e45bb74eac4c1b65961defea9f08f33fc19552273621a966",
+      "bytes": 37188
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/7/evaluation_metrics.json",
+      "sha256": "a647de6d58031729d3c62151732be877aa7a97ca826992491bc8a31b6a7b85aa",
+      "bytes": 32097
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/8/ranking.json",
+      "sha256": "c35fcae95b04aba9174ae0b79e7da4b00ea38cfe294454b6c3794eb6e98c31fc",
+      "bytes": 37201
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/8/evaluation_metrics.json",
+      "sha256": "4355ece721579a338cb024bca68ac8b8f69eeec1816a5ec5eb0f55526d9f869f",
+      "bytes": 32093
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/9/ranking.json",
+      "sha256": "6ce5c09847ac501c426e5eb4c7393e530ab042995f26055c2c667a8e485964fd",
+      "bytes": 37185
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/9/evaluation_metrics.json",
+      "sha256": "9478d844527836b1441b0ef68b53ece067dcffd74db00287fe292c686fa222da",
+      "bytes": 32068
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/10/ranking.json",
+      "sha256": "25bfaf3742dfa638b037bd3189bb5becca29483fe4750ad6e4e938df13827a2c",
+      "bytes": 37173
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/10/evaluation_metrics.json",
+      "sha256": "104385fb59d138534ecd451a4eda134ef0c3d3acf86413005a9429336cba15eb",
+      "bytes": 32053
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/11/ranking.json",
+      "sha256": "0ba4dfbb927d58d1e63d526aa79bb9fdd75619c4c5a520267e7feee0701dbe03",
+      "bytes": 37138
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/11/evaluation_metrics.json",
+      "sha256": "14551dab670e4386350eda30426d5ac6f634a17d33bb9a52341f9aacd58403e5",
+      "bytes": 32077
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/12/ranking.json",
+      "sha256": "5fb5a93e7622c31026aaeb9f4b4cfa1c07b86bda52b1492c54b91ca423ecb57b",
+      "bytes": 37278
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/12/evaluation_metrics.json",
+      "sha256": "5bece8a950c513e64e920b088dae7d8b21486db6b6af392c3a2158eae52604f9",
+      "bytes": 32169
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/13/ranking.json",
+      "sha256": "0932fbdd5e0dfeb5467a3b5af9ba5aa37d6bd2c8bc0b75fbb849f5423549f209",
+      "bytes": 37170
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/13/evaluation_metrics.json",
+      "sha256": "f210792a22c0cba5245b8baaf4145d458dad0159089fca1014aefd3cfaaa746d",
+      "bytes": 32094
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/14/ranking.json",
+      "sha256": "42c3c8fa1a4374f6610a1a7f255dd1b58d1b8596f0ce16391aeed28fc31aab33",
+      "bytes": 37133
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/14/evaluation_metrics.json",
+      "sha256": "a55c766691e161725e17f921a5a2c6c002ec80e63fac467a92b500ea6d25bb01",
+      "bytes": 32056
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/15/ranking.json",
+      "sha256": "5cf75994f955637483eb4f92e7c21d9f415d3d74c01224a2e5770e9642074d38",
+      "bytes": 37179
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/15/evaluation_metrics.json",
+      "sha256": "1ae9d1b7b37f9812cb9696bab4daa248471d410b92988562eb0c68832e252c3c",
+      "bytes": 32096
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/16/ranking.json",
+      "sha256": "25f78745785a5e9073d82b483dac5e4251f2463989d03bab4b17ec384e73fd8c",
+      "bytes": 37163
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/16/evaluation_metrics.json",
+      "sha256": "239b8d964731beb4f580c140ac6d856daaec078932179dd7f2fc5eb29a790902",
+      "bytes": 32049
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/17/ranking.json",
+      "sha256": "bd3fa2b51aaaa47667ffbd17a490a243792e68b5cd7f53167ac1c3bcf745e259",
+      "bytes": 37297
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/17/evaluation_metrics.json",
+      "sha256": "1a3a697d51303a71941e44b2824b90ab7eb367c14c26aae272557603198270d4",
+      "bytes": 32165
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/18/ranking.json",
+      "sha256": "c8087479e7a613aed7acf10e4eb4d3fa0578d0dc93b8c8c696633df21b5f1469",
+      "bytes": 37297
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/18/evaluation_metrics.json",
+      "sha256": "44680a34220b0fb9297cb6363414c17a65369d91f15aea9992763c5da163a068",
+      "bytes": 32202
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/19/ranking.json",
+      "sha256": "8461016ff5d7884c05231fe3cc1c605a3f1dab8ffbf882ce72733a9108d8c788",
+      "bytes": 37223
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/19/evaluation_metrics.json",
+      "sha256": "421d91af266d1fb0664e668f9d84f8eb21b6e019d1219de515a8094fe9b512a9",
+      "bytes": 32101
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/20/ranking.json",
+      "sha256": "3e99e1dcaa25c0e3d37b9cbc25a686d298f7c12b855bb5c4d1a43ab8a6f50503",
+      "bytes": 37198
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/20/evaluation_metrics.json",
+      "sha256": "ee1515f14f79631ffddac38397c1065dea893f05ad8e88d0c61684e91e2edf19",
+      "bytes": 32102
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/21/ranking.json",
+      "sha256": "b591e5bad3162011f1d709a1eae04808f0fc26321aebff3ee294a65394e8e73d",
+      "bytes": 37230
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/21/evaluation_metrics.json",
+      "sha256": "edf4159c1d3b2001cbcb7073be920b4f12be8d0abf6f5c88c0be90ae47b9f644",
+      "bytes": 32134
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/22/ranking.json",
+      "sha256": "20b5b30810fdedd2cb600ff02c31c11c67918a6e9ad87fea77c88cc8615334c2",
+      "bytes": 37144
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/22/evaluation_metrics.json",
+      "sha256": "4b89491723aa0a685b814f1903d3f413da3bb92446cd1fbd94f2917ffbc6c755",
+      "bytes": 32074
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/23/ranking.json",
+      "sha256": "99c67a38c0b9ae8027a1f44fde53e8ffd785e3b96e32d93cf9b343ba95ba212b",
+      "bytes": 37216
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/23/evaluation_metrics.json",
+      "sha256": "9816b897b09e726dc135a636af90aa74990d7fadc7340827518c268d598288fc",
+      "bytes": 32131
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/24/ranking.json",
+      "sha256": "ba208c6283bd35b398593422323e08fd0845d93da9ab3fefd2109226858c30d7",
+      "bytes": 37146
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/24/evaluation_metrics.json",
+      "sha256": "34e5256c5d75334d7b52a82190803fbf8cdc3665a7addfb1018ae787e50de3c5",
+      "bytes": 32055
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/25/ranking.json",
+      "sha256": "551a411308022df7a92cc45e15aea1415a13273a81bdea259b771bf5fba59ace",
+      "bytes": 37262
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/25/evaluation_metrics.json",
+      "sha256": "2e74fe8553fb85fc3ec68b7109db5cf49b3a4c6610399dbb14414df7ea88f4c9",
+      "bytes": 32153
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/26/ranking.json",
+      "sha256": "e1870230cd526cc6f7d3402c91e9f38d5cbe06ad95b3498f7cfbf1dd453a44ca",
+      "bytes": 37164
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/26/evaluation_metrics.json",
+      "sha256": "8156850efc4f9c68bc477cb8c195cdabee54a5fe53fbe89be14ba3c4fed72db3",
+      "bytes": 32072
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/27/ranking.json",
+      "sha256": "adfaeea38ed6bf7a5d475958e579ad532c004f7493177362f4f83a5cffe1c910",
+      "bytes": 37219
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/27/evaluation_metrics.json",
+      "sha256": "ff2e9c5328a42e21a6c4bc98d11821f3385095f9807bfa44e404feb4d9af92ba",
+      "bytes": 32104
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/28/ranking.json",
+      "sha256": "62276f1e2921bdeed28eb2dfec9bdb41c201a13db91bcb1678eb6557a54a3a7b",
+      "bytes": 37078
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/28/evaluation_metrics.json",
+      "sha256": "78454009382d0bc97eadcdfc3b1e70d2c13c28a7ae89722597e854ba80946c51",
+      "bytes": 31949
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/29/ranking.json",
+      "sha256": "d84b1cd5e1e7c574105180dcca579c44022485edd0540e5c33a3f87636b672e2",
+      "bytes": 37092
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/29/evaluation_metrics.json",
+      "sha256": "82ef0d8a3ce13f4f60a09b91880b992689262fb72e74f2d5cd83de26c83caba6",
+      "bytes": 32002
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/30/ranking.json",
+      "sha256": "f0a9b6713a91696b0ff19cdfb5cb6fb6887e8d3e94047b35b9e8cfc019fcd02e",
+      "bytes": 37153
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/30/evaluation_metrics.json",
+      "sha256": "0da0f4226fa6f08cab3af7c500eb4da700fd1f61bfbe56f310ec53ec617e8f09",
+      "bytes": 32054
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/31/ranking.json",
+      "sha256": "0cb8791e1c71ab4b414e17d3ac4f44fc42346f2ce7ce32621d664e4d7e5ad8a9",
+      "bytes": 37247
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/31/evaluation_metrics.json",
+      "sha256": "9ff6adcdf132fc7b65c693122b282e57343dd3a2b032847b61955c6f0e8c091c",
+      "bytes": 32168
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/32/ranking.json",
+      "sha256": "422e3d5206c3ad7001e83e52a9ca0ee858dd56a0fdd68f5d3be3633ea696876c",
+      "bytes": 37176
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/32/evaluation_metrics.json",
+      "sha256": "63c535edaaae0c4adb2eb11a2dbafcdfb0e9fdc5c47e42db3356d786a0cdb10c",
+      "bytes": 32093
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/33/ranking.json",
+      "sha256": "7383b1d0b7b22a2b5d410ce76ffff6b6fea63f726332c0c7e25a6a72414bb236",
+      "bytes": 37111
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/33/evaluation_metrics.json",
+      "sha256": "c97371f27045758202b8d8b02c0fdb85741d4fc545f767bc785a77965aed0a45",
+      "bytes": 32046
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/34/ranking.json",
+      "sha256": "78d5afa7e2f87bcc65df0873201681f3866d070f01207136ada15702dd25b270",
+      "bytes": 37164
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/34/evaluation_metrics.json",
+      "sha256": "a2b67a4ee1aac1fa31a874744b9030b8074048ecdd405c608f2abfed9f132ea2",
+      "bytes": 32095
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/35/ranking.json",
+      "sha256": "790e16ca5b95461eaf9582c4f98e000cfd79e80af769a97905bbc40a8a39267b",
+      "bytes": 37158
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/35/evaluation_metrics.json",
+      "sha256": "7f69cad5789545b6d6b8c94fc1beb59a3654bc77cf717e96575f35e4d73b48f3",
+      "bytes": 32079
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/36/ranking.json",
+      "sha256": "7a96eb013a3554d8a58e2be1db50e15588a7db33b3e7b7101f13a7b75ff26c95",
+      "bytes": 37211
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/36/evaluation_metrics.json",
+      "sha256": "be6ba2047732b7b7d07007116f594148e8305b4821a674f020973d15b41245bd",
+      "bytes": 32129
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/37/ranking.json",
+      "sha256": "0b8750c3f6fee113b7089b7d03fa0b0ab4a39658ebff9223f891f6cc4970ba80",
+      "bytes": 37253
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/37/evaluation_metrics.json",
+      "sha256": "098a1e661378ae573c8db214267c239b1e9fc2b10f0ae529780fe615af46f0d9",
+      "bytes": 32152
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/38/ranking.json",
+      "sha256": "fa6faa68e8e2e86eb92764487005caa90984dfe3683d2765f982d16ca194b728",
+      "bytes": 37278
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/38/evaluation_metrics.json",
+      "sha256": "1017718c2bfe13c032242370df8682eb4f73d5111f7dbd87c6a0af8071308da2",
+      "bytes": 32161
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/39/ranking.json",
+      "sha256": "60b09edcfe631e8c3f14155eaa096753eb67e1d8bd98347d86242e7e69dcb4ca",
+      "bytes": 37254
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/39/evaluation_metrics.json",
+      "sha256": "0ed8627e24e10643e6f93a1f14f93a934e5cc7085d8f5fec71ed623f6518388f",
+      "bytes": 32133
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/40/ranking.json",
+      "sha256": "70c4763c5634a3b5d58ef7611f7182dd6451f9008927fb7b4856fa88ca67fc09",
+      "bytes": 37261
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/40/evaluation_metrics.json",
+      "sha256": "334894203d3fe4299a2887f53c1038e6ff8b02fcd27b7fd68524f9038184aca0",
+      "bytes": 32161
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/41/ranking.json",
+      "sha256": "0288332bd4f39622f5804c2e924f6b5683b023dfc7410a56bbcc7832acd00855",
+      "bytes": 37137
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/41/evaluation_metrics.json",
+      "sha256": "84b9d1683c28a08a1f3703630c3b66dc812d93a8a02709516f1282fb69e7bce3",
+      "bytes": 32048
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/42/ranking.json",
+      "sha256": "cafd77f8ade530793520ca85232a169d1a1b70735dd8c077b18b6efa82c42c35",
+      "bytes": 37221
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/42/evaluation_metrics.json",
+      "sha256": "8ca696ebdec53ebc88ffac575b56cbc29ff7f5a87ab7bfa43934c0dcd15f235b",
+      "bytes": 32130
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/43/ranking.json",
+      "sha256": "fb6aecb47925817059a236c0d747ccef92911f4a0429bfb04c97ec7368121752",
+      "bytes": 37219
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/43/evaluation_metrics.json",
+      "sha256": "1b2983396803e0aca535f190aefd8f96cc3309a87dea097e7c481fa3236c6003",
+      "bytes": 32101
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/44/ranking.json",
+      "sha256": "faee3db8971b02d99c366f7481ed859045f9f277733a3077e223a79ad475551b",
+      "bytes": 37223
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/44/evaluation_metrics.json",
+      "sha256": "22e5537bbe7bf18e75cff0d7835ec0f8de8a9c32f764478cbc0a27c7f1da703c",
+      "bytes": 32080
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/45/ranking.json",
+      "sha256": "7a8821810b40a440615dbba65be5e4216bbb2cf7850d0a2f10fe2f34613a3253",
+      "bytes": 37223
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/45/evaluation_metrics.json",
+      "sha256": "3d026e8d5fa3114789d4735ce5bed3452aafa9a19afe8d57ff5d8e6d46cb74bb",
+      "bytes": 32114
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/46/ranking.json",
+      "sha256": "577c603bcbb9db26ede0d3a9460ac1b5a059a7d647de58f06a1f20f3ea601d5f",
+      "bytes": 37122
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/46/evaluation_metrics.json",
+      "sha256": "8d31ace1d4bdaf9c1ea90e4af39325b067bba607ebaef0bb4892cbac4bf96ce3",
+      "bytes": 32022
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/47/ranking.json",
+      "sha256": "60a4f077f1a7c5dc08bf99c3a90ef3c3daca5103127881d09a3c082604cae549",
+      "bytes": 37174
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/47/evaluation_metrics.json",
+      "sha256": "070b1cf9b689176c26a107f538adfbbfd209e9d91183e270ba7dcfc62e9a29e0",
+      "bytes": 32040
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/48/ranking.json",
+      "sha256": "964e624fafd7c163f5b6cc85cfe0bd3f3446a5e05893b472a2a536739bbef7cc",
+      "bytes": 37227
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/48/evaluation_metrics.json",
+      "sha256": "27ec6d3cbc2c598193d9e07aa884abf60833fa4fe89a252ff985807ce1027042",
+      "bytes": 32110
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/49/ranking.json",
+      "sha256": "e1d4eda118128a83fea09e70b100236857a4f6e63fe375aa500e8ea92fe57fdc",
+      "bytes": 37265
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/49/evaluation_metrics.json",
+      "sha256": "7d257c531214b87ba1d72965b484ec46b12c56020cadc90f837ae13c6774194d",
+      "bytes": 32166
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/50/ranking.json",
+      "sha256": "09ebe29c01abdb1612df10a7caee376dcb51f0999a325d7db6182c0cacfc287c",
+      "bytes": 37134
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/50/evaluation_metrics.json",
+      "sha256": "829926767edfd76859308830d976497fc3312f230d57d4b37f1b6b8877675038",
+      "bytes": 32054
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/51/ranking.json",
+      "sha256": "49898c8afd67605fa2bdd5883e6f2601a4b141c836bcd72ed635750fa0620a7b",
+      "bytes": 37137
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/51/evaluation_metrics.json",
+      "sha256": "d4214d1fcb4e92b01fd887a81139ae301960cc7d7f06f151d0f2f009c2ca140c",
+      "bytes": 32034
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/52/ranking.json",
+      "sha256": "78df94ef389f84a8a7803b825999c3d05b97817602d0acc3996b601d76593a5e",
+      "bytes": 37188
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/52/evaluation_metrics.json",
+      "sha256": "c082a094566fa63f84a307d60a48f1336295a05e0d0cfddac43c2e6cc5f14987",
+      "bytes": 32116
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/53/ranking.json",
+      "sha256": "91c9ef1089d4a40b5122387bf76e3706f5f1dc8a8a90a6d41620ec55890bc77d",
+      "bytes": 37287
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/53/evaluation_metrics.json",
+      "sha256": "e46d21e773f4015817ab376a2ebce100df3037d2f1ea231ba86886fd6d1e5d25",
+      "bytes": 32172
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/54/ranking.json",
+      "sha256": "57f95f8d2f5df995cfd72ff0d7c373fccd53833463643988cf2d5c88a061a5b4",
+      "bytes": 37085
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/54/evaluation_metrics.json",
+      "sha256": "a3976ac33225e6b98a49f7ef725bd54a50df1f5692638414100f79413eec9e76",
+      "bytes": 31996
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/55/ranking.json",
+      "sha256": "6f740ce8cc914ff245490c0e6a7cc1e7bbe04f21840e155bd3dfd329acb4f0a6",
+      "bytes": 37210
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/55/evaluation_metrics.json",
+      "sha256": "232ea70994b160ab81ac8b654068ec95dffdbf623fe318371680dec347ea0f7d",
+      "bytes": 32091
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/56/ranking.json",
+      "sha256": "29408c2e3cc57d3629988df629203a3cc74f069314e914effba24e7cfa81755a",
+      "bytes": 37092
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/56/evaluation_metrics.json",
+      "sha256": "44a6624a8ebcc63c09c10f8de0976b9539ead1bb6e255926f26db093b72c5ccf",
+      "bytes": 31973
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/57/ranking.json",
+      "sha256": "7e8f12d225bb8efbf302e69c76f321d2595bbaa37ca7cc55b9b56c25c6158db1",
+      "bytes": 37100
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/57/evaluation_metrics.json",
+      "sha256": "1388864dfb7e1f5f976fed03a20bab2a8723000b07c4f25eec9ed8b03bf5c560",
+      "bytes": 32009
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/58/ranking.json",
+      "sha256": "b07eccaddb0d54895b47c721149133b41c77dd411c467e17770e42856273ec90",
+      "bytes": 37202
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/58/evaluation_metrics.json",
+      "sha256": "f1f2dc72582a40e19e3fa0231f4f95567aef5cb81c6cf5a35489f1bf9c00bceb",
+      "bytes": 32124
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/59/ranking.json",
+      "sha256": "41a65fb45a5fcfa4c094651970d9b92c2682b0d59499ddbb9728eaa665e262c8",
+      "bytes": 37231
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/59/evaluation_metrics.json",
+      "sha256": "f344af365e54994ec5d5b591e56de84458dce0b716c72f8485ea1d0b3c708b7a",
+      "bytes": 32165
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/60/ranking.json",
+      "sha256": "f316d4f305bb2042b55fa93fde41002198f7abe006148e26f5bd30611fad048a",
+      "bytes": 37213
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/60/evaluation_metrics.json",
+      "sha256": "ab0ec471e2d6e05477c3182b4625b59a9fce249f6cad76c50f8325d6576ea5b7",
+      "bytes": 32118
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/61/ranking.json",
+      "sha256": "ecff102c9bb07f9ef02286aaeaba53396c023382e6017cbfd9163e682d301fd6",
+      "bytes": 37169
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/61/evaluation_metrics.json",
+      "sha256": "75c3ac53b79269ea2254e6491a8e2c53442ab79809f05b4f3e203d3a99ba1377",
+      "bytes": 32043
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/62/ranking.json",
+      "sha256": "5a275e180ee09f77a7e39258ad2e857743605ab930dab6aedf586abaa0d78003",
+      "bytes": 37255
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/62/evaluation_metrics.json",
+      "sha256": "57c2f0386be1b3ebc4fcd26fa507e992d0bb4a526666845c051ec4e42d733254",
+      "bytes": 32158
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/63/ranking.json",
+      "sha256": "bee239cf3069346922fffd9146b50eb1417a0d6e33c1a4f64ef779d70692c91a",
+      "bytes": 37241
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/63/evaluation_metrics.json",
+      "sha256": "3bf10ff51fefa5f7f8488af93c6bb86281dbb1e3bc9a09b0a0446a774228d382",
+      "bytes": 32113
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/64/ranking.json",
+      "sha256": "c265d9293a7b9a23b57c795d71c09e63937180eb17a637b271d40f939cef4f1f",
+      "bytes": 37274
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/64/evaluation_metrics.json",
+      "sha256": "9c7d1fe8cc2dddd2a306e1bfe55082572487dd5557631fc015ea06a37a0b347c",
+      "bytes": 32159
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/65/ranking.json",
+      "sha256": "2865b6c8a7dc561cfa8ab9ab664c79334a5974e8c18e29c2b6f3352a54dc6d01",
+      "bytes": 37132
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/65/evaluation_metrics.json",
+      "sha256": "f0a785b3df7b3b641e116c9dca9e3781b0e41a832fa52049796c4c3465ce430e",
+      "bytes": 32061
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/66/ranking.json",
+      "sha256": "7656261038e66f2a9d57d7bffa509a5a8a709e75f20b8db674917c108261c977",
+      "bytes": 37255
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/66/evaluation_metrics.json",
+      "sha256": "d1398179613c0bf28c742ab6c8815dec3354e369f8243f6a567451987f50c117",
+      "bytes": 32130
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/67/ranking.json",
+      "sha256": "de0d4929fafb7d87884b106d57a0bbf6d3985f9bdad994262fc021b44aa2a0a1",
+      "bytes": 37118
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/67/evaluation_metrics.json",
+      "sha256": "abac32ac7518cee7eaed5c12f75c172280c7ba06104c25b38feac7cb85a5c993",
+      "bytes": 32089
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/68/ranking.json",
+      "sha256": "a54f02a6cdcc9172fcf177268521d0dba4e1e93d78194b15a2d8e1529c8df68f",
+      "bytes": 37195
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/68/evaluation_metrics.json",
+      "sha256": "b3c6ae2f0dfc491af5be4e54e601bb18370859fd1810e4ce3e4d499d097e696e",
+      "bytes": 32098
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/69/ranking.json",
+      "sha256": "c48e4383e40b1a4e4268c63af80798e966ace6167e4519ab7b65dde00c194709",
+      "bytes": 37084
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/69/evaluation_metrics.json",
+      "sha256": "9e347f84ea505b7e50b681b9f040b98619abfa9b2ffeaeb7ab875f382248d6cf",
+      "bytes": 32012
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/70/ranking.json",
+      "sha256": "f9fc010966e61e7ad64c939365ac6a7cf42772ec78b03882465f48b2c7c276bc",
+      "bytes": 36928
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/70/evaluation_metrics.json",
+      "sha256": "d2e496eeb889397f493d09ad9f155aadc4f4284a2f12bf2f343a3b30570990fb",
+      "bytes": 31833
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/71/ranking.json",
+      "sha256": "b6feedfbd537fad89ac1124a3c494e250595b8f690f91d69e19ee591566f6718",
+      "bytes": 37271
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/71/evaluation_metrics.json",
+      "sha256": "1fd509f20ecf896b3fcc19936a8bfb6241872e4725d0d7aaa970fa5f2545b8d0",
+      "bytes": 32133
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/72/ranking.json",
+      "sha256": "da33781f7fc95a8a5729a2c06a30f1af1311a1c753cf78db1251a4b9eea14eba",
+      "bytes": 37158
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/72/evaluation_metrics.json",
+      "sha256": "026f3a44e4442216dc281cb2262f5d021abcd452f263760654f85991912fc882",
+      "bytes": 32031
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/73/ranking.json",
+      "sha256": "8feddd1657e3452e7f5bae5b0591e18a2534fb80aea39c34272ba615d8281a05",
+      "bytes": 37223
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/73/evaluation_metrics.json",
+      "sha256": "b4805e1ef556f51ecfa1fb02e5d1f558cead328711390471c3642fce88863522",
+      "bytes": 32084
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/74/ranking.json",
+      "sha256": "bd7ca616675b1a8f54fc943bedd00cb6d04fdce7147c8d12d005175485470c06",
+      "bytes": 37210
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/74/evaluation_metrics.json",
+      "sha256": "ceb099054bcc59b9af599e007d9f34b834eb158ec6325b8028252aaa49129349",
+      "bytes": 32101
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/75/ranking.json",
+      "sha256": "fe75f7316398f47fbaf975cc432b3d3adb097f8b59870b1cd9b5ceb67902f157",
+      "bytes": 37157
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/75/evaluation_metrics.json",
+      "sha256": "c644611f99a8003098f7b37e79202b897e71091ab6cdf42b63a2d4f4ab9dce48",
+      "bytes": 32061
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/76/ranking.json",
+      "sha256": "bc7f7a8a1a4dbdb1110d8f8c728eba74e00b2050b31f2738a9276a7bd2f96d0c",
+      "bytes": 37217
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/76/evaluation_metrics.json",
+      "sha256": "8b68dd85700212058c037d6a26922163d6085a3af05b7ea6a2be94c7702c713c",
+      "bytes": 32121
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/77/ranking.json",
+      "sha256": "1729a1cbca952ec833ee6cab93436b954792e6368d6505ed2635a87d3602688f",
+      "bytes": 37117
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/77/evaluation_metrics.json",
+      "sha256": "6be55b65cb3fb989754f4771f878e71d7082e87f34da7a518ccabad401b2813a",
+      "bytes": 32034
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/parse/11jb/occurrences.jsonl",
+      "sha256": "ba9c4edf2e8a17be3b545ed35c77e06d17f088e1515a610a5bb592e5b9d28ede",
+      "bytes": 26448
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_infered_receptor_data/cryoatom2/test_0_chain06/Ori_Data/parse/11jb/receptor_tokens.npz",
+      "sha256": "c5ea86ab52688800fa2fe74d774aa9a84f122b9705539f1d68ddda30f0a4c444",
+      "bytes": 118007132
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/parse/11jb/ligand_coords.npz",
+      "sha256": "f0e44852bafdc70368f5945ba71743980839308e07808c7eade0042f073a3389",
+      "bytes": 97150
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/ligand_objects/CCD_AR6.npz",
+      "sha256": "d9c2e24375caace8b7a95c3f4268f66273e199796fba03ff437a0ed773e06c22",
+      "bytes": 5855
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/0/poses.sdf",
+      "sha256": "70d70c0e1472dfb7b15497427c20e54acc2bca96a3db19755c056a4b1375150e",
+      "bytes": 164586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/1/poses.sdf",
+      "sha256": "0e1a55862ba92ac3fa8c1be970216fa81d077d98d1682ab2aeda8e5cb6ec7453",
+      "bytes": 164586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/2/poses.sdf",
+      "sha256": "3085419ad62c72d590894f8115533d746d7bc55e123156bf4150a420419a25f7",
+      "bytes": 164586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/3/poses.sdf",
+      "sha256": "4c099047504a3215a9ffb91b17455cbfc8e9734ceb3fc25b5da31bb0445f43da",
+      "bytes": 164586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/4/poses.sdf",
+      "sha256": "fa81f4675462a2531109fc09627453f4c319869e1c25234e53e426e9295a6b03",
+      "bytes": 164586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/5/poses.sdf",
+      "sha256": "2e366d08c007e3196a32ea3d8f190b388dba21657cfdc4bcb73d5f1aa75b8c6e",
+      "bytes": 164586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/6/poses.sdf",
+      "sha256": "4c0b3a9840b2d9da10cad5e47d43a0d885d758a534d6eb7f9592161897f2579f",
+      "bytes": 164586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/7/poses.sdf",
+      "sha256": "b849106e56190f68b6164da20587ca192b5e6127b8f4398b76c3233e588c7330",
+      "bytes": 164586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/8/poses.sdf",
+      "sha256": "95be63b223f34f2ea48dee8bcb5501de077a35769edcebd7de45da4cb471ef36",
+      "bytes": 164586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/9/poses.sdf",
+      "sha256": "220a2cd3023e03b8ccf22856ae426f6f355e370875f8c32acb14e559a7cc8e0d",
+      "bytes": 164586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/10/poses.sdf",
+      "sha256": "9cc5a8563462ee260d2a07ac3aa933658b535747d72852dbb49c3daa920acf54",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/11/poses.sdf",
+      "sha256": "321340de68a3ec6d01ae8bc1cc9329e9ced947dc994005539e4767b2b211331b",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/12/poses.sdf",
+      "sha256": "e99a45af42b4dffd3558ebc3185e85ef0894d5a3e3ec9bb8a2e6b8dc2ab4aa51",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/13/poses.sdf",
+      "sha256": "802e4c0d37f6db900f50e3e20cd43c043c6715c0891986645a86da1cee6a8ef7",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/14/poses.sdf",
+      "sha256": "e50cb2c63aab5e848e695c066f5796d8837312098d55f19eb79cd01190040383",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/15/poses.sdf",
+      "sha256": "45e7388bbac6421b1fd28ebdc5ca90c00e0d67a1ec77b05170523a59167db162",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/16/poses.sdf",
+      "sha256": "adbd53d972adc949aa7775717c076bd0db158b5e3bb31a239c20fa0b366ffcf3",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/17/poses.sdf",
+      "sha256": "4fd7b73fb4b6ba6d5b870fc25b62aae0d99edf8ec0f3ee23544dfe373723be18",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/18/poses.sdf",
+      "sha256": "5f4d31a529b27124ee57b1a77210460b3b4d32b918e54490ee5e2b9f836c07b0",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/19/poses.sdf",
+      "sha256": "448072ef1250b0bf126619c9dd265d9019ad4b3db57ae8813338814621908140",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/20/poses.sdf",
+      "sha256": "87b55b2725ff2b513240359459d6254fed61b10145a2e3b0cc80b322d4040bc3",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/21/poses.sdf",
+      "sha256": "295bcec9d5f4cd598efa0fe8b6044bbd167525ed143b07e7929a7de26b5c860d",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/22/poses.sdf",
+      "sha256": "b933d36d7def79b7fb59688786a6f11aada61533d51ac9fb053c57fe58cabb2c",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/23/poses.sdf",
+      "sha256": "940bc13ec7fad8ab1f83e8984ef8da1d24d8a267ea6f4f2f762a71a5804f5a09",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/24/poses.sdf",
+      "sha256": "ac655dd96004f1635c335a354e57cc72a2972d500c429ce357b6453c3e83c73d",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/25/poses.sdf",
+      "sha256": "62acb3493039f31df0cb7a59c9e9247b99209e03ef3064f64f16a18fc14288f6",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/26/poses.sdf",
+      "sha256": "bcd4801514817854d3b082faeec2441f376671a21ca6a2f4925eec61748c44d3",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/27/poses.sdf",
+      "sha256": "4b5068b345a3870737786929f2348a4ad58d6a5393e344668a7f0dc996daa6e5",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/28/poses.sdf",
+      "sha256": "11e4eb62e2975a16ec9880f922fb3ba5591dda22163b6ce1b5ba0bf74786a2b0",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/29/poses.sdf",
+      "sha256": "4d50ae4d6dbd6cb6e39721494c5ce034f0567054c5055cd2a74dae6b5de2a5ee",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/30/poses.sdf",
+      "sha256": "333c1ff560b2248a20aad45a3708bff9ea9048514f607ea70e935e50b84f5080",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/31/poses.sdf",
+      "sha256": "b4013b22b40b6de29af532a748b9147893fb3a9145a6f6b90fc80c5058f7e6aa",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/32/poses.sdf",
+      "sha256": "4e4501c1eaee588801dd3f735f14955b53aa4deac334d89f674bb24ccbceca21",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/33/poses.sdf",
+      "sha256": "51469f027391323fb12c23241759db98e5e759908d8db63f23740bdfed02a651",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/34/poses.sdf",
+      "sha256": "a4bc1b1749742619b73f18af406ecb46afa3b769957693587bafd7de105ca2a7",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/35/poses.sdf",
+      "sha256": "7a4bcd9aefe60ca91c96dd20ee172248ffad600003164a21718a1c186cca6481",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/36/poses.sdf",
+      "sha256": "d7ffaa5e0813ec7f74cb3caea0222e45dcc9b2fc2978e36dae3f211b0a4b4ae6",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/37/poses.sdf",
+      "sha256": "b174cff93c731b3e48fee85086e68ee8ede1ceed895e3b2bcfbce50e52cf959b",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/38/poses.sdf",
+      "sha256": "7df72cdd71d442eedf03d0263af688b702de37fbec121d0c7d450af2466269f2",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/39/poses.sdf",
+      "sha256": "1b2372af2839c8627bf2ddf522b9327a3fec7c7d3acd05ccbddc0170c3fa0d57",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/40/poses.sdf",
+      "sha256": "cc9e821de011d71a0ec5395bfb80d74f30069e7c58cb44bbee9006944b60f412",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/41/poses.sdf",
+      "sha256": "c92b3f8c54860837dff80a7097868c224067f45f7d367340e1e36e7641a479c8",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/42/poses.sdf",
+      "sha256": "781acc90abfcddc28a9f56ce8ac21fd7326587f4a864b9116d39429eabee4ce0",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/43/poses.sdf",
+      "sha256": "642c7da5d7ae7627a3f6d7bd1e956c40df838ef61973be797e162d1361a2b40b",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/44/poses.sdf",
+      "sha256": "07af7328654a04b0cc42d15d74970eb8abf5309b1ad4a53dcaf01855e6ec9a7e",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/45/poses.sdf",
+      "sha256": "b21566b85785c38f4bb10e53ac53cb3879527884ac4cbb6568fdba79ba7bacfa",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/46/poses.sdf",
+      "sha256": "3c70fca12ec9ff4372d1b4ecee1d4a2ecfcfc07ea2e7e626372c9c4e83439aa5",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/47/poses.sdf",
+      "sha256": "8374526e9dbe41edf7e8fac19582b88ae972c5021699349354ab6312896645cb",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/48/poses.sdf",
+      "sha256": "e66e4fd1dc2fcb3813177ac0f877ebdb397e2b3dd930e9db447cfe30af803ee1",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/49/poses.sdf",
+      "sha256": "6bd6a7f9ac5fd0bb17e73c0bc16e2ca26695573582d25bbd7c3f3cad131e22d5",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/50/poses.sdf",
+      "sha256": "f94772b2324284058a93fe5acb3f1ec59831126b29adabb32ed11c54344e771d",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/51/poses.sdf",
+      "sha256": "bc4704dca1e2cc7b6c6c7f714bc0c6a6891a64f7ecb632f8fb3ef85263bb71c4",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/52/poses.sdf",
+      "sha256": "3088d02e57b882ac2a44d1e2f3f80fcc670a3e6dde6d81f9e5ab02134d99dc67",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/53/poses.sdf",
+      "sha256": "86e797e4e16cdcca5c1c4d6802c59f8a33d2a2117fd241a754dde4e85ad3bddf",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/54/poses.sdf",
+      "sha256": "9111b1b0d56d4e841d1ed7e112477365c97388045acedfa3d39ae0b9b1ec88b5",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/55/poses.sdf",
+      "sha256": "5811dbdded64a9e8e907bece041fb9bf8bb4fbb94e8d35c3982d45a0940a267a",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/56/poses.sdf",
+      "sha256": "a7becc080254d3e7241a9af1cea7fe83b826197c5551be42199d8b850d3cf23d",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/57/poses.sdf",
+      "sha256": "16f2bd9783608da570e0922097aa6af0ec8e1d9e1fd5eb03d3bf6819c0c2d6fc",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/58/poses.sdf",
+      "sha256": "69d509fa5aba23feb99032ae157a29233b5f8b31442a1d47002ab70b60377db6",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/59/poses.sdf",
+      "sha256": "5a72601d44ca09e05d28015f1d547a18a43f679a3f155730a521f6c122f27a3c",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/60/poses.sdf",
+      "sha256": "336f61d57fd878bc5989fca05c5d21941ef75112ee86230e338b8ab97b781177",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/61/poses.sdf",
+      "sha256": "b9ad3804fca2803d167b9667139cdd3c92188673d69731814cd1a1400c503892",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/62/poses.sdf",
+      "sha256": "367ea6d187abae61d67af87bcbd878b02802d5b4341cc3f26d7e1457990c4756",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/63/poses.sdf",
+      "sha256": "52c958f9a3424f088b473b45518b4ec0e795e8b56b38522f7a229e769cbaeeaf",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/64/poses.sdf",
+      "sha256": "6f8b26b1e2af7e5e7cf70271952604ebdfdcf99991ed8e8a4e2544ddec827bfa",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/65/poses.sdf",
+      "sha256": "2f5ffdcb41d574698acce54efe7f9209d0fa067dfeb9c08a69617864634a8b9e",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/66/poses.sdf",
+      "sha256": "393c7667bcac69d0dd25de7971532d5a68c77aee5a03355fcfbee6d7d8f98e10",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/67/poses.sdf",
+      "sha256": "01de3283f4b3ea55af58c36492319a499daebe12ed1abadbaaf04add0634ab7c",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/68/poses.sdf",
+      "sha256": "4096b6962b8bd25d588f1aedc6e30c7be59a6c7bf8fede8e859acbc463d953f0",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/69/poses.sdf",
+      "sha256": "54f684391842e7bbd9428a97161755f9f4b57e43332b5e46daf1b2afbb02d01f",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/70/poses.sdf",
+      "sha256": "50e78a5e533c15768f7c7e112621451f87322f8e84f62013e4ad73095b798b88",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/71/poses.sdf",
+      "sha256": "f31b93205a50c3681f2fbf763e5c04640202fcf02f568f3d53299789d4c50a5e",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/72/poses.sdf",
+      "sha256": "4bbff97c29d042e4757086c50cce8317688adc543cbdcecae9ead23db07d120e",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/73/poses.sdf",
+      "sha256": "33445f47452cd6b95c647a3694ca6f89406f1f27aaac5065adcdf01a665ebef8",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/74/poses.sdf",
+      "sha256": "5c3b4ac66c2e6cb89e08c141297fa1e406d355246129beb074718979d68b8b8e",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/75/poses.sdf",
+      "sha256": "25dde8fc08111ff5a5a1eaa523ff60bd6f6b09e5453121d5db98ad256e4865d4",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/76/poses.sdf",
+      "sha256": "27d1fdc1fadbff881dfdf926c4404509a41c209d5877a6f44525bad71a8c4c36",
+      "bytes": 164636
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/CA2/test/local-c1/11jb/77/poses.sdf",
+      "sha256": "8a0f44c3b52ed717dfc75068947418e9269de885dbd4f9bcee6ab5095422d12f",
+      "bytes": 164636
+    }
+  ]
+}

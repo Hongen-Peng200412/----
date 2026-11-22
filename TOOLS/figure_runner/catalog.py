@@ -1,6 +1,6 @@
 """读取每个图表单元自己声明的入口, 不保存图名、实验地址或评价规则.
 
-discover(project)只读取画图代码根下两级目录内的figure.json. 图表单元自行声明figures、kind、entry、outputs和正式pptx; 此处不定义论文的采用范围或科学数据.
+discover(project)读取正文和补充材料的直接生产目录，以及 BACKUP 分类内的生产目录. 图表单元自行声明figures、kind、entry、outputs和正式pptx; 此处不定义论文的采用范围或科学数据.
 """
 from pathlib import Path
 import json
@@ -14,7 +14,10 @@ def discover(project: Path) -> dict:
     code = project / '画图/画图代码'
     result = {}
     figures = set()
-    for path in sorted(code.glob('*/*/figure.json')):
+    # 正文和补充材料直接收图，后备图按类别多分一层。每个声明仍对应自己的生产目录。
+    paths = [*code.glob('正文/*/figure.json'), *code.glob('补充材料/*/figure.json'),
+             *code.glob('BACKUP/*/*/figure.json')]
+    for path in sorted(paths):
         entry = json.loads(path.read_text(encoding='utf-8'))
         folder = path.parent.relative_to(code).as_posix()
         names = entry['figures']

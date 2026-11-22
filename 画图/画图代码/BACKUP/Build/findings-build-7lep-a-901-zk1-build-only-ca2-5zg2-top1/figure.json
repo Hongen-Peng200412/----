@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-Build.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

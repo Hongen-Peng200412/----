@@ -1,0 +1,31 @@
+{
+  "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/9oul/initial.cxs",
+  "sha256": "03693d034d799041949f6fbb3a5bf5202b92e35b30c283cd43168e2acb9fbe2e",
+  "restored_model_count": 21,
+  "models": [
+    "EMD-70870 primary",
+    "surface",
+    "GT early protein",
+    "missing structure",
+    "CA2 actual protein",
+    "9OUL v1.3 C503",
+    "metal coordination bonds",
+    "missing structure",
+    "labels",
+    "9OUL v2.0 C503",
+    "metal coordination bonds",
+    "missing structure",
+    "labels",
+    "oldcenter, rank 1, C17 R",
+    "oldcenter, rank 2, C17 S",
+    "findcenter, rank 1, C17 R",
+    "findcenter, rank 3, C17 S",
+    "Find GT, target-paired region 1",
+    "surface",
+    "Same receptor simulated density",
+    "surface"
+  ],
+  "server_original": "/home/penghongen/manuscript_full_history/LigandSeek/runs/sync-20261122T045647Z-c658aa19/project/画图/Chimera/BACKUP/历史配体简图/9oul/initial.cxs",
+  "server_sha256": "03693d034d799041949f6fbb3a5bf5202b92e35b30c283cd43168e2acb9fbe2e",
+  "source_verification": "在服务器全面库的历史快照上运行 sha256sum；将输出与实际重开后的本地会话逐字节摘要对照。"
+}

@@ -1,0 +1,1044 @@
+{
+  "case": "6voh",
+  "condition": "match-build-union-gt",
+  "work": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01",
+  "baseline_strict_summary": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/gt/attempts/487453-eludUGXt/predictions",
+  "scope": "All registered sites in the frozen candidate experiment. Author coordinates are available for the illustrated site only.",
+  "carbon_stereo_method": "AssignStereochemistryFrom3D on both coordinate sets with identical connectivity. Compare carbon CIP labels after matching heavy-atom graphs; excludes P centers; alkene E/Z is evaluated separately when determined from both coordinate sets. Historical references with missing atoms do not receive full stereo labels.",
+  "sites": [
+    {
+      "site_id": "6voh-A-601-ATP",
+      "blob_or_old_query": 0,
+      "paper_rank": null,
+      "center_xyz_A": [
+        234.840161,
+        151.435258,
+        185.234161
+      ],
+      "actual_selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+      "pose_sources": {
+        "scientific_input.json": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01/predictions/build/0/scientific_input.json",
+        "ranking.json": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01/predictions/build/0/ranking.json",
+        "poses.sdf": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01/predictions/build/0/poses.sdf"
+      },
+      "deposited_RMSD_A": {
+        "1": null,
+        "5": null,
+        "50": null
+      },
+      "observed_deposited_RMSD_A": {
+        "1": null,
+        "5": null,
+        "50": null
+      },
+      "visible_atoms": 0,
+      "total_reference_atoms": 31,
+      "identity_matches_deposition": false,
+      "deposited_reference": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/gt/attempts/487453-eludUGXt/evaluation",
+      "author_reference": {
+        "site_id": "6voh-A-601-ATP",
+        "ccd": "ADP",
+        "archive": "EMERALD-ID-Figure3.zip",
+        "member": "Figure3/Fig3B.pdb",
+        "member_sha256": "86a1a72eeba78c9f3fa3ab8c294ed7faf875a8c3f6e210b7f445b3cc656c23ec",
+        "heavy_atoms": 27,
+        "author_name_mappings": 12
+      },
+      "poses": [
+        {
+          "rank": 1,
+          "sample_index": 4,
+          "sdf_index": 4,
+          "rmsd_A": 2.24965435196906,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 2,
+          "sample_index": 7,
+          "sdf_index": 7,
+          "rmsd_A": 2.3455073887627664,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 3,
+          "sample_index": 28,
+          "sdf_index": 28,
+          "rmsd_A": 2.176937588380452,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 4,
+          "sample_index": 5,
+          "sdf_index": 5,
+          "rmsd_A": 2.2245377575610665,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 5,
+          "sample_index": 29,
+          "sdf_index": 29,
+          "rmsd_A": 2.2834449937823362,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 6,
+          "sample_index": 10,
+          "sdf_index": 10,
+          "rmsd_A": 2.2412877334412182,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 7,
+          "sample_index": 11,
+          "sdf_index": 11,
+          "rmsd_A": 2.1769096984452907,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 8,
+          "sample_index": 12,
+          "sdf_index": 12,
+          "rmsd_A": 2.2462187674202854,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 9,
+          "sample_index": 13,
+          "sdf_index": 13,
+          "rmsd_A": 2.1939521907245805,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 10,
+          "sample_index": 22,
+          "sdf_index": 22,
+          "rmsd_A": 2.253948099405755,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 11,
+          "sample_index": 18,
+          "sdf_index": 18,
+          "rmsd_A": 1.8470882386831102,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": [
+              {
+                "sdf_atom_index": 10,
+                "reference_atom_index": 16,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              },
+              {
+                "sdf_atom_index": 12,
+                "reference_atom_index": 10,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              },
+              {
+                "sdf_atom_index": 23,
+                "reference_atom_index": 12,
+                "reference_CIP": "S",
+                "pose_CIP": "R"
+              },
+              {
+                "sdf_atom_index": 25,
+                "reference_atom_index": 14,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              }
+            ]
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 12,
+          "sample_index": 44,
+          "sdf_index": 44,
+          "rmsd_A": 2.1476324776108378,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 13,
+          "sample_index": 30,
+          "sdf_index": 30,
+          "rmsd_A": 2.2128960152805277,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 14,
+          "sample_index": 36,
+          "sdf_index": 36,
+          "rmsd_A": 2.1831881291834194,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 15,
+          "sample_index": 27,
+          "sdf_index": 27,
+          "rmsd_A": 2.233007722698156,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 16,
+          "sample_index": 40,
+          "sdf_index": 40,
+          "rmsd_A": 2.33716339798673,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 17,
+          "sample_index": 15,
+          "sdf_index": 15,
+          "rmsd_A": 2.261410492410693,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 18,
+          "sample_index": 45,
+          "sdf_index": 45,
+          "rmsd_A": 2.1937017435443735,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": [
+              {
+                "sdf_atom_index": 23,
+                "reference_atom_index": 12,
+                "reference_CIP": "S",
+                "pose_CIP": "R"
+              }
+            ]
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 19,
+          "sample_index": 35,
+          "sdf_index": 35,
+          "rmsd_A": 1.9915117444163206,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": [
+              {
+                "sdf_atom_index": 10,
+                "reference_atom_index": 16,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              },
+              {
+                "sdf_atom_index": 12,
+                "reference_atom_index": 10,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              },
+              {
+                "sdf_atom_index": 23,
+                "reference_atom_index": 12,
+                "reference_CIP": "S",
+                "pose_CIP": "R"
+              },
+              {
+                "sdf_atom_index": 25,
+                "reference_atom_index": 14,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              }
+            ]
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 20,
+          "sample_index": 23,
+          "sdf_index": 23,
+          "rmsd_A": 2.232121796258735,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 21,
+          "sample_index": 3,
+          "sdf_index": 3,
+          "rmsd_A": 2.2695701201704144,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": [
+              {
+                "sdf_atom_index": 12,
+                "reference_atom_index": 10,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              }
+            ]
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 22,
+          "sample_index": 2,
+          "sdf_index": 2,
+          "rmsd_A": 2.249476045989708,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 23,
+          "sample_index": 9,
+          "sdf_index": 9,
+          "rmsd_A": 2.140477277081842,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 24,
+          "sample_index": 49,
+          "sdf_index": 49,
+          "rmsd_A": 2.36295600701983,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 25,
+          "sample_index": 21,
+          "sdf_index": 21,
+          "rmsd_A": 2.217748230458923,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": [
+              {
+                "sdf_atom_index": 12,
+                "reference_atom_index": 10,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              }
+            ]
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 26,
+          "sample_index": 14,
+          "sdf_index": 14,
+          "rmsd_A": 2.1884258584146234,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 27,
+          "sample_index": 16,
+          "sdf_index": 16,
+          "rmsd_A": 2.1315898487592126,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 28,
+          "sample_index": 42,
+          "sdf_index": 42,
+          "rmsd_A": 2.259951800043202,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 29,
+          "sample_index": 47,
+          "sdf_index": 47,
+          "rmsd_A": 2.1156828755746893,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 30,
+          "sample_index": 20,
+          "sdf_index": 20,
+          "rmsd_A": 2.2857677692221516,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 31,
+          "sample_index": 1,
+          "sdf_index": 1,
+          "rmsd_A": 2.176008135027002,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 32,
+          "sample_index": 33,
+          "sdf_index": 33,
+          "rmsd_A": 2.213825432660917,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 33,
+          "sample_index": 17,
+          "sdf_index": 17,
+          "rmsd_A": 2.2647444181694376,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 34,
+          "sample_index": 43,
+          "sdf_index": 43,
+          "rmsd_A": 2.291119331971457,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 35,
+          "sample_index": 46,
+          "sdf_index": 46,
+          "rmsd_A": 2.2636315299388543,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 36,
+          "sample_index": 8,
+          "sdf_index": 8,
+          "rmsd_A": 2.1066708891483703,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 37,
+          "sample_index": 24,
+          "sdf_index": 24,
+          "rmsd_A": 2.3763219185056443,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 38,
+          "sample_index": 37,
+          "sdf_index": 37,
+          "rmsd_A": 2.1517194342440877,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 39,
+          "sample_index": 6,
+          "sdf_index": 6,
+          "rmsd_A": 2.2747220316142145,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 40,
+          "sample_index": 19,
+          "sdf_index": 19,
+          "rmsd_A": 2.2556996230126147,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 41,
+          "sample_index": 39,
+          "sdf_index": 39,
+          "rmsd_A": 2.1591902512541816,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": [
+              {
+                "sdf_atom_index": 12,
+                "reference_atom_index": 10,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              }
+            ]
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 42,
+          "sample_index": 26,
+          "sdf_index": 26,
+          "rmsd_A": 2.1985421102950777,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 43,
+          "sample_index": 25,
+          "sdf_index": 25,
+          "rmsd_A": 2.1781499425480817,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 44,
+          "sample_index": 0,
+          "sdf_index": 0,
+          "rmsd_A": 2.1384646097228313,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 45,
+          "sample_index": 31,
+          "sdf_index": 31,
+          "rmsd_A": 2.205403806982258,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": []
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 46,
+          "sample_index": 32,
+          "sdf_index": 32,
+          "rmsd_A": 8.603480224347628,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": [
+              {
+                "sdf_atom_index": 10,
+                "reference_atom_index": 16,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              },
+              {
+                "sdf_atom_index": 25,
+                "reference_atom_index": 14,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              }
+            ]
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 47,
+          "sample_index": 34,
+          "sdf_index": 34,
+          "rmsd_A": 8.364172861277638,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": [
+              {
+                "sdf_atom_index": 12,
+                "reference_atom_index": 10,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              },
+              {
+                "sdf_atom_index": 23,
+                "reference_atom_index": 12,
+                "reference_CIP": "S",
+                "pose_CIP": "R"
+              }
+            ]
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 48,
+          "sample_index": 38,
+          "sdf_index": 38,
+          "rmsd_A": 8.3323965387894,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": [
+              {
+                "sdf_atom_index": 12,
+                "reference_atom_index": 10,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              },
+              {
+                "sdf_atom_index": 25,
+                "reference_atom_index": 14,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              }
+            ]
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 49,
+          "sample_index": 48,
+          "sdf_index": 48,
+          "rmsd_A": 8.073044105173338,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": [
+              {
+                "sdf_atom_index": 12,
+                "reference_atom_index": 10,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              }
+            ]
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        },
+        {
+          "rank": 50,
+          "sample_index": 41,
+          "sdf_index": 41,
+          "rmsd_A": 8.447157387525674,
+          "carbon_stereo": {
+            "denominator": 4,
+            "mismatches": [
+              {
+                "sdf_atom_index": 10,
+                "reference_atom_index": 16,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              },
+              {
+                "sdf_atom_index": 12,
+                "reference_atom_index": 10,
+                "reference_CIP": "R",
+                "pose_CIP": "S"
+              },
+              {
+                "sdf_atom_index": 23,
+                "reference_atom_index": 12,
+                "reference_CIP": "S",
+                "pose_CIP": "R"
+              }
+            ]
+          },
+          "alkene_stereo": {
+            "denominator": 0,
+            "mismatches": [],
+            "unresolved_reference_bonds": []
+          }
+        }
+      ],
+      "heavy_atom_RMSD_A": {
+        "1": 2.24965435196906,
+        "5": 2.176937588380452,
+        "50": 1.8470882386831102
+      },
+      "best_rank_by_prefix": {
+        "1": 1,
+        "5": 3,
+        "50": 11
+      }
+    },
+    {
+      "site_id": "6voh-D-601-ATP",
+      "blob_or_old_query": 1,
+      "paper_rank": null,
+      "center_xyz_A": [
+        210.192968,
+        133.854032,
+        182.756419
+      ],
+      "actual_selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+      "pose_sources": {
+        "scientific_input.json": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01/predictions/build/1/scientific_input.json",
+        "ranking.json": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01/predictions/build/1/ranking.json",
+        "poses.sdf": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01/predictions/build/1/poses.sdf"
+      },
+      "deposited_RMSD_A": {
+        "1": null,
+        "5": null,
+        "50": null
+      },
+      "observed_deposited_RMSD_A": {
+        "1": null,
+        "5": null,
+        "50": null
+      },
+      "visible_atoms": 0,
+      "total_reference_atoms": 31,
+      "identity_matches_deposition": false,
+      "deposited_reference": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/gt/attempts/487453-eludUGXt/evaluation"
+    },
+    {
+      "site_id": "6voh-C-601-ATP",
+      "blob_or_old_query": 2,
+      "paper_rank": null,
+      "center_xyz_A": [
+        216.163903,
+        167.052161,
+        230.806387
+      ],
+      "actual_selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+      "pose_sources": {
+        "scientific_input.json": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01/predictions/build/2/scientific_input.json",
+        "ranking.json": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01/predictions/build/2/ranking.json",
+        "poses.sdf": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01/predictions/build/2/poses.sdf"
+      },
+      "deposited_RMSD_A": {
+        "1": 1.5165765115653973,
+        "5": 1.1948446132101889,
+        "50": 0.8811380459213458
+      },
+      "observed_deposited_RMSD_A": {
+        "1": 1.5165765115653973,
+        "5": 1.1948446132101889,
+        "50": 0.8811380459213458
+      },
+      "visible_atoms": 31,
+      "total_reference_atoms": 31,
+      "identity_matches_deposition": true,
+      "deposited_reference": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/gt/attempts/487453-eludUGXt/evaluation"
+    },
+    {
+      "site_id": "6voh-B-601-ATP",
+      "blob_or_old_query": 3,
+      "paper_rank": null,
+      "center_xyz_A": [
+        187.672968,
+        132.161419,
+        201.079581
+      ],
+      "actual_selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+      "pose_sources": {
+        "scientific_input.json": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01/predictions/build/3/scientific_input.json",
+        "ranking.json": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01/predictions/build/3/ranking.json",
+        "poses.sdf": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/match/experiments/6voh/match-build-union/gt/attempts/489825-01/predictions/build/3/poses.sdf"
+      },
+      "deposited_RMSD_A": {
+        "1": 1.5533009765683556,
+        "5": 1.347357091799185,
+        "50": 1.347357091799185
+      },
+      "observed_deposited_RMSD_A": {
+        "1": 1.5533009765683556,
+        "5": 1.347357091799185,
+        "50": 1.347357091799185
+      },
+      "visible_atoms": 31,
+      "total_reference_atoms": 31,
+      "identity_matches_deposition": true,
+      "deposited_reference": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/gt/attempts/487453-eludUGXt/evaluation"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "1": {
+    "width": 1600,
+    "height": 1508,
+    "rgb_pixels_different": 0,
+    "raw_rgb_sha256": "311062d3c7e7a2ee38ead283c38d5bb6b24346ca85662036827f2fd9a0b26cb2"
+  },
+  "2": {
+    "width": 1600,
+    "height": 1508,
+    "rgb_pixels_different": 0,
+    "raw_rgb_sha256": "74ce871bb4c7b25eb047e174a4985d786f5a801439ddea6c6e0b5081e5603d09"
+  },
+  "3": {
+    "width": 1600,
+    "height": 1508,
+    "rgb_pixels_different": 0,
+    "raw_rgb_sha256": "87fe778e4ae06ccac8c16c20266c5c2f51045a0db2e7fd64206e6afbba95c434"
+  }
+}

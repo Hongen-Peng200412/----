@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-build-7ocf-a-1408-glu-find-build-ca2-3tkd-top1"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-Build.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

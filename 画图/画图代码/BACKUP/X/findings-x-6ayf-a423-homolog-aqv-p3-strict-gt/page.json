@@ -1,0 +1,42 @@
+{
+  "id": "findings-x-6ayf-a423-homolog-aqv-p3-strict-gt",
+  "title": "X — 预测姿态接近独立结构参照 | 6AYF · A 链 Tyr423 邻近的 ML-SA1 · 整图 GT · 姿态 3",
+  "notes_zh": "本页考察 6AYF 的A 链 Tyr423 邻近的 ML-SA1。LigandSeek 用早版去配体受体（GT）搜索整张图。6AYF 样品制备时加入 ML-SA1。参考构象来自独立的同源人 TRPML1 结构 5WJ9，以局部蛋白配准到目标口袋。早版没有该配体的坐标。橙色为实际送交的第 3 名姿态（SDF 样本 5），蓝色为上述参照。以整分子全部重原子在目标地图固定坐标系进行对称等价比较，RMSD 为 1.517 Å，小于 2 Å。首选按模型排名，前五最近姿态的选择用到了参照。几何相近仍不足以证明本样品的化学身份和占有率。 橙色标出沉积受体的参照侧链。",
+  "notes_en": "6AYF, A Tyr423 ML-SA1. STRICT-GT. Orange is actual model rank 3 (SDF sample 5); blue is ML-SA1 (AQV) transferred from homologous 5WJ9. Fixed-frame, complete heavy-atom symmetric RMSD is 1.517 Å. A cross-sample or same-map computational comparison does not settle chemical identity or occupancy.",
+  "case": "6AYF",
+  "site": "A Tyr423 ML-SA1",
+  "condition": "strict-gt",
+  "reference": "ML-SA1 (AQV) transferred from homologous 5WJ9",
+  "outcome": "X",
+  "rank": 3,
+  "rmsd": 1.5165424153356952,
+  "panels": [
+    "画图/Chimera/BACKUP/X/6AYF/findings-x-6ayf-a423-homolog-aqv-p3-strict-gt/view.png"
+  ],
+  "panel_labels": [
+    "Actual rank 3 (orange) and aligned homologous 5WJ9 ML-SA1 (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/6AYF/findings-x-6ayf-a423-homolog-aqv-p3-strict-gt/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/6ayf/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6ayf/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/gt/attempts/487453-RNHa0B2V/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/gt/attempts/487453-RNHa0B2V/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/gt/attempts/487453-RNHa0B2V/predictions/find/inputs/density/6ayf/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/gt/attempts/487453-RNHa0B2V/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/gt/attempts/487453-RNHa0B2V/predictions/build/6/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/gt/attempts/487453-RNHa0B2V/predictions/build/6/ranking.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6ayf/old.cif"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-6ayf-a-423-tyr-strict-ca2/frozen_records/正式口袋体素证据.json",
+    "画图/画图代码/BACKUP/X/findings-x-6ayf-a-423-tyr-strict-ca2/frozen_records/严格整图与文献口袋.md"
+  ],
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 1.517 Å。小于 2 Å。",
+  "science_recipe": "scene.json",
+  "display_site_zh": "A 链 Tyr423 邻近的 ML-SA1"
+}

@@ -1,0 +1,761 @@
+{
+  "reference": "alternative_in_same_map_author_computation",
+  "conditions": {
+    "match-only-union_ca2": {
+      "source": "results/match-only-union/ca2.json",
+      "sha256": "6ba9354f846374df3c22465919523d4dfd9e11ca3d05780cd6dd855a6bb6281e",
+      "sites": [
+        {
+          "site": "8dar-A-901-ATP",
+          "role": "displayed",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/match-only-union/ca2/attempts/487453-U5fg9RdS/density_only-106/nxu/8dar/0.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                214.522419,
+                240.536806,
+                199.99171
+              ],
+              "deposited": {
+                "logit": -3.90625,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -2.34375,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.5625,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-B-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/match-only-union/ca2/attempts/487453-U5fg9RdS/density_only-106/nxu/8dar/1.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                231.465,
+                216.989065,
+                224.826645
+              ],
+              "deposited": {
+                "logit": 1.28125,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": 0.1953125,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -1.0859375,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-F-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/match-only-union/ca2/attempts/487453-U5fg9RdS/density_only-106/nxu/8dar/2.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                188.66071,
+                226.86,
+                175.236323
+              ],
+              "deposited": {
+                "logit": 0.703125,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -0.1484375,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -0.8515625,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-E-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/match-only-union/ca2/attempts/487453-U5fg9RdS/density_only-106/nxu/8dar/3.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                179.791065,
+                189.822452,
+                175.720032
+              ],
+              "deposited": {
+                "logit": -2.53125,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -0.91015625,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.62109375,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-C-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/match-only-union/ca2/attempts/487453-U5fg9RdS/density_only-106/nxu/8dar/4.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                222.722484,
+                179.839,
+                225.218968
+              ],
+              "deposited": {
+                "logit": -3.78125,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -2.484375,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.296875,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-D-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/match-only-union/ca2/attempts/487453-U5fg9RdS/density_only-106/nxu/8dar/5.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                196.677806,
+                166.226097,
+                200.493484
+              ],
+              "deposited": {
+                "logit": -3.734375,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -2.625,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.109375,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        }
+      ]
+    },
+    "match-only-union_gt": {
+      "source": "results/match-only-union/gt.json",
+      "sha256": "61f1474398cf4927ac5e76cb890e8a0fbf0df9120937399b02089585828b5da9",
+      "sites": [
+        {
+          "site": "8dar-A-901-ATP",
+          "role": "displayed",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/match-only-union/gt/attempts/487453-85Drnimk/density_only-106/nxu/8dar/0.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                214.522419,
+                240.536806,
+                199.99171
+              ],
+              "deposited": {
+                "logit": -4.15625,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -2.78125,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.375,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-B-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/match-only-union/gt/attempts/487453-85Drnimk/density_only-106/nxu/8dar/1.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                231.465,
+                216.989065,
+                224.826645
+              ],
+              "deposited": {
+                "logit": 0.75390625,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -0.3984375,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -1.15234375,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-F-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/match-only-union/gt/attempts/487453-85Drnimk/density_only-106/nxu/8dar/2.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                188.66071,
+                226.86,
+                175.236323
+              ],
+              "deposited": {
+                "logit": 2.109375,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": 0.99609375,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -1.11328125,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-E-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/match-only-union/gt/attempts/487453-85Drnimk/density_only-106/nxu/8dar/3.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                179.791065,
+                189.822452,
+                175.720032
+              ],
+              "deposited": {
+                "logit": -3.15625,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -1.25,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.90625,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-C-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/match-only-union/gt/attempts/487453-85Drnimk/density_only-106/nxu/8dar/4.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                222.722484,
+                179.839,
+                225.218968
+              ],
+              "deposited": {
+                "logit": -3.40625,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -2.09375,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.3125,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-D-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "scores_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/match-only-union/gt/attempts/487453-85Drnimk/density_only-106/nxu/8dar/5.json",
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "center_xyz_A": [
+                196.677806,
+                166.226097,
+                200.493484
+              ],
+              "deposited": {
+                "logit": -3.9375,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -2.25,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.6875,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        }
+      ]
+    },
+    "strict_ca2": {
+      "source": "results/strict/ca2.json",
+      "sha256": "17c452c47b3d57a0011a031d60b67a1853a9ccb30377e5eea4ba91bd14aff9cd",
+      "sites": [
+        {
+          "site": "8dar-A-901-ATP",
+          "role": "displayed",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 1,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 2,
+              "candidate_coverage": 0.7478753541076487,
+              "occurrence_coverage": 0.8655737704918033,
+              "deposited": {
+                "logit": 0.41015625,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 2.09375,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.68359375,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-B-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 8,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 9,
+              "candidate_coverage": 0.7453083109919572,
+              "occurrence_coverage": 0.896774193548387,
+              "deposited": {
+                "logit": -1.03125,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -1.4375,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -0.40625,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-F-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 7,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 8,
+              "candidate_coverage": 0.7616438356164383,
+              "occurrence_coverage": 0.879746835443038,
+              "deposited": {
+                "logit": -1.015625,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -1.5390625,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -0.5234375,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-E-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 2,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 3,
+              "candidate_coverage": 0.752112676056338,
+              "occurrence_coverage": 0.8668831168831169,
+              "deposited": {
+                "logit": 0.2265625,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 0.7421875,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 0.515625,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-C-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 11,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 12,
+              "candidate_coverage": 0.7560975609756098,
+              "occurrence_coverage": 0.8829113924050633,
+              "deposited": {
+                "logit": -0.486328125,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -0.146484375,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 0.33984375,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-D-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 4,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 5,
+              "candidate_coverage": 0.7382920110192838,
+              "occurrence_coverage": 0.881578947368421,
+              "deposited": {
+                "logit": -1.8671875,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -2.953125,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -1.0859375,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        }
+      ]
+    },
+    "strict_gt": {
+      "source": "results/strict/gt.json",
+      "sha256": "0e3a734e81c7c803a356826362ab64f6d96f89acde39f1543714cfad9f438db3",
+      "sites": [
+        {
+          "site": "8dar-A-901-ATP",
+          "role": "displayed",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 0,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 1,
+              "candidate_coverage": 0.7464387464387464,
+              "occurrence_coverage": 0.8590163934426229,
+              "deposited": {
+                "logit": 0.57421875,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 2.0625,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 1.48828125,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-B-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 3,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 4,
+              "candidate_coverage": 0.7372654155495979,
+              "occurrence_coverage": 0.8870967741935484,
+              "deposited": {
+                "logit": -0.75,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": -0.546875,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 0.203125,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-F-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 5,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 6,
+              "candidate_coverage": 0.7459893048128342,
+              "occurrence_coverage": 0.8829113924050633,
+              "deposited": {
+                "logit": -0.28125,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -0.6796875,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -0.3984375,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-E-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 4,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 5,
+              "candidate_coverage": 0.7424657534246575,
+              "occurrence_coverage": 0.8798701298701299,
+              "deposited": {
+                "logit": 0.80859375,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 1.203125,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 0.39453125,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-C-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 6,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 7,
+              "candidate_coverage": 0.7587131367292225,
+              "occurrence_coverage": 0.8955696202531646,
+              "deposited": {
+                "logit": 0.33984375,
+                "rank": 2
+              },
+              "alternative": {
+                "logit": 0.98828125,
+                "rank": 1
+              },
+              "delta_alternative_minus_deposited": 0.6484375,
+              "unique_alternative_top1": true,
+              "selected_ccds": [
+                "ADP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        },
+        {
+          "site": "8dar-D-901-ATP",
+          "role": "other_deposited_copy",
+          "deposited_ccd": "ATP",
+          "alternative_ccd": "ADP",
+          "regions": [
+            {
+              "blob": 1,
+              "model_foreground": true,
+              "selected_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)C(O)C1O",
+              "full_rank": 2,
+              "candidate_coverage": 0.7324324324324324,
+              "occurrence_coverage": 0.8914473684210527,
+              "deposited": {
+                "logit": -0.9921875,
+                "rank": 1
+              },
+              "alternative": {
+                "logit": -1.4921875,
+                "rank": 2
+              },
+              "delta_alternative_minus_deposited": -0.5,
+              "unique_alternative_top1": false,
+              "selected_ccds": [
+                "ATP"
+              ],
+              "n_scored": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

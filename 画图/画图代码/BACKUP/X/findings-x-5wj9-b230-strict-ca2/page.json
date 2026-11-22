@@ -1,0 +1,40 @@
+{
+  "id": "findings-x-5wj9-b230-strict-ca2",
+  "title": "X — 预测区邻近糖基化位点，转移糖与受体相撞 | 5WJ9 · B 链 Asn230 的侧链氮 · 整图 CA2",
+  "notes_zh": "本页考察 5WJ9 的B 链 Asn230 的侧链氮。LigandSeek 用 CryoAtom2 受体（CA2）搜索整张图。绿色区域 3 距潜在糖基化天冬酰胺的侧链氮原子 ND2 最近 1.58 Å。其 21 个体素位于距 ND2 3–7 Å 且距沉积重原子至少 3 Å 的外侧壳层。移入另一份结构中的糖时会与 5WJ9 的 Arg168 碰撞，故这里只能定位可疑信号，糖基姿态及归属未成立。四条链共享同一重建，不能作为独立重复计数。 蓝色糖基来自 9HJ8，按距该 Asn 12 Å 内的同名蛋白 Cα 刚体配准。 橙色标出沉积受体的参照侧链。",
+  "notes_en": "5WJ9, B230 Asn ND2. STRICT-CA2. The selected region approaches the Asn side-chain N atom to 1.58 Å. The four chains share a map. A transferred glycan clashes with Arg168. A blue NAG from 9HJ8 was transferred by fitting same-numbered protein Cα atoms around this Asn.",
+  "case": "5WJ9",
+  "site": "B230 Asn ND2",
+  "condition": "strict-ca2",
+  "reference": "Deposited Asn ND2; glycosylation and structural comparisons",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/5WJ9/findings-x-5wj9-b230-strict-ca2/view.png"
+  ],
+  "panel_labels": [
+    "Asn230 (orange), Find region (green), transferred NAG (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/5WJ9/findings-x-5wj9-b230-strict-ca2/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/5wj9/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5wj9/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5wj9/strict/ca2/attempts/489825-j8wzkog3/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5wj9/strict/ca2/attempts/489825-j8wzkog3/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5wj9/strict/ca2/attempts/489825-j8wzkog3/predictions/find/inputs/density/5wj9/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5wj9/strict/ca2/attempts/489825-j8wzkog3/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5wj9/old.cif"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-5wj9-a179-strict-ca2/frozen_records/逐链糖基化区域核查.json",
+    "画图/画图代码/BACKUP/X/findings-x-5wj9-a179-strict-ca2/frozen_records/糖基化位点与孔道对照.md",
+    "画图/画图代码/BACKUP/X/findings-x-5wj9-a179-strict-ca2/frozen_records/人源糖基结构独立配准.json"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "B 链 Asn230 的侧链氮"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "findings-x-6npl-a-human-atp-p1-strict-ca2",
+  "title": "X — 预测姿态接近独立结构参照 | 6NPL · A 链 ATP 口袋 · 整图 CA2 · 姿态 1",
+  "notes_zh": "本页考察 6NPL 的A 链 ATP 口袋。LigandSeek 用 CryoAtom2 受体（CA2）搜索整张图。独立制备的人源 NKCC1（9C0E）含 ATP。以局部受体 Cα 配准到斑马鱼 6NPL 的对应胞质口袋，再比较 LigandSeek 实际选出的 ATP。橙色为实际送交的第 1 名姿态（SDF 样本 9），蓝色为上述参照。以整分子全部重原子在目标地图固定坐标系进行对称等价比较，RMSD 为 2.235 Å，介于 2 和 3 Å。该姿态是模型首选，也是原排名前五中距参照最近的姿态，两者共用本页。几何相近仍不足以证明本样品的化学身份和占有率。",
+  "notes_en": "6NPL, A ATP. STRICT-CA2. Orange is actual model rank 1 (SDF sample 9); blue is 9C0E ATP from independent human NKCC1. Fixed-frame, complete heavy-atom symmetric RMSD is 2.235 Å. A cross-sample or same-map computational comparison does not settle chemical identity or occupancy. The top-ranked pose also has the lowest RMSD among the original top five and is shown once.",
+  "case": "6NPL",
+  "site": "A ATP",
+  "condition": "strict-ca2",
+  "reference": "9C0E ATP from independent human NKCC1",
+  "outcome": "X",
+  "rank": 1,
+  "rmsd": 2.234557486282826,
+  "panels": [
+    "画图/Chimera/BACKUP/X/6NPL/findings-x-6npl-a-human-atp-p1-strict-ca2/view.png"
+  ],
+  "panel_labels": [
+    "Actual rank 1 (orange) and aligned independent 9C0E ATP (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/6NPL/findings-x-6npl-a-human-atp-p1-strict-ca2/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/6npl/scientific_analysis/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6npl/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6npl/strict/ca2/attempts/489825-dFGT07OH/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6npl/strict/ca2/attempts/489825-dFGT07OH/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6npl/strict/ca2/attempts/489825-dFGT07OH/predictions/find/inputs/density/6npl/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6npl/strict/ca2/attempts/489825-dFGT07OH/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6npl/strict/ca2/attempts/489825-dFGT07OH/predictions/build/1/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6npl/strict/ca2/attempts/489825-dFGT07OH/predictions/build/1/ranking.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-6npl-a-human-atp-p1-strict-ca2/frozen_records/same_transporter_evidence.json",
+    "画图/画图代码/BACKUP/X/findings-x-6npl-a-human-atp-p1-strict-ca2/frozen_records/pose_assessment.json"
+  ],
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 2.235 Å。达到或超过 2 Å。",
+  "science_recipe": "scene.json",
+  "display_site_zh": "A 链 ATP 口袋"
+}

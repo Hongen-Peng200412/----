@@ -1,0 +1,392 @@
+[
+  {
+    "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Find/8yyx/gt/E401/strict-gt-blob.cxs",
+    "visible": [
+      5,
+      6
+    ],
+    "role": "local-prediction",
+    "rank": null,
+    "map_sizes": {
+      "1": {
+        "size": [
+          320,
+          320,
+          320
+        ],
+        "voxel": 0.00010767218191176653
+      },
+      "3": {
+        "size": [
+          272,
+          272,
+          272
+        ],
+        "voxel": 0.0
+      },
+      "6": {
+        "size": [
+          11,
+          11,
+          19
+        ],
+        "voxel": 0.0
+      }
+    },
+    "atoms": {
+      "2": 9043,
+      "4": 9073,
+      "5": 9103
+    },
+    "matrix_error": 0.0,
+    "target_field_width_A": 37.4026968,
+    "camera_field_width_A": 37.4026968,
+    "ok": true
+  },
+  {
+    "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Find/8yyx/ca2/E401/early.cxs",
+    "visible": [
+      4
+    ],
+    "role": "local-early",
+    "rank": null,
+    "map_sizes": {
+      "1": {
+        "size": [
+          320,
+          320,
+          320
+        ],
+        "voxel": 0.00010767218191176653
+      },
+      "3": {
+        "size": [
+          272,
+          272,
+          272
+        ],
+        "voxel": 0.0
+      },
+      "6": {
+        "size": [
+          10,
+          11,
+          19
+        ],
+        "voxel": 0.0
+      }
+    },
+    "atoms": {
+      "2": 9168,
+      "4": 9073,
+      "5": 9103
+    },
+    "matrix_error": 0.0,
+    "target_field_width_A": 37.4026968,
+    "camera_field_width_A": 37.4026968,
+    "ok": true
+  },
+  {
+    "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Find/8yyx/ca2/E401/find-build-ca2-pose1.cxs",
+    "visible": [
+      5,
+      7
+    ],
+    "role": "local-prediction",
+    "rank": 1,
+    "map_sizes": {
+      "1": {
+        "size": [
+          320,
+          320,
+          320
+        ],
+        "voxel": 0.00010767218191176653
+      },
+      "3": {
+        "size": [
+          272,
+          272,
+          272
+        ],
+        "voxel": 0.0
+      },
+      "6": {
+        "size": [
+          10,
+          11,
+          19
+        ],
+        "voxel": 0.0
+      }
+    },
+    "atoms": {
+      "2": 9168,
+      "4": 9073,
+      "5": 9103
+    },
+    "matrix_error": 0.0,
+    "target_field_width_A": 37.4026968,
+    "camera_field_width_A": 37.4026968,
+    "ok": true
+  },
+  {
+    "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Find/8yyx/gt/early.cxs",
+    "visible": [
+      4
+    ],
+    "role": "early",
+    "rank": null,
+    "map_sizes": {
+      "1": {
+        "size": [
+          320,
+          320,
+          320
+        ],
+        "voxel": 0.00010767218191176653
+      },
+      "3": {
+        "size": [
+          272,
+          272,
+          272
+        ],
+        "voxel": 0.0
+      },
+      "6": {
+        "size": [
+          11,
+          11,
+          19
+        ],
+        "voxel": 0.0
+      }
+    },
+    "atoms": {
+      "2": 9043,
+      "4": 9073,
+      "5": 9103
+    },
+    "matrix_error": 0.0,
+    "target_field_width_A": 108.26459999999999,
+    "camera_field_width_A": 108.26459999999999,
+    "ok": true
+  },
+  {
+    "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Find/8yyx/gt/late.cxs",
+    "visible": [
+      5
+    ],
+    "role": "late",
+    "rank": null,
+    "map_sizes": {
+      "1": {
+        "size": [
+          320,
+          320,
+          320
+        ],
+        "voxel": 0.00010767218191176653
+      },
+      "3": {
+        "size": [
+          272,
+          272,
+          272
+        ],
+        "voxel": 0.0
+      },
+      "6": {
+        "size": [
+          11,
+          11,
+          19
+        ],
+        "voxel": 0.0
+      }
+    },
+    "atoms": {
+      "2": 9043,
+      "4": 9073,
+      "5": 9103
+    },
+    "matrix_error": 0.0,
+    "target_field_width_A": 108.26459999999999,
+    "camera_field_width_A": 108.2646,
+    "ok": true
+  },
+  {
+    "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Find/8yyx/ca2/E401/strict-ca2-blob.cxs",
+    "visible": [
+      5,
+      6
+    ],
+    "role": "local-prediction",
+    "rank": null,
+    "map_sizes": {
+      "1": {
+        "size": [
+          320,
+          320,
+          320
+        ],
+        "voxel": 0.00010767218191176653
+      },
+      "3": {
+        "size": [
+          272,
+          272,
+          272
+        ],
+        "voxel": 0.0
+      },
+      "6": {
+        "size": [
+          10,
+          11,
+          19
+        ],
+        "voxel": 0.0
+      }
+    },
+    "atoms": {
+      "2": 9168,
+      "4": 9073,
+      "5": 9103
+    },
+    "matrix_error": 0.0,
+    "target_field_width_A": 37.4026968,
+    "camera_field_width_A": 37.4026968,
+    "ok": true
+  },
+  {
+    "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Find/8yyx/gt/E401/early.cxs",
+    "visible": [
+      4
+    ],
+    "role": "local-early",
+    "rank": null,
+    "map_sizes": {
+      "1": {
+        "size": [
+          320,
+          320,
+          320
+        ],
+        "voxel": 0.00010767218191176653
+      },
+      "3": {
+        "size": [
+          272,
+          272,
+          272
+        ],
+        "voxel": 0.0
+      },
+      "6": {
+        "size": [
+          11,
+          11,
+          19
+        ],
+        "voxel": 0.0
+      }
+    },
+    "atoms": {
+      "2": 9043,
+      "4": 9073,
+      "5": 9103
+    },
+    "matrix_error": 0.0,
+    "target_field_width_A": 37.4026968,
+    "camera_field_width_A": 37.4026968,
+    "ok": true
+  },
+  {
+    "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Find/8yyx/ca2/early.cxs",
+    "visible": [
+      4
+    ],
+    "role": "early",
+    "rank": null,
+    "map_sizes": {
+      "1": {
+        "size": [
+          320,
+          320,
+          320
+        ],
+        "voxel": 0.00010767218191176653
+      },
+      "3": {
+        "size": [
+          272,
+          272,
+          272
+        ],
+        "voxel": 0.0
+      },
+      "6": {
+        "size": [
+          10,
+          11,
+          19
+        ],
+        "voxel": 0.0
+      }
+    },
+    "atoms": {
+      "2": 9168,
+      "4": 9073,
+      "5": 9103
+    },
+    "matrix_error": 0.0,
+    "target_field_width_A": 108.26459999999999,
+    "camera_field_width_A": 108.26459999999999,
+    "ok": true
+  },
+  {
+    "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Find/8yyx/ca2/late.cxs",
+    "visible": [
+      5
+    ],
+    "role": "late",
+    "rank": null,
+    "map_sizes": {
+      "1": {
+        "size": [
+          320,
+          320,
+          320
+        ],
+        "voxel": 0.00010767218191176653
+      },
+      "3": {
+        "size": [
+          272,
+          272,
+          272
+        ],
+        "voxel": 0.0
+      },
+      "6": {
+        "size": [
+          10,
+          11,
+          19
+        ],
+        "voxel": 0.0
+      }
+    },
+    "atoms": {
+      "2": 9168,
+      "4": 9073,
+      "5": 9103
+    },
+    "matrix_error": 0.0,
+    "target_field_width_A": 108.26459999999999,
+    "camera_field_width_A": 108.2646,
+    "ok": true
+  }
+]

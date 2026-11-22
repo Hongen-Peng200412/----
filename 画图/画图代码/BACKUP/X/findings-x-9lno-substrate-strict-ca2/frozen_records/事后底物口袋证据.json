@@ -1,0 +1,3224 @@
+{
+  "conditions": {
+    "gt": {
+      "n": 153,
+      "near_2": 9,
+      "outside_3": 73,
+      "above_all": 33,
+      "above_outside_2": 31,
+      "above_outside_3": 23,
+      "above_outside_3p5": 12,
+      "above_outside_4": 3,
+      "max_dist": 4.497931491779119,
+      "raw_density_mean": 0.17482975125312805,
+      "density_above_3_mean": 0.27664417028427124,
+      "raw_density_max": 1.0447372198104858,
+      "hetero_dists": {
+        "Y01-701": 23.24333732484136,
+        "CLR-702": 15.807932889252278,
+        "CL-703": 5.540853411168619
+      },
+      "center": [
+        113.87564310645746,
+        110.92029126874762,
+        104.2136650233487
+      ],
+      "mask_geometry": {
+        "shape_zyx": [
+          9,
+          11,
+          10
+        ],
+        "origin_xyz_A": [
+          109.7981709241867,
+          105.80551016330719,
+          100.8146842122078
+        ],
+        "step_xyz_A": [
+          0.9981651902198792,
+          0.9981651902198792,
+          0.9981651902198792
+        ],
+        "voxel_sha256": "65e99a67796726c0e04595d02882012f52d579d6e89a2cf5c1fac72e649ba1f3"
+      }
+    },
+    "ca2": {
+      "n": 132,
+      "near_2": 4,
+      "outside_3": 71,
+      "above_all": 30,
+      "above_outside_2": 30,
+      "above_outside_3": 23,
+      "above_outside_3p5": 12,
+      "above_outside_4": 3,
+      "max_dist": 4.497931491779119,
+      "raw_density_mean": 0.18883782625198364,
+      "density_above_3_mean": 0.2838190495967865,
+      "raw_density_max": 0.9101446270942688,
+      "hetero_dists": {
+        "Y01-701": 23.24333732484136,
+        "CLR-702": 15.807932889252278,
+        "CL-703": 5.529251247255746
+      },
+      "center": [
+        113.85132654507954,
+        110.77365054190159,
+        104.51999438802402
+      ],
+      "mask_geometry": {
+        "shape_zyx": [
+          9,
+          11,
+          9
+        ],
+        "origin_xyz_A": [
+          109.7981709241867,
+          105.80551016330719,
+          100.8146842122078
+        ],
+        "step_xyz_A": [
+          0.9981651902198792,
+          0.9981651902198792,
+          0.9981651902198792
+        ],
+        "voxel_sha256": "79317b7a76a6f1aa8d2a2bc83989b13e3210c37c97362404f43dd53d8b4bba3c"
+      }
+    }
+  },
+  "fits": {
+    "8": {
+      "local_CA_RMSD": 1.4104097432506248,
+      "atom_count": 11,
+      "residues": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        293,
+        294,
+        295,
+        296,
+        395
+      ],
+      "rows": {
+        "gt": {
+          "closest": {
+            "ABU-701": {
+              "min_dist_to_mask": 0.39135726007446797,
+              "min_dist_to_center": 0.5485016743836442,
+              "n_mask_voxels_within2A": 91,
+              "n_atoms_within2A": 7,
+              "n_residue_atoms": 7
+            },
+            "CLR-702": {
+              "min_dist_to_mask": 14.460039970430229,
+              "min_dist_to_center": 19.258780630463054,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 28
+            },
+            "Y01-703": {
+              "min_dist_to_mask": 22.608883933893882,
+              "min_dist_to_center": 25.00416929324349,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 35
+            },
+            "NA-704": {
+              "min_dist_to_mask": 4.47022534963664,
+              "min_dist_to_center": 7.197515101420289,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-705": {
+              "min_dist_to_mask": 10.705383074367921,
+              "min_dist_to_center": 14.0109569116596,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-706": {
+              "min_dist_to_mask": 0.7791962632067231,
+              "min_dist_to_center": 3.8471766746658433,
+              "n_mask_voxels_within2A": 13,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "CL-707": {
+              "min_dist_to_mask": 5.519264805251173,
+              "min_dist_to_center": 8.411560833626494,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-801": {
+              "min_dist_to_mask": 5.2788695800390615,
+              "min_dist_to_center": 9.060512247581121,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-802": {
+              "min_dist_to_mask": 2.268173003836924,
+              "min_dist_to_center": 6.444743671867668,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-803": {
+              "min_dist_to_mask": 0.47554164606886273,
+              "min_dist_to_center": 4.093407512399934,
+              "n_mask_voxels_within2A": 12,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "HOH-804": {
+              "min_dist_to_mask": 3.8528434118773647,
+              "min_dist_to_center": 7.733180867459514,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-805": {
+              "min_dist_to_mask": 7.57317365224613,
+              "min_dist_to_center": 10.545217601606662,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-806": {
+              "min_dist_to_mask": 10.523607647004997,
+              "min_dist_to_center": 14.199921054383104,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-807": {
+              "min_dist_to_mask": 2.2202420670347887,
+              "min_dist_to_center": 5.798880270852746,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            }
+          },
+          "in_bound_map": {
+            "n": 153,
+            "near_2": 40,
+            "outside_3": 39,
+            "above_all": 29,
+            "above_outside_2": 22,
+            "above_outside_3": 18,
+            "above_outside_3p5": 12,
+            "above_outside_4": 5,
+            "max_dist": 4.314251591152008,
+            "raw_density_mean": 0.05922932177782059,
+            "density_above_3_mean": 0.3588537275791168,
+            "raw_density_max": 1.0563668012619019
+          },
+          "mask_centroid_in_9lnm": [
+            104.10893784846712,
+            106.8660792188686,
+            106.06439822996104
+          ]
+        },
+        "ca2": {
+          "closest": {
+            "ABU-701": {
+              "min_dist_to_mask": 0.39135726007446797,
+              "min_dist_to_center": 0.5585712316280466,
+              "n_mask_voxels_within2A": 80,
+              "n_atoms_within2A": 7,
+              "n_residue_atoms": 7
+            },
+            "CLR-702": {
+              "min_dist_to_mask": 14.460039970430229,
+              "min_dist_to_center": 19.039510172305246,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 28
+            },
+            "Y01-703": {
+              "min_dist_to_mask": 22.608883933893882,
+              "min_dist_to_center": 25.121314586038952,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 35
+            },
+            "NA-704": {
+              "min_dist_to_mask": 4.675653298620512,
+              "min_dist_to_center": 7.456611405746282,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-705": {
+              "min_dist_to_mask": 10.705383074367921,
+              "min_dist_to_center": 13.721936659743992,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-706": {
+              "min_dist_to_mask": 0.7791962632067231,
+              "min_dist_to_center": 4.092821627642661,
+              "n_mask_voxels_within2A": 12,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "CL-707": {
+              "min_dist_to_mask": 5.519264805251173,
+              "min_dist_to_center": 8.52191165776055,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-801": {
+              "min_dist_to_mask": 4.90891554472572,
+              "min_dist_to_center": 8.907499120810458,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-802": {
+              "min_dist_to_mask": 2.268173003836924,
+              "min_dist_to_center": 6.121753112158283,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-803": {
+              "min_dist_to_mask": 0.47554164606886273,
+              "min_dist_to_center": 3.7658484883117174,
+              "n_mask_voxels_within2A": 11,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "HOH-804": {
+              "min_dist_to_mask": 3.8528434118773647,
+              "min_dist_to_center": 7.403321212999444,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-805": {
+              "min_dist_to_mask": 7.7032856963464145,
+              "min_dist_to_center": 10.276766521856425,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-806": {
+              "min_dist_to_mask": 10.523607647004997,
+              "min_dist_to_center": 13.886784551793367,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-807": {
+              "min_dist_to_mask": 2.2202420670347887,
+              "min_dist_to_center": 5.683241083787297,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            }
+          },
+          "in_bound_map": {
+            "n": 132,
+            "near_2": 27,
+            "outside_3": 38,
+            "above_all": 25,
+            "above_outside_2": 22,
+            "above_outside_3": 18,
+            "above_outside_3p5": 12,
+            "above_outside_4": 5,
+            "max_dist": 4.314251591152008,
+            "raw_density_mean": 0.05069339647889137,
+            "density_above_3_mean": 0.3610571622848511,
+            "raw_density_max": 1.0563668012619019
+          },
+          "mask_centroid_in_9lnm": [
+            104.20622587691423,
+            107.03997254640015,
+            106.34049355362744
+          ]
+        }
+      },
+      "rotation": [
+        [
+          -0.9751224410707244,
+          0.1565559342437334,
+          0.15692821407682694
+        ],
+        [
+          -0.13586506372383944,
+          -0.9814963688952463,
+          0.13492798933046532
+        ],
+        [
+          0.17514824971888157,
+          0.1102502485190715,
+          0.9783496171215559
+        ]
+      ],
+      "translation": [
+        211.96898434880046,
+        186.4164521739026,
+        -28.729554220854425
+      ]
+    },
+    "12": {
+      "local_CA_RMSD": 1.197063075931636,
+      "atom_count": 41,
+      "residues": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        129,
+        133,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        299,
+        301,
+        302,
+        322,
+        323,
+        326,
+        327,
+        329,
+        330,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        456
+      ],
+      "rows": {
+        "gt": {
+          "closest": {
+            "ABU-701": {
+              "min_dist_to_mask": 0.12997947107237753,
+              "min_dist_to_center": 0.587982337264918,
+              "n_mask_voxels_within2A": 99,
+              "n_atoms_within2A": 7,
+              "n_residue_atoms": 7
+            },
+            "CLR-702": {
+              "min_dist_to_mask": 14.825659072418553,
+              "min_dist_to_center": 19.68166734226102,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 28
+            },
+            "Y01-703": {
+              "min_dist_to_mask": 22.536584302593923,
+              "min_dist_to_center": 24.978291237721038,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 35
+            },
+            "NA-704": {
+              "min_dist_to_mask": 4.225234633474184,
+              "min_dist_to_center": 6.755585123895773,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-705": {
+              "min_dist_to_mask": 10.637689049969493,
+              "min_dist_to_center": 14.176459100643996,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-706": {
+              "min_dist_to_mask": 0.7100194556902855,
+              "min_dist_to_center": 3.565288205677732,
+              "n_mask_voxels_within2A": 15,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "CL-707": {
+              "min_dist_to_mask": 5.523843242157737,
+              "min_dist_to_center": 8.436130760560628,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-801": {
+              "min_dist_to_mask": 5.20236925452111,
+              "min_dist_to_center": 9.233727025686195,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-802": {
+              "min_dist_to_mask": 2.9233152065277888,
+              "min_dist_to_center": 6.932570635234107,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-803": {
+              "min_dist_to_mask": 0.9497603008870912,
+              "min_dist_to_center": 4.573835275943669,
+              "n_mask_voxels_within2A": 7,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "HOH-804": {
+              "min_dist_to_mask": 4.201708266097523,
+              "min_dist_to_center": 8.142530867068002,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-805": {
+              "min_dist_to_mask": 7.440881467257011,
+              "min_dist_to_center": 10.665190598202193,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-806": {
+              "min_dist_to_mask": 10.611598265865833,
+              "min_dist_to_center": 14.440771450022078,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-807": {
+              "min_dist_to_mask": 1.9868274604523004,
+              "min_dist_to_center": 5.974723522315097,
+              "n_mask_voxels_within2A": 1,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            }
+          },
+          "in_bound_map": {
+            "n": 153,
+            "near_2": 42,
+            "outside_3": 48,
+            "above_all": 38,
+            "above_outside_2": 26,
+            "above_outside_3": 22,
+            "above_outside_3p5": 16,
+            "above_outside_4": 3,
+            "max_dist": 4.2605761981203205,
+            "raw_density_mean": 0.12557485699653625,
+            "density_above_3_mean": 0.33293238282203674,
+            "raw_density_max": 1.2712311744689941
+          },
+          "mask_centroid_in_9lnm": [
+            103.664732322859,
+            106.64208160377395,
+            105.87294344165011
+          ]
+        },
+        "ca2": {
+          "closest": {
+            "ABU-701": {
+              "min_dist_to_mask": 0.12997947107237753,
+              "min_dist_to_center": 0.28862624461196407,
+              "n_mask_voxels_within2A": 90,
+              "n_atoms_within2A": 7,
+              "n_residue_atoms": 7
+            },
+            "CLR-702": {
+              "min_dist_to_mask": 14.825659072418553,
+              "min_dist_to_center": 19.466233784976488,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 28
+            },
+            "Y01-703": {
+              "min_dist_to_mask": 22.536584302593923,
+              "min_dist_to_center": 25.089938535644052,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 35
+            },
+            "NA-704": {
+              "min_dist_to_mask": 4.3887323440174,
+              "min_dist_to_center": 6.999652730702755,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-705": {
+              "min_dist_to_mask": 10.637689049969493,
+              "min_dist_to_center": 13.872461586606708,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-706": {
+              "min_dist_to_mask": 0.7100194556902855,
+              "min_dist_to_center": 3.7983675278799276,
+              "n_mask_voxels_within2A": 14,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "CL-707": {
+              "min_dist_to_mask": 5.523843242157737,
+              "min_dist_to_center": 8.5445237883975,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-801": {
+              "min_dist_to_mask": 4.9856281252884225,
+              "min_dist_to_center": 9.0622907164122,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-802": {
+              "min_dist_to_mask": 2.9233152065277888,
+              "min_dist_to_center": 6.62135037517869,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-803": {
+              "min_dist_to_mask": 0.9497603008870912,
+              "min_dist_to_center": 4.259472348541236,
+              "n_mask_voxels_within2A": 7,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "HOH-804": {
+              "min_dist_to_mask": 4.201708266097523,
+              "min_dist_to_center": 7.816964312848974,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-805": {
+              "min_dist_to_mask": 7.494585505585619,
+              "min_dist_to_center": 10.37704119512121,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-806": {
+              "min_dist_to_mask": 10.611598265865833,
+              "min_dist_to_center": 14.117627424351946,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-807": {
+              "min_dist_to_mask": 1.9868274604523004,
+              "min_dist_to_center": 5.835091339246796,
+              "n_mask_voxels_within2A": 1,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            }
+          },
+          "in_bound_map": {
+            "n": 132,
+            "near_2": 31,
+            "outside_3": 48,
+            "above_all": 33,
+            "above_outside_2": 27,
+            "above_outside_3": 22,
+            "above_outside_3p5": 16,
+            "above_outside_4": 3,
+            "max_dist": 4.2605761981203205,
+            "raw_density_mean": 0.134059876203537,
+            "density_above_3_mean": 0.33293238282203674,
+            "raw_density_max": 1.2712311744689941
+          },
+          "mask_centroid_in_9lnm": [
+            103.74088954519611,
+            106.82037472377365,
+            106.15284363535531
+          ]
+        }
+      },
+      "rotation": [
+        [
+          -0.9880995490031139,
+          0.0738957708515183,
+          0.1349025437495637
+        ],
+        [
+          -0.05732937827871721,
+          -0.9907734556113225,
+          0.12280595279616754
+        ],
+        [
+          0.14273269998854085,
+          0.11361062761141086,
+          0.9832192032541482
+        ]
+      ],
+      "translation": [
+        207.66949747123675,
+        196.2842535639734,
+        -25.57571923066706
+      ]
+    },
+    "16": {
+      "local_CA_RMSD": 1.0910593126271004,
+      "atom_count": 101,
+      "residues": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        82,
+        86,
+        87,
+        89,
+        90,
+        93,
+        94,
+        122,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        243,
+        246,
+        247,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        319,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        360,
+        363,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        452,
+        453,
+        455,
+        456,
+        457,
+        461
+      ],
+      "rows": {
+        "gt": {
+          "closest": {
+            "ABU-701": {
+              "min_dist_to_mask": 0.14044160036541073,
+              "min_dist_to_center": 0.6863822449242304,
+              "n_mask_voxels_within2A": 98,
+              "n_atoms_within2A": 7,
+              "n_residue_atoms": 7
+            },
+            "CLR-702": {
+              "min_dist_to_mask": 14.976614978828648,
+              "min_dist_to_center": 19.838573430891454,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 28
+            },
+            "Y01-703": {
+              "min_dist_to_mask": 22.558510991307916,
+              "min_dist_to_center": 25.03507264787155,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 35
+            },
+            "NA-704": {
+              "min_dist_to_mask": 4.238297714505141,
+              "min_dist_to_center": 6.69959441476349,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-705": {
+              "min_dist_to_mask": 10.684712045287078,
+              "min_dist_to_center": 14.256125238761808,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-706": {
+              "min_dist_to_mask": 0.6319373711675554,
+              "min_dist_to_center": 3.4130968581924725,
+              "n_mask_voxels_within2A": 17,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "CL-707": {
+              "min_dist_to_mask": 5.425963437846293,
+              "min_dist_to_center": 8.338092128544066,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-801": {
+              "min_dist_to_mask": 5.291069397934529,
+              "min_dist_to_center": 9.377034002542906,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-802": {
+              "min_dist_to_mask": 3.053056573050564,
+              "min_dist_to_center": 7.0583820977384395,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-803": {
+              "min_dist_to_mask": 1.0125561931571327,
+              "min_dist_to_center": 4.701630777399051,
+              "n_mask_voxels_within2A": 7,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "HOH-804": {
+              "min_dist_to_mask": 4.290682446762178,
+              "min_dist_to_center": 8.247266214332278,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-805": {
+              "min_dist_to_mask": 7.471405028595061,
+              "min_dist_to_center": 10.73192229670008,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-806": {
+              "min_dist_to_mask": 10.68660301898299,
+              "min_dist_to_center": 14.534393412380775,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-807": {
+              "min_dist_to_mask": 2.07297035829627,
+              "min_dist_to_center": 6.116578792481057,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            }
+          },
+          "in_bound_map": {
+            "n": 153,
+            "near_2": 44,
+            "outside_3": 47,
+            "above_all": 40,
+            "above_outside_2": 28,
+            "above_outside_3": 24,
+            "above_outside_3p5": 17,
+            "above_outside_4": 3,
+            "max_dist": 4.310268000476319,
+            "raw_density_mean": 0.1340140849351883,
+            "density_above_3_mean": 0.3452276289463043,
+            "raw_density_max": 1.2678471803665161
+          },
+          "mask_centroid_in_9lnm": [
+            103.61398782074924,
+            106.4947640794292,
+            105.82910454873681
+          ]
+        },
+        "ca2": {
+          "closest": {
+            "ABU-701": {
+              "min_dist_to_mask": 0.14044160036541073,
+              "min_dist_to_center": 0.3520814088951359,
+              "n_mask_voxels_within2A": 89,
+              "n_atoms_within2A": 7,
+              "n_residue_atoms": 7
+            },
+            "CLR-702": {
+              "min_dist_to_mask": 14.976614978828648,
+              "min_dist_to_center": 19.622159680451517,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 28
+            },
+            "Y01-703": {
+              "min_dist_to_mask": 22.558510991307916,
+              "min_dist_to_center": 25.142611876856076,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 35
+            },
+            "NA-704": {
+              "min_dist_to_mask": 4.395497864182716,
+              "min_dist_to_center": 6.9366058354006865,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-705": {
+              "min_dist_to_mask": 10.684712045287078,
+              "min_dist_to_center": 13.950137720315078,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-706": {
+              "min_dist_to_mask": 0.6319373711675554,
+              "min_dist_to_center": 3.646496608082799,
+              "n_mask_voxels_within2A": 16,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "CL-707": {
+              "min_dist_to_mask": 5.425963437846293,
+              "min_dist_to_center": 8.446519450168978,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-801": {
+              "min_dist_to_mask": 5.111200690771347,
+              "min_dist_to_center": 9.200888953485638,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-802": {
+              "min_dist_to_mask": 3.053056573050564,
+              "min_dist_to_center": 6.748005557229422,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-803": {
+              "min_dist_to_mask": 1.0125561931571327,
+              "min_dist_to_center": 4.387976320020758,
+              "n_mask_voxels_within2A": 7,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "HOH-804": {
+              "min_dist_to_mask": 4.290682446762178,
+              "min_dist_to_center": 7.921870203961431,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-805": {
+              "min_dist_to_mask": 7.50715790160874,
+              "min_dist_to_center": 10.440837852090162,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-806": {
+              "min_dist_to_mask": 10.68660301898299,
+              "min_dist_to_center": 14.210069656001162,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-807": {
+              "min_dist_to_mask": 2.07297035829627,
+              "min_dist_to_center": 5.97055448043258,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            }
+          },
+          "in_bound_map": {
+            "n": 132,
+            "near_2": 32,
+            "outside_3": 47,
+            "above_all": 35,
+            "above_outside_2": 29,
+            "above_outside_3": 24,
+            "above_outside_3p5": 17,
+            "above_outside_4": 3,
+            "max_dist": 4.310268000476319,
+            "raw_density_mean": 0.14418646693229675,
+            "density_above_3_mean": 0.3452276289463043,
+            "raw_density_max": 1.2678471803665161
+          },
+          "mask_centroid_in_9lnm": [
+            103.68687838802829,
+            106.67553279406539,
+            106.10828569888858
+          ]
+        }
+      },
+      "rotation": [
+        [
+          -0.9893662634814676,
+          0.05933376193705176,
+          0.13279270077499486
+        ],
+        [
+          -0.04232474455739471,
+          -0.9909441071768442,
+          0.12742995114822175
+        ],
+        [
+          0.1391510426941579,
+          0.1204544774837537,
+          0.9829179549541481
+        ]
+      ],
+      "translation": [
+        206.47194018573708,
+        197.10090021297222,
+        -25.86079945260866
+      ]
+    },
+    "None": {
+      "local_CA_RMSD": 0.9525776397361306,
+      "atom_count": 518,
+      "residues": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        382,
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530,
+        531,
+        532,
+        533,
+        534,
+        535,
+        536,
+        537,
+        538,
+        539,
+        540,
+        541,
+        542,
+        543,
+        544,
+        545,
+        546,
+        547,
+        548,
+        549,
+        550,
+        551,
+        552,
+        553,
+        554,
+        555,
+        556,
+        557,
+        558,
+        559,
+        560,
+        561,
+        562,
+        563,
+        564,
+        565,
+        566,
+        567,
+        568,
+        569,
+        570,
+        571,
+        572,
+        573,
+        574,
+        575,
+        576,
+        577,
+        578,
+        579,
+        580,
+        581,
+        582,
+        583
+      ],
+      "rows": {
+        "gt": {
+          "closest": {
+            "ABU-701": {
+              "min_dist_to_mask": 0.22726297337866605,
+              "min_dist_to_center": 0.8251254235287722,
+              "n_mask_voxels_within2A": 102,
+              "n_atoms_within2A": 7,
+              "n_residue_atoms": 7
+            },
+            "CLR-702": {
+              "min_dist_to_mask": 15.088242111875386,
+              "min_dist_to_center": 19.951995339040838,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 28
+            },
+            "Y01-703": {
+              "min_dist_to_mask": 22.48700685376096,
+              "min_dist_to_center": 24.971083524596217,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 35
+            },
+            "NA-704": {
+              "min_dist_to_mask": 4.12544779722986,
+              "min_dist_to_center": 6.511495211618588,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-705": {
+              "min_dist_to_mask": 10.725418057969057,
+              "min_dist_to_center": 14.32915667710059,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-706": {
+              "min_dist_to_mask": 0.691078229940404,
+              "min_dist_to_center": 3.3803147734083927,
+              "n_mask_voxels_within2A": 14,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "CL-707": {
+              "min_dist_to_mask": 5.528740569781364,
+              "min_dist_to_center": 8.413023176765527,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-801": {
+              "min_dist_to_mask": 5.266720432036153,
+              "min_dist_to_center": 9.392123015945948,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-802": {
+              "min_dist_to_mask": 3.253750541727311,
+              "min_dist_to_center": 7.2370321002520015,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-803": {
+              "min_dist_to_mask": 1.1898477908802332,
+              "min_dist_to_center": 4.877550759356857,
+              "n_mask_voxels_within2A": 5,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "HOH-804": {
+              "min_dist_to_mask": 4.4467424117944425,
+              "min_dist_to_center": 8.411167438519616,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-805": {
+              "min_dist_to_mask": 7.490018491494787,
+              "min_dist_to_center": 10.794203969184046,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-806": {
+              "min_dist_to_mask": 10.765849823831179,
+              "min_dist_to_center": 14.632735736051895,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-807": {
+              "min_dist_to_mask": 2.048896486465978,
+              "min_dist_to_center": 6.134568659554444,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            }
+          },
+          "in_bound_map": {
+            "n": 153,
+            "near_2": 46,
+            "outside_3": 53,
+            "above_all": 43,
+            "above_outside_2": 28,
+            "above_outside_3": 25,
+            "above_outside_3p5": 15,
+            "above_outside_4": 2,
+            "max_dist": 4.29523738619828,
+            "raw_density_mean": 0.13806401193141937,
+            "density_above_3_mean": 0.31763365864753723,
+            "raw_density_max": 1.2850357294082642
+          },
+          "mask_centroid_in_9lnm": [
+            103.44245299861953,
+            106.4698324738557,
+            105.73040078560739
+          ]
+        },
+        "ca2": {
+          "closest": {
+            "ABU-701": {
+              "min_dist_to_mask": 0.22726297337866605,
+              "min_dist_to_center": 0.4943648674251836,
+              "n_mask_voxels_within2A": 94,
+              "n_atoms_within2A": 7,
+              "n_residue_atoms": 7
+            },
+            "CLR-702": {
+              "min_dist_to_mask": 15.088242111875386,
+              "min_dist_to_center": 19.73568333005601,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 28
+            },
+            "Y01-703": {
+              "min_dist_to_mask": 22.48700685376096,
+              "min_dist_to_center": 25.07835270536598,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 35
+            },
+            "NA-704": {
+              "min_dist_to_mask": 4.251656399812841,
+              "min_dist_to_center": 6.748691730292281,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-705": {
+              "min_dist_to_mask": 10.725418057969057,
+              "min_dist_to_center": 14.021035229409335,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "NA-706": {
+              "min_dist_to_mask": 0.691078229940404,
+              "min_dist_to_center": 3.602725497994659,
+              "n_mask_voxels_within2A": 14,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "CL-707": {
+              "min_dist_to_mask": 5.528740569781364,
+              "min_dist_to_center": 8.514754348482914,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-801": {
+              "min_dist_to_mask": 5.120418296471011,
+              "min_dist_to_center": 9.212356526059045,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-802": {
+              "min_dist_to_mask": 3.253750541727311,
+              "min_dist_to_center": 6.928548548103771,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-803": {
+              "min_dist_to_mask": 1.1898477908802332,
+              "min_dist_to_center": 4.566552101388139,
+              "n_mask_voxels_within2A": 5,
+              "n_atoms_within2A": 1,
+              "n_residue_atoms": 1
+            },
+            "HOH-804": {
+              "min_dist_to_mask": 4.4467424117944425,
+              "min_dist_to_center": 8.086767212381213,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-805": {
+              "min_dist_to_mask": 7.517069954195098,
+              "min_dist_to_center": 10.49993514325428,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-806": {
+              "min_dist_to_mask": 10.765849823831179,
+              "min_dist_to_center": 14.30712325167782,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            },
+            "HOH-807": {
+              "min_dist_to_mask": 2.048896486465978,
+              "min_dist_to_center": 5.982620502298137,
+              "n_mask_voxels_within2A": 0,
+              "n_atoms_within2A": 0,
+              "n_residue_atoms": 1
+            }
+          },
+          "in_bound_map": {
+            "n": 132,
+            "near_2": 32,
+            "outside_3": 53,
+            "above_all": 38,
+            "above_outside_2": 29,
+            "above_outside_3": 25,
+            "above_outside_3p5": 15,
+            "above_outside_4": 2,
+            "max_dist": 4.29523738619828,
+            "raw_density_mean": 0.15441587567329407,
+            "density_above_3_mean": 0.31763365864753723,
+            "raw_density_max": 1.2850357294082642
+          },
+          "mask_centroid_in_9lnm": [
+            103.51466950290828,
+            106.64961832596146,
+            106.01039060949483
+          ]
+        }
+      },
+      "rotation": [
+        [
+          -0.9896389907240591,
+          0.05712257554569803,
+          0.13172577349058398
+        ],
+        [
+          -0.04079857617153676,
+          -0.9915114953727411,
+          0.12345213941477952
+        ],
+        [
+          0.13765952281277924,
+          0.11679882664965802,
+          0.9835689553214975
+        ]
+      ],
+      "translation": [
+        206.3176160651593,
+        197.7716725151605,
+        -25.464629283205312
+      ]
+    }
+  },
+  "bound_to_9lno_transform": [
+    [
+      -0.9880995490031139,
+      0.0738957708515183,
+      0.1349025437495637,
+      194.14379015234925
+    ],
+    [
+      -0.05732937827871721,
+      -0.9907734556113225,
+      0.12280595279616754,
+      209.51964193171597
+    ],
+    [
+      0.14273269998854085,
+      0.11361062761141086,
+      0.9832192032541482,
+      -26.794667032345142
+    ]
+  ],
+  "camera": [
+    [
+      0.14115024010592217,
+      0.23023987010906377,
+      -0.9628427763296572,
+      7.776522643817714
+    ],
+    [
+      -0.7999218348025361,
+      0.5995364586561307,
+      0.026097757532206403,
+      112.92535030861151
+    ],
+    [
+      0.5832680926676727,
+      0.7665152555260901,
+      0.268798614433907,
+      133.77259407357647
+    ]
+  ],
+  "bound_deposited_atoms": [
+    {
+      "resname": "ABU",
+      "resnum": "701",
+      "atom_name": "N",
+      "bound_xyz_A": [
+        104.715,
+        109.543,
+        107.048
+      ],
+      "aligned_xyz_A": [
+        113.21075780817937,
+        108.13023107215311,
+        105.84848589734176
+      ]
+    },
+    {
+      "resname": "ABU",
+      "resnum": "701",
+      "atom_name": "CD",
+      "bound_xyz_A": [
+        103.569,
+        109.292,
+        106.138
+      ],
+      "aligned_xyz_A": [
+        114.20181073804108,
+        108.33286125997446,
+        104.76166848066316
+      ]
+    },
+    {
+      "resname": "ABU",
+      "resnum": "701",
+      "atom_name": "CB",
+      "bound_xyz_A": [
+        102.827,
+        108.029,
+        106.508
+      ],
+      "aligned_xyz_A": [
+        114.89156418600328,
+        109.67218473562895,
+        104.87606169980245
+      ]
+    },
+    {
+      "resname": "ABU",
+      "resnum": "701",
+      "atom_name": "CG",
+      "bound_xyz_A": [
+        103.715,
+        106.793,
+        106.439
+      ],
+      "aligned_xyz_A": [
+        113.91348833819731,
+        110.8373986281101,
+        104.79454347664006
+      ]
+    },
+    {
+      "resname": "ABU",
+      "resnum": "701",
+      "atom_name": "C",
+      "bound_xyz_A": [
+        104.06,
+        106.354,
+        105.028
+      ],
+      "aligned_xyz_A": [
+        113.34980626115679,
+        111.07929034022193,
+        103.40658889682311
+      ]
+    },
+    {
+      "resname": "ABU",
+      "resnum": "701",
+      "atom_name": "O",
+      "bound_xyz_A": [
+        103.845,
+        105.169,
+        104.71
+      ],
+      "aligned_xyz_A": [
+        113.43178216682105,
+        112.22663040846209,
+        102.9286090659712
+      ]
+    },
+    {
+      "resname": "ABU",
+      "resnum": "701",
+      "atom_name": "OXT",
+      "bound_xyz_A": [
+        104.55,
+        107.215,
+        104.258
+      ],
+      "aligned_xyz_A": [
+        112.82538678216125,
+        110.10358241593094,
+        102.81726788368519
+      ]
+    },
+    {
+      "resname": "NA",
+      "resnum": "706",
+      "atom_name": "NA",
+      "bound_xyz_A": [
+        103.672,
+        103.132,
+        105.248
+      ],
+      "aligned_xyz_A": [
+        113.52477527211131,
+        114.32082352258891,
+        103.20146339177948
+      ]
+    }
+  ],
+  "author_contours": {
+    "9lno": 0.438,
+    "9lnm": 0.351
+  },
+  "half_map_audit": {
+    "half_maps": [
+      {
+        "grid_origin_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "step_xyz": [
+          0.8500000238418579,
+          0.8500000238418579,
+          0.8500000238418579
+        ],
+        "shape_zyx": [
+          256,
+          256,
+          256
+        ],
+        "source": {
+          "name": "emd_63238_half_map_1.map.gz",
+          "url": "https://ftp.ebi.ac.uk/pub/databases/emdb/structures/EMD-63238/other/emd_63238_half_map_1.map.gz",
+          "bytes": 62291022,
+          "sha256": "86b773a6bc0782056fdca12ac6bf1c2ae186e10298cfa198e1fa824cf06bf337",
+          "uncompressed_sha256": "c992b2349ec8800b3ca7a9e0f90db641adc680a959fab0cb52fd3b837189b481"
+        },
+        "control_raw_median": -0.019737137481570244,
+        "control_raw_p90": 0.08488845974206924,
+        "control_n": 207,
+        "agreement": {
+          "all_common": {
+            "n": 126,
+            "positive_raw_n": 94,
+            "mean": 0.054186876863241196,
+            "median": 0.06281158328056335,
+            "above_local_control_median_n": 98,
+            "above_local_control_p90_n": 49
+          },
+          "protein_distance_ge3": {
+            "n": 70,
+            "positive_raw_n": 55,
+            "mean": 0.07081685960292816,
+            "median": 0.07852981984615326,
+            "above_local_control_median_n": 57,
+            "above_local_control_p90_n": 32
+          },
+          "primary_ge_0p438_and_ge3": {
+            "n": 23,
+            "positive_raw_n": 21,
+            "mean": 0.12388931214809418,
+            "median": 0.13566167652606964,
+            "above_local_control_median_n": 21,
+            "above_local_control_p90_n": 16
+          }
+        },
+        "values_common_solvent": [
+          0.09363485127687454,
+          0.10671085864305496,
+          0.09337411820888519,
+          0.17609556019306183,
+          0.19419482350349426,
+          0.09805969893932343,
+          0.030570121482014656,
+          0.165571391582489,
+          0.26401418447494507,
+          0.07695098966360092,
+          -0.040278371423482895,
+          0.05224994570016861,
+          0.10734324902296066,
+          0.11773905903100967,
+          0.16804267466068268,
+          0.02306474559009075,
+          0.13566167652606964,
+          0.14746296405792236,
+          0.034424010664224625,
+          0.07579102367162704,
+          0.07999071478843689,
+          0.14313949644565582,
+          0.07923033088445663,
+          0.106480173766613,
+          0.1017407700419426,
+          0.1694326549768448,
+          0.16475851833820343,
+          0.1821209192276001,
+          0.18554240465164185,
+          -0.07422605156898499,
+          -0.037467148154973984,
+          0.04799221083521843,
+          0.07782931625843048,
+          0.03386108949780464,
+          0.034352611750364304,
+          0.10348260402679443,
+          0.07009255141019821,
+          -0.04080767184495926,
+          0.21109436452388763,
+          0.20392462611198425,
+          -0.052572183310985565,
+          -0.07038650661706924,
+          0.1187349185347557,
+          0.14796678721904755,
+          0.06910595297813416,
+          0.08190528303384781,
+          0.10634638369083405,
+          0.03977084532380104,
+          0.03243906423449516,
+          0.05355096235871315,
+          -0.16962562501430511,
+          -0.007307716645300388,
+          -0.03530442342162132,
+          -0.04257480055093765,
+          0.08696316927671432,
+          0.13776256144046783,
+          0.09241397678852081,
+          -0.07076378166675568,
+          0.07555028796195984,
+          0.1935451179742813,
+          0.03158048167824745,
+          0.0015255475882440805,
+          -0.01945487968623638,
+          -0.10696873813867569,
+          -0.06971024721860886,
+          0.06639227271080017,
+          0.19421157240867615,
+          0.1473167985677719,
+          -0.0947781354188919,
+          0.05630258843302727
+        ],
+        "values_main_positive": [
+          0.17609556019306183,
+          0.26401418447494507,
+          0.10734324902296066,
+          0.11773905903100967,
+          0.13566167652606964,
+          0.14746296405792236,
+          0.07999071478843689,
+          0.14313949644565582,
+          0.07923033088445663,
+          0.1694326549768448,
+          0.07782931625843048,
+          0.10348260402679443,
+          0.07009255141019821,
+          0.21109436452388763,
+          0.20392462611198425,
+          -0.03530442342162132,
+          -0.04257480055093765,
+          0.13776256144046783,
+          0.09241397678852081,
+          0.07555028796195984,
+          0.1935451179742813,
+          0.19421157240867615,
+          0.1473167985677719
+        ]
+      },
+      {
+        "grid_origin_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "step_xyz": [
+          0.8500000238418579,
+          0.8500000238418579,
+          0.8500000238418579
+        ],
+        "shape_zyx": [
+          256,
+          256,
+          256
+        ],
+        "source": {
+          "name": "emd_63238_half_map_2.map.gz",
+          "url": "https://ftp.ebi.ac.uk/pub/databases/emdb/structures/EMD-63238/other/emd_63238_half_map_2.map.gz",
+          "bytes": 62330301,
+          "sha256": "dcfdac1d1640c2fec2bd913cc954729484693bf25e06dad47c483856f1cc95a0",
+          "uncompressed_sha256": "317d0481dbe406694d6ad93ba028cc76ac6d49be166660961601e17c44145023"
+        },
+        "control_raw_median": -0.027084482833743095,
+        "control_raw_p90": 0.10112783461809158,
+        "control_n": 207,
+        "agreement": {
+          "all_common": {
+            "n": 126,
+            "positive_raw_n": 86,
+            "mean": 0.043733492493629456,
+            "median": 0.045614708214998245,
+            "above_local_control_median_n": 100,
+            "above_local_control_p90_n": 35
+          },
+          "protein_distance_ge3": {
+            "n": 70,
+            "positive_raw_n": 49,
+            "mean": 0.05304038152098656,
+            "median": 0.07468897104263306,
+            "above_local_control_median_n": 55,
+            "above_local_control_p90_n": 27
+          },
+          "primary_ge_0p438_and_ge3": {
+            "n": 23,
+            "positive_raw_n": 20,
+            "mean": 0.0944705531001091,
+            "median": 0.10242602229118347,
+            "above_local_control_median_n": 22,
+            "above_local_control_p90_n": 12
+          }
+        },
+        "values_common_solvent": [
+          -0.05131242051720619,
+          0.06337203830480576,
+          0.011818182654678822,
+          0.12812763452529907,
+          0.12060516327619553,
+          0.10963620990514755,
+          0.1157493144273758,
+          -0.008425960317254066,
+          0.09757629781961441,
+          0.11584388464689255,
+          0.005791542585939169,
+          -0.027103088796138763,
+          0.08955704420804977,
+          0.16626589000225067,
+          0.1766435205936432,
+          -0.006982550956308842,
+          0.1345037817955017,
+          0.10803856700658798,
+          0.11156274378299713,
+          0.02059093303978443,
+          0.10242602229118347,
+          0.15538102388381958,
+          0.1968027651309967,
+          0.17427223920822144,
+          0.12492384016513824,
+          0.24865593016147614,
+          0.22713828086853027,
+          0.012255005538463593,
+          0.16805225610733032,
+          0.03838510811328888,
+          -0.03765159472823143,
+          -0.07371558994054794,
+          0.001453601405955851,
+          0.08556316792964935,
+          0.16727215051651,
+          0.014868097379803658,
+          -0.00583097618073225,
+          0.11288750171661377,
+          0.11146136373281479,
+          0.09289925545454025,
+          -0.02079354226589203,
+          0.0033262993674725294,
+          0.022751476615667343,
+          0.008718839846551418,
+          0.058422673493623734,
+          0.0760168582201004,
+          0.15314580500125885,
+          0.12908883392810822,
+          0.19251514971256256,
+          0.09357213973999023,
+          -0.09119253605604172,
+          -0.14401701092720032,
+          -0.02289951965212822,
+          0.06185048818588257,
+          -0.008004643954336643,
+          0.08394869416952133,
+          0.15185800194740295,
+          0.07336109131574631,
+          0.11464237421751022,
+          0.10541561245918274,
+          -0.07340686768293381,
+          -0.029226286336779594,
+          -0.10437775403261185,
+          -0.19069550931453705,
+          -0.19020086526870728,
+          -0.09502901136875153,
+          -0.044606488198041916,
+          0.0804271399974823,
+          -0.0459212064743042,
+          -0.03522168844938278
+        ],
+        "values_main_positive": [
+          0.12812763452529907,
+          0.09757629781961441,
+          0.08955704420804977,
+          0.16626589000225067,
+          0.1345037817955017,
+          0.10803856700658798,
+          0.10242602229118347,
+          0.15538102388381958,
+          0.1968027651309967,
+          0.24865593016147614,
+          0.001453601405955851,
+          0.014868097379803658,
+          -0.00583097618073225,
+          0.11146136373281479,
+          0.09289925545454025,
+          -0.02289951965212822,
+          0.06185048818588257,
+          0.08394869416952133,
+          0.15185800194740295,
+          0.11464237421751022,
+          0.10541561245918274,
+          -0.044606488198041916,
+          0.0804271399974823
+        ]
+      }
+    ],
+    "common_gt_ca2_voxels": 126,
+    "outside_protein_3A": 70,
+    "outside_protein_and_main_contour": 23,
+    "outside_protein_and_main_contour_xyz": [
+      [
+        113.79083168506622,
+        111.79450130462646,
+        102.81101459264755
+      ],
+      [
+        114.7889968752861,
+        112.79266649484634,
+        102.81101459264755
+      ],
+      [
+        111.79450130462646,
+        109.7981709241867,
+        103.80917978286743
+      ],
+      [
+        112.79266649484634,
+        109.7981709241867,
+        103.80917978286743
+      ],
+      [
+        112.79266649484634,
+        110.79633611440659,
+        103.80917978286743
+      ],
+      [
+        113.79083168506622,
+        110.79633611440659,
+        103.80917978286743
+      ],
+      [
+        112.79266649484634,
+        111.79450130462646,
+        103.80917978286743
+      ],
+      [
+        113.79083168506622,
+        111.79450130462646,
+        103.80917978286743
+      ],
+      [
+        114.7889968752861,
+        111.79450130462646,
+        103.80917978286743
+      ],
+      [
+        115.78716206550598,
+        112.79266649484634,
+        103.80917978286743
+      ],
+      [
+        112.79266649484634,
+        107.80184054374695,
+        104.80734497308731
+      ],
+      [
+        112.79266649484634,
+        108.80000573396683,
+        104.80734497308731
+      ],
+      [
+        113.79083168506622,
+        108.80000573396683,
+        104.80734497308731
+      ],
+      [
+        112.79266649484634,
+        109.7981709241867,
+        104.80734497308731
+      ],
+      [
+        113.79083168506622,
+        109.7981709241867,
+        104.80734497308731
+      ],
+      [
+        112.79266649484634,
+        107.80184054374695,
+        105.80551016330719
+      ],
+      [
+        113.79083168506622,
+        107.80184054374695,
+        105.80551016330719
+      ],
+      [
+        112.79266649484634,
+        108.80000573396683,
+        105.80551016330719
+      ],
+      [
+        113.79083168506622,
+        108.80000573396683,
+        105.80551016330719
+      ],
+      [
+        112.79266649484634,
+        109.7981709241867,
+        105.80551016330719
+      ],
+      [
+        113.79083168506622,
+        109.7981709241867,
+        105.80551016330719
+      ],
+      [
+        112.79266649484634,
+        108.80000573396683,
+        106.80367535352707
+      ],
+      [
+        113.79083168506622,
+        108.80000573396683,
+        106.80367535352707
+      ]
+    ],
+    "all_common_outside_protein_xyz": [
+      [
+        113.79083168506622,
+        109.7981709241867,
+        102.81101459264755
+      ],
+      [
+        113.79083168506622,
+        110.79633611440659,
+        102.81101459264755
+      ],
+      [
+        114.7889968752861,
+        110.79633611440659,
+        102.81101459264755
+      ],
+      [
+        113.79083168506622,
+        111.79450130462646,
+        102.81101459264755
+      ],
+      [
+        114.7889968752861,
+        111.79450130462646,
+        102.81101459264755
+      ],
+      [
+        115.78716206550598,
+        111.79450130462646,
+        102.81101459264755
+      ],
+      [
+        116.78532725572586,
+        111.79450130462646,
+        102.81101459264755
+      ],
+      [
+        113.79083168506622,
+        112.79266649484634,
+        102.81101459264755
+      ],
+      [
+        114.7889968752861,
+        112.79266649484634,
+        102.81101459264755
+      ],
+      [
+        115.78716206550598,
+        112.79266649484634,
+        102.81101459264755
+      ],
+      [
+        115.78716206550598,
+        113.79083168506622,
+        102.81101459264755
+      ],
+      [
+        113.79083168506622,
+        108.80000573396683,
+        103.80917978286743
+      ],
+      [
+        111.79450130462646,
+        109.7981709241867,
+        103.80917978286743
+      ],
+      [
+        112.79266649484634,
+        109.7981709241867,
+        103.80917978286743
+      ],
+      [
+        113.79083168506622,
+        109.7981709241867,
+        103.80917978286743
+      ],
+      [
+        114.7889968752861,
+        109.7981709241867,
+        103.80917978286743
+      ],
+      [
+        112.79266649484634,
+        110.79633611440659,
+        103.80917978286743
+      ],
+      [
+        113.79083168506622,
+        110.79633611440659,
+        103.80917978286743
+      ],
+      [
+        114.7889968752861,
+        110.79633611440659,
+        103.80917978286743
+      ],
+      [
+        115.78716206550598,
+        110.79633611440659,
+        103.80917978286743
+      ],
+      [
+        112.79266649484634,
+        111.79450130462646,
+        103.80917978286743
+      ],
+      [
+        113.79083168506622,
+        111.79450130462646,
+        103.80917978286743
+      ],
+      [
+        114.7889968752861,
+        111.79450130462646,
+        103.80917978286743
+      ],
+      [
+        115.78716206550598,
+        111.79450130462646,
+        103.80917978286743
+      ],
+      [
+        116.78532725572586,
+        111.79450130462646,
+        103.80917978286743
+      ],
+      [
+        115.78716206550598,
+        112.79266649484634,
+        103.80917978286743
+      ],
+      [
+        116.78532725572586,
+        112.79266649484634,
+        103.80917978286743
+      ],
+      [
+        115.78716206550598,
+        113.79083168506622,
+        103.80917978286743
+      ],
+      [
+        116.78532725572586,
+        113.79083168506622,
+        103.80917978286743
+      ],
+      [
+        111.79450130462646,
+        106.80367535352707,
+        104.80734497308731
+      ],
+      [
+        113.79083168506622,
+        106.80367535352707,
+        104.80734497308731
+      ],
+      [
+        111.79450130462646,
+        107.80184054374695,
+        104.80734497308731
+      ],
+      [
+        112.79266649484634,
+        107.80184054374695,
+        104.80734497308731
+      ],
+      [
+        113.79083168506622,
+        107.80184054374695,
+        104.80734497308731
+      ],
+      [
+        114.7889968752861,
+        107.80184054374695,
+        104.80734497308731
+      ],
+      [
+        112.79266649484634,
+        108.80000573396683,
+        104.80734497308731
+      ],
+      [
+        113.79083168506622,
+        108.80000573396683,
+        104.80734497308731
+      ],
+      [
+        114.7889968752861,
+        108.80000573396683,
+        104.80734497308731
+      ],
+      [
+        112.79266649484634,
+        109.7981709241867,
+        104.80734497308731
+      ],
+      [
+        113.79083168506622,
+        109.7981709241867,
+        104.80734497308731
+      ],
+      [
+        114.7889968752861,
+        109.7981709241867,
+        104.80734497308731
+      ],
+      [
+        111.79450130462646,
+        110.79633611440659,
+        104.80734497308731
+      ],
+      [
+        112.79266649484634,
+        110.79633611440659,
+        104.80734497308731
+      ],
+      [
+        113.79083168506622,
+        110.79633611440659,
+        104.80734497308731
+      ],
+      [
+        114.7889968752861,
+        110.79633611440659,
+        104.80734497308731
+      ],
+      [
+        115.78716206550598,
+        110.79633611440659,
+        104.80734497308731
+      ],
+      [
+        115.78716206550598,
+        111.79450130462646,
+        104.80734497308731
+      ],
+      [
+        116.78532725572586,
+        111.79450130462646,
+        104.80734497308731
+      ],
+      [
+        116.78532725572586,
+        112.79266649484634,
+        104.80734497308731
+      ],
+      [
+        116.78532725572586,
+        113.79083168506622,
+        104.80734497308731
+      ],
+      [
+        113.79083168506622,
+        106.80367535352707,
+        105.80551016330719
+      ],
+      [
+        111.79450130462646,
+        107.80184054374695,
+        105.80551016330719
+      ],
+      [
+        112.79266649484634,
+        107.80184054374695,
+        105.80551016330719
+      ],
+      [
+        113.79083168506622,
+        107.80184054374695,
+        105.80551016330719
+      ],
+      [
+        114.7889968752861,
+        107.80184054374695,
+        105.80551016330719
+      ],
+      [
+        112.79266649484634,
+        108.80000573396683,
+        105.80551016330719
+      ],
+      [
+        113.79083168506622,
+        108.80000573396683,
+        105.80551016330719
+      ],
+      [
+        114.7889968752861,
+        108.80000573396683,
+        105.80551016330719
+      ],
+      [
+        112.79266649484634,
+        109.7981709241867,
+        105.80551016330719
+      ],
+      [
+        113.79083168506622,
+        109.7981709241867,
+        105.80551016330719
+      ],
+      [
+        114.7889968752861,
+        109.7981709241867,
+        105.80551016330719
+      ],
+      [
+        113.79083168506622,
+        110.79633611440659,
+        105.80551016330719
+      ],
+      [
+        114.7889968752861,
+        110.79633611440659,
+        105.80551016330719
+      ],
+      [
+        111.79450130462646,
+        107.80184054374695,
+        106.80367535352707
+      ],
+      [
+        114.7889968752861,
+        107.80184054374695,
+        106.80367535352707
+      ],
+      [
+        111.79450130462646,
+        108.80000573396683,
+        106.80367535352707
+      ],
+      [
+        112.79266649484634,
+        108.80000573396683,
+        106.80367535352707
+      ],
+      [
+        113.79083168506622,
+        108.80000573396683,
+        106.80367535352707
+      ],
+      [
+        114.7889968752861,
+        108.80000573396683,
+        106.80367535352707
+      ],
+      [
+        113.79083168506622,
+        109.7981709241867,
+        106.80367535352707
+      ]
+    ],
+    "local_control_description": "5–12 Å from GT blob centroid; >=3 and <=4.5 Å from protein, >=3 Å from any deposited nonpolymer, excluding either predicted mask, same original 1 Å grid.",
+    "outside_protein_both_halves_above_own_control_p90": 17,
+    "main_positive_both_halves_above_own_control_p90": 9,
+    "pearson_all_common_outside_protein": 0.520427288445627,
+    "main_positive_core_distance_to_projected_GABA_atoms_A": [
+      0.5333737893327892,
+      0.6238702457449636,
+      1.110047993042148,
+      0.9938170825630868,
+      0.6607919036786185,
+      0.5740039887406124,
+      1.0383814386971348
+    ],
+    "main_positive_core_distance_to_projected_NA706_A": 2.0213783485820747,
+    "main_positive_core_within2A_of_projected_GABA": 22,
+    "main_positive_core_within2A_of_projected_NA706": 0
+  },
+  "BGT_negative_controls": {
+    "9lnm": [
+      {
+        "receptor": "gt",
+        "rows": [
+          {
+            "blob_id": 0,
+            "selected": true,
+            "assigned": "CCD:ABU",
+            "predicted": "ABU",
+            "candidate_coverage": 0.3870967741935484,
+            "occurrence_coverage": 0.9767441860465116
+          },
+          {
+            "blob_id": 1,
+            "selected": true,
+            "assigned": "CCD:NA",
+            "predicted": "ABU",
+            "candidate_coverage": 0.8260869565217391,
+            "occurrence_coverage": 1.0
+          },
+          {
+            "blob_id": 2,
+            "selected": true,
+            "assigned": "CCD:Y01",
+            "predicted": "CLR",
+            "candidate_coverage": 0.8767605633802817,
+            "occurrence_coverage": 0.6194029850746269
+          },
+          {
+            "blob_id": 3,
+            "selected": false,
+            "assigned": "CCD:CLR",
+            "predicted": "ABU",
+            "candidate_coverage": 0.9925925925925926,
+            "occurrence_coverage": 0.4024024024024024
+          }
+        ]
+      },
+      {
+        "receptor": "ca2",
+        "rows": [
+          {
+            "blob_id": 0,
+            "selected": true,
+            "assigned": "CCD:ABU",
+            "predicted": "ABU",
+            "candidate_coverage": 0.3923444976076555,
+            "occurrence_coverage": 0.9534883720930233
+          },
+          {
+            "blob_id": 1,
+            "selected": true,
+            "assigned": "CCD:NA",
+            "predicted": "ABU",
+            "candidate_coverage": 0.7916666666666666,
+            "occurrence_coverage": 1.0
+          },
+          {
+            "blob_id": 2,
+            "selected": false,
+            "assigned": "CCD:Y01",
+            "predicted": "CLR",
+            "candidate_coverage": 0.8901098901098901,
+            "occurrence_coverage": 0.6044776119402985
+          },
+          {
+            "blob_id": 3,
+            "selected": false,
+            "assigned": null,
+            "predicted": "ABU",
+            "candidate_coverage": 0.0,
+            "occurrence_coverage": 0.0
+          }
+        ]
+      }
+    ],
+    "9lno": [
+      {
+        "receptor": "gt",
+        "rows": [
+          {
+            "blob_id": 0,
+            "selected": true,
+            "assigned": "CCD:Y01",
+            "predicted": "CLR",
+            "candidate_coverage": 0.7873563218390804,
+            "occurrence_coverage": 0.6618357487922706
+          },
+          {
+            "blob_id": 1,
+            "selected": true,
+            "assigned": null,
+            "predicted": "CLR",
+            "candidate_coverage": 0.0,
+            "occurrence_coverage": 0.0
+          },
+          {
+            "blob_id": 2,
+            "selected": false,
+            "assigned": "CCD:CLR",
+            "predicted": "CLR",
+            "candidate_coverage": 0.9337016574585635,
+            "occurrence_coverage": 0.5121212121212121
+          }
+        ]
+      },
+      {
+        "receptor": "ca2",
+        "rows": [
+          {
+            "blob_id": 0,
+            "selected": true,
+            "assigned": "CCD:Y01",
+            "predicted": "CLR",
+            "candidate_coverage": 0.7994011976047904,
+            "occurrence_coverage": 0.644927536231884
+          },
+          {
+            "blob_id": 1,
+            "selected": true,
+            "assigned": null,
+            "predicted": "CLR",
+            "candidate_coverage": 0.0,
+            "occurrence_coverage": 0.0
+          },
+          {
+            "blob_id": 2,
+            "selected": false,
+            "assigned": null,
+            "predicted": "CLR",
+            "candidate_coverage": 0.0,
+            "occurrence_coverage": 0.0
+          },
+          {
+            "blob_id": 3,
+            "selected": false,
+            "assigned": null,
+            "predicted": "CLR",
+            "candidate_coverage": 0.0,
+            "occurrence_coverage": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "study_source": "https://doi.org/10.1038/s41421-026-00926-0",
+  "registered_pairs": [
+    {
+      "gt_blob": 1,
+      "ca2_blob": 1,
+      "gt_rank": 2,
+      "ca2_rank": 2,
+      "gt_center_xyz_A": [
+        113.87564310645746,
+        110.92029126874762,
+        104.2136650233487
+      ],
+      "ca2_center_xyz_A": [
+        113.85132654507954,
+        110.77365054190159,
+        104.51999438802402
+      ],
+      "gt_fraction": 0.8235294117647058,
+      "ca2_fraction": 0.9545454545454546,
+      "gt_predicted_smiles": "CC(C)CCCC(C)C1CCC2C3CC=C4CC(O)CCC4(C)C3CCC12C",
+      "ca2_predicted_smiles": "CC(C)CCCC(C)C1CCC2C3CC=C4CC(O)CCC4(C)C3CCC12C"
+    }
+  ],
+  "half_map_sources": [
+    {
+      "name": "emd_63238_half_map_1.map.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/emdb/structures/EMD-63238/other/emd_63238_half_map_1.map.gz",
+      "bytes": 62291022,
+      "sha256": "86b773a6bc0782056fdca12ac6bf1c2ae186e10298cfa198e1fa824cf06bf337",
+      "uncompressed_sha256": "c992b2349ec8800b3ca7a9e0f90db641adc680a959fab0cb52fd3b837189b481",
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/9lno-posthoc/public/emd_63238_half_map_1.map.gz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/figures/9lno-posthoc/public/emd_63238_half_map_1.map.gz",
+      "server_mirror_url": "https://ftp.pdbj.org/pub/emdb/structures/EMD-63238/other/emd_63238_half_map_1.map.gz"
+    },
+    {
+      "name": "emd_63238_half_map_2.map.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/emdb/structures/EMD-63238/other/emd_63238_half_map_2.map.gz",
+      "bytes": 62330301,
+      "sha256": "dcfdac1d1640c2fec2bd913cc954729484693bf25e06dad47c483856f1cc95a0",
+      "uncompressed_sha256": "317d0481dbe406694d6ad93ba028cc76ac6d49be166660961601e17c44145023",
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/9lno-posthoc/public/emd_63238_half_map_2.map.gz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/figures/9lno-posthoc/public/emd_63238_half_map_2.map.gz",
+      "server_mirror_url": "https://ftp.pdbj.org/pub/emdb/structures/EMD-63238/other/emd_63238_half_map_2.map.gz"
+    }
+  ],
+  "archived_sources": [
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/evaluation/accounting.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/evaluation/accounting.json",
+      "bytes": 566,
+      "sha256": "e532d40912784b446966c5de21671c3ffe4910a9e141c7eac958536947921192"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/evaluation/reference.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/evaluation/reference.json",
+      "bytes": 4491,
+      "sha256": "c9671dac100de28ea9496f9d8922196108f44527a091ea9e4456a1638fe11f40"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/predictions/find/blobs/F2_blobs.npz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/predictions/find/blobs/F2_blobs.npz",
+      "bytes": 5448,
+      "sha256": "6e17b10d365f64b2c5eb8beba0c78df51e331314fb2e9cb1ca9fd2ca2b56b2ad"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/predictions/find/inputs/density/9lnm/exp.npz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/predictions/find/inputs/density/9lnm/exp.npz",
+      "bytes": 1086,
+      "sha256": "ef3ba1776868a37368850b0abf5b0ab53306f23ea48a6efdcd3422c47c0b200b"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/predictions/match.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/predictions/match.json",
+      "bytes": 1929,
+      "sha256": "c11fe9d59badab72355cd0c28f6a0e8c37d11683fe1fd47c7b3495384a4c831f"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/predictions/run.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/predictions/run.json",
+      "bytes": 2422,
+      "sha256": "06f856f07aca773aca10d4cd0003b000380558640d7e2cdd059e1729f428645e"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/prepared/receptor.cif",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/ca2/attempts/487455-SaOwdRaq/prepared/receptor.cif",
+      "bytes": 342441,
+      "sha256": "97193776f555f98e12537ca633c3df5d031bb273631c9576ec7646075ab60549"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/evaluation/accounting.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/evaluation/accounting.json",
+      "bytes": 562,
+      "sha256": "e1b01d330e166d608cbe2600a38e21a76c74299c467d7035215cde7602fdf310"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/evaluation/reference.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/evaluation/reference.json",
+      "bytes": 4533,
+      "sha256": "133b1ee08a4a6bd1187ace69649ce4e3d343606a62051d796b8e479ecf926f75"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/predictions/find/blobs/F2_blobs.npz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/predictions/find/blobs/F2_blobs.npz",
+      "bytes": 5899,
+      "sha256": "b6a7bc752f46085ba572b01132a6efe6b82a774232e416c155c72f60465feb76"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/predictions/find/inputs/density/9lnm/exp.npz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/predictions/find/inputs/density/9lnm/exp.npz",
+      "bytes": 1086,
+      "sha256": "ef3ba1776868a37368850b0abf5b0ab53306f23ea48a6efdcd3422c47c0b200b"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/predictions/match.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/predictions/match.json",
+      "bytes": 1929,
+      "sha256": "3c97e29362c7763e3d4299398a226c8d851bfb08c1e3d1e0ee289bdfc36c9e62"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/predictions/run.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/predictions/run.json",
+      "bytes": 2420,
+      "sha256": "68c5e47757caee3da680b39c0f62f96828dd3c5d51e370c3c6193b2ac4a04ee7"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/prepared/receptor.cif",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lnm/strict/gt/attempts/487455-JUWokZJW/prepared/receptor.cif",
+      "bytes": 346369,
+      "sha256": "4b4b38c3fb52fc61b2f894cde878e978cf19f1ddcf1f08ef4279eeb9d422e26f"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/evaluation/accounting.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/evaluation/accounting.json",
+      "bytes": 562,
+      "sha256": "3282b3d8509eb8137145446e5ee658312cab5332bc69e7f3841f953056037d7a"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/evaluation/reference.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/evaluation/reference.json",
+      "bytes": 3084,
+      "sha256": "de9e0196e4b13b5f66fbefa3267c88b3d646936a0d139a3eddb3190ab9c311e8"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/predictions/find/blobs/F2_blobs.npz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/predictions/find/blobs/F2_blobs.npz",
+      "bytes": 4897,
+      "sha256": "d7d04d6f1589f472309b950482ed1133452157d02226d3c709f06f400c8c8347"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/predictions/find/inputs/density/9lno/exp.npz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/predictions/find/inputs/density/9lno/exp.npz",
+      "bytes": 1086,
+      "sha256": "ef3ba1776868a37368850b0abf5b0ab53306f23ea48a6efdcd3422c47c0b200b"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/predictions/match.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/predictions/match.json",
+      "bytes": 1956,
+      "sha256": "4a6331d6417f1eccd61d8d0cf874ab16ad05de1e4b0c2e9786bb09482273043d"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/predictions/run.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/predictions/run.json",
+      "bytes": 2101,
+      "sha256": "abee824b06ba13b40b911a6c993cc2a219b6724ee8f3b049bc7e49ca1f57c458"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/prepared/receptor.cif",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/ca2/attempts/487455-hXNzrBbJ/prepared/receptor.cif",
+      "bytes": 337721,
+      "sha256": "84bbcfb4c3fbb5d151bd8301795150728a71935048d275773610a2294bac6ba0"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/evaluation/accounting.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/evaluation/accounting.json",
+      "bytes": 434,
+      "sha256": "c337d5db76b19d5cc4898cf3df0ef79983a871d9ba874791d80a1e63f255de9e"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/evaluation/reference.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/evaluation/reference.json",
+      "bytes": 2971,
+      "sha256": "74caef829b767876706b86aa373fcfa9ab208b3dd4bf09ffd9babba2f4c39f3a"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/find/blobs/F2_blobs.npz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/find/blobs/F2_blobs.npz",
+      "bytes": 5415,
+      "sha256": "f33ccdee29b1241b22b60ac52d581a4fd3bcb7951dbac2292509d01dfb507eac"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/find/inputs/density/9lno/exp.npz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/find/inputs/density/9lno/exp.npz",
+      "bytes": 1086,
+      "sha256": "ef3ba1776868a37368850b0abf5b0ab53306f23ea48a6efdcd3422c47c0b200b"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/match.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/match.json",
+      "bytes": 1498,
+      "sha256": "fd0b75beed4e86e8661604603cc3d8e65c9c8000e81e09cd5ec54c06f8a9d0ca"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/run.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/run.json",
+      "bytes": 2100,
+      "sha256": "189063541389f0525d44734a39eb19b82222702f9f6bb6538cf99c64a1f089d7"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/prepared/receptor.cif",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/prepared/receptor.cif",
+      "bytes": 347602,
+      "sha256": "537d012636e576c1488ec7d83603c7852e42b985f1387c4c9c55f8b7bd8f2b7e"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lnm/experiment.map.gz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lnm/experiment.map.gz",
+      "bytes": 62616493,
+      "sha256": "ce7545f2a289263cc816da121805e381d723797210ecc9fb53ed63c6fe4a7354"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lnm/provenance.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lnm/provenance.json",
+      "bytes": 3462,
+      "sha256": "aba0be59119c0a685aae382ef7116cffa751310ece254a82accb29e1b25fc2a7"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lnm/reference.cif",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lnm/reference.cif",
+      "bytes": 907515,
+      "sha256": "1e0ebf6f9fad1aa1e7115cdbfc12c37aad9c830f3d1ff12c1b4e1671b04b6323"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lno/experiment.map.gz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lno/experiment.map.gz",
+      "bytes": 62652492,
+      "sha256": "7af001b81b95cdeb01e77ebee305a5451aedb069234eac05135ef0b09327e2ad"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lno/provenance.json",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lno/provenance.json",
+      "bytes": 3168,
+      "sha256": "b31dad5de78d69fbbd3116cdaab751e6c27f21f91979ebf676e41d4bd98f44c2"
+    },
+    {
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lno/reference.cif",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lno/reference.cif",
+      "bytes": 894832,
+      "sha256": "82bc0ed24f66e2a3a83bf02a7aa7790d036a1fae1c4fcca7d5a6084fbb00bd04"
+    },
+    {
+      "name": "emd_63238_half_map_1.map.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/emdb/structures/EMD-63238/other/emd_63238_half_map_1.map.gz",
+      "bytes": 62291022,
+      "sha256": "86b773a6bc0782056fdca12ac6bf1c2ae186e10298cfa198e1fa824cf06bf337",
+      "uncompressed_sha256": "c992b2349ec8800b3ca7a9e0f90db641adc680a959fab0cb52fd3b837189b481",
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/9lno-posthoc/public/emd_63238_half_map_1.map.gz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/figures/9lno-posthoc/public/emd_63238_half_map_1.map.gz",
+      "server_mirror_url": "https://ftp.pdbj.org/pub/emdb/structures/EMD-63238/other/emd_63238_half_map_1.map.gz"
+    },
+    {
+      "name": "emd_63238_half_map_2.map.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/emdb/structures/EMD-63238/other/emd_63238_half_map_2.map.gz",
+      "bytes": 62330301,
+      "sha256": "dcfdac1d1640c2fec2bd913cc954729484693bf25e06dad47c483856f1cc95a0",
+      "uncompressed_sha256": "317d0481dbe406694d6ad93ba028cc76ac6d49be166660961601e17c44145023",
+      "remote": "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/9lno-posthoc/public/emd_63238_half_map_2.map.gz",
+      "local": "D:/AdaLigand_LigandFinding/server/storage/penghongen/LigandSeek/ligand_finding_v1/figures/9lno-posthoc/public/emd_63238_half_map_2.map.gz",
+      "server_mirror_url": "https://ftp.pdbj.org/pub/emdb/structures/EMD-63238/other/emd_63238_half_map_2.map.gz"
+    }
+  ]
+}

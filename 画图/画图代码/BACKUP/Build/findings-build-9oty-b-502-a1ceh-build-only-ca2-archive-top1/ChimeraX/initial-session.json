@@ -1,0 +1,30 @@
+{
+  "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/9oty/initial.cxs",
+  "sha256": "e5625c74c81db9316b0dc8e7f7e1cbb6100ebeb0b88cf4d63e8e4aa218c57d5c",
+  "restored_model_count": 20,
+  "models": [
+    "EMD-70862 primary map",
+    "surface",
+    "Early ligand-stripped receptor",
+    "missing structure",
+    "CryoAtom2 receptor",
+    "missing structure",
+    "9OTY v1.1",
+    "metal coordination bonds",
+    "missing structure",
+    "labels",
+    "9OTY v2.2",
+    "metal coordination bonds",
+    "missing structure",
+    "labels",
+    "GT model rank 1 - C17 S",
+    "GT model rank 5 - C17 S",
+    "GT Find region 1",
+    "surface",
+    "Same receptor simulated density",
+    "surface"
+  ],
+  "server_original": "/home/penghongen/manuscript_full_history/LigandSeek/runs/sync-20261122T045647Z-c658aa19/project/画图/Chimera/BACKUP/历史配体简图/9oty/initial.cxs",
+  "server_sha256": "e5625c74c81db9316b0dc8e7f7e1cbb6100ebeb0b88cf4d63e8e4aa218c57d5c",
+  "source_verification": "在服务器全面库的历史快照上运行 sha256sum；将输出与实际重开后的本地会话逐字节摘要对照。"
+}

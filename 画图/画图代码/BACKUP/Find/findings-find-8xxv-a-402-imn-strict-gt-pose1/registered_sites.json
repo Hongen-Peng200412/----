@@ -1,0 +1,2018 @@
+[
+  {
+    "case": "8XXV",
+    "site": "8xxv-A-402-IMN",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8xxv/strict/gt/attempts/487453-rBquo9zz/predictions",
+    "supported_pages": [
+      "findings-find-8xxv-a-402-imn-strict-gt-pose1",
+      "findings-find-8xxv-a-402-imn-strict-gt-pose5"
+    ],
+    "result_summary": [
+      1,
+      5
+    ]
+  },
+  {
+    "case": "8XXV",
+    "site": "8xxv-A-402-IMN",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8xxv/strict/ca2/attempts/487453-uyXgrTRY/predictions",
+    "supported_pages": [
+      "findings-find-8xxv-a-402-imn-strict-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "8XXV",
+    "site": "8xxv-A-402-IMN",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/8xxv/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-8xxv-a-402-imn-find-build-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6E1H",
+    "site": "6e1h-A-1501-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/gt/attempts/487455-Z1RFebm8/predictions",
+    "supported_pages": [
+      "findings-find-6e1h-a-1501-clr-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6E1H",
+    "site": "6e1h-B-1501-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/gt/attempts/487455-Z1RFebm8/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6E1H",
+    "site": "6e1h-B-1502-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/gt/attempts/487455-Z1RFebm8/predictions",
+    "supported_pages": [
+      "findings-find-6e1h-b-1502-clr-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6E1H",
+    "site": "6e1h-C-202-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/gt/attempts/487455-Z1RFebm8/predictions",
+    "supported_pages": [
+      "findings-find-6e1h-c-202-clr-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6E1H",
+    "site": "6e1h-A-1501-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6E1H",
+    "site": "6e1h-B-1501-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6E1H",
+    "site": "6e1h-B-1502-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6E1H",
+    "site": "6e1h-C-202-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/predictions",
+    "supported_pages": [
+      "findings-find-6e1h-c-202-clr-strict-ca2-pose1",
+      "findings-find-6e1h-c-202-clr-strict-ca2-pose5"
+    ],
+    "result_summary": [
+      1,
+      5
+    ]
+  },
+  {
+    "case": "6E1H",
+    "site": "6e1h-A-1501-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6e1h/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6E1H",
+    "site": "6e1h-B-1501-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6e1h/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6E1H",
+    "site": "6e1h-B-1502-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6e1h/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6E1H",
+    "site": "6e1h-C-202-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6e1h/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-6e1h-c-202-clr-find-build-ca2-pose1",
+      "findings-find-6e1h-c-202-clr-find-build-ca2-pose5"
+    ],
+    "result_summary": [
+      1,
+      5
+    ]
+  },
+  {
+    "case": "8YYX",
+    "site": "8yyx-E-401-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8yyx/strict/gt/attempts/489825-t7423RMi/predictions",
+    "supported_pages": [
+      "findings-find-8yyx-e-401-clr-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "8YYX",
+    "site": "8yyx-E-401-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8yyx/strict/ca2/attempts/489825-RW0yjNIe/predictions",
+    "supported_pages": [
+      "findings-find-8yyx-e-401-clr-strict-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "8YYX",
+    "site": "8yyx-E-401-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/8yyx/find-build/ca2/attempts/487453-first",
+    "supported_pages": [
+      "findings-find-8yyx-e-401-clr-find-build-ca2-pose1"
+    ],
+    "result_summary": [
+      1
+    ]
+  },
+  {
+    "case": "8SUR",
+    "site": "8sur-B-1004-VUT",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/gt/attempts/487453-DIcyp6fP/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "8SUR",
+    "site": "8sur-B-1004-VUT",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8sur/strict/ca2/attempts/487453-IxNuZ2Q5/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "8SUR",
+    "site": "8sur-B-1004-VUT",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/8sur/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "9IYB",
+    "site": "9iyb-A-402-PG2",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9iyb/strict/gt/attempts/487453-SS5XIkoQ/predictions",
+    "supported_pages": [
+      "findings-find-9iyb-a-402-pg2-strict-gt-pose1",
+      "findings-find-9iyb-a-402-pg2-strict-gt-pose4"
+    ],
+    "result_summary": [
+      1,
+      4
+    ]
+  },
+  {
+    "case": "9IYB",
+    "site": "9iyb-A-402-PG2",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9iyb/strict/ca2/attempts/487453-4Lc1TUwl/predictions",
+    "supported_pages": [
+      "findings-find-9iyb-a-402-pg2-strict-ca2-pose1",
+      "findings-find-9iyb-a-402-pg2-strict-ca2-pose4"
+    ],
+    "result_summary": [
+      1,
+      4
+    ]
+  },
+  {
+    "case": "9IYB",
+    "site": "9iyb-A-402-PG2",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/9iyb/find-build/ca2/attempts/487453-first",
+    "supported_pages": [
+      "findings-find-9iyb-a-402-pg2-find-build-ca2-pose1",
+      "findings-find-9iyb-a-402-pg2-find-build-ca2-pose4"
+    ],
+    "result_summary": [
+      1,
+      4
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-701-PEE",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-702-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [
+      "findings-find-6ffc-a-702-clr-strict-gt-pose1",
+      "findings-find-6ffc-a-702-clr-strict-gt-pose4"
+    ],
+    "result_summary": [
+      1,
+      4
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-703-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [
+      "findings-find-6ffc-a-703-clr-strict-gt-pose1",
+      "findings-find-6ffc-a-703-clr-strict-gt-pose4"
+    ],
+    "result_summary": [
+      1,
+      4
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-704-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-705-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-706-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-707-PEE",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-708-PEE",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-709-PEE",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-701-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [
+      "findings-find-6ffc-b-701-clr-strict-gt-pose1",
+      "findings-find-6ffc-b-701-clr-strict-gt-pose3"
+    ],
+    "result_summary": [
+      1,
+      3
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-702-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [
+      "findings-find-6ffc-b-702-clr-strict-gt-pose1"
+    ],
+    "result_summary": [
+      1
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-703-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [
+      "findings-find-6ffc-b-703-clr-strict-gt-pose1",
+      "findings-find-6ffc-b-703-clr-strict-gt-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-704-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-705-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-706-PEE",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-707-PEE",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-708-PEE",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-709-PEE",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/gt/attempts/489825-blMWiFhV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-701-PEE",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-702-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [
+      "findings-find-6ffc-a-702-clr-strict-ca2-pose1",
+      "findings-find-6ffc-a-702-clr-strict-ca2-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-703-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [
+      "findings-find-6ffc-a-703-clr-strict-ca2-pose1",
+      "findings-find-6ffc-a-703-clr-strict-ca2-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-704-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-705-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-706-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-707-PEE",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-708-PEE",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-709-PEE",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-701-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [
+      "findings-find-6ffc-b-701-clr-strict-ca2-pose1",
+      "findings-find-6ffc-b-701-clr-strict-ca2-pose5"
+    ],
+    "result_summary": [
+      1,
+      5
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-702-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [
+      "findings-find-6ffc-b-702-clr-strict-ca2-pose1"
+    ],
+    "result_summary": [
+      1
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-703-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-704-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-705-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-706-PEE",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-707-PEE",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-708-PEE",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-709-PEE",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ffc/strict/ca2/attempts/489825-M7fop5XM/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-701-PEE",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-702-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [
+      "findings-find-6ffc-a-702-clr-find-build-ca2-pose1",
+      "findings-find-6ffc-a-702-clr-find-build-ca2-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-703-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [
+      "findings-find-6ffc-a-703-clr-find-build-ca2-pose1",
+      "findings-find-6ffc-a-703-clr-find-build-ca2-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-704-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-705-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-706-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-707-PEE",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-708-PEE",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-A-709-PEE",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-701-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [
+      "findings-find-6ffc-b-701-clr-find-build-ca2-pose1",
+      "findings-find-6ffc-b-701-clr-find-build-ca2-pose5"
+    ],
+    "result_summary": [
+      1,
+      5
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-702-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [
+      "findings-find-6ffc-b-702-clr-find-build-ca2-pose1"
+    ],
+    "result_summary": [
+      1
+    ]
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-703-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-704-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-705-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-706-PEE",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-707-PEE",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-708-PEE",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6FFC",
+    "site": "6ffc-B-709-PEE",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6ffc/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-A-600-ANP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions",
+    "supported_pages": [
+      "findings-find-5jzc-a-600-anp-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-B-600-ANP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions",
+    "supported_pages": [
+      "findings-find-5jzc-b-600-anp-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-C-600-ANP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-D-600-ANP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions",
+    "supported_pages": [
+      "findings-find-5jzc-d-600-anp-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-E-600-ANP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions",
+    "supported_pages": [
+      "findings-find-5jzc-e-600-anp-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-F-600-ANP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-G-600-ANP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/gt/attempts/487455-7vDADRPV/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-A-600-ANP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/ca2/attempts/487455-2nDcocFO/predictions",
+    "supported_pages": [
+      "findings-find-5jzc-a-600-anp-strict-ca2-pose1",
+      "findings-find-5jzc-a-600-anp-strict-ca2-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-B-600-ANP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/ca2/attempts/487455-2nDcocFO/predictions",
+    "supported_pages": [
+      "findings-find-5jzc-b-600-anp-strict-ca2-pose1",
+      "findings-find-5jzc-b-600-anp-strict-ca2-pose3"
+    ],
+    "result_summary": [
+      1,
+      3
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-C-600-ANP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/ca2/attempts/487455-2nDcocFO/predictions",
+    "supported_pages": [
+      "findings-find-5jzc-c-600-anp-strict-ca2-pose1",
+      "findings-find-5jzc-c-600-anp-strict-ca2-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-D-600-ANP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/ca2/attempts/487455-2nDcocFO/predictions",
+    "supported_pages": [
+      "findings-find-5jzc-d-600-anp-strict-ca2-pose1",
+      "findings-find-5jzc-d-600-anp-strict-ca2-pose5"
+    ],
+    "result_summary": [
+      1,
+      5
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-E-600-ANP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/ca2/attempts/487455-2nDcocFO/predictions",
+    "supported_pages": [
+      "findings-find-5jzc-e-600-anp-strict-ca2-pose1",
+      "findings-find-5jzc-e-600-anp-strict-ca2-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-F-600-ANP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/ca2/attempts/487455-2nDcocFO/predictions",
+    "supported_pages": [
+      "findings-find-5jzc-f-600-anp-strict-ca2-pose1"
+    ],
+    "result_summary": [
+      1
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-G-600-ANP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/ca2/attempts/487455-2nDcocFO/predictions",
+    "supported_pages": [
+      "findings-find-5jzc-g-600-anp-strict-ca2-pose1",
+      "findings-find-5jzc-g-600-anp-strict-ca2-pose4"
+    ],
+    "result_summary": [
+      1,
+      4
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-A-600-ANP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-5jzc-a-600-anp-find-build-ca2-pose1",
+      "findings-find-5jzc-a-600-anp-find-build-ca2-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-B-600-ANP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-5jzc-b-600-anp-find-build-ca2-pose1",
+      "findings-find-5jzc-b-600-anp-find-build-ca2-pose4"
+    ],
+    "result_summary": [
+      1,
+      4
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-C-600-ANP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-5jzc-c-600-anp-find-build-ca2-pose1",
+      "findings-find-5jzc-c-600-anp-find-build-ca2-pose5"
+    ],
+    "result_summary": [
+      1,
+      5
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-D-600-ANP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-5jzc-d-600-anp-find-build-ca2-pose1",
+      "findings-find-5jzc-d-600-anp-find-build-ca2-pose4"
+    ],
+    "result_summary": [
+      1,
+      4
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-E-600-ANP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-5jzc-e-600-anp-find-build-ca2-pose1",
+      "findings-find-5jzc-e-600-anp-find-build-ca2-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-F-600-ANP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-5jzc-f-600-anp-find-build-ca2-pose1"
+    ],
+    "result_summary": [
+      1
+    ]
+  },
+  {
+    "case": "5JZC",
+    "site": "5jzc-G-600-ANP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-5jzc-g-600-anp-find-build-ca2-pose1",
+      "findings-find-5jzc-g-600-anp-find-build-ca2-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-K-301-LHG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/gt/attempts/487453-bhWsDQQ4/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-K-302-LHG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/gt/attempts/487453-bhWsDQQ4/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-2-202-LHG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/gt/attempts/487453-bhWsDQQ4/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-R-301-CDL",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/gt/attempts/487453-bhWsDQQ4/predictions",
+    "supported_pages": [
+      "findings-find-6tt7-r-301-cdl-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-R-302-CDL",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/gt/attempts/487453-bhWsDQQ4/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-R-303-CDL",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/gt/attempts/487453-bhWsDQQ4/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-R-304-LHG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/gt/attempts/487453-bhWsDQQ4/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-S-201-LHG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/gt/attempts/487453-bhWsDQQ4/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-S-202-LHG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/gt/attempts/487453-bhWsDQQ4/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-K-301-LHG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/ca2/attempts/487453-2pI4A3SY/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-K-302-LHG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/ca2/attempts/487453-2pI4A3SY/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-2-202-LHG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/ca2/attempts/487453-2pI4A3SY/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-R-301-CDL",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/ca2/attempts/487453-2pI4A3SY/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-R-302-CDL",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/ca2/attempts/487453-2pI4A3SY/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-R-303-CDL",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/ca2/attempts/487453-2pI4A3SY/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-R-304-LHG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/ca2/attempts/487453-2pI4A3SY/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-S-201-LHG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/ca2/attempts/487453-2pI4A3SY/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-S-202-LHG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6tt7/strict/ca2/attempts/487453-2pI4A3SY/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-K-301-LHG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6tt7/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-K-302-LHG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6tt7/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-2-202-LHG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6tt7/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-R-301-CDL",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6tt7/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-R-302-CDL",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6tt7/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-R-303-CDL",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6tt7/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-R-304-LHG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6tt7/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-S-201-LHG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6tt7/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6TT7",
+    "site": "6tt7-S-202-LHG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6tt7/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-2-101-LHG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/gt/attempts/489825-61PScGPv/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-K-301-LHG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/gt/attempts/489825-61PScGPv/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-K-302-LHG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/gt/attempts/489825-61PScGPv/predictions",
+    "supported_pages": [
+      "findings-find-6za9-k-302-lhg-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-N-401-CDL",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/gt/attempts/489825-61PScGPv/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-R-301-CDL",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/gt/attempts/489825-61PScGPv/predictions",
+    "supported_pages": [
+      "findings-find-6za9-r-301-cdl-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-R-302-CDL",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/gt/attempts/489825-61PScGPv/predictions",
+    "supported_pages": [
+      "findings-find-6za9-r-302-cdl-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-R-303-LHG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/gt/attempts/489825-61PScGPv/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-S-201-LHG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/gt/attempts/489825-61PScGPv/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-S-202-LHG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/gt/attempts/489825-61PScGPv/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-2-101-LHG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/ca2/attempts/489825-ar39J9yc/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-K-301-LHG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/ca2/attempts/489825-ar39J9yc/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-K-302-LHG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/ca2/attempts/489825-ar39J9yc/predictions",
+    "supported_pages": [
+      "findings-find-6za9-k-302-lhg-strict-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-N-401-CDL",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/ca2/attempts/489825-ar39J9yc/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-R-301-CDL",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/ca2/attempts/489825-ar39J9yc/predictions",
+    "supported_pages": [
+      "findings-find-6za9-r-301-cdl-strict-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-R-302-CDL",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/ca2/attempts/489825-ar39J9yc/predictions",
+    "supported_pages": [
+      "findings-find-6za9-r-302-cdl-strict-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-R-303-LHG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/ca2/attempts/489825-ar39J9yc/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-S-201-LHG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/ca2/attempts/489825-ar39J9yc/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-S-202-LHG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/ca2/attempts/489825-ar39J9yc/predictions",
+    "supported_pages": [
+      "findings-find-6za9-s-202-lhg-strict-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-2-101-LHG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-K-301-LHG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-K-302-LHG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-6za9-k-302-lhg-find-build-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-N-401-CDL",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-R-301-CDL",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-6za9-r-301-cdl-find-build-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-R-302-CDL",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-6za9-r-302-cdl-find-build-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-R-303-LHG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-S-201-LHG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6ZA9",
+    "site": "6za9-S-202-LHG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first",
+    "supported_pages": [
+      "findings-find-6za9-s-202-lhg-find-build-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6V01",
+    "site": "6v01-C-201-A1BBG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6v01/strict/gt/attempts/487453-nf5A9nEg/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6V01",
+    "site": "6v01-F-201-A1BBG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6v01/strict/gt/attempts/487453-nf5A9nEg/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6V01",
+    "site": "6v01-I-201-A1BBG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6v01/strict/gt/attempts/487453-nf5A9nEg/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6V01",
+    "site": "6v01-L-201-A1BBG",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6v01/strict/gt/attempts/487453-nf5A9nEg/predictions",
+    "supported_pages": [
+      "findings-find-6v01-l-201-a1bbg-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "6V01",
+    "site": "6v01-C-201-A1BBG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6v01/strict/ca2/attempts/487453-7quRb5s5/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6V01",
+    "site": "6v01-F-201-A1BBG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6v01/strict/ca2/attempts/487453-7quRb5s5/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6V01",
+    "site": "6v01-I-201-A1BBG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6v01/strict/ca2/attempts/487453-7quRb5s5/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6V01",
+    "site": "6v01-L-201-A1BBG",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6v01/strict/ca2/attempts/487453-7quRb5s5/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6V01",
+    "site": "6v01-C-201-A1BBG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6v01/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6V01",
+    "site": "6v01-F-201-A1BBG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6v01/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6V01",
+    "site": "6v01-I-201-A1BBG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6v01/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6V01",
+    "site": "6v01-L-201-A1BBG",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6v01/find-build/ca2/attempts/487453-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "5XJY",
+    "site": "5xjy-A-2304-POV",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5xjy/strict/gt/attempts/489825-Yp5ajJqJ/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "5XJY",
+    "site": "5xjy-A-2305-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5xjy/strict/gt/attempts/489825-Yp5ajJqJ/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "5XJY",
+    "site": "5xjy-A-2306-CLR",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5xjy/strict/gt/attempts/489825-Yp5ajJqJ/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "5XJY",
+    "site": "5xjy-A-2304-POV",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5xjy/strict/ca2/attempts/489825-QZopuiyh/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "5XJY",
+    "site": "5xjy-A-2305-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5xjy/strict/ca2/attempts/489825-QZopuiyh/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "5XJY",
+    "site": "5xjy-A-2306-CLR",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5xjy/strict/ca2/attempts/489825-QZopuiyh/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "5XJY",
+    "site": "5xjy-A-2304-POV",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5xjy/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "5XJY",
+    "site": "5xjy-A-2305-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5xjy/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "5XJY",
+    "site": "5xjy-A-2306-CLR",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5xjy/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "8PQV",
+    "site": "8pqv-A-4701-ADP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8pqv/strict/gt/attempts/489825-yDvlAjRA/predictions",
+    "supported_pages": [
+      "findings-find-8pqv-a-4701-adp-strict-gt-pose1"
+    ],
+    "result_summary": [
+      1
+    ]
+  },
+  {
+    "case": "8PQV",
+    "site": "8pqv-A-4702-ATP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8pqv/strict/gt/attempts/489825-yDvlAjRA/predictions",
+    "supported_pages": [
+      "findings-find-8pqv-a-4702-atp-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "8PQV",
+    "site": "8pqv-A-4703-ANP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8pqv/strict/gt/attempts/489825-yDvlAjRA/predictions",
+    "supported_pages": [
+      "findings-find-8pqv-a-4703-anp-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "8PQV",
+    "site": "8pqv-A-4704-ANP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8pqv/strict/gt/attempts/489825-yDvlAjRA/predictions",
+    "supported_pages": [
+      "findings-find-8pqv-a-4704-anp-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "8PQV",
+    "site": "8pqv-A-4701-ADP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8pqv/strict/ca2/attempts/489825-hnTbp1E5/predictions",
+    "supported_pages": [
+      "findings-find-8pqv-a-4701-adp-strict-ca2-pose1",
+      "findings-find-8pqv-a-4701-adp-strict-ca2-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "8PQV",
+    "site": "8pqv-A-4702-ATP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8pqv/strict/ca2/attempts/489825-hnTbp1E5/predictions",
+    "supported_pages": [
+      "findings-find-8pqv-a-4702-atp-strict-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "8PQV",
+    "site": "8pqv-A-4703-ANP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8pqv/strict/ca2/attempts/489825-hnTbp1E5/predictions",
+    "supported_pages": [
+      "findings-find-8pqv-a-4703-anp-strict-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "8PQV",
+    "site": "8pqv-A-4704-ANP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8pqv/strict/ca2/attempts/489825-hnTbp1E5/predictions",
+    "supported_pages": [
+      "findings-find-8pqv-a-4704-anp-strict-ca2-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "8PQV",
+    "site": "8pqv-A-4701-ADP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/8pqv/find-build/ca2/attempts/487453-first",
+    "supported_pages": [
+      "findings-find-8pqv-a-4701-adp-find-build-ca2-pose1",
+      "findings-find-8pqv-a-4701-adp-find-build-ca2-pose2"
+    ],
+    "result_summary": [
+      1,
+      2
+    ]
+  },
+  {
+    "case": "8PQV",
+    "site": "8pqv-A-4702-ATP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/8pqv/find-build/ca2/attempts/487453-first",
+    "supported_pages": [
+      "findings-find-8pqv-a-4702-atp-find-build-ca2-pose1",
+      "findings-find-8pqv-a-4702-atp-find-build-ca2-pose5"
+    ],
+    "result_summary": [
+      1,
+      5
+    ]
+  },
+  {
+    "case": "8PQV",
+    "site": "8pqv-A-4703-ANP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/8pqv/find-build/ca2/attempts/487453-first",
+    "supported_pages": [
+      "findings-find-8pqv-a-4703-anp-find-build-ca2-pose1",
+      "findings-find-8pqv-a-4703-anp-find-build-ca2-pose4"
+    ],
+    "result_summary": [
+      1,
+      4
+    ]
+  },
+  {
+    "case": "8PQV",
+    "site": "8pqv-A-4704-ANP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/8pqv/find-build/ca2/attempts/487453-first",
+    "supported_pages": [
+      "findings-find-8pqv-a-4704-anp-find-build-ca2-pose1",
+      "findings-find-8pqv-a-4704-anp-find-build-ca2-pose4"
+    ],
+    "result_summary": [
+      1,
+      4
+    ]
+  },
+  {
+    "case": "6GDI",
+    "site": "6gdi-A-2000-ADP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6gdi/strict/gt/attempts/489825-TA9kWwXe/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6GDI",
+    "site": "6gdi-A-2001-ADP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6gdi/strict/gt/attempts/489825-TA9kWwXe/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6GDI",
+    "site": "6gdi-A-2000-ADP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6gdi/strict/ca2/attempts/489825-UUBRwvuj/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6GDI",
+    "site": "6gdi-A-2001-ADP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6gdi/strict/ca2/attempts/489825-UUBRwvuj/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "6GDI",
+    "site": "6gdi-A-2000-ADP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6gdi/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "6GDI",
+    "site": "6gdi-A-2001-ADP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6gdi/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-A-401-ATP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-B-401-ATP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/predictions",
+    "supported_pages": [
+      "findings-find-7u6y-b-401-atp-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-B-402-ATP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/predictions",
+    "supported_pages": [
+      "findings-find-7u6y-b-402-atp-strict-gt-blob"
+    ],
+    "result_summary": [
+      null
+    ]
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-D-401-ATP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-E-1601-ATP",
+    "condition": "strict-gt",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/predictions",
+    "supported_pages": [
+      "findings-find-7u6y-e-1601-atp-strict-gt-pose1",
+      "findings-find-7u6y-e-1601-atp-strict-gt-pose3"
+    ],
+    "result_summary": [
+      1,
+      3
+    ]
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-A-401-ATP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/ca2/attempts/487453-jOi5s0sQ/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-B-401-ATP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/ca2/attempts/487453-jOi5s0sQ/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-B-402-ATP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/ca2/attempts/487453-jOi5s0sQ/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-D-401-ATP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/ca2/attempts/487453-jOi5s0sQ/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-E-1601-ATP",
+    "condition": "strict-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/ca2/attempts/487453-jOi5s0sQ/predictions",
+    "supported_pages": [],
+    "result_summary": "无预算内配对"
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-A-401-ATP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/7u6y/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-B-401-ATP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/7u6y/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-B-402-ATP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/7u6y/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-D-401-ATP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/7u6y/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  },
+  {
+    "case": "7U6Y",
+    "site": "7u6y-E-1601-ATP",
+    "condition": "find-build-ca2",
+    "result": "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/7u6y/find-build/ca2/attempts/487455-first",
+    "supported_pages": [],
+    "result_summary": "no_hit"
+  }
+]

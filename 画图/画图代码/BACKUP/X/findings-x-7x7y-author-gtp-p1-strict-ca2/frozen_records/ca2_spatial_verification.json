@@ -1,0 +1,307 @@
+{
+  "r1": {
+    "blob_id": 1,
+    "paper_rank": 2,
+    "budget_action": "charge_background",
+    "selected": true,
+    "center": [
+      171.32423765412693,
+      143.20407305750354,
+      98.88667523943144
+    ],
+    "center_to_marker_A": 0.6260510750676896,
+    "foreign_model_overlap": {
+      "ATP": {
+        "overlap": 297,
+        "blob": 435,
+        "hyp": 315,
+        "blob_cov": 0.6827586206896552,
+        "hyp_cov": 0.9428571428571428
+      },
+      "GTP": {
+        "overlap": 294,
+        "blob": 435,
+        "hyp": 322,
+        "blob_cov": 0.6758620689655173,
+        "hyp_cov": 0.9130434782608695
+      }
+    },
+    "foreign_model_to_ca2_receptor": {
+      "ATP": {
+        "ligand_index": 7,
+        "protein": [
+          "Ob",
+          "ASP",
+          90,
+          "OD1"
+        ],
+        "distance_A": 2.0800194710627067,
+        "pairs_below_2A": 0,
+        "ligand_atom_name": "O6"
+      },
+      "GTP": {
+        "ligand_index": 4,
+        "protein": [
+          "Ob",
+          "ASP",
+          90,
+          "OD1"
+        ],
+        "distance_A": 2.3969347091650253,
+        "pairs_below_2A": 0,
+        "ligand_atom_name": "O4"
+      }
+    },
+    "independent_7x3j_ATP": {
+      "overlap": 281,
+      "blob": 435,
+      "hyp": 318,
+      "blob_cov": 0.6459770114942529,
+      "hyp_cov": 0.8836477987421384
+    },
+    "independent_chain": "z",
+    "foreground_probability": 0.99609375,
+    "identity_scores": {
+      "ATP": -0.91015625,
+      "GTP": 0.890625,
+      "ADP": -2.359375
+    },
+    "poses": [
+      {
+        "rank": 1,
+        "sample_index": 43,
+        "sdf_index": 43,
+        "self_ranking": 2.2863674759864807,
+        "sdf_sha256": "84cd901e244aaf9d9c354f2a8ee5da749cdf9e09ce29800e268712ac0a20425c",
+        "center_to_marker_A": 1.0827057799366238,
+        "to_ca2_receptor": {
+          "ligand_index": 22,
+          "protein": [
+            "Ob",
+            "THR",
+            92,
+            "N"
+          ],
+          "distance_A": 2.5840075870631494,
+          "pairs_below_2A": 0,
+          "ligand_element": "O"
+        },
+        "to_author_gtp_RMSD_A": 1.3795598300499707
+      },
+      {
+        "rank": 2,
+        "sample_index": 35,
+        "sdf_index": 35,
+        "self_ranking": 2.281488388776779,
+        "sdf_sha256": "5b41b321c66264a3d9ec955f62ef7846823ed71256a4c855e6af9a50a34a7bab",
+        "center_to_marker_A": 1.214391535154259,
+        "to_ca2_receptor": {
+          "ligand_index": 0,
+          "protein": [
+            "Od",
+            "VAL",
+            479,
+            "O"
+          ],
+          "distance_A": 2.457464249994283,
+          "pairs_below_2A": 0,
+          "ligand_element": "N"
+        },
+        "to_author_gtp_RMSD_A": 1.1078252461184923
+      },
+      {
+        "rank": 3,
+        "sample_index": 26,
+        "sdf_index": 26,
+        "self_ranking": 2.279939144849777,
+        "sdf_sha256": "9f1b6dbfb1b171181fd2963c4c026b86af0cf445516c072bc0364fda4ebf7148",
+        "center_to_marker_A": 1.2353428603537118,
+        "to_ca2_receptor": {
+          "ligand_index": 28,
+          "protein": [
+            "Od",
+            "ASP",
+            496,
+            "OD1"
+          ],
+          "distance_A": 2.39289700781289,
+          "pairs_below_2A": 0,
+          "ligand_element": "O"
+        },
+        "to_author_gtp_RMSD_A": 1.4534221344597362
+      },
+      {
+        "rank": 4,
+        "sample_index": 4,
+        "sdf_index": 4,
+        "self_ranking": 2.2783592641353607,
+        "sdf_sha256": "4121f43e83126acf88cd43ba1be6cf3732979774dc4ebcd1fa3c555860041cc5",
+        "center_to_marker_A": 1.2218729593213677,
+        "to_ca2_receptor": {
+          "ligand_index": 0,
+          "protein": [
+            "Od",
+            "VAL",
+            479,
+            "O"
+          ],
+          "distance_A": 2.4541470982808007,
+          "pairs_below_2A": 0,
+          "ligand_element": "N"
+        },
+        "to_author_gtp_RMSD_A": 1.4127059271350488
+      },
+      {
+        "rank": 5,
+        "sample_index": 11,
+        "sdf_index": 11,
+        "self_ranking": 2.2715516090393066,
+        "sdf_sha256": "63dd7f0247912c9c59fe23a504416703671ada0d493e8c81a80b6ae0be27aa9d",
+        "center_to_marker_A": 1.0688165909627472,
+        "to_ca2_receptor": {
+          "ligand_index": 28,
+          "protein": [
+            "Od",
+            "ASP",
+            496,
+            "OD2"
+          ],
+          "distance_A": 2.533771140020339,
+          "pairs_below_2A": 0,
+          "ligand_element": "O"
+        },
+        "to_author_gtp_RMSD_A": 1.3419233645219817
+      }
+    ]
+  },
+  "r2": {
+    "blob_id": 4,
+    "paper_rank": 5,
+    "budget_action": "charge_background",
+    "selected": true,
+    "center": [
+      209.27197600125757,
+      142.14105598880596,
+      125.56790241031116
+    ],
+    "center_to_marker_A": 2.5264354984449975,
+    "foreign_model_overlap": {},
+    "foreign_model_to_ca2_receptor": {},
+    "independent_7x3j_ATP": {
+      "overlap": 254,
+      "blob": 467,
+      "hyp": 311,
+      "blob_cov": 0.5438972162740899,
+      "hyp_cov": 0.8167202572347267
+    },
+    "independent_chain": "q",
+    "foreground_probability": 0.99609375,
+    "identity_scores": {
+      "ATP": -0.99609375,
+      "GTP": 1.15625,
+      "ADP": -2.71875
+    },
+    "poses": [
+      {
+        "rank": 1,
+        "sample_index": 37,
+        "sdf_index": 37,
+        "self_ranking": 2.2951682806015015,
+        "sdf_sha256": "094c01daaa9bba6a2b3ee6aac67d5cf4ee9f641ed352f6dc9670a9666d4da8ad",
+        "center_to_marker_A": 1.0467407998218372,
+        "to_ca2_receptor": {
+          "ligand_index": 26,
+          "protein": [
+            "Md",
+            "ASP",
+            499,
+            "OD2"
+          ],
+          "distance_A": 2.4632335435358166,
+          "pairs_below_2A": 0,
+          "ligand_element": "O"
+        }
+      },
+      {
+        "rank": 2,
+        "sample_index": 24,
+        "sdf_index": 24,
+        "self_ranking": 2.2876728773117065,
+        "sdf_sha256": "0237652c45923e16354490cc9059e0aa0f3ec13b1b0b42c3aa2eda3f8f3c4197",
+        "center_to_marker_A": 0.9981437677575197,
+        "to_ca2_receptor": {
+          "ligand_index": 23,
+          "protein": [
+            "Mc",
+            "THR",
+            101,
+            "OG1"
+          ],
+          "distance_A": 2.5972078180230347,
+          "pairs_below_2A": 0,
+          "ligand_element": "O"
+        }
+      },
+      {
+        "rank": 3,
+        "sample_index": 22,
+        "sdf_index": 22,
+        "self_ranking": 2.2841611206531525,
+        "sdf_sha256": "a7427b63169e3b7c15a1005473c29239d61b522f1eda225b4fdbc06d2759ea16",
+        "center_to_marker_A": 0.9005311184424425,
+        "to_ca2_receptor": {
+          "ligand_index": 14,
+          "protein": [
+            "Mc",
+            "SER",
+            170,
+            "OG"
+          ],
+          "distance_A": 2.5884926482414374,
+          "pairs_below_2A": 0,
+          "ligand_element": "O"
+        }
+      },
+      {
+        "rank": 4,
+        "sample_index": 2,
+        "sdf_index": 2,
+        "self_ranking": 2.2825489342212677,
+        "sdf_sha256": "fb0fc7a1452c5214ff16e8d85c7404e9726982cf214d869dc15eec41d3eb1418",
+        "center_to_marker_A": 0.9742345521874125,
+        "to_ca2_receptor": {
+          "ligand_index": 24,
+          "protein": [
+            "Mc",
+            "THR",
+            101,
+            "N"
+          ],
+          "distance_A": 2.6686188749988142,
+          "pairs_below_2A": 0,
+          "ligand_element": "O"
+        }
+      },
+      {
+        "rank": 5,
+        "sample_index": 41,
+        "sdf_index": 41,
+        "self_ranking": 2.282171607017517,
+        "sdf_sha256": "2cda9b6368519ddf940b12d4e09efc928bb1ca87704887317f4afd81c99a793e",
+        "center_to_marker_A": 1.13163500600524,
+        "to_ca2_receptor": {
+          "ligand_index": 15,
+          "protein": [
+            "Mc",
+            "SER",
+            170,
+            "OG"
+          ],
+          "distance_A": 2.394536560589555,
+          "pairs_below_2A": 0,
+          "ligand_element": "O"
+        }
+      }
+    ]
+  }
+}

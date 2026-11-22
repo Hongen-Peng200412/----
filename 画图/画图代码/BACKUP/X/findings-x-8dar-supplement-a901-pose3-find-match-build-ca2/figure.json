@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-x-8dar-supplement-a901-pose3-find-match-build-ca2"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-X.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

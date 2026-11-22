@@ -1,0 +1,5 @@
+open "../../findings-build-6ui9-a-1201-aco-build-only-ca2-archive-top5/ChimeraX/sources.cxc"
+open "../../findings-build-6ui9-d-1202-oaa-build-only-gt-archive-top1/ChimeraX/earlier.cxc"
+open "../../findings-build-6ui9-d-1202-oaa-build-only-gt-archive-top1/ChimeraX/later.cxc"
+open "../../findings-build-6ui9-d-1202-oaa-build-only-gt-archive-top1/ChimeraX/upper.cxc"
+open "./lower.cxc"

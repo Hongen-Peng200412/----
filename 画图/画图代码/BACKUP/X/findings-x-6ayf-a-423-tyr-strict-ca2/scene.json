@@ -1,0 +1,50 @@
+{
+  "case": "6ayf",
+  "id": "findings-x-6ayf-a-423-tyr-strict-ca2",
+  "receptor": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/ca2/attempts/487453-btN6lQ8d/prepared/receptor.cif",
+  "map": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6ayf/experiment.map.gz",
+  "raw_mask": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/ca2/attempts/487453-btN6lQ8d/predictions/find/blobs/F2_blobs.npz",
+  "grid": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6ayf/strict/ca2/attempts/487453-btN6lQ8d/predictions/find/inputs/density/6ayf/exp.npz",
+  "blob": 7,
+  "center": [
+    90.38533579726871,
+    110.20876401795896,
+    112.51882395950189
+  ],
+  "atoms": null,
+  "highlight": [
+    [
+      "A",
+      423
+    ],
+    [
+      "A",
+      497
+    ]
+  ],
+  "deposited": "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6ayf/old.cif",
+  "contour": 0.293,
+  "camera": {
+    "place": [
+      [
+        0.9063077853785766,
+        -0.11648938195453691,
+        -0.40624674549654405,
+        70.69995697480377
+      ],
+      [
+        -1.3650445773727427e-09,
+        0.9612616915149456,
+        -0.2756373629286289,
+        97.35984436080847
+      ],
+      [
+        0.4226182606582624,
+        0.24981228899735633,
+        0.8711989564886037,
+        155.4031123509258
+      ]
+    ],
+    "field_width": 82.12541355612554
+  }
+}

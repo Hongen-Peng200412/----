@@ -1,0 +1,35 @@
+{
+  "full_map_rank": 4,
+  "paired_region_id": 3,
+  "center_from_find_xyz_A": [
+    40.880493071163706,
+    44.11212267139952,
+    41.65965011155573
+  ],
+  "reference_center_for_display_xyz_A": [
+    38.184082,
+    43.085551,
+    36.31102
+  ],
+  "coverage": [
+    0.6485013623978202,
+    0.3973288814691152
+  ],
+  "budget": {
+    "target_count": 10,
+    "rank": 4,
+    "within": {
+      "100": true,
+      "200": true,
+      "300": true
+    }
+  },
+  "default_find_foreground": false,
+  "actual_match_candidate_scores_descending": null,
+  "actual_match_winner": null,
+  "supplied_identity": "LHG",
+  "pose_rank": null,
+  "pose_sdf_index_zero_based": null,
+  "whole_ligand_symmetry_rmsd_A": null,
+  "top1_is_top5_best": false
+}

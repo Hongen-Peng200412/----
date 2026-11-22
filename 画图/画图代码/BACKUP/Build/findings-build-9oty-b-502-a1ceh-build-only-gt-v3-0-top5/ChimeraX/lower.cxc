@@ -1,0 +1,29 @@
+open "材料/selected.sdf" id #90
+hide models
+hide atoms
+hide cartoons
+hide pseudobonds
+show #81 models
+cartoon #81
+show #81 cartoons
+color #81 #acb9bf target c
+transparency #81 55 target c
+show (#81/D:1 & ~H) atoms
+style #81/D:1 stick
+size #81/D:1 stickRadius 0.24
+color #81/D:1 #447db8
+show #90 models
+show (#90 & ~H) atoms
+style #90 stick
+size #90 stickRadius 0.24
+color #90 #228875
+windowsize 840 500
+view matrix camera -0.333215546,0.496755186,0.801374871,575.200500618,-0.131248206,0.817235049,-0.561160211,-214.641887732,-0.933670878,-0.292166321,-0.207117196,13.661615566
+zoom pixelSize 0.019725721
+clip off
+wait 2
+cd "../../../../.."
+cd "Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/findings-build-9oty-b-502-a1ceh-build-only-gt-v3-0-top5"
+save "lower.png" supersample 2
+save "lower.cxs" includeMaps true
+close #90

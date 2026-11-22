@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-find-6ffc-b-701-clr-strict-ca2-pose1"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-Find.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

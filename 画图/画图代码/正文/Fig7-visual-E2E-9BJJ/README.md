@@ -27,6 +27,6 @@ D:/Anaconda/python.exe -X utf8 -B "画图/画图代码/正文/Fig7-visual-E2E-9B
 
 ## BACKUP与交互工作台的明确依赖
 
-本目录`atoms.py`和`native.py`是三张BACKUP完整复合物重建的科学转换与CA2显示适配。BACKUP/11JB、30GA、9LOV的入口显式复用它们; 当前Fig7采用PNG的常规复核只运行selection, 不为统计复核生成另一套复合物。原世界坐标、present缺失掩码、原化学模板和原Top1/SDF位置都在这些图属科学文件中解释。
+本目录`atoms.py`和`native.py`是三张BACKUP完整复合物重建的科学转换与CA2显示适配。BACKUP/E2E/11JB、30GA、9LOV的入口显式复用它们; 当前Fig7采用PNG的常规复核只运行selection, 不为统计复核生成另一套复合物。原世界坐标、present缺失掩码、原化学模板和原Top1/SDF位置都在这些图属科学文件中解释。
 
 交互工作台的科学适配另在本目录`workbench/`, Fig8通过自己的case.json指向它。配置声明论文采用的PDB/受体/条件, 不将出版默认预算或Top1强加给作者已保存的工作台状态; Qt与保存/导出工具归TOOLS/chimerax/workbench。

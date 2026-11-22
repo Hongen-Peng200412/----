@@ -1,0 +1,36 @@
+{
+  "id": "findings-x-6voh-a601-identity-match-only-gt",
+  "title": "X — 同图 ADP 替代解释 | 6VOH · A 链 601 位核苷酸 · 旧中心 Match GT",
+  "notes_zh": "本页考察 6VOH 的A 链 601 位核苷酸。实验提供早版配体中心，用早版去配体受体（GT）评估候选身份。原沉积在这里建为 ATP。蓝色为 EMERALD-ID 针对本位点在同图提出的 ADP。在 ADP、ATP 同时参加匹配时，ADP 以 0.469 分优势排首。同批颗粒的聚焦重建 6VOI 沉积 ATP，这个结果允许部分占有和不同磷酸状态。",
+  "notes_en": "6VOH, A601 nucleotide. MATCH-ONLY-GT. ADP ranks above ATP by 0.469 raw score units. The published computational alternative is available for chain A only. Repeated pockets and the same map do not independently establish chemical occupancy.",
+  "case": "6VOH",
+  "site": "A601 nucleotide",
+  "condition": "match-only-gt",
+  "reference": "EMERALD-ID same-map alternative at chain A; deposited ATP",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/6VOH/findings-x-6voh-a601-identity-match-only-gt/view.png"
+  ],
+  "panel_labels": [
+    "Selected binding-site coordinates and experimental density"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/6VOH/findings-x-6voh-a601-identity-match-only-gt/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/6voh/scientific_analysis/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6voh/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/strict/gt/attempts/487453-eludUGXt/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6voh/external_reference.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/match-only-union/gt/attempts/489825-G7Ky32Pp/density_only-106/nxu/6voh/0.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-6voh-a601-identity-match-only-gt/frozen_records/identity_comparison.json"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "A 链 601 位核苷酸"
+}

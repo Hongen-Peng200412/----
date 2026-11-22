@@ -1,0 +1,39 @@
+{
+  "id": "findings-x-8dar-a901-identity-strict-ca2",
+  "title": "X — 同图 ADP 替代解释 | 8DAR · A 链 901 位核苷酸 · 整图 CA2",
+  "notes_zh": "本页考察 8DAR 的A 链 901 位核苷酸。LigandSeek 用 CryoAtom2 受体（CA2）搜索整张图。原沉积在这里建为 ATP。蓝色为 EMERALD-ID 针对本位点在同图提出的 ADP。在 ADP、ATP 同时参加匹配时，ADP 以 1.684 分优势排首。同图的另一组 902 口袋在原沉积中是 ADP，提供内部对照。901 与 902 不能混为一次独立验证。",
+  "notes_en": "8DAR, A901 nucleotide. STRICT-CA2. ADP ranks above ATP by 1.684 raw score units. The published computational alternative is available for chain A only. Repeated pockets and the same map do not independently establish chemical occupancy.",
+  "case": "8DAR",
+  "site": "A901 nucleotide",
+  "condition": "strict-ca2",
+  "reference": "EMERALD-ID same-map alternative at chain A; deposited ATP",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/8DAR/findings-x-8dar-a901-identity-strict-ca2/view.png"
+  ],
+  "panel_labels": [
+    "Find region (green), density (grey) and reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/8DAR/findings-x-8dar-a901-identity-strict-ca2/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/8dar/scientific_analysis/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8dar/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/strict/ca2/attempts/487455-KK9WB1tm/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/strict/ca2/attempts/487455-KK9WB1tm/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/strict/ca2/attempts/487455-KK9WB1tm/predictions/find/inputs/density/8dar/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8dar/strict/ca2/attempts/487455-KK9WB1tm/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8dar/external_reference.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-8dar-a901-identity-match-only-ca2/frozen_records/identity_comparison.json"
+  ],
+  "find_rank": 2,
+  "science_recipe": "scene.json",
+  "display_site_zh": "A 链 901 位核苷酸"
+}

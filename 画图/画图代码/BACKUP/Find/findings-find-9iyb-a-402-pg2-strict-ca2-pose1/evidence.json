@@ -1,0 +1,44 @@
+{
+  "full_map_rank": 1,
+  "paired_region_id": 0,
+  "center_from_find_xyz_A": [
+    104.29749900453231,
+    105.70116756242864,
+    128.95281409516053
+  ],
+  "reference_center_for_display_xyz_A": [
+    104.57064,
+    106.41592,
+    128.41292
+  ],
+  "coverage": [
+    0.5759803921568627,
+    0.8245614035087719
+  ],
+  "budget": {
+    "target_count": 2,
+    "rank": 1,
+    "within": {
+      "100": true,
+      "200": true,
+      "300": true
+    }
+  },
+  "default_find_foreground": true,
+  "actual_match_candidate_scores_descending": [
+    [
+      6.5625,
+      "PG2"
+    ],
+    [
+      3.75,
+      "A1D5Q"
+    ]
+  ],
+  "actual_match_winner": "PG2",
+  "supplied_identity": null,
+  "pose_rank": 1,
+  "pose_sdf_index_zero_based": 2,
+  "whole_ligand_symmetry_rmsd_A": 1.5972465135966798,
+  "top1_is_top5_best": false
+}

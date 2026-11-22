@@ -1,0 +1,72 @@
+{
+  "id": "findings-find-6za9-s-202-lhg-find-build-ca2-blob",
+  "title": "De novo — 用CA2 — F｜6ZA9 · S202 · 磷脂 LHG",
+  "case": "6ZA9",
+  "site": "6za9-S-202-LHG",
+  "condition": "find-build-ca2",
+  "reference": "6ZA9 v2.1",
+  "outcome": "F",
+  "rank": null,
+  "rmsd": null,
+  "notes_zh": "6ZA9 v1.1 的早期公开坐标在此处缺少磷脂 LHG（LHG），6ZA9 v2.1 在 S 链 202 处列出这一份配体。LigandSeek 用由 CryoAtom2 从早版序列建出的受体搜索 EMD-11127 全图（3.76 Å）。与该实例配对的区域编号为 1，在全图排第 2，首次进入 100% 检查预算。区域中被参考实例覆盖的体素占 52.7%，参考实例中被区域覆盖的体素占 46.4%，两者均达到 30%。该区域通过 Find 的默认前景阈值。这项 Find + Build 实验用晚版实例对 Find 区域作事后配对，再给定 LHG 身份，从实际预测区域中心建模。中下图青绿色表面为这一预测区域的完整体素掩码，蓝色为后版沉积配体。该页展示模型找回的位置。",
+  "notes_en": "The early public model 6ZA9 v1.1 lacks the copy of phospholipid LHG (LHG) deposited in 6ZA9 v2.1 at chain S, residue 202. LigandSeek searched the whole EMD-11127 map (3.76 Å) using a CryoAtom2 receptor reconstructed from the early sequence. Region 1 ranked 2 and was first included at the 100% inspection budget. The reference covered 52.7% of the region, and the region covered 46.4% of the reference, meeting the 30% threshold in each direction. The region passed the default Find foreground threshold. In this Find + Build condition, the later instance was used retrospectively to pair a Find region. Build was supplied with the identity LHG at the predicted region center. In the lower inset, the teal surface shows the complete voxel mask of the detected region against the later ligand in blue. The spatial prediction displayed here is localization.",
+  "panel_labels": [
+    "6ZA9 v1.1",
+    "",
+    "",
+    "6ZA9 v2.1"
+  ],
+  "panels": [
+    "画图/Chimera/BACKUP/Find/6za9/ca2/early.png",
+    "画图/Chimera/BACKUP/Find/6za9/ca2/S202/early.png",
+    "画图/Chimera/BACKUP/Find/6za9/ca2/S202/find-build-ca2-blob.png",
+    "画图/Chimera/BACKUP/Find/6za9/ca2/late.png"
+  ],
+  "boxes": [
+    [
+      0.327517190280747,
+      0.3907614123877189,
+      0.4181859467900872,
+      0.21085005720508598
+    ],
+    [
+      0.327517190280747,
+      0.3907614123877189,
+      0.4181859467900872,
+      0.21085005720508598
+    ]
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Find/6za9/ca2/early.cxs",
+    "画图/Chimera/BACKUP/Find/6za9/ca2/S202/early.cxs",
+    "画图/Chimera/BACKUP/Find/6za9/ca2/S202/find-build-ca2-blob.cxs",
+    "画图/Chimera/BACKUP/Find/6za9/ca2/late.cxs"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6za9/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6za9/provenance.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first/predictions/find.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6za9/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6za9/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6za9/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/ca2/attempts/489825-ar39J9yc/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6za9/strict/ca2/attempts/489825-ar39J9yc/prepared/sim.npy",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first/predictions/find/inputs/density/6za9/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/6za9/find-build/ca2/attempts/487455-first/poses.json"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/6za9/trace.md"
+  ],
+  "sdf_index": null,
+  "find_blob": 1,
+  "find_rank": 2,
+  "coverage": [
+    0.5272045028142589,
+    0.4636963696369637
+  ],
+  "default_selected": true,
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  Find 预测区域"
+}

@@ -1,0 +1,865 @@
+{
+  "历史全面Git存档提交": "fe91274cfe0d690bbc9c45e08046ede9aaf1d4cd",
+  "逐文件记录": "原全面 Git 清单包含每个历史文件的相对路径、长度和完整 SHA-256。原111页的去向.json 可按旧图名查新版收录情况。",
+  "原目录": {
+    "Chimera": {
+      "11JB": {
+        "files": 2,
+        "cxs": 1,
+        "png": 1,
+        "bytes": 25916103
+      },
+      "30GA": {
+        "files": 2,
+        "cxs": 1,
+        "png": 1,
+        "bytes": 4881038
+      },
+      "5JZC-find-build-ca2": {
+        "files": 4,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 137897182
+      },
+      "5JZC": {
+        "files": 38,
+        "cxs": 14,
+        "png": 12,
+        "bytes": 48299411
+      },
+      "5WJ9": {
+        "files": 14,
+        "cxs": 5,
+        "png": 4,
+        "bytes": 550683450
+      },
+      "6AYF": {
+        "files": 10,
+        "cxs": 5,
+        "png": 4,
+        "bytes": 38343650
+      },
+      "6BO8": {
+        "files": 10,
+        "cxs": 5,
+        "png": 4,
+        "bytes": 57833857
+      },
+      "6E1H": {
+        "files": 14,
+        "cxs": 6,
+        "png": 4,
+        "bytes": 16766021
+      },
+      "6FFC-find-build-ca2": {
+        "files": 5,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 67668580
+      },
+      "6FFC": {
+        "files": 29,
+        "cxs": 11,
+        "png": 9,
+        "bytes": 26085941
+      },
+      "6NPL": {
+        "files": 20,
+        "cxs": 7,
+        "png": 6,
+        "bytes": 18120625
+      },
+      "6NR2": {
+        "files": 18,
+        "cxs": 6,
+        "png": 6,
+        "bytes": 39786064
+      },
+      "6TT7": {
+        "files": 4,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 11950167
+      },
+      "6UI9": {
+        "files": 10,
+        "cxs": 4,
+        "png": 3,
+        "bytes": 105126329
+      },
+      "6V01": {
+        "files": 20,
+        "cxs": 8,
+        "png": 6,
+        "bytes": 19764654
+      },
+      "6VOH-find-match-build-ca2": {
+        "files": 5,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 392971427
+      },
+      "6VOH-match-build-union-gt": {
+        "files": 5,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 392987532
+      },
+      "6VOH": {
+        "files": 25,
+        "cxs": 9,
+        "png": 7,
+        "bytes": 49874250
+      },
+      "6ZA9": {
+        "files": 23,
+        "cxs": 9,
+        "png": 7,
+        "bytes": 20353048
+      },
+      "7BSP-oldcenter": {
+        "files": 10,
+        "cxs": 4,
+        "png": 3,
+        "bytes": 80816029
+      },
+      "7BSP": {
+        "files": 14,
+        "cxs": 5,
+        "png": 4,
+        "bytes": 101117856
+      },
+      "7BXU": {
+        "files": 17,
+        "cxs": 6,
+        "png": 5,
+        "bytes": 78168324
+      },
+      "7LEP": {
+        "files": 17,
+        "cxs": 6,
+        "png": 5,
+        "bytes": 1550505178
+      },
+      "7LRD": {
+        "files": 17,
+        "cxs": 6,
+        "png": 5,
+        "bytes": 773072411
+      },
+      "7OCE": {
+        "files": 34,
+        "cxs": 12,
+        "png": 10,
+        "bytes": 124944849
+      },
+      "7OCF": {
+        "files": 13,
+        "cxs": 5,
+        "png": 4,
+        "bytes": 50791641
+      },
+      "7S88": {
+        "files": 10,
+        "cxs": 5,
+        "png": 4,
+        "bytes": 341555042
+      },
+      "7U6Y": {
+        "files": 16,
+        "cxs": 6,
+        "png": 5,
+        "bytes": 12586496
+      },
+      "7WDB-match-build-pair-gt": {
+        "files": 8,
+        "cxs": 3,
+        "png": 2,
+        "bytes": 578229641
+      },
+      "7WDB-match-build-union-gt": {
+        "files": 8,
+        "cxs": 3,
+        "png": 2,
+        "bytes": 578215331
+      },
+      "7WDB": {
+        "files": 11,
+        "cxs": 4,
+        "png": 3,
+        "bytes": 768379576
+      },
+      "7X7Y": {
+        "files": 28,
+        "cxs": 11,
+        "png": 8,
+        "bytes": 436000697
+      },
+      "7XDE-find-match-build-ca2": {
+        "files": 5,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 142261104
+      },
+      "7XDE": {
+        "files": 14,
+        "cxs": 5,
+        "png": 4,
+        "bytes": 13354880
+      },
+      "8DAR-find-match-build-ca2": {
+        "files": 5,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 82079526
+      },
+      "8DAR-match-build-union-gt": {
+        "files": 5,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 79892130
+      },
+      "8DAR": {
+        "files": 15,
+        "cxs": 5,
+        "png": 5,
+        "bytes": 35555302
+      },
+      "8FLM": {
+        "files": 30,
+        "cxs": 10,
+        "png": 10,
+        "bytes": 43417089
+      },
+      "8PQV-find-build-ca2": {
+        "files": 4,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 191859029
+      },
+      "8PQV": {
+        "files": 29,
+        "cxs": 11,
+        "png": 9,
+        "bytes": 45658917
+      },
+      "8SUR": {
+        "files": 15,
+        "cxs": 5,
+        "png": 5,
+        "bytes": 22125706
+      },
+      "8WJX-relaxed": {
+        "files": 13,
+        "cxs": 5,
+        "png": 4,
+        "bytes": 343099126
+      },
+      "8WJX": {
+        "files": 10,
+        "cxs": 4,
+        "png": 3,
+        "bytes": 274487632
+      },
+      "8WW2": {
+        "files": 15,
+        "cxs": 5,
+        "png": 5,
+        "bytes": 341127691
+      },
+      "8X2K": {
+        "files": 36,
+        "cxs": 12,
+        "png": 12,
+        "bytes": 15385760
+      },
+      "8XO9-build-only-gt": {
+        "files": 5,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 264688791
+      },
+      "8XO9": {
+        "files": 13,
+        "cxs": 5,
+        "png": 4,
+        "bytes": 658789160
+      },
+      "8XXV-find-build-ca2": {
+        "files": 5,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 160153823
+      },
+      "8XXV": {
+        "files": 20,
+        "cxs": 7,
+        "png": 6,
+        "bytes": 554699708
+      },
+      "8YYX-find-build-ca2": {
+        "files": 5,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 267778234
+      },
+      "8YYX": {
+        "files": 10,
+        "cxs": 4,
+        "png": 3,
+        "bytes": 530982500
+      },
+      "9E1T-find-match-build-ca2": {
+        "files": 11,
+        "cxs": 4,
+        "png": 3,
+        "bytes": 279967249
+      },
+      "9E1T": {
+        "files": 28,
+        "cxs": 10,
+        "png": 9,
+        "bytes": 363510079
+      },
+      "9IYB-find-build-ca2": {
+        "files": 5,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 139387403
+      },
+      "9IYB": {
+        "files": 20,
+        "cxs": 7,
+        "png": 6,
+        "bytes": 482226801
+      },
+      "9LK8-build-only-gt": {
+        "files": 5,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 137009441
+      },
+      "9LK8-find-build-ca2": {
+        "files": 5,
+        "cxs": 2,
+        "png": 1,
+        "bytes": 137165917
+      },
+      "9LK8": {
+        "files": 13,
+        "cxs": 5,
+        "png": 4,
+        "bytes": 339679357
+      },
+      "9LNM-match-build-union-gt": {
+        "files": 8,
+        "cxs": 3,
+        "png": 2,
+        "bytes": 205961459
+      },
+      "9LNO-match-build-union-gt": {
+        "files": 8,
+        "cxs": 3,
+        "png": 2,
+        "bytes": 206187598
+      },
+      "9LNO-posthoc": {
+        "files": 10,
+        "cxs": 4,
+        "png": 3,
+        "bytes": 541761171
+      },
+      "9LOV": {
+        "files": 2,
+        "cxs": 1,
+        "png": 1,
+        "bytes": 2080658
+      },
+      "9OTY-v3": {
+        "files": 10,
+        "cxs": 4,
+        "png": 3,
+        "bytes": 251941340
+      },
+      "9OTY": {
+        "files": 10,
+        "cxs": 4,
+        "png": 3,
+        "bytes": 249762593
+      },
+      "9OUK-strict": {
+        "files": 10,
+        "cxs": 4,
+        "png": 3,
+        "bytes": 263339536
+      },
+      "9OUK": {
+        "files": 10,
+        "cxs": 4,
+        "png": 3,
+        "bytes": 263322479
+      },
+      "9OUL-relaxed": {
+        "files": 10,
+        "cxs": 4,
+        "png": 3,
+        "bytes": 397232792
+      },
+      "9U9V-relaxed": {
+        "files": 13,
+        "cxs": 5,
+        "png": 4,
+        "bytes": 663004631
+      },
+      "9U9V": {
+        "files": 16,
+        "cxs": 6,
+        "png": 5,
+        "bytes": 795600655
+      },
+      "BGT1": {
+        "files": 14,
+        "cxs": 6,
+        "png": 4,
+        "bytes": 409076873
+      },
+      "GPR88": {
+        "files": 14,
+        "cxs": 6,
+        "png": 4,
+        "bytes": 650220476
+      },
+      "历史配体简图": {
+        "files": 364,
+        "cxs": 130,
+        "png": 104,
+        "bytes": 10007451876
+      }
+    },
+    "画图代码": {
+      "11JB": {
+        "files": 52,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 3406707
+      },
+      "30GA": {
+        "files": 52,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 1619988
+      },
+      "5JZC-find-build-ca2": {
+        "files": 19,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 63036013
+      },
+      "5JZC": {
+        "files": 35,
+        "cxs": 0,
+        "png": 3,
+        "bytes": 4914521
+      },
+      "5WJ9": {
+        "files": 12,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 872473
+      },
+      "6AYF": {
+        "files": 16,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 1137423
+      },
+      "6BO8": {
+        "files": 16,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 965170
+      },
+      "6E1H": {
+        "files": 26,
+        "cxs": 0,
+        "png": 2,
+        "bytes": 1647645
+      },
+      "6FFC-find-build-ca2": {
+        "files": 18,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 19553124
+      },
+      "6FFC": {
+        "files": 33,
+        "cxs": 0,
+        "png": 3,
+        "bytes": 3832631
+      },
+      "6NPL": {
+        "files": 27,
+        "cxs": 0,
+        "png": 2,
+        "bytes": 2784222
+      },
+      "6NR2": {
+        "files": 26,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 5615943
+      },
+      "6TT7": {
+        "files": 15,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 714727
+      },
+      "6UI9": {
+        "files": 10,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 787963
+      },
+      "6V01": {
+        "files": 34,
+        "cxs": 0,
+        "png": 3,
+        "bytes": 2605920
+      },
+      "6VOH-find-match-build-ca2": {
+        "files": 24,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 396517879
+      },
+      "6VOH-match-build-union-gt": {
+        "files": 17,
+        "cxs": 0,
+        "png": 0,
+        "bytes": 395958997
+      },
+      "6VOH": {
+        "files": 40,
+        "cxs": 0,
+        "png": 3,
+        "bytes": 3018590
+      },
+      "6ZA9": {
+        "files": 25,
+        "cxs": 0,
+        "png": 2,
+        "bytes": 3036812
+      },
+      "7BSP-oldcenter": {
+        "files": 13,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 1779087
+      },
+      "7BSP": {
+        "files": 13,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 1205509
+      },
+      "7BXU": {
+        "files": 24,
+        "cxs": 0,
+        "png": 2,
+        "bytes": 1624439
+      },
+      "7LEP": {
+        "files": 23,
+        "cxs": 0,
+        "png": 2,
+        "bytes": 1644465
+      },
+      "7LRD": {
+        "files": 21,
+        "cxs": 0,
+        "png": 2,
+        "bytes": 1353032
+      },
+      "7OCE": {
+        "files": 43,
+        "cxs": 0,
+        "png": 4,
+        "bytes": 28362394
+      },
+      "7OCF": {
+        "files": 14,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 595789
+      },
+      "7S88": {
+        "files": 18,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 1292347
+      },
+      "7U6Y": {
+        "files": 36,
+        "cxs": 0,
+        "png": 3,
+        "bytes": 2938178
+      },
+      "7WDB-match-build-pair-gt": {
+        "files": 15,
+        "cxs": 0,
+        "png": 0,
+        "bytes": 290449603
+      },
+      "7WDB-match-build-union-gt": {
+        "files": 21,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 291039621
+      },
+      "7WDB": {
+        "files": 13,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 674338
+      },
+      "7X7Y": {
+        "files": 35,
+        "cxs": 0,
+        "png": 2,
+        "bytes": 2382027
+      },
+      "7XDE-find-match-build-ca2": {
+        "files": 24,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 148206300
+      },
+      "7XDE": {
+        "files": 16,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 759147
+      },
+      "8DAR-find-match-build-ca2": {
+        "files": 24,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 498796541
+      },
+      "8DAR-match-build-union-gt": {
+        "files": 17,
+        "cxs": 0,
+        "png": 0,
+        "bytes": 498240231
+      },
+      "8DAR": {
+        "files": 15,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 4662213
+      },
+      "8FLM": {
+        "files": 30,
+        "cxs": 0,
+        "png": 4,
+        "bytes": 5902411
+      },
+      "8PQV-find-build-ca2": {
+        "files": 19,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 87441981
+      },
+      "8PQV": {
+        "files": 30,
+        "cxs": 0,
+        "png": 3,
+        "bytes": 3306055
+      },
+      "8SUR": {
+        "files": 15,
+        "cxs": 0,
+        "png": 2,
+        "bytes": 4050048
+      },
+      "8WJX": {
+        "files": 15,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 766088
+      },
+      "8WW2": {
+        "files": 15,
+        "cxs": 0,
+        "png": 2,
+        "bytes": 1377225
+      },
+      "8X2K": {
+        "files": 32,
+        "cxs": 0,
+        "png": 4,
+        "bytes": 4670018
+      },
+      "8XO9-build-only-gt": {
+        "files": 18,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 125432860
+      },
+      "8XXV-find-build-ca2": {
+        "files": 18,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 70431479
+      },
+      "8XXV": {
+        "files": 13,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 523888
+      },
+      "8YYX-find-build-ca2": {
+        "files": 18,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 126302639
+      },
+      "8YYX": {
+        "files": 13,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 541493
+      },
+      "9E1T-find-match-build-ca2": {
+        "files": 29,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 106270244
+      },
+      "9E1T": {
+        "files": 28,
+        "cxs": 0,
+        "png": 3,
+        "bytes": 4959484
+      },
+      "9IYB-find-build-ca2": {
+        "files": 18,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 65134556
+      },
+      "9IYB": {
+        "files": 13,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 956317
+      },
+      "9LK8-build-only-gt": {
+        "files": 12,
+        "cxs": 0,
+        "png": 0,
+        "bytes": 63603705
+      },
+      "9LK8-find-build-ca2": {
+        "files": 18,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 64545023
+      },
+      "9LNM-match-build-union-gt": {
+        "files": 21,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 109356190
+      },
+      "9LNO-match-build-union-gt": {
+        "files": 21,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 109450834
+      },
+      "9LNO-posthoc": {
+        "files": 13,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 1270169
+      },
+      "9LOV": {
+        "files": 52,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 1285797
+      },
+      "9OTY-v3": {
+        "files": 10,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 744355
+      },
+      "9OTY": {
+        "files": 12,
+        "cxs": 0,
+        "png": 2,
+        "bytes": 1226933
+      },
+      "9OUK-strict": {
+        "files": 10,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 1165641
+      },
+      "9OUK": {
+        "files": 10,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 702339
+      },
+      "9OUL-relaxed": {
+        "files": 13,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 1505775
+      },
+      "9U9V": {
+        "files": 13,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 864209
+      },
+      "BGT1": {
+        "files": 13,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 917684
+      },
+      "GPR88": {
+        "files": 13,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 614491
+      },
+      "relaxed-pose-centers": {
+        "files": 17,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 1000766
+      },
+      "small-pose-revisions": {
+        "files": 17,
+        "cxs": 0,
+        "png": 1,
+        "bytes": 816281
+      },
+      "历史配体简图": {
+        "files": 402,
+        "cxs": 0,
+        "png": 26,
+        "bytes": 1437097259
+      }
+    }
+  },
+  "受控E2E": "11JB、30GA、9LOV 原样迁入 E2E 目录并以正式页、原生图和 CXS 核对。",
+  "其他AI显示": "在原件、当前正式页与会话验收后撤出旧出版目录。冻结的科学数据、既有服务器全面 Git 和作者古法会话保留。",
+  "历史精选Git": "a41d1d4f82264a085b52df1a6ba46a4cfcf96315"
+}

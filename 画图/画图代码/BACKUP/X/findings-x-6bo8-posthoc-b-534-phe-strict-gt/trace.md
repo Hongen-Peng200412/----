@@ -1,0 +1,35 @@
+# findings-x-6bo8-posthoc-b-534-phe-strict-gt
+
+本页考察 6BO8 的B 链 PHE534 附近。LigandSeek 用早版去配体受体（GT）搜索整张图。在前期登记的位点之外，原始实验图有 111 个达到推荐等值且距已建蛋白至少 3 Å 的 GT 预测体素。两次推理掩膜交集占 GT 的 91.1%、占 CA2 的 93.1%。图中显示当前条件的区域 1；附近重复出现的信号提示额外候选位置，成分仍未知。 橙色标出沉积受体的参照侧链。
+
+## 实验和参照
+
+本页使用 6BO8 的 near B 534 PHE，实验条件为 strict-gt，比较参照为 EMD-7120 protein-excluded density; corresponding other receptor mask。
+
+## 服务器原始追溯与计算文件
+
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/figures/6bo8/trace.md`，SHA-256 `2d00eb09839bae034c729456fcc8294037b51d2d17c044223465cdb8caa244b7`。
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6bo8/experiment.map.gz`，SHA-256 `a250851516b3c1161216f79bd7a55ce5410dfece340838b6cdbf3af4cae1ac18`。
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6bo8/strict/gt/attempts/487455-XTRIyGsQ/prepared/receptor.cif`，SHA-256 `6be01bd9d7b6b5828c0bc7d3f0255520bc6b8058736899cad506cf16e23d0d65`。
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6bo8/strict/gt/attempts/487455-XTRIyGsQ/predictions/find/blobs/F2_blobs.npz`，SHA-256 `82f4ca4622930836965ce3aaf99de1e5e598a805bc586c3d099376d41b33c452`。
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6bo8/strict/gt/attempts/487455-XTRIyGsQ/predictions/find/inputs/density/6bo8/exp.npz`，SHA-256 `dc6080da855b1bc0687586f417583a5c01ce0a5d00146ea6cbb82a2b292f21ea`。
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6bo8/strict/gt/attempts/487455-XTRIyGsQ/predictions/match.json`，SHA-256 `eefdbb7185ecb1a2856f5f7a79f2d097c18ee36aff4b668243f5cef86e9213f2`。
+- `/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6bo8/old.cif`，SHA-256 `7e32adb913cbb4c457a4d86dd04a6dac93ea2959c6a56d5a67e1c29b363fd0a4`。
+
+## 本地冻结记录与生产入口
+
+- [正式口袋体素证据.json](<../findings-x-6bo8-a-site2-strict-ca2/frozen_records/正式口袋体素证据.json>)，SHA-256 `aec5df132ce86b50a46cc1915ed83436ac877f6065a6de6f45c07ead608b0443`。
+- [严格整图与文献口袋.md](<../findings-x-6bo8-a-site2-strict-ca2/frozen_records/严格整图与文献口袋.md>)，SHA-256 `81293d27f5f2f322698712241fcefd0d6483c137a6ed1fb0126bb0681899b185`。
+
+[单页科学声明](<scene.json>)保存本页显示的原件位置、对象与取景。[重建程序](<../findings-x-5wj9-a179-strict-ca2/native_tools/rebuild.py>)读取此声明并调用论文仓库的 ChimeraX 启动器。服务器原件按 `D:/AdaLigand_LigandFinding/server` 镜像，可用 `LIGANDSEEK_SOURCE_MIRROR` 指定另一份镜像。
+
+## 出版产物及重开检查
+
+- [view.cxs](<../../../../Chimera/BACKUP/X/6BO8/findings-x-6bo8-posthoc-b-534-phe-strict-gt/view.cxs>)，SHA-256 `85778e15a30dc1bd0c1dbe4144ddf0c844313542ea7ba4ae5d502be50ff8b5f8`。
+- [view.png](<../../../../Chimera/BACKUP/X/6BO8/findings-x-6bo8-posthoc-b-534-phe-strict-gt/view.png>)，SHA-256 `cbee06011e4c9786358cd852f3f64a1250d38adefb2586ab825190b6f99c2022`。
+
+[独立进程重开凭据](<reopen.json>)记录图像尺寸、会话对象数，以及原图和重开图缩至 128 × 96 后的通道平均绝对差（0–255）。
+
+## 本地同文的实验说明
+
+服务器上的原始说明在本地逐字节保存。[6BO8-文献口袋与整图盲检](<../../../../../追溯文档/source/Findings/6BO8/6BO8-文献口袋与整图盲检.md>)。

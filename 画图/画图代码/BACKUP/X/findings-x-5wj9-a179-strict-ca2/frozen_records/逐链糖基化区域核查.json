@@ -1,0 +1,2701 @@
+{
+  "site_definition": "Coordinates are the deposited human 5WJ9 ASN sidechain ND2; original shell is 3–7 Å from ND2 and at least 3 Å from all deposited heavy atoms. For a native point use the containing Find voxel (floor world-corner divided by the actual Find step). CG→ND2 forward hemisphere is a directional check, not a bond test. None of the model outputs receive these labels.",
+  "primary_map_sha256": "026a261341db460f295260863e310a7aa78fcf429484fb1ed4ff9e13b66e11eb",
+  "sites": {
+    "A179": {
+      "ND2": [
+        182.474,
+        177.585,
+        185.927
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 159,
+            "nearest_ND2_A": 0.634,
+            "center_to_ND2_A": 2.637,
+            "n_mask_voxels_within2_ND2": 16,
+            "n_mask_voxels_in_exterior_shell": 113,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 98,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 27,
+                "covered": 20
+              },
+              "0.5": {
+                "total": 123,
+                "covered": 62
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 17,
+            "blob": 11,
+            "selected": true,
+            "scores": [
+              3.46875,
+              -3.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 159,
+            "nearest_ND2_A": 0.634,
+            "center_to_ND2_A": 2.637,
+            "n_mask_voxels_within2_ND2": 16,
+            "n_mask_voxels_in_exterior_shell": 113,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 98,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 27,
+                "covered": 20
+              },
+              "0.5": {
+                "total": 123,
+                "covered": 62
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 17,
+            "blob": 11,
+            "selected": true,
+            "scores": [
+              3.46875,
+              -3.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 159,
+              "nearest_ND2_A": 0.634,
+              "center_to_ND2_A": 2.637,
+              "n_mask_voxels_within2_ND2": 16,
+              "n_mask_voxels_in_exterior_shell": 113,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 98,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 0,
+                  "covered": 0
+                },
+                "0.75": {
+                  "total": 27,
+                  "covered": 20
+                },
+                "0.5": {
+                  "total": 123,
+                  "covered": 62
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 17,
+              "blob": 11,
+              "selected": true,
+              "scores": [
+                3.46875,
+                -3.15625
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 160,
+            "nearest_ND2_A": 0.634,
+            "center_to_ND2_A": 1.163,
+            "n_mask_voxels_within2_ND2": 36,
+            "n_mask_voxels_in_exterior_shell": 74,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 58,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 27,
+                "covered": 18
+              },
+              "0.5": {
+                "total": 123,
+                "covered": 42
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 43,
+            "blob": 8,
+            "selected": true,
+            "scores": [
+              3.234375,
+              -4.25
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 160,
+            "nearest_ND2_A": 0.634,
+            "center_to_ND2_A": 1.163,
+            "n_mask_voxels_within2_ND2": 36,
+            "n_mask_voxels_in_exterior_shell": 74,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 58,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 27,
+                "covered": 18
+              },
+              "0.5": {
+                "total": 123,
+                "covered": 42
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 43,
+            "blob": 8,
+            "selected": true,
+            "scores": [
+              3.234375,
+              -4.25
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 160,
+              "nearest_ND2_A": 0.634,
+              "center_to_ND2_A": 1.163,
+              "n_mask_voxels_within2_ND2": 36,
+              "n_mask_voxels_in_exterior_shell": 74,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 58,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 0,
+                  "covered": 0
+                },
+                "0.75": {
+                  "total": 27,
+                  "covered": 18
+                },
+                "0.5": {
+                  "total": 123,
+                  "covered": 42
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 43,
+              "blob": 8,
+              "selected": true,
+              "scores": [
+                3.234375,
+                -4.25
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        }
+      }
+    },
+    "B179": {
+      "ND2": [
+        122.418,
+        182.436,
+        185.898
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 166,
+            "nearest_ND2_A": 0.613,
+            "center_to_ND2_A": 2.861,
+            "n_mask_voxels_within2_ND2": 15,
+            "n_mask_voxels_in_exterior_shell": 124,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 110,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 28,
+                "covered": 20
+              },
+              "0.5": {
+                "total": 123,
+                "covered": 71
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 16,
+            "blob": 10,
+            "selected": true,
+            "scores": [
+              3.65625,
+              -3.5
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 166,
+            "nearest_ND2_A": 0.613,
+            "center_to_ND2_A": 2.861,
+            "n_mask_voxels_within2_ND2": 15,
+            "n_mask_voxels_in_exterior_shell": 124,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 110,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 28,
+                "covered": 20
+              },
+              "0.5": {
+                "total": 123,
+                "covered": 71
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 16,
+            "blob": 10,
+            "selected": true,
+            "scores": [
+              3.65625,
+              -3.5
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 166,
+              "nearest_ND2_A": 0.613,
+              "center_to_ND2_A": 2.861,
+              "n_mask_voxels_within2_ND2": 15,
+              "n_mask_voxels_in_exterior_shell": 124,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 110,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 0,
+                  "covered": 0
+                },
+                "0.75": {
+                  "total": 28,
+                  "covered": 20
+                },
+                "0.5": {
+                  "total": 123,
+                  "covered": 71
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 16,
+              "blob": 10,
+              "selected": true,
+              "scores": [
+                3.65625,
+                -3.5
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 158,
+            "nearest_ND2_A": 0.613,
+            "center_to_ND2_A": 1.315,
+            "n_mask_voxels_within2_ND2": 35,
+            "n_mask_voxels_in_exterior_shell": 71,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 60,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 28,
+                "covered": 18
+              },
+              "0.5": {
+                "total": 123,
+                "covered": 45
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 42,
+            "blob": 2,
+            "selected": true,
+            "scores": [
+              2.890625,
+              -5.0625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 158,
+            "nearest_ND2_A": 0.613,
+            "center_to_ND2_A": 1.315,
+            "n_mask_voxels_within2_ND2": 35,
+            "n_mask_voxels_in_exterior_shell": 71,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 60,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 28,
+                "covered": 18
+              },
+              "0.5": {
+                "total": 123,
+                "covered": 45
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 42,
+            "blob": 2,
+            "selected": true,
+            "scores": [
+              2.890625,
+              -5.0625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 158,
+              "nearest_ND2_A": 0.613,
+              "center_to_ND2_A": 1.315,
+              "n_mask_voxels_within2_ND2": 35,
+              "n_mask_voxels_in_exterior_shell": 71,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 60,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 0,
+                  "covered": 0
+                },
+                "0.75": {
+                  "total": 28,
+                  "covered": 18
+                },
+                "0.5": {
+                  "total": 123,
+                  "covered": 45
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 42,
+              "blob": 2,
+              "selected": true,
+              "scores": [
+                2.890625,
+                -5.0625
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        }
+      }
+    },
+    "C179": {
+      "ND2": [
+        117.59,
+        122.49,
+        185.972
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 179,
+            "nearest_ND2_A": 0.64,
+            "center_to_ND2_A": 2.656,
+            "n_mask_voxels_within2_ND2": 19,
+            "n_mask_voxels_in_exterior_shell": 129,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 113,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 27,
+                "covered": 20
+              },
+              "0.5": {
+                "total": 119,
+                "covered": 70
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 20,
+            "blob": 5,
+            "selected": true,
+            "scores": [
+              3.3125,
+              -4.0625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 179,
+            "nearest_ND2_A": 0.64,
+            "center_to_ND2_A": 2.656,
+            "n_mask_voxels_within2_ND2": 19,
+            "n_mask_voxels_in_exterior_shell": 129,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 113,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 27,
+                "covered": 20
+              },
+              "0.5": {
+                "total": 119,
+                "covered": 70
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 20,
+            "blob": 5,
+            "selected": true,
+            "scores": [
+              3.3125,
+              -4.0625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 179,
+              "nearest_ND2_A": 0.64,
+              "center_to_ND2_A": 2.656,
+              "n_mask_voxels_within2_ND2": 19,
+              "n_mask_voxels_in_exterior_shell": 129,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 113,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 0,
+                  "covered": 0
+                },
+                "0.75": {
+                  "total": 27,
+                  "covered": 20
+                },
+                "0.5": {
+                  "total": 119,
+                  "covered": 70
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 20,
+              "blob": 5,
+              "selected": true,
+              "scores": [
+                3.3125,
+                -4.0625
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 169,
+            "nearest_ND2_A": 0.64,
+            "center_to_ND2_A": 1.112,
+            "n_mask_voxels_within2_ND2": 36,
+            "n_mask_voxels_in_exterior_shell": 60,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 40,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 27,
+                "covered": 19
+              },
+              "0.5": {
+                "total": 119,
+                "covered": 39
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 55,
+            "blob": 5,
+            "selected": true,
+            "scores": [
+              3.25,
+              -5.28125
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 169,
+            "nearest_ND2_A": 0.64,
+            "center_to_ND2_A": 1.112,
+            "n_mask_voxels_within2_ND2": 36,
+            "n_mask_voxels_in_exterior_shell": 60,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 40,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 27,
+                "covered": 19
+              },
+              "0.5": {
+                "total": 119,
+                "covered": 39
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 55,
+            "blob": 5,
+            "selected": true,
+            "scores": [
+              3.25,
+              -5.28125
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 169,
+              "nearest_ND2_A": 0.64,
+              "center_to_ND2_A": 1.112,
+              "n_mask_voxels_within2_ND2": 36,
+              "n_mask_voxels_in_exterior_shell": 60,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 40,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 0,
+                  "covered": 0
+                },
+                "0.75": {
+                  "total": 27,
+                  "covered": 19
+                },
+                "0.5": {
+                  "total": 119,
+                  "covered": 39
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 55,
+              "blob": 5,
+              "selected": true,
+              "scores": [
+                3.25,
+                -5.28125
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        }
+      }
+    },
+    "D179": {
+      "ND2": [
+        177.574,
+        117.56,
+        185.901
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 147,
+            "nearest_ND2_A": 0.62,
+            "center_to_ND2_A": 2.784,
+            "n_mask_voxels_within2_ND2": 17,
+            "n_mask_voxels_in_exterior_shell": 102,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 88,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 28,
+                "covered": 20
+              },
+              "0.5": {
+                "total": 123,
+                "covered": 62
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 8,
+            "selected": true,
+            "scores": [
+              2.8125,
+              -3.90625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 147,
+            "nearest_ND2_A": 0.62,
+            "center_to_ND2_A": 2.784,
+            "n_mask_voxels_within2_ND2": 17,
+            "n_mask_voxels_in_exterior_shell": 102,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 88,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 28,
+                "covered": 20
+              },
+              "0.5": {
+                "total": 123,
+                "covered": 62
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 8,
+            "selected": true,
+            "scores": [
+              2.8125,
+              -3.90625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 147,
+              "nearest_ND2_A": 0.62,
+              "center_to_ND2_A": 2.784,
+              "n_mask_voxels_within2_ND2": 17,
+              "n_mask_voxels_in_exterior_shell": 102,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 88,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 0,
+                  "covered": 0
+                },
+                "0.75": {
+                  "total": 28,
+                  "covered": 20
+                },
+                "0.5": {
+                  "total": 123,
+                  "covered": 62
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 18,
+              "blob": 8,
+              "selected": true,
+              "scores": [
+                2.8125,
+                -3.90625
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 162,
+            "nearest_ND2_A": 0.62,
+            "center_to_ND2_A": 1.134,
+            "n_mask_voxels_within2_ND2": 36,
+            "n_mask_voxels_in_exterior_shell": 71,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 62,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 28,
+                "covered": 16
+              },
+              "0.5": {
+                "total": 123,
+                "covered": 45
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 44,
+            "blob": 11,
+            "selected": true,
+            "scores": [
+              3.25,
+              -5.0
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 162,
+            "nearest_ND2_A": 0.62,
+            "center_to_ND2_A": 1.134,
+            "n_mask_voxels_within2_ND2": 36,
+            "n_mask_voxels_in_exterior_shell": 71,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 62,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 28,
+                "covered": 16
+              },
+              "0.5": {
+                "total": 123,
+                "covered": 45
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 44,
+            "blob": 11,
+            "selected": true,
+            "scores": [
+              3.25,
+              -5.0
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 162,
+              "nearest_ND2_A": 0.62,
+              "center_to_ND2_A": 1.134,
+              "n_mask_voxels_within2_ND2": 36,
+              "n_mask_voxels_in_exterior_shell": 71,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 62,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 0,
+                  "covered": 0
+                },
+                "0.75": {
+                  "total": 28,
+                  "covered": 16
+                },
+                "0.5": {
+                  "total": 123,
+                  "covered": 45
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 44,
+              "blob": 11,
+              "selected": true,
+              "scores": [
+                3.25,
+                -5.0
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        }
+      }
+    },
+    "A220": {
+      "ND2": [
+        179.219,
+        149.342,
+        197.18
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 184,
+            "nearest_ND2_A": 0.444,
+            "center_to_ND2_A": 2.555,
+            "n_mask_voxels_within2_ND2": 17,
+            "n_mask_voxels_in_exterior_shell": 134,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 111,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 5
+              },
+              "0.75": {
+                "total": 56,
+                "covered": 32
+              },
+              "0.5": {
+                "total": 179,
+                "covered": 82
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 9,
+            "selected": true,
+            "scores": [
+              3.640625,
+              -4.09375
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 184,
+            "nearest_ND2_A": 0.444,
+            "center_to_ND2_A": 2.555,
+            "n_mask_voxels_within2_ND2": 17,
+            "n_mask_voxels_in_exterior_shell": 134,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 111,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 5
+              },
+              "0.75": {
+                "total": 56,
+                "covered": 32
+              },
+              "0.5": {
+                "total": 179,
+                "covered": 82
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 9,
+            "selected": true,
+            "scores": [
+              3.640625,
+              -4.09375
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 184,
+              "nearest_ND2_A": 0.444,
+              "center_to_ND2_A": 2.555,
+              "n_mask_voxels_within2_ND2": 17,
+              "n_mask_voxels_in_exterior_shell": 134,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 111,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 9,
+                  "covered": 5
+                },
+                "0.75": {
+                  "total": 56,
+                  "covered": 32
+                },
+                "0.5": {
+                  "total": 179,
+                  "covered": 82
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 18,
+              "blob": 9,
+              "selected": true,
+              "scores": [
+                3.640625,
+                -4.09375
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 421,
+            "nearest_ND2_A": 23.202,
+            "center_to_ND2_A": 27.078,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 56,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 179,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 4,
+            "selected": true,
+            "scores": [
+              0.4375,
+              -5.21875
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 421,
+            "nearest_ND2_A": 23.202,
+            "center_to_ND2_A": 27.078,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 56,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 179,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 4,
+            "selected": true,
+            "scores": [
+              0.4375,
+              -5.21875
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        }
+      }
+    },
+    "B220": {
+      "ND2": [
+        150.65,
+        179.236,
+        197.168
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 163,
+            "nearest_ND2_A": 0.454,
+            "center_to_ND2_A": 3.23,
+            "n_mask_voxels_within2_ND2": 13,
+            "n_mask_voxels_in_exterior_shell": 122,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 99,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 6
+              },
+              "0.75": {
+                "total": 54,
+                "covered": 34
+              },
+              "0.5": {
+                "total": 180,
+                "covered": 79
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 15,
+            "blob": 2,
+            "selected": true,
+            "scores": [
+              2.921875,
+              -5.125
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 163,
+            "nearest_ND2_A": 0.454,
+            "center_to_ND2_A": 3.23,
+            "n_mask_voxels_within2_ND2": 13,
+            "n_mask_voxels_in_exterior_shell": 122,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 99,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 6
+              },
+              "0.75": {
+                "total": 54,
+                "covered": 34
+              },
+              "0.5": {
+                "total": 180,
+                "covered": 79
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 15,
+            "blob": 2,
+            "selected": true,
+            "scores": [
+              2.921875,
+              -5.125
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 163,
+              "nearest_ND2_A": 0.454,
+              "center_to_ND2_A": 3.23,
+              "n_mask_voxels_within2_ND2": 13,
+              "n_mask_voxels_in_exterior_shell": 122,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 99,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 9,
+                  "covered": 6
+                },
+                "0.75": {
+                  "total": 54,
+                  "covered": 34
+                },
+                "0.5": {
+                  "total": 180,
+                  "covered": 79
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 15,
+              "blob": 2,
+              "selected": true,
+              "scores": [
+                2.921875,
+                -5.125
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 418,
+            "nearest_ND2_A": 23.183,
+            "center_to_ND2_A": 27.021,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 54,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 180,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 80,
+            "blob": 3,
+            "selected": true,
+            "scores": [
+              -0.546875,
+              -5.78125
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 418,
+            "nearest_ND2_A": 23.183,
+            "center_to_ND2_A": 27.021,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 54,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 180,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 80,
+            "blob": 3,
+            "selected": true,
+            "scores": [
+              -0.546875,
+              -5.78125
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        }
+      }
+    },
+    "C220": {
+      "ND2": [
+        120.755,
+        150.656,
+        197.162
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 179,
+            "nearest_ND2_A": 0.452,
+            "center_to_ND2_A": 2.778,
+            "n_mask_voxels_within2_ND2": 15,
+            "n_mask_voxels_in_exterior_shell": 129,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 109,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 5
+              },
+              "0.75": {
+                "total": 55,
+                "covered": 32
+              },
+              "0.5": {
+                "total": 180,
+                "covered": 81
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 16,
+            "blob": 4,
+            "selected": true,
+            "scores": [
+              3.515625,
+              -4.5
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 179,
+            "nearest_ND2_A": 0.452,
+            "center_to_ND2_A": 2.778,
+            "n_mask_voxels_within2_ND2": 15,
+            "n_mask_voxels_in_exterior_shell": 129,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 109,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 5
+              },
+              "0.75": {
+                "total": 55,
+                "covered": 32
+              },
+              "0.5": {
+                "total": 180,
+                "covered": 81
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 16,
+            "blob": 4,
+            "selected": true,
+            "scores": [
+              3.515625,
+              -4.5
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 179,
+              "nearest_ND2_A": 0.452,
+              "center_to_ND2_A": 2.778,
+              "n_mask_voxels_within2_ND2": 15,
+              "n_mask_voxels_in_exterior_shell": 129,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 109,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 9,
+                  "covered": 5
+                },
+                "0.75": {
+                  "total": 55,
+                  "covered": 32
+                },
+                "0.5": {
+                  "total": 180,
+                  "covered": 81
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 16,
+              "blob": 4,
+              "selected": true,
+              "scores": [
+                3.515625,
+                -4.5
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 75,
+            "nearest_ND2_A": 0.938,
+            "center_to_ND2_A": 2.566,
+            "n_mask_voxels_within2_ND2": 9,
+            "n_mask_voxels_in_exterior_shell": 43,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 41,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 4
+              },
+              "0.75": {
+                "total": 55,
+                "covered": 20
+              },
+              "0.5": {
+                "total": 180,
+                "covered": 33
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 11,
+            "blob": 14,
+            "selected": true,
+            "scores": [
+              0.52734375,
+              -5.90625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 75,
+            "nearest_ND2_A": 0.938,
+            "center_to_ND2_A": 2.566,
+            "n_mask_voxels_within2_ND2": 9,
+            "n_mask_voxels_in_exterior_shell": 43,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 41,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 4
+              },
+              "0.75": {
+                "total": 55,
+                "covered": 20
+              },
+              "0.5": {
+                "total": 180,
+                "covered": 33
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 11,
+            "blob": 14,
+            "selected": true,
+            "scores": [
+              0.52734375,
+              -5.90625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 75,
+              "nearest_ND2_A": 0.938,
+              "center_to_ND2_A": 2.566,
+              "n_mask_voxels_within2_ND2": 9,
+              "n_mask_voxels_in_exterior_shell": 43,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 41,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 9,
+                  "covered": 4
+                },
+                "0.75": {
+                  "total": 55,
+                  "covered": 20
+                },
+                "0.5": {
+                  "total": 180,
+                  "covered": 33
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 11,
+              "blob": 14,
+              "selected": true,
+              "scores": [
+                0.52734375,
+                -5.90625
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        }
+      }
+    },
+    "D220": {
+      "ND2": [
+        149.337,
+        120.77,
+        197.169
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 180,
+            "nearest_ND2_A": 0.442,
+            "center_to_ND2_A": 2.709,
+            "n_mask_voxels_within2_ND2": 16,
+            "n_mask_voxels_in_exterior_shell": 127,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 106,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 6
+              },
+              "0.75": {
+                "total": 55,
+                "covered": 33
+              },
+              "0.5": {
+                "total": 181,
+                "covered": 79
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 6,
+            "selected": true,
+            "scores": [
+              3.875,
+              -4.09375
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 180,
+            "nearest_ND2_A": 0.442,
+            "center_to_ND2_A": 2.709,
+            "n_mask_voxels_within2_ND2": 16,
+            "n_mask_voxels_in_exterior_shell": 127,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 106,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 6
+              },
+              "0.75": {
+                "total": 55,
+                "covered": 33
+              },
+              "0.5": {
+                "total": 181,
+                "covered": 79
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 6,
+            "selected": true,
+            "scores": [
+              3.875,
+              -4.09375
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 180,
+              "nearest_ND2_A": 0.442,
+              "center_to_ND2_A": 2.709,
+              "n_mask_voxels_within2_ND2": 16,
+              "n_mask_voxels_in_exterior_shell": 127,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 106,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 9,
+                  "covered": 6
+                },
+                "0.75": {
+                  "total": 55,
+                  "covered": 33
+                },
+                "0.5": {
+                  "total": 181,
+                  "covered": 79
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 18,
+              "blob": 6,
+              "selected": true,
+              "scores": [
+                3.875,
+                -4.09375
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 406,
+            "nearest_ND2_A": 23.184,
+            "center_to_ND2_A": 27.022,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 55,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 181,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 1,
+            "selected": true,
+            "scores": [
+              1.9296875,
+              -4.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 406,
+            "nearest_ND2_A": 23.184,
+            "center_to_ND2_A": 27.022,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 9,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 55,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 181,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 1,
+            "selected": true,
+            "scores": [
+              1.9296875,
+              -4.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        }
+      }
+    },
+    "A230": {
+      "ND2": [
+        179.442,
+        150.045,
+        175.494
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 184,
+            "nearest_ND2_A": 21.536,
+            "center_to_ND2_A": 24.054,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 7,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 13,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 24,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 9,
+            "selected": true,
+            "scores": [
+              3.640625,
+              -4.09375
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 184,
+            "nearest_ND2_A": 21.536,
+            "center_to_ND2_A": 24.054,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 7,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 13,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 24,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 9,
+            "selected": true,
+            "scores": [
+              3.640625,
+              -4.09375
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 421,
+            "nearest_ND2_A": 1.595,
+            "center_to_ND2_A": 7.667,
+            "n_mask_voxels_within2_ND2": 2,
+            "n_mask_voxels_in_exterior_shell": 24,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 21,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 7,
+                "covered": 2
+              },
+              "0.75": {
+                "total": 13,
+                "covered": 4
+              },
+              "0.5": {
+                "total": 24,
+                "covered": 11
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 4,
+            "selected": true,
+            "scores": [
+              0.4375,
+              -5.21875
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 421,
+            "nearest_ND2_A": 1.595,
+            "center_to_ND2_A": 7.667,
+            "n_mask_voxels_within2_ND2": 2,
+            "n_mask_voxels_in_exterior_shell": 24,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 21,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 7,
+                "covered": 2
+              },
+              "0.75": {
+                "total": 13,
+                "covered": 4
+              },
+              "0.5": {
+                "total": 24,
+                "covered": 11
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 4,
+            "selected": true,
+            "scores": [
+              0.4375,
+              -5.21875
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 421,
+              "nearest_ND2_A": 1.595,
+              "center_to_ND2_A": 7.667,
+              "n_mask_voxels_within2_ND2": 2,
+              "n_mask_voxels_in_exterior_shell": 24,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 21,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 7,
+                  "covered": 2
+                },
+                "0.75": {
+                  "total": 13,
+                  "covered": 4
+                },
+                "0.5": {
+                  "total": 24,
+                  "covered": 11
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 77,
+              "blob": 4,
+              "selected": true,
+              "scores": [
+                0.4375,
+                -5.21875
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        }
+      }
+    },
+    "B230": {
+      "ND2": [
+        149.954,
+        179.448,
+        175.48
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 163,
+            "nearest_ND2_A": 21.55,
+            "center_to_ND2_A": 24.308,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 7,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 13,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 24,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 15,
+            "blob": 2,
+            "selected": true,
+            "scores": [
+              2.921875,
+              -5.125
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 163,
+            "nearest_ND2_A": 21.55,
+            "center_to_ND2_A": 24.308,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 7,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 13,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 24,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 15,
+            "blob": 2,
+            "selected": true,
+            "scores": [
+              2.921875,
+              -5.125
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 418,
+            "nearest_ND2_A": 1.58,
+            "center_to_ND2_A": 7.658,
+            "n_mask_voxels_within2_ND2": 3,
+            "n_mask_voxels_in_exterior_shell": 21,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 18,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 7,
+                "covered": 2
+              },
+              "0.75": {
+                "total": 13,
+                "covered": 4
+              },
+              "0.5": {
+                "total": 24,
+                "covered": 11
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 80,
+            "blob": 3,
+            "selected": true,
+            "scores": [
+              -0.546875,
+              -5.78125
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 418,
+            "nearest_ND2_A": 1.58,
+            "center_to_ND2_A": 7.658,
+            "n_mask_voxels_within2_ND2": 3,
+            "n_mask_voxels_in_exterior_shell": 21,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 18,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 7,
+                "covered": 2
+              },
+              "0.75": {
+                "total": 13,
+                "covered": 4
+              },
+              "0.5": {
+                "total": 24,
+                "covered": 11
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 80,
+            "blob": 3,
+            "selected": true,
+            "scores": [
+              -0.546875,
+              -5.78125
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 418,
+              "nearest_ND2_A": 1.58,
+              "center_to_ND2_A": 7.658,
+              "n_mask_voxels_within2_ND2": 3,
+              "n_mask_voxels_in_exterior_shell": 21,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 18,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 7,
+                  "covered": 2
+                },
+                "0.75": {
+                  "total": 13,
+                  "covered": 4
+                },
+                "0.5": {
+                  "total": 24,
+                  "covered": 11
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 80,
+              "blob": 3,
+              "selected": true,
+              "scores": [
+                -0.546875,
+                -5.78125
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        }
+      }
+    },
+    "C230": {
+      "ND2": [
+        120.554,
+        149.954,
+        175.474
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 179,
+            "nearest_ND2_A": 21.556,
+            "center_to_ND2_A": 24.067,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 7,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 13,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 24,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 16,
+            "blob": 4,
+            "selected": true,
+            "scores": [
+              3.515625,
+              -4.5
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 179,
+            "nearest_ND2_A": 21.556,
+            "center_to_ND2_A": 24.067,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 7,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 13,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 24,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 16,
+            "blob": 4,
+            "selected": true,
+            "scores": [
+              3.515625,
+              -4.5
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 421,
+            "nearest_ND2_A": 1.575,
+            "center_to_ND2_A": 7.824,
+            "n_mask_voxels_within2_ND2": 3,
+            "n_mask_voxels_in_exterior_shell": 22,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 20,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 7,
+                "covered": 2
+              },
+              "0.75": {
+                "total": 13,
+                "covered": 4
+              },
+              "0.5": {
+                "total": 24,
+                "covered": 11
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 78,
+            "blob": 6,
+            "selected": true,
+            "scores": [
+              1.109375,
+              -4.34375
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 421,
+            "nearest_ND2_A": 1.575,
+            "center_to_ND2_A": 7.824,
+            "n_mask_voxels_within2_ND2": 3,
+            "n_mask_voxels_in_exterior_shell": 22,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 20,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 7,
+                "covered": 2
+              },
+              "0.75": {
+                "total": 13,
+                "covered": 4
+              },
+              "0.5": {
+                "total": 24,
+                "covered": 11
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 78,
+            "blob": 6,
+            "selected": true,
+            "scores": [
+              1.109375,
+              -4.34375
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 421,
+              "nearest_ND2_A": 1.575,
+              "center_to_ND2_A": 7.824,
+              "n_mask_voxels_within2_ND2": 3,
+              "n_mask_voxels_in_exterior_shell": 22,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 20,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 7,
+                  "covered": 2
+                },
+                "0.75": {
+                  "total": 13,
+                  "covered": 4
+                },
+                "0.5": {
+                  "total": 24,
+                  "covered": 11
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 78,
+              "blob": 6,
+              "selected": true,
+              "scores": [
+                1.109375,
+                -4.34375
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        }
+      }
+    },
+    "D230": {
+      "ND2": [
+        150.049,
+        120.562,
+        175.482
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 180,
+            "nearest_ND2_A": 21.548,
+            "center_to_ND2_A": 24.016,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 8,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 14,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 25,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 6,
+            "selected": true,
+            "scores": [
+              3.875,
+              -4.09375
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 180,
+            "nearest_ND2_A": 21.548,
+            "center_to_ND2_A": 24.016,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 8,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 14,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 25,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 6,
+            "selected": true,
+            "scores": [
+              3.875,
+              -4.09375
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 406,
+            "nearest_ND2_A": 1.586,
+            "center_to_ND2_A": 7.714,
+            "n_mask_voxels_within2_ND2": 3,
+            "n_mask_voxels_in_exterior_shell": 22,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 20,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 8,
+                "covered": 2
+              },
+              "0.75": {
+                "total": 14,
+                "covered": 4
+              },
+              "0.5": {
+                "total": 25,
+                "covered": 10
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 1,
+            "selected": true,
+            "scores": [
+              1.9296875,
+              -4.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 406,
+            "nearest_ND2_A": 1.586,
+            "center_to_ND2_A": 7.714,
+            "n_mask_voxels_within2_ND2": 3,
+            "n_mask_voxels_in_exterior_shell": 22,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 20,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 8,
+                "covered": 2
+              },
+              "0.75": {
+                "total": 14,
+                "covered": 4
+              },
+              "0.5": {
+                "total": 25,
+                "covered": 10
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 1,
+            "selected": true,
+            "scores": [
+              1.9296875,
+              -4.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": [
+            {
+              "n_vox": 406,
+              "nearest_ND2_A": 1.586,
+              "center_to_ND2_A": 7.714,
+              "n_mask_voxels_within2_ND2": 3,
+              "n_mask_voxels_in_exterior_shell": 22,
+              "n_mask_voxels_in_exterior_shell_forward_from_CG": 20,
+              "raw_native_shell_counts": {
+                "1.0": {
+                  "total": 8,
+                  "covered": 2
+                },
+                "0.75": {
+                  "total": 14,
+                  "covered": 4
+                },
+                "0.5": {
+                  "total": 25,
+                  "covered": 10
+                }
+              },
+              "n_within_2A_any_deposited_heavy_atom": 77,
+              "blob": 1,
+              "selected": true,
+              "scores": [
+                1.9296875,
+                -4.15625
+              ],
+              "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "controls": {
+    "A97": {
+      "ND2": [
+        165.646,
+        129.831,
+        174.18
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 147,
+            "nearest_ND2_A": 20.214,
+            "center_to_ND2_A": 23.441,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 0,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 8,
+            "selected": true,
+            "scores": [
+              2.8125,
+              -3.90625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 147,
+            "nearest_ND2_A": 20.214,
+            "center_to_ND2_A": 23.441,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 0,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 8,
+            "selected": true,
+            "scores": [
+              2.8125,
+              -3.90625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 406,
+            "nearest_ND2_A": 17.358,
+            "center_to_ND2_A": 23.264,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 0,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 1,
+            "selected": true,
+            "scores": [
+              1.9296875,
+              -4.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 406,
+            "nearest_ND2_A": 17.358,
+            "center_to_ND2_A": 23.264,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 0,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 1,
+            "selected": true,
+            "scores": [
+              1.9296875,
+              -4.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        }
+      }
+    },
+    "A241": {
+      "ND2": [
+        167.136,
+        123.914,
+        168.336
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 147,
+            "nearest_ND2_A": 21.078,
+            "center_to_ND2_A": 24.014,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 0,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 8,
+            "selected": true,
+            "scores": [
+              2.8125,
+              -3.90625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 147,
+            "nearest_ND2_A": 21.078,
+            "center_to_ND2_A": 24.014,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 0,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 8,
+            "selected": true,
+            "scores": [
+              2.8125,
+              -3.90625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 406,
+            "nearest_ND2_A": 15.553,
+            "center_to_ND2_A": 21.102,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 0,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 1,
+            "selected": true,
+            "scores": [
+              1.9296875,
+              -4.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 406,
+            "nearest_ND2_A": 15.553,
+            "center_to_ND2_A": 21.102,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 0,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 1,
+            "selected": true,
+            "scores": [
+              1.9296875,
+              -4.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        }
+      }
+    },
+    "A247": {
+      "ND2": [
+        164.665,
+        118.074,
+        162.261
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 94,
+            "nearest_ND2_A": 24.778,
+            "center_to_ND2_A": 30.655,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 3,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 8,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 0,
+            "blob": 13,
+            "selected": false,
+            "scores": [
+              0.1884765625,
+              -0.11328125
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 247,
+            "nearest_ND2_A": 26.457,
+            "center_to_ND2_A": 32.154,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 3,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 8,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 238,
+            "blob": 0,
+            "selected": true,
+            "scores": [
+              1.6640625,
+              6.5
+            ],
+            "predicted": "CC1CC(C)(C)N(C(=O)CN2C(=O)c3ccccc3C2=O)c2ccccc21"
+          },
+          "all_with_mask_within_7A": []
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 406,
+            "nearest_ND2_A": 14.576,
+            "center_to_ND2_A": 18.756,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 3,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 8,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 1,
+            "selected": true,
+            "scores": [
+              1.9296875,
+              -4.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 406,
+            "nearest_ND2_A": 14.576,
+            "center_to_ND2_A": 18.756,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 3,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 8,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 1,
+            "selected": true,
+            "scores": [
+              1.9296875,
+              -4.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        }
+      }
+    },
+    "A248": {
+      "ND2": [
+        162.363,
+        110.333,
+        165.91
+      ],
+      "conditions": {
+        "gt": {
+          "closest_any": {
+            "n_vox": 147,
+            "nearest_ND2_A": 25.53,
+            "center_to_ND2_A": 28.289,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 22,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 82,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 8,
+            "selected": true,
+            "scores": [
+              2.8125,
+              -3.90625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 147,
+            "nearest_ND2_A": 25.53,
+            "center_to_ND2_A": 28.289,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 22,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 82,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 18,
+            "blob": 8,
+            "selected": true,
+            "scores": [
+              2.8125,
+              -3.90625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        },
+        "ca2": {
+          "closest_any": {
+            "n_vox": 406,
+            "nearest_ND2_A": 12.07,
+            "center_to_ND2_A": 15.451,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 22,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 82,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 1,
+            "selected": true,
+            "scores": [
+              1.9296875,
+              -4.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "closest_selected": {
+            "n_vox": 406,
+            "nearest_ND2_A": 12.07,
+            "center_to_ND2_A": 15.451,
+            "n_mask_voxels_within2_ND2": 0,
+            "n_mask_voxels_in_exterior_shell": 0,
+            "n_mask_voxels_in_exterior_shell_forward_from_CG": 0,
+            "raw_native_shell_counts": {
+              "1.0": {
+                "total": 0,
+                "covered": 0
+              },
+              "0.75": {
+                "total": 22,
+                "covered": 0
+              },
+              "0.5": {
+                "total": 82,
+                "covered": 0
+              }
+            },
+            "n_within_2A_any_deposited_heavy_atom": 77,
+            "blob": 1,
+            "selected": true,
+            "scores": [
+              1.9296875,
+              -4.15625
+            ],
+            "predicted": "CC(=O)NC1C(O)OC(CO)C(O)C1O"
+          },
+          "all_with_mask_within_7A": []
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "Findings\\cases\\5wj9\\results\\strict\\gt.json": "5c26a2e861eefbacea17a7e3d421116681630da00717634fc30e2ca57f709251",
+    "Findings\\cases\\5wj9\\results\\strict\\ca2.json": "b897a3e0e2f76d95d4a6a5e2c63bcda6dd0f0cdb12a1ac998fee664c7ccef878",
+    "D:\\AdaLigand_LigandFinding\\server\\storage\\penghongen\\LigandSeek\\ligand_finding_v1\\inputs\\5wj9\\old.cif": "327703cf74a0b912d4fe950ad1c92be0656fe8f0dd364e3d1e852828643496d5",
+    "Findings\\cases\\5wj9\\运行前结构证据.json": "5ac0515901352c4b09bbe3b9c5fe247e850be7b85a865e567b572b8127b65cb6"
+  }
+}

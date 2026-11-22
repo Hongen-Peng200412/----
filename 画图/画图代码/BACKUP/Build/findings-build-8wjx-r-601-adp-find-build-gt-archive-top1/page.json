@@ -1,0 +1,92 @@
+{
+  "id": "findings-build-8wjx-r-601-adp-find-build-gt-archive-top1",
+  "title": "Refine — 用早版受体全图 — F+B｜8WJX · R601 · ADP",
+  "notes_zh": "早版 8WJX v1.1 在这里建有 ADP R601。图中以8WJX v2.0 的 ADP R601 为参照。ADP 为腺苷二磷酸。本次使用早版人工受体。先搜索整张电镜图。与该实例配对的区域编号为 0，考察顺位第 1，区域与配体的双向覆盖分别为 69.5% 和 90.9%。后续步骤使用该预测区域的中心。Build 使用给定身份 ADP。下图绿色是模型原排名第 1 位的姿态。它与参照的重原子 RMSD 为 0.983 Å，早版为 2.032 Å，相对改善 1.049 Å。这一姿态低于 2 Å。展示原排名首选姿态。按全体沉积实例（2 份）折算，这个区域首次进入 100% 的检查预算。该区域通过了 Find 的默认前景阈值。这里用参考实例在已经冻结的 Find 输出中配对区域，再向 Build 提供配体身份；建模中心仍取自该预测区域。",
+  "notes_en": "8WJX v1.1 models ADP R601 at this site. The reference is ADP R601 in 8WJX v2.0. The experiment uses the early deposited receptor. Whole-map region 0 ranked 1; region and occurrence coverage were 69.5% and 90.9%. The site is the predicted region center. Build received the ligand identity ADP. The green prediction is original model rank 1. Its fixed-frame heavy-atom RMSD is 0.983 Å. The early pose is 2.032 Å from this reference, an improvement of 1.049 Å. Shown as Top-1. Using all 2 deposited instances as the budget denominator, this region first falls within the 100% inspection budget. It passes the default Find foreground threshold. The reference instance was used retrospectively to pair a region in the frozen Find output. Build was given the ligand identity and used the predicted region center.",
+  "case": "8WJX",
+  "site": "R601",
+  "condition": "find-build-gt",
+  "reference": "8WJX v2.0",
+  "outcome": "F+B",
+  "rank": 1,
+  "rmsd": 0.9830328822328956,
+  "panels": [
+    "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.png",
+    "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.png",
+    "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-find-build-gt-archive-top1/lower.png",
+    "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.png"
+  ],
+  "boxes": [
+    [
+      0.33174852453638565,
+      0.795660099652703,
+      0.15807240670784262,
+      0.07970037313000455
+    ],
+    [
+      0.33174852453638565,
+      0.795660099652703,
+      0.15807240670784262,
+      0.07970037313000455
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/8wjx/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8wjx/find-build/gt/attempts/489825-1zByF156/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8wjx/find-build/gt/attempts/489825-1zByF156/poses.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8wjx/find-build/gt/attempts/489825-1zByF156/predictions/build/0/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8wjx/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8wjx/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8wjx/experiment.map.gz"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+    "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+    "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-find-build-gt-archive-top1/lower.cxs",
+    "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+    "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+  ],
+  "panel_labels": [
+    "8WJX v1.1",
+    "",
+    "",
+    "8WJX v2.0"
+  ],
+  "top_scope": "top1",
+  "sdf_index": 2,
+  "site_id": "8wjx-R-601-ADP",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Build/findings-build-8wjx-r-601-adp-build-only-ca2-archive-top1/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-8wjx-r-601-adp-build-only-ca2-archive-top1/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-8wjx-r-601-adp-find-build-gt-archive-top1/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Build/findings-build-8wjx-r-601-adp-build-only-ca2-archive-top1/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Build/findings-build-8wjx-r-601-adp-build-only-ca2-archive-top1/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/8wjx/results/find-build/gt.json",
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  LigandSeek 预测姿态",
+  "native_inputs": {
+    "derived": [
+      {
+        "file": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Build/findings-build-8wjx-r-601-adp-find-build-gt-archive-top1/ChimeraX/材料/selected.sdf",
+        "sha256": "07a406a4e0e5b31e0787948aaa7727a036d91768ec099b5662a48dcf855af64b",
+        "server": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8wjx/find-build/gt/attempts/489825-1zByF156/predictions/build/0/poses.sdf",
+        "source_sha256": "fc76aa22ea378ba367c2444f250269f20e1c963f66b1a5e08e78879ba6db2f4a",
+        "sdf_index": 2,
+        "model_rank": 1
+      }
+    ],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+  },
+  "early_ccd": "ADP",
+  "reference_ccd": "ADP",
+  "native_reopening": "画图/画图代码/BACKUP/Build/findings-build-8wjx-r-601-adp-find-build-gt-archive-top1/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Build/findings-build-8wjx-r-601-adp-build-only-ca2-archive-top1/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 0.983 Å。小于 2 Å。",
+  "find_rank": 1,
+  "find_budget_percent": 100,
+  "default_selected": true
+}

@@ -1,0 +1,76 @@
+{
+  "id": "findings-find-5jzc-a-600-anp-find-build-ca2-pose2",
+  "title": "De novo — 用CA2 — F+B｜5JZC · A600 · ATP 类似物 ANP",
+  "case": "5JZC",
+  "site": "5jzc-A-600-ANP",
+  "condition": "find-build-ca2",
+  "reference": "5NP7 v1.5",
+  "outcome": "F+B",
+  "rank": 2,
+  "rmsd": 1.3251450098801945,
+  "notes_zh": "5JZC v1.2 的早期公开坐标在此处缺少ATP 类似物 ANP（ANP），5NP7 v1.5 在 A 链 600 处列出这一份配体。LigandSeek 用由 CryoAtom2 从早版序列建出的受体搜索 EMD-8183 全图（4.2 Å）。与该实例配对的区域编号为 11，在全图排第 12，首次进入 200% 检查预算。区域中被参考实例覆盖的体素占 64.8%，参考实例中被区域覆盖的体素占 88.2%，两者均达到 30%。该区域通过 Find 的默认前景阈值。这项 Find + Build 实验用晚版实例对 Find 区域作事后配对，再给定 ANP 身份，从实际预测区域中心建模。中下图青绿色显示原排名第 2 位、前五中距参照最近的姿态。按完整配体的对称等价重原子在地图坐标系内比较，RMSD 为 1.325 Å，低于 2 Å。前五中的这一项用了晚版坐标作回顾性挑选。选图只依据原始排名和 RMSD。",
+  "notes_en": "The early public model 5JZC v1.2 lacks the copy of ATP analogue ANP (ANP) deposited in 5NP7 v1.5 at chain A, residue 600. LigandSeek searched the whole EMD-8183 map (4.2 Å) using a CryoAtom2 receptor reconstructed from the early sequence. Region 11 ranked 12 and was first included at the 200% inspection budget. The reference covered 64.8% of the region, and the region covered 88.2% of the reference, meeting the 30% threshold in each direction. The region passed the default Find foreground threshold. In this Find + Build condition, the later instance was used retrospectively to pair a Find region. Build was supplied with the identity ANP at the predicted region center. The lower inset shows original rank 2, selected retrospectively as the closest of the first five in teal. Its symmetry-corrected whole-ligand heavy-atom RMSD in map coordinates is 1.325 Å (below 2 Å). Pose selection used only original rank and RMSD.",
+  "panel_labels": [
+    "5JZC v1.2",
+    "",
+    "",
+    "5NP7 v1.5"
+  ],
+  "panels": [
+    "画图/Chimera/BACKUP/Find/5jzc/ca2/early.png",
+    "画图/Chimera/BACKUP/Find/5jzc/ca2/A600/early.png",
+    "画图/Chimera/BACKUP/Find/5jzc/ca2/A600/find-build-ca2-pose2.png",
+    "画图/Chimera/BACKUP/Find/5jzc/ca2/late.png"
+  ],
+  "boxes": [
+    [
+      0.4178963007537625,
+      0.6190632061392566,
+      0.18722027558110146,
+      0.09439677760391671
+    ],
+    [
+      0.4178963007537625,
+      0.6190632061392566,
+      0.18722027558110146,
+      0.09439677760391671
+    ]
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Find/5jzc/ca2/early.cxs",
+    "画图/Chimera/BACKUP/Find/5jzc/ca2/A600/early.cxs",
+    "画图/Chimera/BACKUP/Find/5jzc/ca2/A600/find-build-ca2-pose2.cxs",
+    "画图/Chimera/BACKUP/Find/5jzc/ca2/late.cxs"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first/result.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/provenance.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first/predictions/find.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/5jzc/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/ca2/attempts/487455-2nDcocFO/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/5jzc/strict/ca2/attempts/487455-2nDcocFO/prepared/sim.npy",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first/predictions/find/inputs/density/5jzc/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first/predictions/build/11/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first/poses.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/5jzc/find-build/ca2/attempts/487455-first/predictions/build/11/ranking.json"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/5jzc/find-build/ca2/trace.md",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/5jzc/trace.md"
+  ],
+  "sdf_index": 19,
+  "find_blob": 11,
+  "find_rank": 12,
+  "coverage": [
+    0.6484018264840182,
+    0.8819875776397516
+  ],
+  "default_selected": true,
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  LigandSeek 预测姿态",
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 1.325 Å。小于 2 Å。"
+}

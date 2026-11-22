@@ -1,0 +1,81 @@
+{
+  "models": [
+    {
+      "name": "8WW2 deposited coordinates",
+      "id": "1"
+    },
+    {
+      "name": "Actual GT input",
+      "id": "2"
+    },
+    {
+      "name": "Actual CA2 input",
+      "id": "3"
+    },
+    {
+      "name": "EMD-37881 complete primary map",
+      "id": "4"
+    },
+    {
+      "name": "Primary map ligand neighborhood",
+      "id": "5"
+    },
+    {
+      "name": "8X2K independently deposited OEA transferred by receptor",
+      "id": "6"
+    },
+    {
+      "name": "GT region 0 preferred OEA candidate",
+      "id": "7"
+    },
+    {
+      "name": "CA2 region 0 preferred OEA candidate",
+      "id": "8"
+    },
+    {
+      "name": "GT Find region 0",
+      "id": "9"
+    },
+    {
+      "name": "CA2 Find region 0",
+      "id": "10"
+    },
+    {
+      "name": "GT Find region 1",
+      "id": "11"
+    },
+    {
+      "name": "CA2 Find region 1",
+      "id": "12"
+    },
+    {
+      "name": "GT region 1 OLA pose",
+      "id": "13"
+    },
+    {
+      "name": "CA2 region 1 OLA pose",
+      "id": "14"
+    },
+    {
+      "name": "8x2k-deposited-O23",
+      "id": "15"
+    },
+    {
+      "name": "gt-O23",
+      "id": "16"
+    },
+    {
+      "name": "ca2-O23",
+      "id": "17"
+    }
+  ],
+  "volumes": 6,
+  "structures": 11,
+  "image_size": [
+    1200,
+    675
+  ],
+  "reopen_mean_absolute_difference_255": 0.04123,
+  "png_sha256": "84349ae9aceef99c541d5ab32c02e594bd64001a23fa287666c816e293fb4eaa",
+  "cxs_sha256": "afa9410f1b6fdb357f559aa9cffff10f24ed187006b3c615078605ec87b15819"
+}

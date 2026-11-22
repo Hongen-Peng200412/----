@@ -1,0 +1,39 @@
+{
+  "id": "findings-x-6bo8-posthoc-a-534-phe-strict-ca2",
+  "title": "X — 未归属表面密度跨受体重现 | 6BO8 · A 链 PHE534 附近 · 整图 CA2",
+  "notes_zh": "本页考察 6BO8 的A 链 PHE534 附近。LigandSeek 用 CryoAtom2 受体（CA2）搜索整张图。在前期登记的位点之外，原始实验图有 112 个达到推荐等值且距已建蛋白至少 3 Å 的 GT 预测体素。两次推理掩膜交集占 GT 的 94.7%、占 CA2 的 95.9%。图中显示当前条件的区域 10；附近重复出现的信号提示额外候选位置，成分仍未知。 橙色标出沉积受体的参照侧链。",
+  "notes_en": "6BO8, near A 534 PHE. STRICT-CA2. This post-hoc region recurs in both receptor conditions; 112 GT voxels reach the map contour outside protein. Its chemical origin is unresolved.",
+  "case": "6BO8",
+  "site": "near A 534 PHE",
+  "condition": "strict-ca2",
+  "reference": "EMD-7120 protein-excluded density; corresponding other receptor mask",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/6BO8/findings-x-6bo8-posthoc-a-534-phe-strict-ca2/view.png"
+  ],
+  "panel_labels": [
+    "Find region (green), density (grey) and pocket residues"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/6BO8/findings-x-6bo8-posthoc-a-534-phe-strict-ca2/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/6bo8/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6bo8/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6bo8/strict/ca2/attempts/487455-dKalcXgT/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6bo8/strict/ca2/attempts/487455-dKalcXgT/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6bo8/strict/ca2/attempts/487455-dKalcXgT/predictions/find/inputs/density/6bo8/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6bo8/strict/ca2/attempts/487455-dKalcXgT/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6bo8/old.cif"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-6bo8-a-site2-strict-ca2/frozen_records/正式口袋体素证据.json",
+    "画图/画图代码/BACKUP/X/findings-x-6bo8-a-site2-strict-ca2/frozen_records/严格整图与文献口袋.md"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "A 链 PHE534 附近"
+}

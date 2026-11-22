@@ -1,0 +1,39 @@
+{
+  "id": "findings-x-8flm-cd-a401-strict-ca2",
+  "title": "X — 预测区跨越两个外侧模板 | 8FLM · CD 外侧界面，A401 模板 · 整图 CA2",
+  "notes_zh": "本页考察 8FLM 的CD 外侧界面，A401 模板。LigandSeek 用 CryoAtom2 受体（CA2）搜索整张图。原研究中央有并排的两份 Y6H。将受体界面刚体延伸后，此模板的 31 个重原子均距 CA2 区域不超过 1.5 Å，其中 28 个原子达到本图等值 0.017。一个预测区同时覆盖此侧两份模板；模板又由中央配体投影得到，不能据此确定外侧有两份 Y6H 或确定其姿态。GT 在此处未检出。蓝色只显示本页的 CD A401 模板；同侧另一份模板共用这个绿色预测区域。",
+  "notes_en": "8FLM, CD outer A401. STRICT-CA2. All 31 projected atoms are within 1.5 Å of the CA2 region; 28 reach the map contour. One region covers two copy hypotheses. The outer-site coordinates are projections, not deposited observations.",
+  "case": "8FLM",
+  "site": "CD outer A401",
+  "condition": "strict-ca2",
+  "reference": "Same-map rigid projection of central STING ligand",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/8FLM/findings-x-8flm-cd-a401-strict-ca2/view.png"
+  ],
+  "panel_labels": [
+    "Region 5 (green), site-specific reference (blue)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/8FLM/findings-x-8flm-cd-a401-strict-ca2/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/8flm/strict_registered_and_posthoc_20261122/trace.md",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/8flm/strict_registered_and_posthoc_20261122/publication/posthoc/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/8flm/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8flm/strict/ca2/attempts/487455-vOgeDzir/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8flm/strict/ca2/attempts/487455-vOgeDzir/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8flm/strict/ca2/attempts/487455-vOgeDzir/predictions/find/inputs/density/8flm/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/8flm/strict/ca2/attempts/487455-vOgeDzir/predictions/match.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-8flm-ab-a401-strict-ca2/frozen_records/中央与外侧的正式结果.json",
+    "画图/画图代码/BACKUP/X/findings-x-8flm-ab-a401-strict-ca2/frozen_records/中央两份与外侧四处.md"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "CD 外侧界面，A401 模板"
+}

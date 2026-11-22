@@ -1,0 +1,59 @@
+{
+  "models": [
+    {
+      "name": "Complete receptor (hidden)",
+      "id": "1"
+    },
+    {
+      "name": "Pocket residues, original coordinates",
+      "id": "2"
+    },
+    {
+      "name": "Experimental density, local native grid",
+      "id": "3"
+    },
+    {
+      "name": "Comparison coordinate model",
+      "id": "5"
+    }
+  ],
+  "volumes": 1,
+  "structures": 3,
+  "embedded_maps": true,
+  "embedded_reopened": true,
+  "image_size": [
+    960,
+    680
+  ],
+  "reopen_mean_absolute_difference_255": 0.076525,
+  "png_sha256": "b3a45852d6cc0f5705b4ead5fcf21f38624c5bb7fe63e30ecf5de2122aa0db1d",
+  "cxs_sha256": "9894104da3072c6ff1a40300ab8485a9bd0db76234d2262ac6684a0c4041d1d0",
+  "science_source_check": {
+    "receptor": {
+      "atoms": 38529,
+      "max_abs_coordinate_difference_A": 1.5136718729991117e-05
+    },
+    "pocket": {
+      "atoms": 662,
+      "max_abs_coordinate_difference_A": 7.568359364995558e-06
+    },
+    "ATP": {
+      "atoms": 31,
+      "max_abs_coordinate_difference_A": 7.446289060908384e-06
+    },
+    "experimental_density": {
+      "shape_zyx": [
+        31,
+        31,
+        31
+      ],
+      "identical_voxels": true
+    }
+  },
+  "frozen_condition": "6voh/match-only-union/ca2",
+  "frozen_registry": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/受体与模拟密度来源.json",
+  "receptor_file": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6voh/match-only-union/ca2/attempts/489825-n83W0OC0/prepared/receptor.cif",
+  "receptor_sha256": "9b710344af1bf185fee3008ef34f0b82ff4d769060b957fe30c220b1a6d6b61d",
+  "simulated_grid_shown": false,
+  "independent_rebuild_image_mean_absolute_difference_255": 0.06775275735294117
+}

@@ -1,0 +1,686 @@
+{
+  "site_id": "7bsp-A-1101-ACP",
+  "reference_type": "published_same_map_computational_alternative",
+  "source_input": "../../inputs/7bsp/external_reference.json",
+  "source_input_sha256": "3157632b0fefe3f3a333abed51706806e5c409b1b8f0bceca8dbe6639165f259",
+  "reference_frame": "deposited EM primary-map world XYZ angstrom",
+  "deposited_rmsd_to_comparison_A": 1.915265542104854,
+  "common_deposited_heavy_atom_names": [
+    "C1'",
+    "C2",
+    "C2'",
+    "C3'",
+    "C3B",
+    "C4",
+    "C4'",
+    "C5",
+    "C5'",
+    "C6",
+    "C8",
+    "N1",
+    "N3",
+    "N6",
+    "N7",
+    "N9",
+    "O1A",
+    "O1B",
+    "O1G",
+    "O2'",
+    "O2A",
+    "O2B",
+    "O2G",
+    "O3'",
+    "O3A",
+    "O3G",
+    "O4'",
+    "O5'",
+    "PA",
+    "PB",
+    "PG"
+  ],
+  "n_common": 31,
+  "n_template": 31,
+  "measurement": "全分子按原 Evaluate 的 RDKit CalcRMS 计算固定世界坐标对称 RMSD；部分可见时在同一组共有重原子上比较、保持配体不动。文献同图重拟合沿公开 CONECT 文件允许的等价命名取最小值。",
+  "conditions": {
+    "strict_ca2": {
+      "official_summary": "Findings/cases/7bsp/results/strict/ca2.json",
+      "official_summary_sha256": "9459729ee40e88b7e3457953447eeca56ddbbf5c7f9d6664bc9ed0da9e5162b9",
+      "submitted_builds": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/strict/ca2/attempts/489825-7S3be7Iq/predictions/build.json",
+      "model_order_from": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/strict/ca2/attempts/489825-7S3be7Iq/evaluation/build.json",
+      "evaluated_regions": [
+        {
+          "blob": 0,
+          "picked": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)CP(=O)(O)O)C(O)C1O",
+          "submitted": true,
+          "rank": 1,
+          "candidate_coverage": 0.5912240184757506,
+          "occurrence_coverage": 0.7975077881619937,
+          "poses": [
+            {
+              "model_rank": 1,
+              "sample_index": 17,
+              "sdf_index": 17,
+              "self_ranking": 2.178219750523567,
+              "external_rmsd_A": 2.64415896867282,
+              "improvement_over_deposited_A": -0.7288934265679663,
+              "observed_deposited_rmsd_from_evaluate_A": 2.021655309222268,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 2,
+              "sample_index": 37,
+              "sdf_index": 37,
+              "self_ranking": 2.172609508037567,
+              "external_rmsd_A": 2.4524162232904225,
+              "improvement_over_deposited_A": -0.5371506811855686,
+              "observed_deposited_rmsd_from_evaluate_A": 1.9529690972856992,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "S",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 3,
+              "sample_index": 11,
+              "sdf_index": 11,
+              "self_ranking": 2.17062671482563,
+              "external_rmsd_A": 2.2963567755567,
+              "improvement_over_deposited_A": -0.38109123345184615,
+              "observed_deposited_rmsd_from_evaluate_A": 1.7769462685848922,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 4,
+              "sample_index": 29,
+              "sdf_index": 29,
+              "self_ranking": 2.1636343747377396,
+              "external_rmsd_A": 2.41977652380572,
+              "improvement_over_deposited_A": -0.504510981700866,
+              "observed_deposited_rmsd_from_evaluate_A": 1.8362300803971325,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "S",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 5,
+              "sample_index": 26,
+              "sdf_index": 26,
+              "self_ranking": 2.1581333726644516,
+              "external_rmsd_A": 2.199277139454925,
+              "improvement_over_deposited_A": -0.284011597350071,
+              "observed_deposited_rmsd_from_evaluate_A": 1.7678013625100595,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            }
+          ],
+          "status": "compared",
+          "pose_source": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/strict/ca2/attempts/489825-7S3be7Iq/predictions/build/0/poses.sdf",
+          "pose_source_sha256": "1726dc36df91c8dc3090a9f9b594ccfb3b63ebb7f0d285a2fbc1935806cd7e0a",
+          "confidence_source": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/strict/ca2/attempts/489825-7S3be7Iq/predictions/build/0/ranking.json",
+          "best_in_top5_model_rank": 5
+        }
+      ]
+    },
+    "strict_gt": {
+      "official_summary": "Findings/cases/7bsp/results/strict/gt.json",
+      "official_summary_sha256": "f0d1fbd43823f1877b69e13e4eba313e91da29e385a4c982299aa3d0e49f95dd",
+      "submitted_builds": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/strict/gt/attempts/489825-Js4RVCrv/predictions/build.json",
+      "model_order_from": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/strict/gt/attempts/489825-Js4RVCrv/evaluation/build.json",
+      "evaluated_regions": [
+        {
+          "blob": 0,
+          "picked": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)CP(=O)(O)O)C(O)C1O",
+          "submitted": true,
+          "rank": 1,
+          "candidate_coverage": 0.6112412177985949,
+          "occurrence_coverage": 0.8130841121495327,
+          "poses": [
+            {
+              "model_rank": 1,
+              "sample_index": 14,
+              "sdf_index": 14,
+              "self_ranking": 2.2581542134284973,
+              "external_rmsd_A": 2.1222444966469776,
+              "improvement_over_deposited_A": -0.20697895454212367,
+              "observed_deposited_rmsd_from_evaluate_A": 1.617733015939505,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "S",
+                "PB": "S",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 2,
+              "sample_index": 42,
+              "sdf_index": 42,
+              "self_ranking": 2.2374333441257477,
+              "external_rmsd_A": 2.1809799811242003,
+              "improvement_over_deposited_A": -0.26571443901934644,
+              "observed_deposited_rmsd_from_evaluate_A": 1.8088345593227133,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 3,
+              "sample_index": 13,
+              "sdf_index": 13,
+              "self_ranking": 2.235667273402214,
+              "external_rmsd_A": 2.1234000258258976,
+              "improvement_over_deposited_A": -0.2081344837210437,
+              "observed_deposited_rmsd_from_evaluate_A": 1.6795711614000939,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "S",
+                "PB": "S",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 4,
+              "sample_index": 26,
+              "sdf_index": 26,
+              "self_ranking": 2.2348626852035522,
+              "external_rmsd_A": 1.7719687915951277,
+              "improvement_over_deposited_A": 0.14329675050972623,
+              "observed_deposited_rmsd_from_evaluate_A": 1.6478268257695905,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "S",
+                "PB": "S",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 5,
+              "sample_index": 17,
+              "sdf_index": 17,
+              "self_ranking": 2.23319448530674,
+              "external_rmsd_A": 2.3151975152972817,
+              "improvement_over_deposited_A": -0.3999319731924278,
+              "observed_deposited_rmsd_from_evaluate_A": 1.6948367087675809,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "S",
+                "PB": "S",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            }
+          ],
+          "status": "compared",
+          "pose_source": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/strict/gt/attempts/489825-Js4RVCrv/predictions/build/0/poses.sdf",
+          "pose_source_sha256": "8c84e7f306b8d4b8eeac9700779a1a3a9ac78bdbb201ed1b76c35e9865ec843b",
+          "confidence_source": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/strict/gt/attempts/489825-Js4RVCrv/predictions/build/0/ranking.json",
+          "best_in_top5_model_rank": 4
+        }
+      ]
+    },
+    "find-build_ca2": {
+      "official_summary": "Findings/cases/7bsp/results/find-build/ca2.json",
+      "official_summary_sha256": "5e4ebfd53aa0ef4d8323b8dbc1b95f149f9aa230bcfe6167af0b49f75abacb47",
+      "submitted_builds": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/find-build/ca2/attempts/487453-0GVzRF6k/predictions/build.json",
+      "model_order_from": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/find-build/ca2/attempts/487453-0GVzRF6k/poses.json",
+      "evaluated_regions": [
+        {
+          "blob": 0,
+          "picked": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)CP(=O)(O)O)C(O)C1O",
+          "submitted": true,
+          "rank": 1,
+          "poses": [
+            {
+              "model_rank": 1,
+              "sample_index": 17,
+              "sdf_index": 17,
+              "self_ranking": 2.1804626882076263,
+              "external_rmsd_A": 2.6406260807594655,
+              "improvement_over_deposited_A": -0.7253605386546116,
+              "observed_deposited_rmsd_from_evaluate_A": 2.019188067683455,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 2,
+              "sample_index": 37,
+              "sdf_index": 37,
+              "self_ranking": 2.1726095229387283,
+              "external_rmsd_A": 2.4524162232904225,
+              "improvement_over_deposited_A": -0.5371506811855686,
+              "observed_deposited_rmsd_from_evaluate_A": 1.9529690972856992,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "S",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 3,
+              "sample_index": 11,
+              "sdf_index": 11,
+              "self_ranking": 2.1689288318157196,
+              "external_rmsd_A": 2.2965133370871937,
+              "improvement_over_deposited_A": -0.38124779498233985,
+              "observed_deposited_rmsd_from_evaluate_A": 1.7740088632472806,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 4,
+              "sample_index": 29,
+              "sdf_index": 29,
+              "self_ranking": 2.1664964258670807,
+              "external_rmsd_A": 2.4296987791533655,
+              "improvement_over_deposited_A": -0.5144332370485116,
+              "observed_deposited_rmsd_from_evaluate_A": 1.8333679532902722,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "S",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 5,
+              "sample_index": 26,
+              "sdf_index": 26,
+              "self_ranking": 2.1567543148994446,
+              "external_rmsd_A": 2.201077448037226,
+              "improvement_over_deposited_A": -0.28581190593237227,
+              "observed_deposited_rmsd_from_evaluate_A": 1.7675156352707988,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            }
+          ],
+          "status": "compared",
+          "pose_source": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/find-build/ca2/attempts/487453-0GVzRF6k/predictions/build/0/poses.sdf",
+          "pose_source_sha256": "c4c9be6f5fa7ee6028f815daede9554ecbeb22b4a8762cebcba87b299b93a329",
+          "confidence_source": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/find-build/ca2/attempts/487453-0GVzRF6k/predictions/build/0/ranking.json",
+          "best_in_top5_model_rank": 5
+        }
+      ]
+    },
+    "find-build_gt": {
+      "official_summary": "Findings/cases/7bsp/results/find-build/gt.json",
+      "official_summary_sha256": "4648b41b6863048425b19873296d4fb38db010e0a4f70860ad92d1abe7975ece",
+      "submitted_builds": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/find-build/gt/attempts/487453-L4ZBJClf/predictions/build.json",
+      "model_order_from": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/find-build/gt/attempts/487453-L4ZBJClf/poses.json",
+      "evaluated_regions": [
+        {
+          "blob": 0,
+          "picked": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)CP(=O)(O)O)C(O)C1O",
+          "submitted": true,
+          "rank": 1,
+          "poses": [
+            {
+              "model_rank": 1,
+              "sample_index": 14,
+              "sdf_index": 14,
+              "self_ranking": 2.2590669989585876,
+              "external_rmsd_A": 2.1366722456102836,
+              "improvement_over_deposited_A": -0.22140670350542968,
+              "observed_deposited_rmsd_from_evaluate_A": 1.6206914297239206,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "S",
+                "PB": "S",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 2,
+              "sample_index": 2,
+              "sdf_index": 2,
+              "self_ranking": 2.241742044687271,
+              "external_rmsd_A": 2.329900948884502,
+              "improvement_over_deposited_A": -0.41463540677964805,
+              "observed_deposited_rmsd_from_evaluate_A": 1.5624718346723638,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 3,
+              "sample_index": 13,
+              "sdf_index": 13,
+              "self_ranking": 2.2396014034748077,
+              "external_rmsd_A": 2.128775456271941,
+              "improvement_over_deposited_A": -0.2135099141670873,
+              "observed_deposited_rmsd_from_evaluate_A": 1.6876686709331592,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "S",
+                "PB": "S",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 4,
+              "sample_index": 42,
+              "sdf_index": 42,
+              "self_ranking": 2.238496854901314,
+              "external_rmsd_A": 2.185365355001015,
+              "improvement_over_deposited_A": -0.2700998128961609,
+              "observed_deposited_rmsd_from_evaluate_A": 1.8090101893414596,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 5,
+              "sample_index": 29,
+              "sdf_index": 29,
+              "self_ranking": 2.2297188192605972,
+              "external_rmsd_A": 2.3617304540144604,
+              "improvement_over_deposited_A": -0.44646491190960647,
+              "observed_deposited_rmsd_from_evaluate_A": 1.6137830441079115,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "S",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            }
+          ],
+          "status": "compared",
+          "pose_source": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/find-build/gt/attempts/487453-L4ZBJClf/predictions/build/0/poses.sdf",
+          "pose_source_sha256": "88d41f866da473d108994683e22518b5fdcdb7552a7024fcc511608ac3d5d09a",
+          "confidence_source": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/find-build/gt/attempts/487453-L4ZBJClf/predictions/build/0/ranking.json",
+          "best_in_top5_model_rank": 3
+        }
+      ]
+    },
+    "build-only_ca2": {
+      "official_summary": "Findings/cases/7bsp/results/build-only/ca2.json",
+      "official_summary_sha256": "57c507b9a8de08c9eae7ebf8769e9c9c4df6f236c056612f05a31bfe3dd8ce27",
+      "submitted_builds": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/build-only/ca2/attempts/487453-TfDngkVn/predictions/build.json",
+      "model_order_from": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/build-only/ca2/attempts/487453-TfDngkVn/poses.json",
+      "evaluated_regions": [
+        {
+          "blob": 0,
+          "picked": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)CP(=O)(O)O)C(O)C1O",
+          "submitted": true,
+          "rank": null,
+          "poses": [
+            {
+              "model_rank": 1,
+              "sample_index": 11,
+              "sdf_index": 11,
+              "self_ranking": 2.2280353158712387,
+              "external_rmsd_A": 2.1169067144638025,
+              "improvement_over_deposited_A": -0.20164117235894863,
+              "observed_deposited_rmsd_from_evaluate_A": 1.76418286007562,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 2,
+              "sample_index": 3,
+              "sdf_index": 3,
+              "self_ranking": 2.2164296656847,
+              "external_rmsd_A": 1.8873494757326699,
+              "improvement_over_deposited_A": 0.027916066372184023,
+              "observed_deposited_rmsd_from_evaluate_A": 1.8378932080391184,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 3,
+              "sample_index": 17,
+              "sdf_index": 17,
+              "self_ranking": 2.210782676935196,
+              "external_rmsd_A": 2.9362246520692787,
+              "improvement_over_deposited_A": -1.0209591099644248,
+              "observed_deposited_rmsd_from_evaluate_A": 2.3229772320998996,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 4,
+              "sample_index": 34,
+              "sdf_index": 34,
+              "self_ranking": 2.2068172991275787,
+              "external_rmsd_A": 2.27449054430416,
+              "improvement_over_deposited_A": -0.3592250021993062,
+              "observed_deposited_rmsd_from_evaluate_A": 2.03258353223383,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "S",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 5,
+              "sample_index": 0,
+              "sdf_index": 0,
+              "self_ranking": 2.204586908221245,
+              "external_rmsd_A": 1.8723788494336429,
+              "improvement_over_deposited_A": 0.042886692671211035,
+              "observed_deposited_rmsd_from_evaluate_A": 1.6332637583380691,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            }
+          ],
+          "status": "compared",
+          "pose_source": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/build-only/ca2/attempts/487453-TfDngkVn/predictions/build/0/poses.sdf",
+          "pose_source_sha256": "9f432c46d23a7e0a1b54b1caea74f46ccb23e422a20e7cd4b59186468728ba15",
+          "confidence_source": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/build-only/ca2/attempts/487453-TfDngkVn/predictions/build/0/ranking.json",
+          "best_in_top5_model_rank": 5
+        }
+      ]
+    },
+    "build-only_gt": {
+      "official_summary": "Findings/cases/7bsp/results/build-only/gt.json",
+      "official_summary_sha256": "a91f2413fbbe47ce5750bdd07e374bc9b4e133b2bc73956af0d4df179ebbb390",
+      "submitted_builds": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/build-only/gt/attempts/487453-CMvlj73u/predictions/build.json",
+      "model_order_from": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/build-only/gt/attempts/487453-CMvlj73u/poses.json",
+      "evaluated_regions": [
+        {
+          "blob": 0,
+          "picked": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)CP(=O)(O)O)C(O)C1O",
+          "submitted": true,
+          "rank": null,
+          "poses": [
+            {
+              "model_rank": 1,
+              "sample_index": 47,
+              "sdf_index": 47,
+              "self_ranking": 2.2789228558540344,
+              "external_rmsd_A": 1.2832336176313939,
+              "improvement_over_deposited_A": 0.63203192447346,
+              "observed_deposited_rmsd_from_evaluate_A": 1.809783423230783,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 2,
+              "sample_index": 41,
+              "sdf_index": 41,
+              "self_ranking": 2.2758489847183228,
+              "external_rmsd_A": 1.409045397629419,
+              "improvement_over_deposited_A": 0.5062201444754348,
+              "observed_deposited_rmsd_from_evaluate_A": 1.5419038767525732,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "S",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 3,
+              "sample_index": 37,
+              "sdf_index": 37,
+              "self_ranking": 2.2730655670166016,
+              "external_rmsd_A": 1.3388568229120177,
+              "improvement_over_deposited_A": 0.5764087191928362,
+              "observed_deposited_rmsd_from_evaluate_A": 1.766664688760415,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "S",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 4,
+              "sample_index": 16,
+              "sdf_index": 16,
+              "self_ranking": 2.268937975168228,
+              "external_rmsd_A": 1.2893588012601829,
+              "improvement_over_deposited_A": 0.625906740844671,
+              "observed_deposited_rmsd_from_evaluate_A": 1.7086537372477615,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "R",
+                "PB": "S",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            },
+            {
+              "model_rank": 5,
+              "sample_index": 25,
+              "sdf_index": 25,
+              "self_ranking": 2.2629899084568024,
+              "external_rmsd_A": 1.2913186692230039,
+              "improvement_over_deposited_A": 0.62394687288185,
+              "observed_deposited_rmsd_from_evaluate_A": 1.6697848121680188,
+              "stereo_from_model_3d": {
+                "C1'": "R",
+                "C4'": "R",
+                "PA": "S",
+                "PB": "R",
+                "C3'": "S",
+                "C2'": "R"
+              }
+            }
+          ],
+          "status": "compared",
+          "pose_source": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/build-only/gt/attempts/487453-CMvlj73u/predictions/build/0/poses.sdf",
+          "pose_source_sha256": "2a25b913471456e66c6c73e578ff9391dbd46dd47060b7dbad71928b60014db6",
+          "confidence_source": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7bsp/build-only/gt/attempts/487453-CMvlj73u/predictions/build/0/ranking.json",
+          "best_in_top5_model_rank": 1
+        }
+      ]
+    }
+  }
+}

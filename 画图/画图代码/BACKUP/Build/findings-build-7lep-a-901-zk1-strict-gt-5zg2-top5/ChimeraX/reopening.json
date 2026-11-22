@@ -1,0 +1,63 @@
+{
+  "native_app": "UCSF ChimeraX 1.10.1",
+  "method": "逐个关闭当前会话、重开 CXS，恢复相同窗口后重新导出 PNG；按原图尺寸比较 RGB。",
+  "initial_scene_receipt": "../../findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/ChimeraX/initial-session.json",
+  "panels": [
+    {
+      "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.cxs",
+      "sha256": "4e639d11bc6149fcc1c96414debb06b56549ea39a337a913aa5bfc5dfc3437aa",
+      "restored_model_count": 4,
+      "png": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.png",
+      "png_sha256": "b6dea72c4246968dcee245705389618db65de4e5f5b7b3b45977a3b0f1781c53",
+      "size_px": [
+        1080,
+        1275
+      ],
+      "reexport_sha256": "ed543cfa13ccfecd87d7e57b1856a68ddc101064f94f9ff057de9f03ed1d9773",
+      "mean_abs_RGB": 0.006665456305979181,
+      "different_by_over_3_in_any_channel": 0.00031808278867102396
+    },
+    {
+      "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.cxs",
+      "sha256": "b07a8b1b827c46f8da661b947071e2b723e49082055862178a846b4d88872e44",
+      "restored_model_count": 4,
+      "png": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.png",
+      "png_sha256": "1ba3a8db30c450d7570d9b2b40775ba79eb6616135b12eb1fc3c52777bc9a6ff",
+      "size_px": [
+        1260,
+        750
+      ],
+      "reexport_sha256": "f5d09a9402a7c6205947a31a762260519e224979226cff1bf3033468b29da1bb",
+      "mean_abs_RGB": 0.1216716049382716,
+      "different_by_over_3_in_any_channel": 0.005197883597883598
+    },
+    {
+      "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-strict-gt-5zg2-top5/lower.cxs",
+      "sha256": "93958d9d71109d95bdbc8c2d91b8c58b667fa839dd6a59b3f15b10465ed3c108",
+      "restored_model_count": 5,
+      "png": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-strict-gt-5zg2-top5/lower.png",
+      "png_sha256": "e02185fe0258311f841b6f900e5a42b457014b6cae3a6e5328d1c2ede5cc85da",
+      "size_px": [
+        1260,
+        750
+      ],
+      "reexport_sha256": "52bb7867f7093324105a88a12f628c653fad758be2292c3389f695c234b316ac",
+      "mean_abs_RGB": 0.12545608465608465,
+      "different_by_over_3_in_any_channel": 0.004813756613756614
+    },
+    {
+      "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.cxs",
+      "sha256": "ce6f605f58abeafb18c6bc9a06de8ea21d3306f796eb6cdc41e0a60461ecab88",
+      "restored_model_count": 4,
+      "png": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.png",
+      "png_sha256": "35de6a72abe71a10a1a8e0bc93e4cefee5ac7e33accb96a942153640795c0e97",
+      "size_px": [
+        1080,
+        1275
+      ],
+      "reexport_sha256": "de349d38d7894d75d1c4a23a805df7bb9b462fc73bac0283361694c86ab525eb",
+      "mean_abs_RGB": 0.0010583393851367707,
+      "different_by_over_3_in_any_channel": 3.9941902687000726e-05
+    }
+  ]
+}

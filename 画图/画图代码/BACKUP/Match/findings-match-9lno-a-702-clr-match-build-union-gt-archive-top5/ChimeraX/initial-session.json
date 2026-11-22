@@ -1,0 +1,28 @@
+{
+  "cxs": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Match/9lno/initial.cxs",
+  "sha256": "0a049df4d6d32841fe8b44210237bf8315e75a3feb52c8159c9629af937fbd96",
+  "restored_model_count": 18,
+  "models": [
+    "Full input receptor GT",
+    "missing structure",
+    "Experimental map full grid",
+    "surface",
+    "Simulated density of this receptor full grid",
+    "surface",
+    "Full early deposited model",
+    "missing structure",
+    "labels",
+    "Full revised deposited model",
+    "missing structure",
+    "labels",
+    "Early ligand center A-702",
+    "Build rank 1 sample 2 A-702",
+    "Build rank 2 sample 38 A-702",
+    "Build rank 3 sample 22 A-702",
+    "Build rank 4 sample 25 A-702",
+    "Build rank 5 sample 28 A-702"
+  ],
+  "server_original": "/home/penghongen/manuscript_full_history/LigandSeek/runs/sync-20261122T045647Z-c658aa19/project/画图/Chimera/BACKUP/历史配体简图/9lno/initial.cxs",
+  "server_sha256": "0a049df4d6d32841fe8b44210237bf8315e75a3feb52c8159c9629af937fbd96",
+  "source_verification": "在服务器全面库的历史快照上运行 sha256sum；将输出与实际重开后的本地会话逐字节摘要对照。"
+}

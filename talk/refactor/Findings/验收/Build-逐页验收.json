@@ -1,0 +1,1705 @@
+{
+  "deck_sha256": "25db79629ac79cddb4ae78a8c01d77af3ca9a7edcf20f42de866d82034499773",
+  "pages": [
+    {
+      "page": 1,
+      "id": "findings-build-8wjx-r-601-adp-strict-ca2-archive-top1",
+      "page_sha256": "dc7e8e6c436280889eb956cf3d1604929a5df1c5321cdd0b4b1bbf4921bc7434",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-strict-ca2-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "63823ddebda64d5375f64bc105169c3fc2cd0a573f2d169f7ca463ec727af952"
+    },
+    {
+      "page": 2,
+      "id": "findings-build-8wjx-r-601-adp-strict-gt-archive-top1",
+      "page_sha256": "48fdba0cb077213bc91f8ec4d7504e36025578b088027681cae76bba310b4e12",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-strict-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "59cf163925c904d8410039b5dce3666649afdb48696eabf5eab972e06fc23937"
+    },
+    {
+      "page": 3,
+      "id": "findings-build-8wjx-r-601-adp-strict-ca2-archive-top5",
+      "page_sha256": "093cbcf8fc9fdc33e1b0ce433c90578270cfb9c5bf511f05f283013428db915e",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-strict-ca2-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "9b93cd8e603a60943aec49ea97defc23b4c73678a94c7d1fcfdf73d32537a3a3"
+    },
+    {
+      "page": 4,
+      "id": "findings-build-8wjx-r-601-adp-strict-gt-archive-top5",
+      "page_sha256": "a20369f25236cca01e98f5b2f1bdc89d85967967f21946df931aeefb734acf2a",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-strict-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "cf54d019992b9900434bfe2ef4f535abf4adf22588cbde3b12bbc5a3f427571b"
+    },
+    {
+      "page": 5,
+      "id": "findings-build-8wjx-r-601-adp-find-build-ca2-archive-top1",
+      "page_sha256": "7d6fa2433759907c4e17c844aa717d168de8a1f7a89ca08bfca4fe120d2c0de4",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-find-build-ca2-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "fd28698481fea39a6523bf68eeb0ffedbcceff7d448f55ca4a509bbd578a1582"
+    },
+    {
+      "page": 6,
+      "id": "findings-build-8wjx-r-601-adp-find-build-gt-archive-top1",
+      "page_sha256": "bdd2fd8f283f54c09f5cf62d79377786c1b0b636bd3f9c02761c6cc9f0694715",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-find-build-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "843547cb9e4444a49feaef97e5b6c10f7cc345192df2a839d30ec8464f5358f6"
+    },
+    {
+      "page": 7,
+      "id": "findings-build-8wjx-r-601-adp-find-build-ca2-archive-top5",
+      "page_sha256": "e65bd9945443c45eda009956b79a79febb1008b129d194a032d4d345bcd66d28",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-find-build-ca2-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "96856cc68498d286375ca1ed12f7fd0961d9be57d48e645030d2db02ae3dff59"
+    },
+    {
+      "page": 8,
+      "id": "findings-build-8wjx-r-601-adp-find-build-gt-archive-top5",
+      "page_sha256": "8ed279562abce1b36b388b6a2db218c499659ab2fd2b143876225ae312683a7a",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-find-build-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "6e476198a5b46d4917b071396b4e7feb7b204d4bd98670094a521df597013747"
+    },
+    {
+      "page": 9,
+      "id": "findings-build-8wjx-r-601-adp-build-only-ca2-archive-top1",
+      "page_sha256": "c951e19584a82b82167376b6f30c5b231290a34e6d826bfbf42154846d37a020",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-build-only-ca2-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "bc092b01752cdfe51d50e112394855140b23036a8777d7b3d0e72bdb729ab439"
+    },
+    {
+      "page": 10,
+      "id": "findings-build-8wjx-r-601-adp-build-only-gt-archive-top1",
+      "page_sha256": "47fcc8800759c9056492c46fa8c137bbc5696abf8dfb319fe8024d38187ce11f",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-build-only-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "3c0668f2d480b295d177a8caae6f6945cee1dfc806174cf6d0e0b146b7035118"
+    },
+    {
+      "page": 11,
+      "id": "findings-build-8wjx-r-601-adp-build-only-ca2-archive-top5",
+      "page_sha256": "e48a1e85b61e12a5b14d8384c6fa3a2e62f00b43d784b0336f9002f10ca71865",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-build-only-ca2-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "e6d3dc5051d8e2a544041a95c93334e22ccdf13ab6c9a6b629b9033df07a3afb"
+    },
+    {
+      "page": 12,
+      "id": "findings-build-8wjx-r-601-adp-build-only-gt-archive-top5",
+      "page_sha256": "dd5ef033f9247961b4349849cb164148be0d50b6ab58efbab53315e7ed93b7e9",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/findings-build-8wjx-r-601-adp-build-only-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/r-601-adp-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8wjx/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "9893874531f9ecb8bcffd23342e5efac9c838a5aa2c68c660ba8e37fc98e8e59"
+    },
+    {
+      "page": 13,
+      "id": "findings-build-9u9v-r-401-b40-find-build-ca2-archive-top1",
+      "page_sha256": "edb5ae47a1dc5f74f570f56c69e157b8d88c2d45c9b16c124346e97395fca8f5",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/findings-build-9u9v-r-401-b40-find-build-ca2-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "9212ff26c24ecbcf8b80304d356f976740c325a0ef98dcfc06a3ed14479371a4"
+    },
+    {
+      "page": 14,
+      "id": "findings-build-9u9v-r-401-b40-strict-ca2-archive-top1",
+      "page_sha256": "44ab0f860151eddd77e6238b7e0d1e18535b0f667519ac126a9ac59a2de7aa85",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/findings-build-9u9v-r-401-b40-strict-ca2-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "f1b50731ac84a3ea64a3057d274004239b3b6ea25ff6a17053ca079b7b845b58"
+    },
+    {
+      "page": 15,
+      "id": "findings-build-9u9v-r-401-b40-find-build-gt-archive-top1",
+      "page_sha256": "a443163dc4d602b25c38a3deed77f5b655d9e529323ccdfe8ca8338ae8c32d3b",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/findings-build-9u9v-r-401-b40-find-build-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "65b5439cf605e918b6b797d8c1f23cd102d64a4692b5ebaa6086ca59a9fa82ba"
+    },
+    {
+      "page": 16,
+      "id": "findings-build-9u9v-r-401-b40-strict-gt-archive-top1",
+      "page_sha256": "d729d84c0d7cb2789d0765686098762a0d2633d3fee37b79cf2db9feee6ad0aa",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/findings-build-9u9v-r-401-b40-strict-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "65b5439cf605e918b6b797d8c1f23cd102d64a4692b5ebaa6086ca59a9fa82ba"
+    },
+    {
+      "page": 17,
+      "id": "findings-build-9u9v-r-401-b40-find-build-ca2-archive-top5",
+      "page_sha256": "685afbaf5ae78464bc43c7af3966a0325cbc61591b9c514a3e7e320bfda60a49",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/findings-build-9u9v-r-401-b40-find-build-ca2-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "68107a10bece433fa4bcf9d7cc7f6f96a7bc6954127715d7060b38673cb61176"
+    },
+    {
+      "page": 18,
+      "id": "findings-build-9u9v-r-401-b40-strict-ca2-archive-top5",
+      "page_sha256": "8751fdc59372a000625d39582a515fd8e50f1399fee6a81538f7f0147a04bdd0",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/findings-build-9u9v-r-401-b40-strict-ca2-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "68107a10bece433fa4bcf9d7cc7f6f96a7bc6954127715d7060b38673cb61176"
+    },
+    {
+      "page": 19,
+      "id": "findings-build-9u9v-r-401-b40-find-build-gt-archive-top5",
+      "page_sha256": "330f1d2ed3d9092dce7513ce0b38c069f8645efc57f2db139e8026c158de9254",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/findings-build-9u9v-r-401-b40-find-build-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "250adeb905b91ea945cf1ab5fbe4ff9c9bc36d96ca535b24bf9f3776bf12005c"
+    },
+    {
+      "page": 20,
+      "id": "findings-build-9u9v-r-401-b40-strict-gt-archive-top5",
+      "page_sha256": "70c2f6b00f5fdfb0b7b5dc41230f6e211f5be89424333365fb9aff9adccf208c",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/findings-build-9u9v-r-401-b40-strict-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "250adeb905b91ea945cf1ab5fbe4ff9c9bc36d96ca535b24bf9f3776bf12005c"
+    },
+    {
+      "page": 21,
+      "id": "findings-build-9u9v-r-401-b40-build-only-ca2-archive-top1",
+      "page_sha256": "f16f8986340a7c8117c628b3944eedb6cc109495558919c210e34501559cf8f3",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/findings-build-9u9v-r-401-b40-build-only-ca2-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "dca6714fcb6b8ec54675044adfdc12a61809c62224a0d1b36f3fbf5d2080b6cc"
+    },
+    {
+      "page": 22,
+      "id": "findings-build-9u9v-r-401-b40-build-only-gt-archive-top1",
+      "page_sha256": "e6df1987a1820d388b0f1a18a1261e0b8c0fa9fa06f8bfa64e4ad7949a6dc4fa",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/findings-build-9u9v-r-401-b40-build-only-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "6d18c79aa32c789bf288ba005b12043e660e0d6405afffeb7119934941ee0270"
+    },
+    {
+      "page": 23,
+      "id": "findings-build-9u9v-r-401-b40-build-only-ca2-archive-top5",
+      "page_sha256": "e512c10699cf7da6ac0359734bf097687c6afe1806eb4bff5d064a3ec6001eca",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/findings-build-9u9v-r-401-b40-build-only-ca2-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "50c1a6c01b88ff994c5a8def4a3c2f0ba516b2cfa85343a03aabd6d60f671a9b"
+    },
+    {
+      "page": 24,
+      "id": "findings-build-9u9v-r-401-b40-build-only-gt-archive-top5",
+      "page_sha256": "839dbecf6f0143cc230f8feb46f5029385f0e504a7a9f37737e735bbd664f8ec",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/findings-build-9u9v-r-401-b40-build-only-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/r-401-b40-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9u9v/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "e2c2ca5357b2976c5ecb1ff04047ec3df39d679f39a17a43f8556787be481bac"
+    },
+    {
+      "page": 25,
+      "id": "findings-build-9lk8-a-701-abu-strict-gt-archive-top1",
+      "page_sha256": "5685efdf36c3e9b6fa343d9dae536b279592180bd7f04ed32ee09de320a3e971",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/findings-build-9lk8-a-701-abu-strict-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "0c848b22dc70bda704a7885d66ea8b3a7e39d90083613273682fd54233d388ab"
+    },
+    {
+      "page": 26,
+      "id": "findings-build-9lk8-a-701-abu-find-build-ca2-archive-top5",
+      "page_sha256": "28a667630a1bc213b743afcf3925d94d06372dd30c82071d351893e73db204bb",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/findings-build-9lk8-a-701-abu-find-build-ca2-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "4c1895b7e4604bfcbacadd058809c483fe9180a98d93e76a3a857eb4a565bcd9"
+    },
+    {
+      "page": 27,
+      "id": "findings-build-9lk8-a-701-abu-strict-ca2-archive-top5",
+      "page_sha256": "9a53ae7ecf45670fc0b7bb04f8b29cdc9c2f7b859e9c81fa242a9a8774d027be",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/findings-build-9lk8-a-701-abu-strict-ca2-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "263ea26a6fbbe1abe919492139a05a684781ca1ef7ff96dd8b8c030fde62942f"
+    },
+    {
+      "page": 28,
+      "id": "findings-build-9lk8-a-701-abu-strict-gt-archive-top5",
+      "page_sha256": "bb3a2ae93bbd072a3eedb892cab407d1b8f1bfbca8a110abd7f430cee7e56bd8",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/findings-build-9lk8-a-701-abu-strict-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "409e25a5f44d42e54f7692498f7f01449fd28afd9a1404ad866e8787870e665f"
+    },
+    {
+      "page": 29,
+      "id": "findings-build-9lk8-a-701-abu-build-only-gt-archive-top1",
+      "page_sha256": "e1b5495634eb3ae442d3c831b01cf647764a329ee79298f50401773598e6f695",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/findings-build-9lk8-a-701-abu-build-only-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "50efb9af0282bd650875dbc9d1201ef00328faba48e9bb6e7f7f0b4b1ff8ffd8"
+    },
+    {
+      "page": 30,
+      "id": "findings-build-9lk8-a-701-abu-build-only-gt-archive-top5",
+      "page_sha256": "5aca0fab8ce94b8a2854f84aaf8da08b47dbb804470a1681c2c2ae217be1a473",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/findings-build-9lk8-a-701-abu-build-only-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/a-701-abu-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9lk8/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "5d4300bc57d8ef0e3a63ea35c5cab9137efc5ed09deba7deedc0a0d489ddc61b"
+    },
+    {
+      "page": 31,
+      "id": "findings-build-9oty-b-502-a1ceh-strict-gt-v3-0-top1-top5",
+      "page_sha256": "31a9c309dd3a559712b636cead84e41cf08c3826c5a76bef3fec46864be34bc3",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/findings-build-9oty-b-502-a1ceh-strict-gt-v3-0-top1-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "80f43ce6c107530983d8605b758cd0fd770ddba864ab800fc5c2623a7e502df7"
+    },
+    {
+      "page": 32,
+      "id": "findings-build-9oty-b-502-a1ceh-strict-gt-archive-top1",
+      "page_sha256": "11673f9a68ec9b83dc6901ad4ceb099df83669b13643ec6165a042f2871a2627",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/findings-build-9oty-b-502-a1ceh-strict-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "885ce3b7888c3c2a2a8836070b581f632b17a885f7a1cfac65b2d72ab5130f28"
+    },
+    {
+      "page": 33,
+      "id": "findings-build-9oty-b-502-a1ceh-strict-gt-archive-top5",
+      "page_sha256": "911ee4979e90f52c69a83612cc5bcfbc6bcad5d71a24c92eeab9c7503dd131fc",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/findings-build-9oty-b-502-a1ceh-strict-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "a9a3a3b123dcceea82592e5c0e26cb45166d5c161d3f016c11201f588d499c5f"
+    },
+    {
+      "page": 34,
+      "id": "findings-build-9oty-b-502-a1ceh-find-build-gt-v3-0-top1-top5",
+      "page_sha256": "489acf739cc25a462a9ac73ae771d8b1fd61c404dce0b0e2191a501d1c125623",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/findings-build-9oty-b-502-a1ceh-find-build-gt-v3-0-top1-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "8a15ad137c95393702ae92ef4360fe5a12f5a7e5b15ed3aaecd6891d1200112a"
+    },
+    {
+      "page": 35,
+      "id": "findings-build-9oty-b-502-a1ceh-find-build-gt-archive-top1",
+      "page_sha256": "5a8fa6352900a8fd934dacd0f43cfcfa42f5d61cfb28880ac82b2d693625cfc5",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/findings-build-9oty-b-502-a1ceh-find-build-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "e0a4860fe476d97d3f78d5536b7b752fbe1ac7eb587085adb9f634bd92786e38"
+    },
+    {
+      "page": 36,
+      "id": "findings-build-9oty-b-502-a1ceh-find-build-gt-archive-top5",
+      "page_sha256": "f71b6e60a8f15e13caf1c14f8a18ac5e3ef3d91cdd77fdaedce5352768a0566e",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/findings-build-9oty-b-502-a1ceh-find-build-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "15f0952329d353211d7cceb3b8886b3b9c73a5995464490c30583aeaa92b3931"
+    },
+    {
+      "page": 37,
+      "id": "findings-build-9oty-b-502-a1ceh-build-only-ca2-v3-0-top1",
+      "page_sha256": "e07ef6b82eec3f4b67e78a69aa6fef459f09424c00480743b31a916bc217128b",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/findings-build-9oty-b-502-a1ceh-build-only-ca2-v3-0-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "87f891e1971d64adfafe5d233845de1d52b11c584d726e026a47318bba8a8459"
+    },
+    {
+      "page": 38,
+      "id": "findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top1",
+      "page_sha256": "c795a937c88a3a5682111322fadcb49e8b488af46ef57b46aab6b612c506524a",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "7b6dbfa200ec5ecb197c322df633f4ead73dfb77a201aabf2b287302493ad5a6"
+    },
+    {
+      "page": 39,
+      "id": "findings-build-9oty-b-502-a1ceh-build-only-gt-v3-0-top1",
+      "page_sha256": "0dd350ece1157ef26c94fab97556271b7bd356823889e3026a340699af3f0cde",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/findings-build-9oty-b-502-a1ceh-build-only-gt-v3-0-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "b6f579cb7a54af3b0bc9efc6a179ca6c4bbee8e365396212eafb8392ec371415"
+    },
+    {
+      "page": 40,
+      "id": "findings-build-9oty-b-502-a1ceh-build-only-gt-archive-top1",
+      "page_sha256": "1d874199e31434778516525d9ee18b462617a7fece80f6510ca1ea368dc64a65",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/findings-build-9oty-b-502-a1ceh-build-only-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "338e6fe9e4154e06cf50724186e854b026eb72d1746fe795407332f118b550b8"
+    },
+    {
+      "page": 41,
+      "id": "findings-build-9oty-b-502-a1ceh-build-only-ca2-v3-0-top5",
+      "page_sha256": "b1f9b519ed1d335591218bfa272f396d01460924e19febb004d62334764e8a0c",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/findings-build-9oty-b-502-a1ceh-build-only-ca2-v3-0-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "20c76eac387559c36831adf0cc98539afab24f048a7e39415aeee18aa03c3065"
+    },
+    {
+      "page": 42,
+      "id": "findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top5",
+      "page_sha256": "e2888d51e2753acfc83cf2631dd01cb3ddc9f53b4650d2bb7305c927cac1d779",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/findings-build-9oty-b-502-a1ceh-build-only-ca2-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "4f6e1cca05d406ff9908490955e7092d63187c8e3f9955a6c8d05a9b13b3ebe8"
+    },
+    {
+      "page": 43,
+      "id": "findings-build-9oty-b-502-a1ceh-build-only-gt-v3-0-top5",
+      "page_sha256": "84bca1ae9564af451b2ed6a07bc29902450ad8e9f2c4be795399f27b5659d6ee",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/findings-build-9oty-b-502-a1ceh-build-only-gt-v3-0-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-v3-0/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "83284b16c5f64ea6f235dc2e83944d31ba2ad42f6f8d4234f35fcb894bacf81f"
+    },
+    {
+      "page": 44,
+      "id": "findings-build-9oty-b-502-a1ceh-build-only-gt-archive-top5",
+      "page_sha256": "5a418bd61f1b6eee07e2ad5241754ab5920a166ae97954bccf08a0e84eb46760",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/findings-build-9oty-b-502-a1ceh-build-only-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/b-502-a1ceh-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oty/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "eaf10f97b05000159180be85ebd64f995017cff51495adbecd47b640e73a8879"
+    },
+    {
+      "page": 45,
+      "id": "findings-build-9ouk-d-1-a1cek-find-build-gt-archive-top1",
+      "page_sha256": "2b79592ca20e075a444c427278d5f74aed2fa86e279b576c4b9c4fc303cd0cf1",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/findings-build-9ouk-d-1-a1cek-find-build-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "702e51aff0de035b974bab3af7e5c22c145bc493db4cadf66281ed28ee9f420d"
+    },
+    {
+      "page": 46,
+      "id": "findings-build-9ouk-d-1-a1cek-strict-gt-archive-top1",
+      "page_sha256": "61f1e9496c75dfc65ce2dab8e24af8cd1e2ce409688984f99839099063e8077a",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/findings-build-9ouk-d-1-a1cek-strict-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "702e51aff0de035b974bab3af7e5c22c145bc493db4cadf66281ed28ee9f420d"
+    },
+    {
+      "page": 47,
+      "id": "findings-build-9ouk-d-1-a1cek-find-build-gt-archive-top5",
+      "page_sha256": "c04b8aea306356f4b26d2128583ad16ebf60c9d377d40a152080e8a5dc3e02e0",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/findings-build-9ouk-d-1-a1cek-find-build-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "68323864fac22b0a912e26dc649bcd77227fc11c3eb69613699c790b4bba3c35"
+    },
+    {
+      "page": 48,
+      "id": "findings-build-9ouk-d-1-a1cek-strict-gt-archive-top5",
+      "page_sha256": "2ca41f4dd626cee908615594b4801892f23e631461635749724358b9d4daa0e6",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/findings-build-9ouk-d-1-a1cek-strict-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "68323864fac22b0a912e26dc649bcd77227fc11c3eb69613699c790b4bba3c35"
+    },
+    {
+      "page": 49,
+      "id": "findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1",
+      "page_sha256": "6da7c890a24c205dd3d17645ca44b276cee9a7b00c786168ceeca3a9a128c763",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "1634493321e5c45193f2e78c562ee2784d5d347f22a93eebec4457f14ffde80a"
+    },
+    {
+      "page": 50,
+      "id": "findings-build-9ouk-d-1-a1cek-build-only-gt-archive-top1",
+      "page_sha256": "380dd2e33920377830e780242c092c1bffc80e0791eda074e98b97ef5d0e5fb1",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/findings-build-9ouk-d-1-a1cek-build-only-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "206db1e294b034272fb3e122da92c385f7cdba07fbd3ef6ae219533da83d230b"
+    },
+    {
+      "page": 51,
+      "id": "findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top5",
+      "page_sha256": "3e9ebea59d660b089eb8923c627e12bf051d518f3400d3186abb1674dab99e48",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/findings-build-9ouk-d-1-a1cek-build-only-ca2-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "b6134bff89cc425906f62f1de6977be38021a6cc9ab567c6e9c63d611f04ddcc"
+    },
+    {
+      "page": 52,
+      "id": "findings-build-9ouk-d-1-a1cek-build-only-gt-archive-top5",
+      "page_sha256": "0e7a56d93207ddbd9401be469eac78205ba77c5692da3114aeb7949a97f403d7",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/findings-build-9ouk-d-1-a1cek-build-only-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/d-1-a1cek-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9ouk/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "f29cc9f28eee4033bac4ad8be40a1a5d177abcd7421051223c8e4a1c50d5a621"
+    },
+    {
+      "page": 53,
+      "id": "findings-build-9oul-c-503-a1cek-find-build-gt-archive-top5",
+      "page_sha256": "3df046db2fe5f7b917d3c914809bc98d79f3c67e879440fd5f973b3b83748eed",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/findings-build-9oul-c-503-a1cek-find-build-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oul/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "f50ebdf426e2f076f18061ce77e42aa0d31ea3110b818c2689561119b01f30e9"
+    },
+    {
+      "page": 54,
+      "id": "findings-build-9oul-c-503-a1cek-build-only-gt-archive-top1",
+      "page_sha256": "138234e3b9c382b46484c07ef1171ba0d5d6e7f725b64b10fc137d05126f6137",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/findings-build-9oul-c-503-a1cek-build-only-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oul/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "41d6d4b32080f8e67621dd062aa6d7875f5f3f36bf658c61ee0a9bc4c7095ba0"
+    },
+    {
+      "page": 55,
+      "id": "findings-build-9oul-c-503-a1cek-build-only-gt-archive-top5",
+      "page_sha256": "a8e53aa36a5d812f3dcc09dcaea22644c11f9a3ac8b1265b4ff4cf6f7c690f71",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/findings-build-9oul-c-503-a1cek-build-only-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/9oul/c-503-a1cek-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/9oul/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "4f03954ddf175532796a307fcfa72cc94ab2b470f6d3634189c8010af86f3306"
+    },
+    {
+      "page": 56,
+      "id": "findings-build-6ui9-a-1201-aco-find-build-ca2-archive-top1",
+      "page_sha256": "af0e9678efc34c97a8efaef884031a1bfae7b01a1120c8e8c8a06e416d45e93d",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/findings-build-6ui9-a-1201-aco-find-build-ca2-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "f1aef03884d5a8ddb29b81d3ca9181aa2f72de0b8435925c6931faa17b25bb59"
+    },
+    {
+      "page": 57,
+      "id": "findings-build-6ui9-a-1201-aco-find-build-ca2-archive-top5",
+      "page_sha256": "13066777f2514ca2c83aca0c24df44622fcdf25c0d56d0bd11d078fb7585c32b",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/findings-build-6ui9-a-1201-aco-find-build-ca2-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "80a1db47083e797a6d1b7d88794ab4f71dd504d75b99ca66c9b90542da96b591"
+    },
+    {
+      "page": 58,
+      "id": "findings-build-6ui9-b-1201-oaa-build-only-ca2-archive-top1-top5",
+      "page_sha256": "186fdba085cd60dabe4e3a9b19bec33cd6cd4c16b10b6ba8f5fada7cc9bf4d73",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/b-1201-oaa-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/b-1201-oaa-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/b-1201-oaa-archive/findings-build-6ui9-b-1201-oaa-build-only-ca2-archive-top1-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/b-1201-oaa-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "b22c8629a9e8911ba526f117c13da3d7be429b00c74d26b9bed97b4109556c08"
+    },
+    {
+      "page": 59,
+      "id": "findings-build-6ui9-c-1201-oaa-build-only-ca2-archive-top1-top5",
+      "page_sha256": "1e169c9855c6d362dddd2d18f4cfc333abe6acd398956c7f49da547de74cb06d",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/c-1201-oaa-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/c-1201-oaa-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/c-1201-oaa-archive/findings-build-6ui9-c-1201-oaa-build-only-ca2-archive-top1-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/c-1201-oaa-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "421802f948dc15aca7195570045a73d8b9a6a8eb9528d76621041590bf7ab4ee"
+    },
+    {
+      "page": 60,
+      "id": "findings-build-6ui9-a-1201-aco-build-only-gt-archive-top1",
+      "page_sha256": "a87b0534b994cd6a0809fa0f557bd7edc35e0561d51c84830ae250d8ceb061fa",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/findings-build-6ui9-a-1201-aco-build-only-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "c34e90cfec1451b22527f0041f1390eb520b3cc8bf8330fb3e4a70d0fc9376bb"
+    },
+    {
+      "page": 61,
+      "id": "findings-build-6ui9-d-1202-oaa-build-only-gt-archive-top1",
+      "page_sha256": "361a19a9c6a502342a5e1936aa92328e4f2a335ecc6e352d03eac046e2962763",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/d-1202-oaa-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/d-1202-oaa-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/d-1202-oaa-archive/findings-build-6ui9-d-1202-oaa-build-only-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/d-1202-oaa-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "37a73167b9daca45ca9434a48ffc685641514be07c99ff751f80ac10dfad845e"
+    },
+    {
+      "page": 62,
+      "id": "findings-build-6ui9-b-1201-oaa-build-only-gt-archive-top1",
+      "page_sha256": "8a6db2201597bc898bfdddbf54a20293a0ca8ea6f3be88bea10e70c09a70b534",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/b-1201-oaa-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/b-1201-oaa-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/b-1201-oaa-archive/findings-build-6ui9-b-1201-oaa-build-only-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/b-1201-oaa-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "8a56cfcb9c250aa0c520c53e846eccb0754026ea94c4a513cd932f128d2c26a1"
+    },
+    {
+      "page": 63,
+      "id": "findings-build-6ui9-c-1201-oaa-build-only-gt-archive-top1",
+      "page_sha256": "1e1e8bfe572f94212b0e9fa9e957ce7e2514054317864e3093a55d73f4f099a4",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/c-1201-oaa-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/c-1201-oaa-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/c-1201-oaa-archive/findings-build-6ui9-c-1201-oaa-build-only-gt-archive-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/c-1201-oaa-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "ce259468f2d002477f45a5c10723e9496cea581f674c12a8efdeb2cc1c2f35ba"
+    },
+    {
+      "page": 64,
+      "id": "findings-build-6ui9-a-1201-aco-build-only-ca2-archive-top5",
+      "page_sha256": "5c247e13ad7471df699c4c5da6b76fd6db06a3483dba23678eb53b361ee15073",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/findings-build-6ui9-a-1201-aco-build-only-ca2-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "2174d42b9cee70ac46973972abc81f11cd67235ee0afaf418a693b32146d016c"
+    },
+    {
+      "page": 65,
+      "id": "findings-build-6ui9-d-1202-oaa-build-only-gt-archive-top5",
+      "page_sha256": "918cc78707f977c6a355d20b5467204a7826d3bcfc20afbe99baf6fd8a9fe3b8",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/d-1202-oaa-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/d-1202-oaa-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/d-1202-oaa-archive/findings-build-6ui9-d-1202-oaa-build-only-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/d-1202-oaa-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "f8fe288802e97b9f4a172805f7a115d3696d2ee8d6cd55145c0b272b8240a679"
+    },
+    {
+      "page": 66,
+      "id": "findings-build-6ui9-a-1201-aco-build-only-gt-archive-top5",
+      "page_sha256": "31898333d3cdaba696c06b53691e1596fc358737777bc5484f18e13c96b11aa7",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/findings-build-6ui9-a-1201-aco-build-only-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1201-aco-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "4e43089a9e7df1a95abdb352bfb065194b9d7098c22b89a4aa898a12df532380"
+    },
+    {
+      "page": 67,
+      "id": "findings-build-6ui9-b-1201-oaa-build-only-gt-archive-top5",
+      "page_sha256": "48f6777ddd644784a7cb6f36542c6c5fa597cf71fa1dbb0b5c5d0dc0e72455d3",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/b-1201-oaa-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/b-1201-oaa-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/b-1201-oaa-archive/findings-build-6ui9-b-1201-oaa-build-only-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/b-1201-oaa-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "541ddf3abe257923b6e4d2caa8b41efbc1c6a3164ab1f83517153d61526959b4"
+    },
+    {
+      "page": 68,
+      "id": "findings-build-6ui9-c-1201-oaa-build-only-gt-archive-top5",
+      "page_sha256": "9cd32eca50eb7a20e7c824de47626d1e894f9d7e7435f731638a35e1d7ec4ff3",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/c-1201-oaa-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/c-1201-oaa-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/c-1201-oaa-archive/findings-build-6ui9-c-1201-oaa-build-only-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/c-1201-oaa-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "ed8b7c498debdf848f3096bde40d11bf52e1356b72fb2adff19654a23edec7e7"
+    },
+    {
+      "page": 69,
+      "id": "findings-build-6ui9-a-1202-oaa-build-only-gt-archive-top5",
+      "page_sha256": "8c28347536a9324d402112c5079c05ef6bf4806823b2d8668a15597b0b49d344",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/6ui9/a-1202-oaa-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1202-oaa-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1202-oaa-archive/findings-build-6ui9-a-1202-oaa-build-only-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/a-1202-oaa-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/6ui9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "7dc5ed49773126c0444dfeb4f94a76c3c1dbfd6bf2174dfe37e0937f8c766401"
+    },
+    {
+      "page": 70,
+      "id": "findings-build-7lep-a-901-zk1-strict-ca2-5zg2-top1-top5",
+      "page_sha256": "469b13d85eae2c1eb84af64c2aa798fcddc633482d5f9bd63efeb7e9529cb56f",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-strict-ca2-5zg2-top1-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "46ff94be0d3542d5eff7d0c7ac4e2a2fddc4bc858f9639b0f599ce76f4953eff"
+    },
+    {
+      "page": 71,
+      "id": "findings-build-7lep-a-901-zk1-strict-gt-5zg2-top1",
+      "page_sha256": "735a5bec21f27af2bbf5b29e82d8aad6b5cba992506530658ce04666d8158d35",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-strict-gt-5zg2-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "545dd708c516d6a7ee563a1ad6e8a227a37e3e244ed5204e232669df0956a445"
+    },
+    {
+      "page": 72,
+      "id": "findings-build-7lep-a-901-zk1-strict-gt-5zg2-top5",
+      "page_sha256": "652b0fea5b3e30a112d731354dbe7c389df4f3938ac1d2b754a4e2a4d7de3c25",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-strict-gt-5zg2-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "8d5f6cfb1ddaab75b32ca17feafe770abf670a447ff3b9db19f274538ffd0743"
+    },
+    {
+      "page": 73,
+      "id": "findings-build-7lep-a-901-zk1-find-build-ca2-5zg2-top1-top5",
+      "page_sha256": "f00f78362c14407bc26d088e8f4b8863dc2326f9634449de92baa6806caa7f1f",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-find-build-ca2-5zg2-top1-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "0b43231e66638922ba534b9fd495fae335a98908fab79b30de478e8e56564d53"
+    },
+    {
+      "page": 74,
+      "id": "findings-build-7lep-a-901-zk1-find-build-gt-5zg2-top1",
+      "page_sha256": "0ceb881b96b8de93730eec0a6dfda7a2e014c39f152e6c5148bf534ed29303bc",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-find-build-gt-5zg2-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "5717f5ee1f447eedc48376bcdb1663ef5b577f4db0b18fadad8e4f2bb992705e"
+    },
+    {
+      "page": 75,
+      "id": "findings-build-7lep-a-901-zk1-find-build-gt-5zg2-top5",
+      "page_sha256": "d86a8d9eb7d802aa5bac150b912dfa9fa057408fccc1fd71ee633465d2cc9c5c",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-find-build-gt-5zg2-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "d40969749f4a26123f962095f751c2ba2ce4c3f3dc3b4ce9c206f065566df77d"
+    },
+    {
+      "page": 76,
+      "id": "findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1",
+      "page_sha256": "4a0c6a8127fce644f8caaaac179e840c6475fb5b9c21d7ef7553dcf42557e6a6",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "2b12370b4c93f10e210fac32fd4634d0d5dcd2470b8daf9f52ee425b31b7331b"
+    },
+    {
+      "page": 77,
+      "id": "findings-build-7lep-a-901-zk1-build-only-gt-5zg2-top1",
+      "page_sha256": "2300b3f082bef9fb5a6bed06dfccc686abb0ae7435fefbadb18c07279559159b",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-build-only-gt-5zg2-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "203729c1f28401905ce1711581a912e3c426af289bfe073372839addfc4119af"
+    },
+    {
+      "page": 78,
+      "id": "findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top5",
+      "page_sha256": "d7bda284a8d5740236b147f021e590cbe9419b1e0cc1b56c19177ac4de18afc5",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-build-only-ca2-5zg2-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "a1bd7eeebde5adfe4eecf45a73db81ec18b6b235189d77a1049ba2daf5420b37"
+    },
+    {
+      "page": 79,
+      "id": "findings-build-7lep-a-901-zk1-build-only-gt-5zg2-top5",
+      "page_sha256": "dfdfcf7de9eabfa3f6252cbaf3ca10570f661229bf55363b78bf8ade715f2957",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/findings-build-7lep-a-901-zk1-build-only-gt-5zg2-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/a-901-zk1-5zg2/later.cxs",
+        "画图/Chimera/BACKUP/Build/7lep/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "a7ace77934070353b3d94f64d508d13b2b036bc8ac4c063038b374ec5b54e369"
+    },
+    {
+      "page": 80,
+      "id": "findings-build-7oce-a-901-e2q-strict-ca2-6fqh-top1",
+      "page_sha256": "8abc97b2943da783476fb8b05f3eac3a0f1d8a02f8236a062e102c94ad00f4ea",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-strict-ca2-6fqh-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "5192940f9baf24dde2ce4fb848db977b7456a91e7666aae51aa0d82e7a9ff275"
+    },
+    {
+      "page": 81,
+      "id": "findings-build-7oce-a-901-e2q-strict-gt-6fqh-top1",
+      "page_sha256": "6d9db2841a6f329898cb3997a20443a8c1ebf063e3cd8e40e4d4629a031bb9a7",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-strict-gt-6fqh-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "5fe12c9be21add78cb534d257e7ec54f72772d803985e83a977edfadb089a736"
+    },
+    {
+      "page": 82,
+      "id": "findings-build-7oce-a-901-e2q-strict-ca2-6fqh-top5",
+      "page_sha256": "0d2b00ce011fc2a3a01dfcada1abc955c983d9d2b4756ad483bd0be0a5a8a43b",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-strict-ca2-6fqh-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "a5dc12a34f62fae21287d4c8961d22d8aaf8e891c86a8104b662bd038f7cb6af"
+    },
+    {
+      "page": 83,
+      "id": "findings-build-7oce-a-901-e2q-strict-gt-6fqh-top5",
+      "page_sha256": "bdd19497cde9e1b5b00d81a38dcadcd8f8b372637ab1b05e304c4c9fcefed997",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-strict-gt-6fqh-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "d6017bd5ea412f9b8f075401fa2e9c747e87ec01b322d81f0c1dde9720d6b4d3"
+    },
+    {
+      "page": 84,
+      "id": "findings-build-7oce-a-901-e2q-find-build-ca2-6fqh-top1",
+      "page_sha256": "d21b105ff02a8a5efab4474805a2258858bf88ace3a659b71103a874865b85c0",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-find-build-ca2-6fqh-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "9ee655cb3744c9bf3f89249b9d65117754bde6607cc80fa71ffb94c1f543256b"
+    },
+    {
+      "page": 85,
+      "id": "findings-build-7oce-a-901-e2q-find-build-gt-6fqh-top1",
+      "page_sha256": "22f2b2509a5d82101abfdf17450380357f419ddb14708ae8210f8ed4e89b4695",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-find-build-gt-6fqh-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "f73f5b251970bc3351a8ba4943eb6f7ce339801598961fd52d5059e079042902"
+    },
+    {
+      "page": 86,
+      "id": "findings-build-7oce-a-901-e2q-find-build-ca2-6fqh-top5",
+      "page_sha256": "cfa93ed09b5b143f0be6bf298e304a83d1d414363e8dd3addf8c37145bfbbccf",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-find-build-ca2-6fqh-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "bda732b37df568c8b1465d0130e80c1b13ef0fa2d69140ec775fd5c10d2b29cc"
+    },
+    {
+      "page": 87,
+      "id": "findings-build-7oce-a-901-e2q-find-build-gt-6fqh-top5",
+      "page_sha256": "ca5c5b3abeb92fa59e20035280f22a877290d65d6ec240eb357a0903395f8061",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-find-build-gt-6fqh-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "c68b9f69e6403ae20ee8306b54e3bbb07c59e7829a2ab7cd0b217384c6638d8c"
+    },
+    {
+      "page": 88,
+      "id": "findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top1",
+      "page_sha256": "69278dc702f683729b33b4845c68838bac085c2bfa7c47d68946363213f39a82",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "89c94da33d4fb959ced77058ff81013a0a57a0f049b7542df89529001512a4c9"
+    },
+    {
+      "page": 89,
+      "id": "findings-build-7oce-a-901-e2q-build-only-gt-6fqh-top1",
+      "page_sha256": "20c7be4505e0345a0bd6cd92f5f74eedecd872593bdcf0ab7bf712465e049700",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-build-only-gt-6fqh-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "c358d275286b66b1a8131a02f76c15072719650db766ea37e932928fc9a383df"
+    },
+    {
+      "page": 90,
+      "id": "findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top5",
+      "page_sha256": "65f1c438ed0472d37ee60b585247f0871b2ca76cfba77460dbbcbe3fbb2c6799",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-build-only-ca2-6fqh-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "97d3597965248bf1b21c1189ec92c6cb084113335a3858e9c11c30f32dd2cde8"
+    },
+    {
+      "page": 91,
+      "id": "findings-build-7oce-a-901-e2q-build-only-gt-6fqh-top5",
+      "page_sha256": "75f19570a4cb94960d2cce8969dfcca9b64e67755885172b4a387443f58880eb",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/findings-build-7oce-a-901-e2q-build-only-gt-6fqh-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/a-901-e2q-6fqh/later.cxs",
+        "画图/Chimera/BACKUP/Build/7oce/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "0d942dc7b1ddeab26bf585b9fe7318077303fe7f3f98105b9634c64c3b230975"
+    },
+    {
+      "page": 92,
+      "id": "findings-build-7ocf-a-1408-glu-strict-ca2-3tkd-top1",
+      "page_sha256": "ce83b21b1c60daaafbc7c15aa45ce83babbf011b354b5d3715a648975b636fb8",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/findings-build-7ocf-a-1408-glu-strict-ca2-3tkd-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/later.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "f70c3b98358c254f6cbc70c57f8568c704bab09e30467b1aa567cca1fdd6f080"
+    },
+    {
+      "page": 93,
+      "id": "findings-build-7ocf-a-1408-glu-strict-ca2-3tkd-top5",
+      "page_sha256": "48809b059cc6fa434cdf27283ea09915d3b402da5999befd06dcf93c3a70cf9b",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/findings-build-7ocf-a-1408-glu-strict-ca2-3tkd-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/later.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "053e41de8f1b4c570da4b9c9c4a3878640955f48852880d9513dcc703bba9ba2"
+    },
+    {
+      "page": 94,
+      "id": "findings-build-7ocf-a-1408-glu-find-build-ca2-3tkd-top1",
+      "page_sha256": "db5418679a29e1a129a8bd18c5e6db20452a5843e535b7ea74336d12a9e38843",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/findings-build-7ocf-a-1408-glu-find-build-ca2-3tkd-top1/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/later.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "f5ca254892728b467e72f4cf9cda3fcdefd3d2926c27395e08d11e14c47da333"
+    },
+    {
+      "page": 95,
+      "id": "findings-build-7ocf-a-1408-glu-find-build-ca2-3tkd-top5",
+      "page_sha256": "1d21057ff6c113e63fe36950341eb8237677570f493d29377b883daeb0e6bc88",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/findings-build-7ocf-a-1408-glu-find-build-ca2-3tkd-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/later.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "de5abbca8714f4f1f143879e9becc1c6315291f5e69516813d99edaa8f9689b4"
+    },
+    {
+      "page": 96,
+      "id": "findings-build-7ocf-a-1408-glu-build-only-gt-3tkd-top1-top5",
+      "page_sha256": "f618c47e141a8c8d4f657335bba976531bd5c62d137a029286851c130af86ae0",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/findings-build-7ocf-a-1408-glu-build-only-gt-3tkd-top1-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/later.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "18dbcc3fe36527078bfa03081a62736394de32d1c6e47dc229182d2a877846f4"
+    },
+    {
+      "page": 97,
+      "id": "findings-build-7ocf-a-1408-glu-build-only-ca2-3tkd-top5",
+      "page_sha256": "935a7a9eae893a063c926fefe75ffa6469f657e4e38d6c0619079de6d499fa2f",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/findings-build-7ocf-a-1408-glu-build-only-ca2-3tkd-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/a-1408-glu-3tkd/later.cxs",
+        "画图/Chimera/BACKUP/Build/7ocf/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "c40453f6d8fb276419085c8af29aceb7b36702da504a37c020956bda334de840"
+    },
+    {
+      "page": 98,
+      "id": "findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5",
+      "page_sha256": "aa9bff3fec14148ecbc51c2dcb4dbf0b1eba2aa11396e7828514fb97d20e6b4f",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/later.cxs",
+        "画图/Chimera/BACKUP/Build/7lrd/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "45639a481b8e9df6e912062a87a7cba221c7ced83b1aef202a77b3bfc6b3d947"
+    },
+    {
+      "page": 99,
+      "id": "findings-build-7lrd-b-2003-x5m-strict-ca2-7kwe-top5",
+      "page_sha256": "5af3acedba070c93946dc06efdd75e45291ce4e9974d6291f4f7c7f5c5e94bce",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/upper.cxs",
+        "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/findings-build-7lrd-b-2003-x5m-strict-ca2-7kwe-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/7lrd/b-2003-x5m-7kwe/later.cxs",
+        "画图/Chimera/BACKUP/Build/7lrd/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "decd2fd8d01d62c47a848c507e99a3f85f9bf494958d7a0d28d3aa16e6289dcc"
+    },
+    {
+      "page": 100,
+      "id": "findings-build-8xo9-a-601-e5e-strict-gt-archive-top5",
+      "page_sha256": "74cbfbf6d7fdf92fc677f288ccc90233b46470dfc529667d3b5c98363e7d83b0",
+      "native_panels_verified": 4,
+      "cxs": [
+        "画图/Chimera/BACKUP/Build/8xo9/a-601-e5e-archive/earlier.cxs",
+        "画图/Chimera/BACKUP/Build/8xo9/a-601-e5e-archive/upper.cxs",
+        "画图/Chimera/BACKUP/Build/8xo9/a-601-e5e-archive/findings-build-8xo9-a-601-e5e-strict-gt-archive-top5/lower.cxs",
+        "画图/Chimera/BACKUP/Build/8xo9/a-601-e5e-archive/later.cxs",
+        "画图/Chimera/BACKUP/Build/8xo9/initial.cxs"
+      ],
+      "width": 1600,
+      "height": 1508,
+      "rgb_pixels_different": 0,
+      "raw_rgb_sha256": "f6bd11c63b5a462afa624cfd7f5dea6c632227eb45ef273c29ffc0bde293f63f"
+    }
+  ]
+}

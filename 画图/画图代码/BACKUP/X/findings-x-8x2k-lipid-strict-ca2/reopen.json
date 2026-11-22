@@ -1,0 +1,93 @@
+{
+  "models": [
+    {
+      "name": "8X2K GPR3 and deposited OEA",
+      "id": "1"
+    },
+    {
+      "name": "unmasked EMD-38015 rectangular crop",
+      "id": "2"
+    },
+    {
+      "name": "EMD-38015 acyl density at 0.5",
+      "id": "3"
+    },
+    {
+      "name": "GT Find 0",
+      "id": "4"
+    },
+    {
+      "name": "8WW2 OLA projected by 21 GPR3 C-alpha atoms",
+      "id": "5"
+    },
+    {
+      "name": "8X2K deposited terminal O23",
+      "id": "6"
+    },
+    {
+      "name": "EMD-38015 headgroup density at 0.5",
+      "id": "7"
+    },
+    {
+      "name": "actual deposited-receptor input for GT",
+      "id": "8"
+    },
+    {
+      "name": "gt original SDF sample 2 rank 1",
+      "id": "9"
+    },
+    {
+      "name": "gt headgroup oxygen markers, rank 1",
+      "id": "10"
+    },
+    {
+      "name": "gt original SDF sample 10 rank 2",
+      "id": "11"
+    },
+    {
+      "name": "gt headgroup oxygen markers, rank 2",
+      "id": "12"
+    },
+    {
+      "name": "ca2 original SDF sample 21 rank 1",
+      "id": "13"
+    },
+    {
+      "name": "ca2 headgroup oxygen markers, rank 1",
+      "id": "14"
+    },
+    {
+      "name": "ca2 original SDF sample 2 rank 2",
+      "id": "15"
+    },
+    {
+      "name": "ca2 headgroup oxygen markers, rank 2",
+      "id": "16"
+    },
+    {
+      "name": "actual CryoAtom2 protein",
+      "id": "17"
+    },
+    {
+      "name": "CA2 Find 0",
+      "id": "18"
+    },
+    {
+      "name": "CA2 pose local experimental map",
+      "id": "19"
+    },
+    {
+      "name": "8WW2 projected OLA carboxyl atoms",
+      "id": "20"
+    }
+  ],
+  "volumes": 6,
+  "structures": 14,
+  "image_size": [
+    1200,
+    762
+  ],
+  "reopen_mean_absolute_difference_255": 0.03768,
+  "png_sha256": "6be129068ba050ef75594762e20c571a380b92f5cf7eea178d31daf49bd45890",
+  "cxs_sha256": "5dfd8f18da354f5f3ab657263dbf7a5deeafc0344bcc068cf43be5916de73dd9"
+}

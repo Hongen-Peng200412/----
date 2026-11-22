@@ -1,0 +1,28 @@
+open "材料/predicted-blob.mrc" id #90
+ui tool hide "Volume Viewer"
+wait 2
+hide models
+hide atoms
+hide cartoons
+hide pseudobonds
+show #81 models
+cartoon #81
+show #81 cartoons
+color #81 #acb9bf target c
+transparency #81 55 target c
+show (#81/A:702 & ~H) atoms
+style #81/A:702 stick
+size #81/A:702 stickRadius 0.24
+color #81/A:702 #447db8
+show #90 models
+volume #90 style surface level 0.5 color #228875 transparency 48
+windowsize 840 500
+view matrix camera -0.758714785,0.351893346,-0.548199734,-205.298614706,-0.307453537,-0.935353183,-0.174890667,-5.942624082,-0.574303228,0.035853812,0.817857143,556.497483312
+zoom pixelSize 0.030834448
+clip off
+wait 2
+cd "../../../../.."
+cd "Chimera/BACKUP/Match/9lno/a-702-clr-archive/findings-match-9lno-a-702-clr-strict-gt-archive-match"
+save "lower.png" supersample 2
+save "lower.cxs" includeMaps true
+close #90

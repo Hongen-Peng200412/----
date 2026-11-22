@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-match-9e1t-b-802-uga-strict-ca2-archive-match"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-Match.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

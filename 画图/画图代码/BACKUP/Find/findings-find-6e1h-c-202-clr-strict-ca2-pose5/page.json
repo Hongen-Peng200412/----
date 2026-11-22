@@ -1,0 +1,77 @@
+{
+  "id": "findings-find-6e1h-c-202-clr-strict-ca2-pose5",
+  "title": "De novo — 用CA2 — F+M+B｜6E1H · C202 · 胆固醇",
+  "case": "6E1H",
+  "site": "6e1h-C-202-CLR",
+  "condition": "strict-ca2",
+  "reference": "6RVD v1.2",
+  "outcome": "F+M+B",
+  "rank": 5,
+  "rmsd": 1.2997877953487014,
+  "notes_zh": "6E1H v1.3 的早期公开坐标在此处缺少胆固醇（CLR），6RVD v1.2 在 C 链 202 处列出这一份配体。LigandSeek 用由 CryoAtom2 从早版序列建出的受体搜索 EMD-8955 全图（3.5 Å）。与该实例配对的区域编号为 1，在全图排第 2，首次进入 100% 检查预算。区域中被参考实例覆盖的体素占 77.0%，参考实例中被区域覆盖的体素占 75.6%，两者均达到 30%。该区域通过 Find 的默认前景阈值。Match 在此预测区域比较候选并选出 CLR，各候选得分（由高到低）为 CLR 5.625, PLM 4.125, NAG 1.5625。首选与后版的化学骨架一致。中下图青绿色显示原排名第 5 位、前五中距参照最近的姿态。按完整配体的对称等价重原子在地图坐标系内比较，RMSD 为 1.300 Å，低于 2 Å。前五中的这一项用了晚版坐标作回顾性挑选。选图只依据原始排名和 RMSD。6RVD 将此胆固醇与 Shh-N 共价相接。该实例在原评估中单列于常规游离配体姿态分母之外；本页的坐标比较仅涉及胆固醇片段，共价键形成未作评估。Build 的位点来自这次全图搜索的预测区域中心，进入 Build 的身份为实际匹配结果 CLR。在 8 个手性中心中，有 5 个与晚版参照相反（C3, C8, C9, C10, C14）。",
+  "notes_en": "The early public model 6E1H v1.3 lacks the copy of cholesterol (CLR) deposited in 6RVD v1.2 at chain C, residue 202. LigandSeek searched the whole EMD-8955 map (3.5 Å) using a CryoAtom2 receptor reconstructed from the early sequence. Region 1 ranked 2 and was first included at the 100% inspection budget. The reference covered 77.0% of the region, and the region covered 75.6% of the reference, meeting the 30% threshold in each direction. The region passed the default Find foreground threshold. Match selected CLR at this predicted region. Candidate scores in descending order were CLR 5.625, PLM 4.125, NAG 1.5625. The reference identity was CLR. The lower inset shows original rank 5, selected retrospectively as the closest of the first five in teal. Its symmetry-corrected whole-ligand heavy-atom RMSD in map coordinates is 1.300 Å (below 2 Å). Pose selection used only original rank and RMSD. In 6RVD this cholesterol is covalently attached to Shh-N. It is outside the original free-ligand pose denominator. The coordinate comparison concerns the cholesterol fragment; covalent linkage was not evaluated. Build used the center of this full-map Find region and the operational Match choice, CLR. Among 8 checked stereocenters, 5 differ from the reference (C3, C8, C9, C10, C14).",
+  "panel_labels": [
+    "6E1H v1.3",
+    "",
+    "",
+    "6RVD v1.2"
+  ],
+  "panels": [
+    "画图/Chimera/BACKUP/Find/6e1h/ca2/early.png",
+    "画图/Chimera/BACKUP/Find/6e1h/ca2/C202/early.png",
+    "画图/Chimera/BACKUP/Find/6e1h/ca2/C202/strict-ca2-pose5.png",
+    "画图/Chimera/BACKUP/Find/6e1h/ca2/late.png"
+  ],
+  "boxes": [
+    [
+      0.2530228559443682,
+      0.6878536730764615,
+      0.31232401483048056,
+      0.15747429319183895
+    ],
+    [
+      0.2530228559443682,
+      0.6878536730764615,
+      0.31232401483048056,
+      0.15747429319183895
+    ]
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Find/6e1h/ca2/early.cxs",
+    "画图/Chimera/BACKUP/Find/6e1h/ca2/C202/early.cxs",
+    "画图/Chimera/BACKUP/Find/6e1h/ca2/C202/strict-ca2-pose5.cxs",
+    "画图/Chimera/BACKUP/Find/6e1h/ca2/late.cxs"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6e1h/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6e1h/provenance.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/predictions/find.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6e1h/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6e1h/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/6e1h/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/prepared/sim.npy",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/predictions/find/inputs/density/6e1h/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/predictions/build/1/poses.sdf",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/predictions/run.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/predictions/match.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/6e1h/strict/ca2/attempts/487455-Av2mrOIK/predictions/build/1/ranking.json"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/6e1h/trace.md",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/6e1h/trace.md"
+  ],
+  "sdf_index": 35,
+  "find_blob": 1,
+  "find_rank": 2,
+  "coverage": [
+    0.7701863354037267,
+    0.7560975609756098
+  ],
+  "default_selected": true,
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  LigandSeek 预测姿态",
+  "metric_comment": "本页所画姿态距参照的重原子 RMSD 为 1.300 Å。小于 2 Å。"
+}

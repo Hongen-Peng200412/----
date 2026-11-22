@@ -1,0 +1,92 @@
+{
+  "id": "findings-match-9lno-a-702-clr-strict-gt-archive-match",
+  "title": "Refine — 用早版受体全图 — F+M｜9LNO · A702 · CLR",
+  "notes_zh": "早版 9LNO v1.0 在这个位点建为 Y01 A701，后来的 9LNO v2.0 建为 CLR A702。Y01 为胆固醇半琥珀酸酯，CLR 为胆固醇。本次使用早版人工受体。先搜索整张电镜图。与该实例配对的区域编号为 2，考察顺位第 3，区域与配体的双向覆盖分别为 93.4% 和 51.2%。后续步骤使用该预测区域的中心。Match 对 2 个候选实际评分，原始分数为 CLR 4、Y01 3.28125，CLR 唯一排第一。下方蓝色是后版坐标，绿色体积是实际 Find 预测区域。本页的身份结论限于所列实际候选及其分数。该区域未越过 Find 的默认前景阈值，依原始区域排名纳入评估。按全体沉积实例（3 份）折算，这个区域首次进入 100% 的检查预算。",
+  "notes_en": "9LNO v1.0 models Y01 A701 at this site. The reference is CLR A702 in 9LNO v2.0. The experiment uses the early deposited receptor. Whole-map region 2 ranked 3; region and occurrence coverage were 93.4% and 51.2%. The site is the predicted region center. Match uniquely selected CLR among 2 scored candidates (CLR, Y01). The lower panel overlays the actual Find region on the reference ligand. The region was below the default Find foreground threshold and was evaluated in its recorded ranking. Using all 3 deposited instances as the budget denominator, this region first falls within the 100% inspection budget.",
+  "case": "9LNO",
+  "site": "A702",
+  "condition": "strict-gt",
+  "reference": "9LNO v2.0",
+  "outcome": "F+M",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/Match/9lno/a-702-clr-archive/earlier.png",
+    "画图/Chimera/BACKUP/Match/9lno/a-702-clr-archive/upper.png",
+    "画图/Chimera/BACKUP/Match/9lno/a-702-clr-archive/findings-match-9lno-a-702-clr-strict-gt-archive-match/lower.png",
+    "画图/Chimera/BACKUP/Match/9lno/a-702-clr-archive/later.png"
+  ],
+  "boxes": [
+    [
+      0.5287994508148753,
+      0.3302577131052453,
+      0.285391158620643,
+      0.14389470182553432
+    ],
+    [
+      0.5287994508148753,
+      0.3302577131052453,
+      0.285391158620643,
+      0.14389470182553432
+    ]
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/9lno/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/find/inputs/density/9lno/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lno/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lno/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/9lno/experiment.map.gz"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Match/9lno/a-702-clr-archive/earlier.cxs",
+    "画图/Chimera/BACKUP/Match/9lno/a-702-clr-archive/upper.cxs",
+    "画图/Chimera/BACKUP/Match/9lno/a-702-clr-archive/findings-match-9lno-a-702-clr-strict-gt-archive-match/lower.cxs",
+    "画图/Chimera/BACKUP/Match/9lno/a-702-clr-archive/later.cxs",
+    "画图/Chimera/BACKUP/Match/9lno/initial.cxs"
+  ],
+  "panel_labels": [
+    "9LNO v1.0",
+    "",
+    "",
+    "9LNO v2.0"
+  ],
+  "top_scope": null,
+  "sdf_index": null,
+  "site_id": "9lno-A-702-CLR",
+  "panel_commands": [
+    "画图/画图代码/BACKUP/Match/findings-match-9lno-a-702-clr-match-build-union-gt-archive-top5/ChimeraX/earlier.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-9lno-a-702-clr-match-build-union-gt-archive-top5/ChimeraX/upper.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-9lno-a-702-clr-strict-gt-archive-match/ChimeraX/lower.cxc",
+    "画图/画图代码/BACKUP/Match/findings-match-9lno-a-702-clr-match-build-union-gt-archive-top5/ChimeraX/later.cxc"
+  ],
+  "source_commands": "画图/画图代码/BACKUP/Match/findings-match-9lno-a-702-clr-match-build-union-gt-archive-top5/ChimeraX/sources.cxc",
+  "scientific_record": "C:/Users/15919/Desktop/_codex_worktrees/LigandSeek-ligand-finding/Findings/cases/9lno/results/strict/gt.json",
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  Find 预测区域",
+  "native_inputs": {
+    "derived": [
+      {
+        "file": "C:/Users/15919/Desktop/论文草稿/画图/画图代码/BACKUP/Match/findings-match-9lno-a-702-clr-strict-gt-archive-match/ChimeraX/材料/predicted-blob.mrc",
+        "sha256": "241e291299305857fa5091deffb50c068d7d5064efba4d63696886051e2f2c8e",
+        "server": "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/9lno/strict/gt/attempts/487455-pZurSFV8/predictions/find/blobs/F2_blobs.npz",
+        "source_sha256": "f33ccdee29b1241b22b60ac52d581a4fd3bcb7951dbac2292509d01dfb507eac",
+        "blob_index": 2,
+        "voxel_index": "voxel_index_global_zyx",
+        "membership": "F2_blobs.npz 中 blob_index 对应的两个 voxel_offsets 之间的体素。经 xyz 格距和登记中心转换为 MRC。MRC 数据是区域归属掩膜，等值为 0.5。"
+      }
+    ],
+    "initial": "C:/Users/15919/Desktop/论文草稿/画图/Chimera/BACKUP/Match/9lno/initial.cxs"
+  },
+  "early_ccd": "Y01",
+  "reference_ccd": "CLR",
+  "native_reopening": "画图/画图代码/BACKUP/Match/findings-match-9lno-a-702-clr-strict-gt-archive-match/ChimeraX/reopening.json",
+  "scene_owner": "画图/画图代码/BACKUP/Match/findings-match-9lno-a-702-clr-match-build-union-gt-archive-top5/ChimeraX/initial-session.json",
+  "native_rebuild_command": "& 'D:/ChimeraX 1.10.1/bin/ChimeraX-console.exe' --notools --silent --exit 'ChimeraX/rebuild.cxc'",
+  "find_rank": 3,
+  "find_budget_percent": 100,
+  "default_selected": false
+}

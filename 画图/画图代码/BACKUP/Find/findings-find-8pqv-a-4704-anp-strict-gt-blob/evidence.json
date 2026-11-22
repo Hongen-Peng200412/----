@@ -1,0 +1,48 @@
+{
+  "full_map_rank": 3,
+  "paired_region_id": 2,
+  "center_from_find_xyz_A": [
+    171.45055684468227,
+    142.90635349320584,
+    132.58849318747778
+  ],
+  "reference_center_for_display_xyz_A": [
+    171.790645,
+    142.53971,
+    132.457903
+  ],
+  "coverage": [
+    0.6908665105386417,
+    0.9335443037974683
+  ],
+  "budget": {
+    "target_count": 4,
+    "rank": 3,
+    "within": {
+      "100": true,
+      "200": true,
+      "300": true
+    }
+  },
+  "default_find_foreground": true,
+  "actual_match_candidate_scores_descending": [
+    [
+      3.5,
+      "ADP"
+    ],
+    [
+      2.0,
+      "ANP"
+    ],
+    [
+      1.546875,
+      "ATP"
+    ]
+  ],
+  "actual_match_winner": "ADP",
+  "supplied_identity": null,
+  "pose_rank": null,
+  "pose_sdf_index_zero_based": null,
+  "whole_ligand_symmetry_rmsd_A": null,
+  "top1_is_top5_best": false
+}

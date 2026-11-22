@@ -1,0 +1,5 @@
+open "../../findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/ChimeraX/sources.cxc"
+open "../../findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/ChimeraX/earlier.cxc"
+open "../../findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/ChimeraX/later.cxc"
+open "../../findings-build-7lrd-b-2003-x5m-find-build-ca2-7kwe-top5/ChimeraX/upper.cxc"
+open "./lower.cxc"

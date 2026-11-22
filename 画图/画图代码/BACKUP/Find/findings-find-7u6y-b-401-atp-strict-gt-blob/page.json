@@ -1,0 +1,73 @@
+{
+  "id": "findings-find-7u6y-b-401-atp-strict-gt-blob",
+  "title": "Refine — 用早版受体全图 — F｜7U6Y · B401 · ATP",
+  "case": "7U6Y",
+  "site": "7u6y-B-401-ATP",
+  "condition": "strict-gt",
+  "reference": "7U6Y v2.1",
+  "outcome": "F",
+  "rank": null,
+  "rmsd": null,
+  "notes_zh": "7U6Y v1.0 的早期公开坐标在此处缺少ATP（ATP），7U6Y v2.1 在 B 链 401 处列出这一份配体。LigandSeek 用从早版坐标取出的去配体受体搜索 EMD-26308 全图（7.4 Å）。与该实例配对的区域编号为 5，在全图排第 6，首次进入 200% 检查预算。区域中被参考实例覆盖的体素占 57.6%，参考实例中被区域覆盖的体素占 44.2%，两者均达到 30%。该区域低于 Find 默认前景阈值，在按排名扩查候选时找到。匹配集合只包含 ATP，身份由这个单候选集合限定。中下图青绿色表面为这一预测区域的完整体素掩码，蓝色为后版沉积配体。该页展示模型找回的位置。7.4 Å 低分辨率主图对原子级构象的约束有限。",
+  "notes_en": "The early public model 7U6Y v1.0 lacks the copy of ATP (ATP) deposited in 7U6Y v2.1 at chain B, residue 401. LigandSeek searched the whole EMD-26308 map (7.4 Å) using the ligand-stripped early receptor. Region 5 ranked 6 and was first included at the 200% inspection budget. The reference covered 57.6% of the region, and the region covered 44.2% of the reference, meeting the 30% threshold in each direction. It fell below the default Find foreground threshold and was recovered during ranked inspection. The candidate set contained only ATP, fixing the chemical identity. In the lower inset, the teal surface shows the complete voxel mask of the detected region against the later ligand in blue. The spatial prediction displayed here is localization. At 7.4 Å, the map provides limited constraints on atomic geometry.",
+  "panel_labels": [
+    "7U6Y v1.0",
+    "",
+    "",
+    "7U6Y v2.1"
+  ],
+  "panels": [
+    "画图/Chimera/BACKUP/Find/7u6y/gt/early.png",
+    "画图/Chimera/BACKUP/Find/7u6y/gt/B401/early.png",
+    "画图/Chimera/BACKUP/Find/7u6y/gt/B401/strict-gt-blob.png",
+    "画图/Chimera/BACKUP/Find/7u6y/gt/late.png"
+  ],
+  "boxes": [
+    [
+      0.20455236259415183,
+      0.5476131598051216,
+      0.2602392831071878,
+      0.13121308391959047
+    ],
+    [
+      0.20455236259415183,
+      0.5476131598051216,
+      0.2602392831071878,
+      0.13121308391959047
+    ]
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/Find/7u6y/gt/early.cxs",
+    "画图/Chimera/BACKUP/Find/7u6y/gt/B401/early.cxs",
+    "画图/Chimera/BACKUP/Find/7u6y/gt/B401/strict-gt-blob.cxs",
+    "画图/Chimera/BACKUP/Find/7u6y/gt/late.cxs"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7u6y/sites.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7u6y/provenance.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/predictions/find.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7u6y/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7u6y/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7u6y/reference.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/prepared/receptor.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/prepared/sim.npy",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/predictions/find/inputs/density/7u6y/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/predictions/run.json",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7u6y/strict/gt/attempts/487453-adYR3F8Y/predictions/match.json"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/supplement_20261122/figures/history_panels/7u6y/trace.md"
+  ],
+  "sdf_index": null,
+  "find_blob": 5,
+  "find_rank": 6,
+  "coverage": [
+    0.576271186440678,
+    0.44155844155844154
+  ],
+  "default_selected": false,
+  "reference_label": "后期沉积模型",
+  "legend": "橙色  早版配体     ·     蓝色  比较参照     ·     青绿色  Find 预测区域"
+}

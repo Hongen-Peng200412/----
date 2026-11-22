@@ -1,0 +1,12 @@
+{
+  "kind": "figure",
+  "figures": [
+    "findings-x-8dar-c901-identity-match-only-gt"
+  ],
+  "pptx": "画图/PPT/BACKUP-Findings/BACKUP-X.pptx",
+  "entry": "../../../../../TOOLS/ppt/casebook.py",
+  "page": "page.json",
+  "outputs": [
+    "candidate.pptx"
+  ]
+}

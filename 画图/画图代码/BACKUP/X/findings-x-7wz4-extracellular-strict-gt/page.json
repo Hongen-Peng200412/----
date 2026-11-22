@@ -1,0 +1,38 @@
+{
+  "id": "findings-x-7wz4-extracellular-strict-gt",
+  "title": "X — 无药样品的胞外密度 | 7WZ4 · 胞外口袋 · 整图 GT",
+  "notes_zh": "本页考察 7WZ4 的胞外口袋。LigandSeek 用早版去配体受体（GT）搜索整张图。原研究在 GPR88 胞外标记了未归属的细长密度。当前样品的区域 0 距口袋标记 5.99 Å，在考察排序候选时出现，未进入默认前景。配准两份样品后，有 70 个远离蛋白的采样点同时达到两张图各自的推荐等值，全部距两次预测的掩膜不超过 1 Å。此证据支持长链两亲性分子候选，化学种类未定。橙色为原沉积 R 链的四个口袋标记侧链，绿色只显示本条件的预测区域。",
+  "notes_en": "7WZ4, extracellular pocket. STRICT-GT. Region 0 lies 5.99 Å from the published marker. The two preparations share 70 above-contour points close to the predicted region. Elongated amphiphilic density is supported; identity is unresolved.",
+  "case": "7WZ4",
+  "site": "extracellular pocket",
+  "condition": "strict-gt",
+  "reference": "GPR88 apo and 2-PCCA-bound reconstructions, 7WZ4 and 7EJX",
+  "outcome": "X",
+  "rank": null,
+  "rmsd": null,
+  "panels": [
+    "画图/Chimera/BACKUP/X/7WZ4/findings-x-7wz4-extracellular-strict-gt/view.png"
+  ],
+  "panel_labels": [
+    "Region 0 (green), deposited pocket residues (orange)"
+  ],
+  "cxs": [
+    "画图/Chimera/BACKUP/X/7WZ4/findings-x-7wz4-extracellular-strict-gt/view.cxs"
+  ],
+  "source_docs": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/figures/gpr88/trace.md"
+  ],
+  "evidence": [
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7wz4/experiment.map.gz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/inputs/7wz4/old.cif",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7wz4/strict/gt/attempts/487455-XZBALMs0/predictions/find/blobs/F2_blobs.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7wz4/strict/gt/attempts/487455-XZBALMs0/predictions/find/inputs/density/7wz4/exp.npz",
+    "/storage/penghongen/LigandSeek/ligand_finding_v1/experiments/7wz4/strict/gt/attempts/487455-XZBALMs0/predictions/match.json"
+  ],
+  "analysis": [
+    "画图/画图代码/BACKUP/X/findings-x-7wz4-extracellular-strict-ca2/frozen_records/strict.md",
+    "画图/画图代码/BACKUP/X/findings-x-7wz4-extracellular-strict-ca2/frozen_records/pocket_evidence.json"
+  ],
+  "science_recipe": "scene.json",
+  "display_site_zh": "胞外口袋"
+}

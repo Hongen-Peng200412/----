@@ -56,14 +56,14 @@ def prepare_find(store, condition: str, metrics: tuple[str, ...], with_completio
         - store: SourceStore, 中性服务器原字节读取接口, 不负责候选归属或统计.
         - condition: str, explicit_emdb_level或no_level, 每次恰好一个条件.
         - metrics: tuple[str, ...], 当前图实际使用的指标, 如('dice','oto03','precision','recall').
-        - with_completion: bool, 只有补Fig1为True, 因为该图需要179/94-PDB的100%与300%预算.
+        - with_completion: bool, 只有严格匹配与预算补图为True, 因为该图需要179/94-PDB的100%与300%预算.
         - paired: bool, 只有正文Fig3为True, 读取原地图分辨率并生成Dice配对计数.
 
     返回值:
         - plot_data: dict, condition和cohorts.full/small; 每个cohort含ids/n/models, ids按原PDB顺序, 如small首个9lfa.
             - models[method].values[metric]: list[float], (N_pdb,), 0-1比例, 与ids逐PDB对齐.
             - models[method].bars[metric]: dict, mean/lower/upper为PDB等权均值和10,000次bootstrap的95%区间; 仅当前图请求的Dice/PRAUC.
-            - models[method].distribution[metric]: dict, grid/density均长161, 后者为反射KDE最大值归一到1; quartiles为25/50/75%分位; 仅当前图请求的P/R.
+            - models[method].distribution[metric]: dict, grid/density均长161, 后者为Scott 带宽 KDE最大值归一到1; quartiles为25/50/75%分位; 仅当前图请求的P/R.
             - resolution: list[float], (N_pdb,), 原地图分辨率, 单位Å; 只有paired为True时存在.
             - paired_counts: dict[str,int], find_higher/equal/emap_higher为CA2相对Emap的Dice计数; 只有paired为True时存在.
         - completion_inputs: dict, with_completion=False时为空; 否则含facts/types/original_candidates.
@@ -220,7 +220,7 @@ def prepare_find(store, condition: str, metrics: tuple[str, ...], with_completio
         "condition": condition,
         "bootstrap_replicates": 10000,
         "bootstrap_seed": 20260922,
-        "kde_bandwidth": 0.045,
+        "kde_bandwidth": "scott",
         "cohorts": {},
     }
     if paired:
@@ -236,8 +236,8 @@ def prepare_find(store, condition: str, metrics: tuple[str, ...], with_completio
             for metric in metrics:
                 if metric.startswith(("precision", "recall")):
                     vector = np.asarray(values[metric])
-                    grid = np.linspace(0, 1, 161)
-                    density = gaussian_kde(np.r_[vector, -vector, 2 - vector], bw_method=0.045)(grid)
+                    grid = np.linspace(vector.min(), vector.max(), 161)
+                    density = gaussian_kde(vector, bw_method="scott")(grid)
                     distribution[metric] = {
                         "grid": grid.tolist(),
                         "density": (density / density.max()).tolist(),

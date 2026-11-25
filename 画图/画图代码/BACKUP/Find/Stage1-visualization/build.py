@@ -7,7 +7,7 @@ from TOOLS.server_io.source import SourceStore
 from TOOLS.ppt.author_display import build_display
 from TOOLS.chimerax.session_render import render_sessions as open_sessions
 
-ROOT = Path(__file__).resolve().parents[4]
+ROOT = Path(__file__).resolve().parents[5]
 HERE = Path(__file__).resolve().parent
 
 
@@ -17,7 +17,7 @@ def build(output, render_sessions):
     config = json.loads((HERE / "case.json").read_text(encoding="utf-8"))
     store = SourceStore(output / "downloads", Path("D:/AdaLigand_Visualization/server"))
     try:
-        receipt = load_module(HERE / "science.py", "fig4_find_sources").read_case(store)
+        receipt = load_module(ROOT / "画图/画图代码/正文/Fig3-result-Find/case/science.py", "fig4_find_sources").read_case(store)
         (output / "scientific_receipt.json").write_text(
             json.dumps(receipt, ensure_ascii=False, indent=2), encoding="utf-8"
         )

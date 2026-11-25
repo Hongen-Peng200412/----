@@ -1,4 +1,4 @@
-"""复核Fig4当前9NVS全景与局部作者视图使用的原Dice/IoU."""
+"""复核正文及后备图的9NVS全景与局部作者视图使用的原Dice/IoU."""
 
 import numpy as np
 

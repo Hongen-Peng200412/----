@@ -1,6 +1,6 @@
-# Fig4的9NVS来源、编号与作者视角
+# 后备图的9NVS来源、编号与作者视角
 
-当前采用页为`stage1-author-global-local-9nvs(v1)`, 图集`画图/PPT/stage1可视化.pptx`。a–c全景及五个局部视图的作者PNG、裁切和原生标注在本目录design中; 对应8个CXS见design.json.native_sessions。它们分别是Emap2lig全景、LigandSeek(CA2)全景、真实区域全景、Emap误报局部、两方法共同实例局部、真实局部和透明真实局部。古法会话原件不移动、不改名或重存。
+当前采用页为`stage1-author-global-local-9nvs(v1)`, 图集`画图/PPT/BACKUP-other/BACKUP_Stage1_visualization.pptx`。a–c全景及五个局部视图的作者PNG、裁切和原生标注在本目录design中; 对应8个CXS见design.json.native_sessions。它们分别是Emap2lig全景、LigandSeek(CA2)全景、真实区域全景、Emap误报局部、两方法共同实例局部、真实局部和透明真实局部。古法会话原件不移动、不改名或重存。
 
 ## 本图直接读取
 
@@ -15,7 +15,7 @@
 
 Emap是显式推荐level的独立实验, 根为`/storage/penghongen/Emap2lig/contour_level_20261026`。原命令`bash 训练与运行/sh/with_level.sh`, release`/home/penghongen/Feedback/Emap2lig/releases/Emap2lig_3c489443d595/Emap2lig`, launch`/home/penghongen/Feedback/Emap2lig/launches/423330/build_gate_job423330_20261026T202139_a2/`。现存生产说明为该release的`显式level实验/README.md`, 本地对应`C:/Users/15919/Desktop/Emap2lig/显式level实验/README.md`。
 
-LigandSeek(CA2)使用既有Find_1推理根, 原评价、模型条件与CA2受体来源见[Find](../../../../追溯文档/source/Find.md)和[CryoAtom2受体](../../../../追溯文档/source/CryoAtom2受体.md)。代码读取旁直链`C:/Users/15919/Desktop/Pocket_Plus/src/inference/README.md`及`/home/penghongen/Feedback/Pocket_Plus/releases/Pocket_Plus_96938959ed1a/Pocket_Plus/src/inference/README.md`。显式level完整原件与成员资格见[Emap2lig-level](../../../../追溯文档/source/Emap2lig-level.md), 原网格预处理见[原始输入](../../../../追溯文档/source/原始输入.md)。本次只读取既有结果, 不重推理或改写其生产记录。
+LigandSeek(CA2)使用既有Find_1推理根, 原评价、模型条件与CA2受体来源见[Find](../../../../../追溯文档/source/Find.md)和[CryoAtom2受体](../../../../../追溯文档/source/CryoAtom2受体.md)。代码读取旁直链`C:/Users/15919/Desktop/Pocket_Plus/src/inference/README.md`及`/home/penghongen/Feedback/Pocket_Plus/releases/Pocket_Plus_96938959ed1a/Pocket_Plus/src/inference/README.md`。显式level完整原件与成员资格见[Emap2lig-level](../../../../../追溯文档/source/Emap2lig-level.md), 原网格预处理见[原始输入](../../../../../追溯文档/source/原始输入.md)。本次只读取既有结果, 不重推理或改写其生产记录。
 
 ## 作者显示与会话核对
 

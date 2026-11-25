@@ -9,7 +9,6 @@
   },
   "layouts": {
     "stage1-overall-performance(v1)": {
-      "unit": "EMU",
       "shape_index_ranges": [
         {
           "first": 1,
@@ -19,25 +18,13 @@
         },
         {
           "first": 1132,
-          "last": 2714,
+          "last": 2720,
           "dx": -42335,
           "dy": 0
         },
         {
-          "first": 2715,
-          "last": 3335,
-          "dx": 211675,
-          "dy": -501184
-        },
-        {
-          "first": 3336,
-          "last": 4323,
-          "dx": -42335,
-          "dy": -501184
-        },
-        {
-          "first": 4324,
-          "last": 4329,
+          "first": 2721,
+          "last": 2726,
           "dx": -296905,
           "dy": 95980
         }
@@ -51,35 +38,23 @@
           -8467,
           0
         ],
-        "3737": [
-          -8467,
-          -501184
-        ],
-        "3720": [
-          -76203,
-          -501184
-        ],
         "1601": [
           -76203,
           16934
         ]
       },
       "omit_shape_indices": [
+        0,
         1140,
-        1141,
-        3344,
-        3345
+        1141
       ],
       "blank_text_indices": [
         11,
         12,
-        13,
-        2725,
-        2726,
-        2727
+        13
       ],
-      "expected_source_shapes": 4330,
-      "expected_final_shapes": 4326
+      "expected_source_shapes": 2727,
+      "expected_final_shapes": 2724
     }
   },
   "author": {

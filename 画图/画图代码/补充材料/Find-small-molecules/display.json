@@ -1,0 +1,66 @@
+{
+  "canvas": {
+    "width": 1000,
+    "height": 924
+  },
+  "viewport": {
+    "width": 950,
+    "height": 890
+  },
+  "layouts": {
+    "stage1-small-molecule-performance": {
+      "shape_index_ranges": [
+        {
+          "first": 1,
+          "last": 621,
+          "dx": 211675,
+          "dy": -3483303
+        },
+        {
+          "first": 622,
+          "last": 1615,
+          "dx": -42335,
+          "dy": -3483303
+        },
+        {
+          "first": 1616,
+          "last": 1621,
+          "dx": -296905,
+          "dy": 95980
+        }
+      ],
+      "specific_shifts": {
+        "0": [
+          135467,
+          93133
+        ],
+        "1023": [
+          -8467,
+          -3483303
+        ],
+        "1006": [
+          -76203,
+          -3483303
+        ]
+      },
+      "omit_shape_indices": [
+        0,
+        630,
+        631
+      ],
+      "blank_text_indices": [
+        11,
+        12,
+        13
+      ],
+      "expected_source_shapes": 1622,
+      "expected_final_shapes": 1619
+    }
+  },
+  "author": {
+    "displayName": "Hongen Peng",
+    "initials": "HP",
+    "userId": "965de47efeb7ffa5",
+    "providerId": "Windows Live"
+  }
+}

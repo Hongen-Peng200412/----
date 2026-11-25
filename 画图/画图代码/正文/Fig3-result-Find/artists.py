@@ -1,9 +1,10 @@
 """绘制Find的指标柱与P/R分布, 只消费当前图已经计算的科学字段.
 
-draw_scores和draw_precision_recall由正文Fig3与两张关联补图显式复用. 方法次序、颜色及PDB抖动是这组Find展示约定, 不是中性绘图工具. 本文件不读取文件、不选择level、不构造其他图.
+draw_scores和draw_precision_recall由正文Fig3与三张关联补图显式复用. 方法次序、颜色及PDB抖动是这组Find展示约定, 不是中性绘图工具. 本文件不读取文件、不选择level、不构造其他图.
 """
 
 import numpy as np
+from matplotlib.colors import to_rgba
 
 MODELS = ("Emap", "Cryo", "GT")
 COLOURS = {"Emap": "#A1ABB3", "Cryo": "#5B72B7", "GT": "#138B8D"}
@@ -22,7 +23,7 @@ def draw_scores(ax, block, metrics, labels):
             stats = block["models"][model]["bars"][metric]
             values = np.asarray(block["models"][model]["values"][metric])
             jitter = np.random.default_rng(730 + metric_index * 13 + model_index).uniform(-0.075, 0.075, len(values))
-            ax.bar(x, stats["mean"], width=0.205, color=colour, alpha=0.27, edgecolor=colour, linewidth=0.65, zorder=1)
+            ax.bar(x, stats["mean"], width=0.205, facecolor=to_rgba(colour, 0.27), edgecolor=to_rgba(colour, 0.60), linewidth=0.85, zorder=1)
             ax.scatter(x + jitter, values, s=4, color=colour, alpha=0.15, linewidths=0, zorder=2)
             ax.vlines(x, stats["lower"], stats["upper"], color=colour, linewidth=1.15, zorder=4)
             ax.hlines([stats["lower"], stats["upper"]], x - 0.045, x + 0.045, color=colour, linewidth=1.15, zorder=4)
@@ -39,7 +40,7 @@ def draw_scores(ax, block, metrics, labels):
 
 
 def draw_precision_recall(ax, block, metrics, labels):
-    """按本图指标列表绘制反射KDE、原PDB散点、中位数与四分位.
+    """按本图指标列表绘制左侧半小提琴、右侧逐PDB散点、中位数与四分位.
 
     block: dict, 每个方法的distribution[指标].grid/density为(161,)配对曲线, quartiles为(3,)的25/50/75%分位. metrics如('precision05','recall05'), labels只决定同序轴文字; values[指标]为(N_pdb,)原0-1比例.
     """
@@ -50,12 +51,14 @@ def draw_precision_recall(ax, block, metrics, labels):
             stats = block["models"][model]["distribution"][metric]
             grid = np.asarray(stats["grid"])
             width = np.asarray(stats["density"]) * 0.37
-            ax.fill_betweenx(grid, x - width, x + width, facecolor=colour, alpha=0.18, edgecolor=colour, linewidth=0.65)
+            ax.fill_betweenx(grid, x - width, x, facecolor=colour, alpha=0.18, edgecolor=colour, linewidth=0.65)
+            # 仅沿云的左侧曲线描边, 基线和上下封口保留原轮廓线宽.
+            ax.plot(x - width, grid, color=colour, linewidth=0.85, alpha=0.48, zorder=1.1)
             values = np.asarray(block["models"][model]["values"][metric])
-            jitter = np.random.default_rng(970 + metric_index * 13 + model_index).uniform(-0.24, 0.24, len(values))
+            jitter = np.random.default_rng(970 + metric_index * 13 + model_index).uniform(0.06, 0.32, len(values))
             ax.scatter(x + jitter, values, s=4, color=colour, alpha=0.22, linewidths=0, zorder=2)
             q1, median, q3 = stats["quartiles"]
-            ax.vlines(x, q1, q3, color=colour, linewidth=1.9, zorder=4)
+            ax.vlines(x, q1, q3, color=colour, linewidth=1.55, zorder=4)
             ax.scatter([x], [median], s=16, facecolor="white", edgecolor=colour, linewidth=0.95, zorder=5)
     ax.set(
         xlim=(-0.65, (len(metrics) - 1) * 4.1 + 2.65),

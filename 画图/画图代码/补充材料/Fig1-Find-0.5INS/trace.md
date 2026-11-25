@@ -1,4 +1,4 @@
-# 补充 Fig1 的严格匹配与预算口径
+# 补充 Fig2 的严格匹配与预算口径
 
 本图对应正式图集[stage1结果.pptx](../../../PPT/stage1结果.pptx)中的`stage1-additional-analysis`. 本图只重建双向覆盖0.5的实例PRAUC及最终候选P/R, 外加100%/300%候选预算完成度. 0.5用于严格实例匹配; 候选类别归属与预算成功归属仍固定为0.3, 这三种职责不能混为同一个阈值.
 
@@ -17,7 +17,7 @@
 - 这两根的`evaluation/f2_centered_gaussian_macro_selected.jsonl`每行一个PDB, 保存全配体宏平均指标; `<pdb>/evaluation/f2_centered_gaussian_macro_selected.npz`保存上述完整两轴交集、原编号和选择.
 - GT/CA2的小分子原逐PDB汇总在`/storage/penghongen/AdaLigand_stage1_inference/small_molecule_only/test_0/{find_real_f2_gaussian,find_cryo_f2_gaussian}.per_pdb.jsonl`, 当前P/R从原交集重算, 不能把旧范围汇总直接当作所有指标的替代.
 
-正文Fig3唯一拥有`data.py`的具名条件读取与统计、`matching.py`的候选归属、`instance_metrics.py`的覆盖边/最大一对一匹配/阶梯PRAUC、`semantic.py`的语义并集, 以及`artists.py`的方法配色和P/R画法. 补充Fig1与Fig2明确调用这些文件, 各图的`build.py`独立声明输入条件和所需指标, 各自`plot.py`拥有本图显示. 文件之间没有通过TOOLS传播科学阈值或候选选择. `TOOLS/server_io/source.py`只负责原字节读取, 指定D盘缓存是`D:/AdaLigand_Visualization/server`, 缓存内容必须与服务器原件相同.
+正文Fig3唯一拥有`data.py`的具名条件读取与统计、`matching.py`的候选归属、`instance_metrics.py`的覆盖边/最大一对一匹配/阶梯PRAUC、`semantic.py`的语义并集, 以及`artists.py`的方法配色和P/R画法. 小分子基准、严格匹配及无 level 三张补图明确调用这些文件, 各图的`build.py`独立声明输入条件和所需指标, 各自`plot.py`拥有本图显示. 文件之间没有通过TOOLS传播科学阈值或候选选择. `TOOLS/server_io/source.py`只负责原字节读取, 指定D盘缓存是`D:/AdaLigand_Visualization/server`, 缓存内容必须与服务器原件相同.
 
 原GT/CA2推理的生产说明分别为`/home/penghongen/Feedback/Pocket_Plus/releases/Pocket_Plus_d24c9e99c664/Pocket_Plus/src/inference/README.md`和`/home/penghongen/Feedback/Pocket_Plus/releases/Pocket_Plus_96938959ed1a/Pocket_Plus/src/inference/README.md`; 本地阅读入口为`C:/Users/15919/Desktop/Pocket_Plus/src/inference/README.md`. 两种release对应不同受体, 不以当前HEAD或另一个受体版本替代.
 
@@ -25,7 +25,7 @@
 
 Emap2lig使用显式level根`/storage/penghongen/Emap2lig/contour_level_20261026/find/held_out_test_0`, 读取`evaluation/official_find_li.jsonl`和`evaluation/per_pdb/<pdb>.npz`. 生产说明为`/home/penghongen/Feedback/Emap2lig/releases/Emap2lig_3c489443d595/Emap2lig/显式level实验/README.md`, 本地入口`C:/Users/15919/Desktop/Emap2lig/显式level实验/README.md`.
 
-在固定0.3非小分子归属过滤之后, 0.5面板的匹配边要求交集占预测与真实区域的比例均至少0.5. P/R使用原最终选择, PRAUC按原资格和原评分的并列断点做最大一对一匹配及阶梯积分. 图中均值与95%区间按PDB等权、10,000次bootstrap、种子20260922; P/R密度使用0/1反射、0.045带宽系数. 当前入口不请求Dice, 因而不读取显式level的原密度和mapped blob坐标.
+在固定0.3非小分子归属过滤之后, 0.5面板的匹配边要求交集占预测与真实区域的比例均至少0.5. P/R使用原最终选择, PRAUC按原资格和原评分的并列断点做最大一对一匹配及阶梯积分. 图中均值与95%区间按PDB等权、10,000次bootstrap、种子20260922; P/R 的半小提琴使用 Scott 带宽, 在逐 PDB 观测范围内绘制, 右侧散点只作水平抖动. 当前入口不请求Dice, 因而不读取显式level的原密度和mapped blob坐标.
 
 ## 预算面板
 

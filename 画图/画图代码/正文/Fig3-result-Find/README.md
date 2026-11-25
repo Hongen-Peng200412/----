@@ -36,7 +36,7 @@
 
 每个方法的`values[指标]`为长度`n`的float列表, 沿`ids`逐PDB对齐. `bars[指标]`包含PDB等权`mean`与bootstrap区间的`lower/upper`, 只对本图使用的Dice/PRAUC存在. 顶层`bootstrap_replicates=10000`、`bootstrap_seed=20260922`固定重复次数和随机种子. 例如一个条形摘要的结构是`{"mean":0.5,"lower":0.4,"upper":0.6}`, 此例只展示格式, 不是实验观测.
 
-`distribution[指标]`只对本图的precision/recall存在. `grid`是0到1的161个横坐标, `density`是同长度的反射核密度估计, 按自身最大值归一到1, 不是概率质量; `quartiles`依次为25%、50%、75%分位. 顶层`kde_bandwidth=0.045`为估计器的带宽系数. 没有请求的字段不会以零值补齐.
+`distribution[指标]`只对本图的precision/recall存在. `grid`是该组观测最小值到最大值间的161个分数, `density`是同长度的高斯核密度估计, 按自身最大值归一到1, 不是概率质量; `quartiles`依次为25%、50%、75%分位. 顶层`kde_bandwidth="scott"`指定 Scott 带宽, 在原始逐 PDB 分数上估计密度. 没有请求的字段不会以零值补齐.
 
 正文Fig3另有`resolution`, float列表, 长度等于本范围PDB数, 单位Å, 与`ids`逐项对应. `paired_counts`的`find_higher/equal/emap_higher`表示CA2相对Emap2lig的逐PDB Dice比较, 相等容差为1e-12. 实际full计数是141/15/23, 三项和179; small为68/7/19, 三项和94. `paired_metric="dice"`明确散点和计数没有混用PRAUC.
 
@@ -79,3 +79,11 @@ D:/Anaconda/python.exe -X utf8 -B "画图/画图代码/正文/Fig3-result-Find/r
 需要明确临时目录时添加`--build temp/自定的空目录`, 目录必须全新或全空. `figure.json`声明正式PPT地址、完整图名、入口和主要输出. `build.py`只请求本图需要的条件和指标; `plot.py`只负责本图面板. 科学共用实现唯一位于正文Fig3的`data.py`、`matching.py`、`instance_metrics.py`与`semantic.py`, 通用传输、SVG转换和PPT装配分别由`TOOLS/server_io`与`TOOLS/ppt`提供.
 
 实际实验资产的生产命令、原release与元数据见[Find](../../../../追溯文档/source/Find.md)、[Emap2lig显式level](../../../../追溯文档/source/Emap2lig-level.md)、[Emap2lig无level](../../../../追溯文档/source/Emap2lig-nolevel.md)、[原始输入](../../../../追溯文档/source/原始输入.md)和[CryoAtom2受体](../../../../追溯文档/source/CryoAtom2受体.md). 代码所有权与本图选择见本目录trace, 本轮实际验收过程见[整理执行记录](../../../../talk/refactor/执行日志.md).
+
+## 正式主图的组成
+
+`build_statistics` 调用共享的数据入口和 `plot.render`, 生成当前评估范围的一行原生统计图元。主图使用 179 个全配体 PDB。SVG/PDF/PNG 为原生排版前的统计层预览。最终画面以 `candidate.pptx` 为准。`case/panel.py` 装配作者的三个标题和病例 d; `case/panel-d.xml` 保存病例组几何、连接符、文字及图片裁切, 配套的七幅 PNG 用嵌入对象名与 XML 对应。`scientific_receipt.json` 保存 PDB、原实例及两侧 blob 编号、两项整体 Dice 和两项局部 IoU。补充材料的 [小分子图](../../补充材料/Find-small-molecules/README.md) 调用相同统计入口并使用自己的图名和显示参数。
+
+调整 d 的组宽或位置时，修改 `case/layout.json` 的 `width_pt`、`left_pt` 和 `top_pt`，单位为 PPT 磅。组高按 `case/panel-d.xml` 保存的作者外框宽高比换算。三列方法名用 Calibri 11 磅粗体，PDB 编号和 Dice 用 Calibri 9.5 磅常规体。三个方法名和 A1B32 位点标签的手调文本框直接保存在病例 XML 中。其余文字的垂直偏移由 `text_shift_y_pt` 指定，`center_text_on` 中列出的文字与对应图框水平居中。
+
+同图集的浅色指标柱共用 0.85 磅同色边线，柱面与边线不透明度分别为 27% 和 60%。雨云左侧用 0.85 磅、48% 不透明度的同色线，四分位距用 1.55 磅线。以上线宽是 Matplotlib 导出前的数值，原生 PPT 按同一视口比例换算。

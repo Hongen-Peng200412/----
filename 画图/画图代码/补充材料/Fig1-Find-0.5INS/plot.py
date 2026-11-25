@@ -1,4 +1,4 @@
-"""只绘制补Fig1的严格0.5匹配分析和两个Find预算, 不绘制其他图.
+"""只绘制严格匹配补图的严格0.5匹配分析和两个Find预算, 不绘制其他图.
 
 render消费当前图的0.5指标与100%/300%预算均值区间. 0.5只用于左两列PRAUC/P/R, 预算命中仍沿用0.3固定归属. 输出本图SVG/PDF/PNG和一页scene.
 """
@@ -22,7 +22,7 @@ FIGURE = "stage1-additional-analysis"
 
 # ================================================================================================
 def render(data, summary, build: Path):
-    """构造补Fig1六面板, 保留原作者中列平移、文字间距与图例.
+    """构造严格匹配补图六面板, 保留原作者中列平移、文字间距与图例.
 
     data沿full/small原PDB轴提供oto05/precision05/recall05; summary键为(cohort,method,budget), mean/lower/upper单位均是0-1比例. build为本次temp子目录, 不从任何既有图稿读取数值.
     """
@@ -76,7 +76,7 @@ def render(data, summary, build: Path):
                         stats = summary[cohort, model, budget]
                         colour = COLOURS[model]
                         mean, lower, upper = np.asarray([stats["mean"], stats["lower"], stats["upper"]]) * 100
-                        ax.bar(x, mean, width=0.205, color=colour, edgecolor="none", zorder=2)
+                        ax.bar(x, mean, width=0.205, color=colour, edgecolor=colour, linewidth=0.85, zorder=2)
                         ax.vlines(x, lower, upper, color="#42515D", linewidth=0.85, zorder=3)
                         ax.hlines([lower, upper], x - 0.035, x + 0.035, color="#42515D", linewidth=0.85, zorder=3)
                         ax.text(x, upper + 3.2, f"{mean:.1f}", ha="center", va="bottom", fontsize=7.2, color="#263746")

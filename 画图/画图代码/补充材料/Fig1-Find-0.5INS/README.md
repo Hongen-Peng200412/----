@@ -1,6 +1,6 @@
-# 补充 Fig1: 严格实例匹配与预算完成度
+# 补充 Fig2: 严格实例匹配与预算完成度
 
-本目录只重建补充Fig1, 完整图名为`stage1-additional-analysis`. 正式图集是[stage1结果.pptx](../../../PPT/stage1结果.pptx). 入口生成一个单页、原生可编辑的候选PPT, 不覆盖作者图集; 当前双语备注在候选装配完成后从正式图集中按完整图名原样复制. 本图的科学输入与筛选口径见[trace.md](trace.md).
+本目录只重建补充Fig2, 完整图名为`stage1-additional-analysis`. 正式图集是[stage1结果.pptx](../../../PPT/stage1结果.pptx). 入口生成一个单页、原生可编辑的候选PPT, 不覆盖作者图集; 当前双语备注在候选装配完成后从正式图集中按完整图名原样复制. 本图的科学输入与筛选口径见[trace.md](trace.md).
 
 ## 本次构建文件
 
@@ -37,13 +37,13 @@
 
 每个方法的`values[指标]`为长度`n`的float列表, 沿`ids`逐PDB对齐. `bars[指标]`包含PDB等权`mean`与bootstrap区间的`lower/upper`, 只对本图使用的Dice/PRAUC存在. 顶层`bootstrap_replicates=10000`、`bootstrap_seed=20260922`固定重复次数和随机种子. 例如一个条形摘要的结构是`{"mean":0.5,"lower":0.4,"upper":0.6}`, 此例只展示格式, 不是实验观测.
 
-`distribution[指标]`只对本图的precision/recall存在. `grid`是0到1的161个横坐标, `density`是同长度的反射核密度估计, 按自身最大值归一到1, 不是概率质量; `quartiles`依次为25%、50%、75%分位. 顶层`kde_bandwidth=0.045`为估计器的带宽系数. 没有请求的字段不会以零值补齐.
+`distribution[指标]`只对本图的precision/recall存在. `grid`是该组观测最小值到最大值间的161个分数, `density`是同长度的高斯核密度估计, 按自身最大值归一到1, 不是概率质量; `quartiles`依次为25%、50%、75%分位. 顶层`kde_bandwidth="scott"`指定 Scott 带宽, 在原始逐 PDB 分数上估计密度. 没有请求的字段不会以零值补齐.
 
 
 
 ### data/completion_panels.json
 
-本文件只属于补充Fig1, 记录两个范围乘GT、CA2、Emap2lig三个方法的6组预算统计. 顶层`condition`为`explicit_emdb_level`, `panels`长6. 每组的`scope`为`find_full`或`find_stage1_small`, `domain`为`GT`、`CA2`或`Emap2lig`, `pdb_count`分别179/94, `occurrence_count`分别2502/821. `distributions`包含字符串键`100`和`300`, 每个键下是按PDB名排序的完整记录, 必须通过`pdb_id`与plot_data对齐, 不能按两个文件的行位置连接.
+本文件只属于补充Fig2, 记录两个范围乘GT、CA2、Emap2lig三个方法的6组预算统计. 顶层`condition`为`explicit_emdb_level`, `panels`长6. 每组的`scope`为`find_full`或`find_stage1_small`, `domain`为`GT`、`CA2`或`Emap2lig`, `pdb_count`分别179/94, `occurrence_count`分别2502/821. `distributions`包含字符串键`100`和`300`, 每个键下是按PDB名排序的完整记录, 必须通过`pdb_id`与plot_data对齐, 不能按两个文件的行位置连接.
 
 实际产物中`find_full`、`GT`、`100`的一个完整PDB记录如下:
 

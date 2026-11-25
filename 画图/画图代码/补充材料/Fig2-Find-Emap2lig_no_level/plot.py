@@ -1,4 +1,4 @@
-"""只绘制补Fig2的无显式level四面板, 不运行主图或其他补图.
+"""只绘制无显式 level补图的无显式level四面板, 不运行主图或其他补图.
 
 render接收本次no_level的逐PDB指标和分布, 输出SVG/PDF/PNG与本页scene. 共同Find科学指标和绘图原语由正文Fig3显式提供.
 """

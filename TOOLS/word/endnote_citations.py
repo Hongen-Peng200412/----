@@ -25,8 +25,8 @@ LAYOUT_MARKER = re.compile(r"(?m)^<!-- endnote-layout ([A-Za-z0-9_=-]+) -->\s*$"
 FIELD_ATTRIBUTE = "endnote-field"
 LEFT_DELIMITER, RIGHT_DELIMITER = "⟦", "⟧"
 DEFAULT_LAYOUT = (
-    f"<ENLayout><Style>Nature LigandSeek</Style><LeftDelim>{LEFT_DELIMITER}</LeftDelim><RightDelim>{RIGHT_DELIMITER}</RightDelim>"
-    "<FontName>Times New Roman</FontName><FontSize>12</FontSize><ReflistTitle>References</ReflistTitle>"
+    f"<ENLayout><Style>Nature</Style><LeftDelim>{LEFT_DELIMITER}</LeftDelim><RightDelim>{RIGHT_DELIMITER}</RightDelim>"
+    "<FontName>Calibri</FontName><FontSize>11</FontSize><ReflistTitle></ReflistTitle>"
     "<StartingRefnum>1</StartingRefnum><FirstLineIndent>0</FirstLineIndent><HangingIndent>720</HangingIndent>"
     "<LineSpacing>0</LineSpacing><SpaceAfter>0</SpaceAfter><HyperlinksEnabled>0</HyperlinksEnabled>"
     "<HyperlinksVisible>0</HyperlinksVisible><EnableBibliographyCategories>0</EnableBibliographyCategories></ENLayout>"
@@ -90,25 +90,11 @@ def _document_variables(settings):
 
 # ================================================================================================
 
-def prepare_citations(document: dict, library_xml: Path, source_text: str):
-    """将 Pandoc 引文换成 Word 写入阶段使用的标记, 并读取 Markdown 中的 EndNote 排版设置.
+def prepare_citations(document: dict, library_xml: Path) -> dict:
+    """将 Pandoc 引文换成写入 Word 时使用的占位符。
 
-    返回 `layout` 为 EN.Layout 的 XML 文字, `replacements` 的键为一次编译内的占位符, 值为临时引文文本或该处 Word 原生引文的 w:r XML 列表. 库快照只在遇到普通引用键时读取.
+    返回的字典以占位符为键，值是临时引文文本或旧回转稿保留的 Word 字段。库导出只在遇到普通引用键时读取。
     """
-    layout_matches = LAYOUT_MARKER.findall(source_text)
-    if len(layout_matches) > 1:
-        raise ValueError("Markdown 有多份 EndNote 输出样式设置。")
-    layout = _unpack(layout_matches[0]) if layout_matches else DEFAULT_LAYOUT
-    layout_xml = _xml(layout.encode("utf-8"))
-    if layout_xml.tag != "ENLayout":
-        raise ValueError("Markdown 的 EndNote 输出样式设置无效。")
-    # EndNote 会扫描 Word 原生公式里的字符, 因此每次编译给临时引文使用专用分隔符.
-    for name, value in (("LeftDelim", LEFT_DELIMITER), ("RightDelim", RIGHT_DELIMITER)):
-        delimiter = layout_xml.find(name)
-        if delimiter is None:
-            delimiter = etree.SubElement(layout_xml, name)
-        delimiter.text = value
-    layout = etree.tostring(layout_xml, encoding="unicode")
     records = None
     replacements = {}
 
@@ -173,14 +159,15 @@ def prepare_citations(document: dict, library_xml: Path, source_text: str):
         replacements[token] = replacement
         return {"t": "Str", "c": token}
 
+    # 旧回转稿可能带有排版注释。编译采用内置 Nature，略过这类注释并保留正文引文。
     blocks = [node for node in document["blocks"]
               if not (node["t"] == "RawBlock" and node["c"][0] == "html" and LAYOUT_MARKER.fullmatch(node["c"][1]))]
     document["blocks"] = _walk(blocks, convert)
-    return layout, replacements
+    return replacements
 
 
-def write_citations(word_path: Path, rewritten_path: Path, layout: str, replacements: dict):
-    """在排版完成的 DOCX 内替换引文标记, 并写入 Word EndNote 选项卡使用的 EN.Layout 设置."""
+def write_citations(word_path: Path, rewritten_path: Path, replacements: dict):
+    """在 DOCX 副本中写入临时引文，并指定模板使用的内置 Nature 样式和文献表版式。"""
     placed = set()
     with ZipFile(word_path) as original, ZipFile(rewritten_path, "w", ZIP_DEFLATED) as modified:
         for entry in original.infolist():
@@ -191,7 +178,7 @@ def write_citations(word_path: Path, rewritten_path: Path, layout: str, replacem
                 for child in list(variables):
                     if child.get(W + "name", "").startswith("EN."):
                         variables.remove(child)
-                etree.SubElement(variables, W + "docVar", {W + "name": "EN.Layout", W + "val": layout})
+                etree.SubElement(variables, W + "docVar", {W + "name": "EN.Layout", W + "val": DEFAULT_LAYOUT})
                 etree.SubElement(variables, W + "docVar", {
                     W + "name": "EN.InstantFormat",
                     W + "val": "<ENInstantFormat><Enabled>1</Enabled><ScanUnformatted>0</ScanUnformatted>"
@@ -244,25 +231,22 @@ def write_citations(word_path: Path, rewritten_path: Path, layout: str, replacem
 def read_citations(word_path: Path, rewritten_path: Path, library_xml: Path):
     """解析已保存的 EndNote Word 字段, 将可读引文交给现有 Markdown 回转主流程.
 
-    返回 `(pandoc_path, replacements, layout_marker)`，分别是 Pandoc 读取的 DOCX、占位符到 Markdown 引文的映射、以及保存 EN.Layout 的 HTML 注释. 常规引文还原为 `[@key]`, 附加选项或外库条目携带 Word 原字段.
+    返回 Pandoc 读取的 DOCX 路径及占位符到 Markdown 引文的映射。常规引文还原为 `[@key]`，附加选项或外库条目携带 Word 原字段。
     """
     records = None
     replacements = {}
     changed_parts = {}
-    layout_marker = ""
     with ZipFile(word_path) as word:
         settings = _xml(word.read("word/settings.xml")) if "word/settings.xml" in word.namelist() else None
         layout = None
         variables = settings.find(W + "docVars") if settings is not None else None
         if variables is not None:
             layout = next((item.get(W + "val") for item in variables if item.get(W + "name") == "EN.Layout"), None)
-            if layout:
-                layout_marker = "<!-- endnote-layout " + _pack(layout) + " -->"
         for name in word.namelist():
             if not STORIES.fullmatch(name):
                 continue
             payload = word.read(name)
-            if b"EN.CITE" not in payload and b"EN.REFLIST" not in payload and not layout_marker:
+            if b"EN.CITE" not in payload and b"EN.REFLIST" not in payload and not layout:
                 continue
             root = _xml(payload)
             # Pandoc 默认采用最终稿文字, 因此被修订删除或移出的 Word 运行不参与字段匹配.
@@ -289,7 +273,7 @@ def read_citations(word_path: Path, rewritten_path: Path, library_xml: Path):
                         stack[-1]["instructions"].append(child.text or "")
             if any("EN.CITE" in "".join(frame["instructions"]) or "EN.REFLIST" in "".join(frame["instructions"]) for frame in stack):
                 raise ValueError(f"{name} 中的 EndNote 字段没有结束标记。")
-            if layout_marker:
+            if layout:
                 layout_xml = _xml(layout.encode("utf-8"))
                 left = _text(layout_xml, "LeftDelim") or "{"
                 right = _text(layout_xml, "RightDelim") or "}"
@@ -360,8 +344,8 @@ def read_citations(word_path: Path, rewritten_path: Path, library_xml: Path):
                                 parent.remove(paragraph)
             changed_parts[name] = etree.tostring(root, encoding="UTF-8", xml_declaration=True, standalone=True)
         if not changed_parts:
-            return word_path, replacements, ""
+            return word_path, replacements
         with ZipFile(rewritten_path, "w", ZIP_DEFLATED) as modified:
             for entry in word.infolist():
                 modified.writestr(entry, changed_parts[entry.filename] if entry.filename in changed_parts else word.read(entry))
-    return rewritten_path, replacements, layout_marker
+    return rewritten_path, replacements

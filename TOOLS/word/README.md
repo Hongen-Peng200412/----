@@ -243,24 +243,24 @@ XLSX 中的合并关系会进入可编辑的 Word 表格。回转时以 Word 中
 
 ### 文献引用
 
-两个 Word 排版入口都默认使用 EndNote。Word 的字号、标题和图表版式由编译入口决定。引文与文末列表由 EndNote 的输出样式决定，默认采用 `Nature LigandSeek`。它沿用 EndNote 的 Nature 样式，并在会议论文条目中保留题名。
+两个 Word 排版入口默认使用 EndNote 自带的 `Nature` 输出样式，版式参照[导师样稿](../../RULES/Professor_Instruct/outline.docx)。Word 中由 EndNote 生成正文上标编号和文末参考文献表。文献表采用 Calibri 11 磅、单倍行距、0.5 英寸悬挂缩进，`References` 是文献表上方的独立标题。
 
 ```markdown
 已有研究给出了相关背景[@bai2015cryo; @jamali2024modelangelo]。
 ```
 
-1. 在 EndNote 打开 `references.endnote/LigandSeek.enl`。`LigandSeek.Data` 与 `.enl` 放在同一个目录。编译器读取 `references.endnote/records.xml`，用 EndNote 条目的 `Label` 匹配 Markdown 的 `@key`。首次在新电脑使用时，将 `Nature LigandSeek.ens` 放到 EndNote 的 Styles 文件夹，在 Word 的 **Select Another Style** 中选用一次，并在 EndNote 的 **Edit → Preferences → Temporary Citations** 将左右分隔符设为 `⟦` 和 `⟧`，记录号标记用 `#`，前缀标记用 `\`。当前电脑已完成设置。
-2. 用任一入口编译 Markdown。在 Word 打开新建文档，于 **EndNote 2025** 选项卡点一次 **Update Citations and Bibliography**，然后保存。EndNote 把临时引文变成活引用并生成文末参考文献。Word 显示字段代码时，用 `Alt+F9` 切换到引文结果。
-3. 在 Word 编辑正文，通过 **Insert Citation** 增加引文，通过 **Edit & Manage Citation(s)** 修改或移除引用。编辑条目题名、作者或 DOI 时，在 EndNote 库内更新该条目。更新引用后保存 Word，再用 `word_to_md.py` 回转。
-4. 回转稿的普通引用沿用 `[@key]`。含前后缀、页码、显示选项或库快照之外的引用，会在引文旁保存 `endnote-field` 属性。它保存该处实际 Word 字段，重编译时可以继续编辑。合并单元格的 HTML 表格用 `data-endnote-markdown` 保存引文。末尾的 `endnote-layout` 注释记录当前 EndNote 输出样式和文献表设置。复制回转稿时一并保留这些内容。
+1. 在 EndNote 打开 `references.endnote/LigandSeek.enl`。`.enl` 和同名 `.Data` 目录放在一起。
+2. 编译 Markdown 后，在 Word 的 **EndNote 2025** 选项卡点一次 **Update Citations and Bibliography** 并保存。现有 Word 稿可以在同一选项卡的 **Style** 中选择 `Nature`，再更新文献表。
+3. 在 Word 通过 **Insert Citation** 添加文献，通过 **Edit & Manage Citation(s)** 修改或移除引文。更新并保存后，用 `word_to_md.py` 回转。普通引文恢复成 `[@key]`。
 
-在 Word 插入 EndNote 库现有条目时，可以直接回转和重编译。要在 Markdown 中用一个新的普通 `[@key]` 手写引用，给库记录设置唯一 `Label`，然后用 EndNote 的 **File → Export** 导出 XML，取消勾选 **Export Selected References**，更新 `records.xml`。两个方向都可指定 `--endnote-xml` 读取另一个库的导出文件。库合并、迁移或重导入会改变记录号，需要重新导出。EndNote 按当前打开的库解析临时引文。
+首次在另一台电脑上处理编译稿时，如果 Word 未把 `⟦…⟧` 转成引文，在 EndNote 的 **Edit → Preferences → Temporary Citations** 将左右分隔符设为 `⟦` 和 `⟧`，记录号标记用 `#`。这是识别临时引文的设置。输出仍由内置 `Nature` 排版。
+
+题名、作者和 DOI 在 EndNote 库内维护。编译器通过 `references.endnote/records.xml` 的 `Label` 把 Markdown 引用键对应到库记录号。新增或重新编号后，用 EndNote 的 **File → Export** 导出全库 XML 更新该文件。可用 `--endnote-xml` 指定其他库的导出。旧回转稿中的引文字段和表格标记仍可读取，旧排版注释由当前 `Nature` 设置取代。
 
 旧版 Word 的上标文字及其字符样式仍可回转。需要编译旧版静态引用时使用 `--citation-engine pandoc`，并在需要时指定 `--bib`。单独指定 `--bib` 也会选用旧模式。旧模式生成的列表来自 BibTeX 和 `nature_article.csl`。Word 中更新后的文献条目由 EndNote 库维护。
 
 回转使用 Word 保存的正文内容及引用字段，并沿用现有图表与公式规则。Word 的审阅批注和修订历史由原工作稿保存。按《Nature》主刊的格式要求投稿时，从完成的工作稿用 **Convert to Plain Text** 生成提交副本。 [Nature 格式指南](https://www.nature.com/nature/for-authors/formatting-guide#References)
 
-阅读实现时依次查看 `endnote_citations.py` 的 `prepare_citations`、`write_citations` 和 `read_citations`。第一步根据 Label 决定临时引文，第二步使用与公式花括号分开的 `⟦…⟧` 写入 Word，第三步读取 `EN.CITE` 和 `EN.REFLIST` 字段，按 Word 的实际内容回转。
 
 ### 公式
 
@@ -284,7 +284,9 @@ Markdown 中的井号数决定 Word 的标题级别。前三个级别都用 12 �
 | --- | --- | --- | --- | --- |
 | `#` | 标题 1 | 粗体 | 12 磅 | Results |
 | `##` | 标题 2 | 粗体 | 12 磅 | Overview of LigandSeek |
-| `###` | 标题 3 | 斜体 | 0 磅 | LigandSeek assign ligand types and builds ligand structures accurately. |
+| `###` | 标题 3 | 斜体 | 0 磅 | Task definition |
+
+正文中的 `*blobs*` 和 `*de novo*` 使用 Markdown 原生斜体。二级标题需要整行斜体时，写成 `## *标题*`。Nature 版保留 Word 的二级标题层级，取消样式继承的粗体，段前设为 0 磅。
 
 Operation 版沿用 `D:/OneDrive/Operation.docx` 的 A4 页面和标题层级，四边页边距为 2.54 cm。阅读版正文为 10.5 磅、1.5 倍行距和 6 磅段后间距，图注与表注使用华文仿宋、9 磅、单倍行距。一级至六级标题均有独立样式，默认隐藏模板中的自动章节编号。
 

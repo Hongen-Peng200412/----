@@ -622,6 +622,10 @@ def _format_content_paragraphs(document, body_spacing: float, body_size: float, 
         elif paragraph.style.name.startswith("Heading"):
             paragraph_format.first_line_indent = Pt(0)
             paragraph_format.keep_with_next = True
+        elif paragraph.style.name == BIBLIOGRAPHY_STYLE and paragraph.text == "References":
+            paragraph.alignment = WD_ALIGN_PARAGRAPH.LEFT
+            paragraph_format.first_line_indent = Pt(0)
+            paragraph_format.keep_with_next = True
         elif paragraph.style.name in ("Body Text", "First Paragraph", "Normal"):
             if paragraph.text.strip():
                 paragraph_format.first_line_indent = Pt(2 * body_size)
@@ -827,6 +831,14 @@ def _apply_nature_layout(path: Path, image_align: str, image_size: str) -> None:
     for paragraph in document.paragraphs:
         if paragraph.style.name == "Table Caption":
             paragraph.paragraph_format.keep_with_next = True
+        if paragraph.style.name == "Heading 2":
+            text_runs = [run for run in paragraph.runs if run.text.strip()]
+            # 整行斜体的二级标题沿用作者样稿的斜体外观，同时保留 Word 的二级大纲。
+            if text_runs and all(run.italic is True for run in text_runs):
+                paragraph.paragraph_format.space_before = Pt(0)
+                for run in text_runs:
+                    if run.bold is None:
+                        run.bold = False
         for run in paragraph.runs:
             if run.font.name is None:
                 run.font.name = "Times New Roman"
@@ -1266,7 +1278,15 @@ def markdown_to_word(source: Path, target: Path, bibliography: Path | None = Non
                     pending.append(node["c"])
         original = copy.deepcopy(document) if citation_engine == "pandoc" else None
         if citation_engine == "endnote":
-            endnote_layout, endnote_replacements = prepare_citations(document, endnote_xml.resolve(), source_text)
+            endnote_replacements = prepare_citations(document, endnote_xml.resolve())
+            if endnote_replacements:
+                # 导师样稿在 EndNote 文献表上方使用独立的 References 标题。
+                document["blocks"].append({
+                    "t": "Div", "c": [
+                        ["", [], [["custom-style", BIBLIOGRAPHY_STYLE]]],
+                        [{"t": "Para", "c": [{"t": "Strong", "c": [{"t": "Str", "c": "References"}]}]}],
+                    ],
+                })
         keys = _citation_keys(document)
         _encode_references(document, keys, figure_numbers, source.parent, reference_numbers)
         if citation_engine == "pandoc":
@@ -1486,7 +1506,7 @@ def markdown_to_word(source: Path, target: Path, bibliography: Path | None = Non
             word.save(completed_word)
         if citation_engine == "endnote" and endnote_replacements:
             cited_word = figure_root / "with_endnote.docx"
-            write_citations(completed_word, cited_word, endnote_layout, endnote_replacements)
+            write_citations(completed_word, cited_word, endnote_replacements)
             os.replace(cited_word, completed_word)
         with ZipFile(completed_word) as package:
             damaged_member = package.testzip()
@@ -1844,7 +1864,7 @@ def word_to_markdown(source: Path, target: Path, *, endnote_xml: Path = ENDNOTE_
                     table._tbl.tblPr.remove(description)
             pandoc_source = media_root / "source_without_layout_metadata.docx"
             parsed_word.save(pandoc_source)
-        pandoc_source, endnote_markers, endnote_layout_marker = read_citations(
+        pandoc_source, endnote_markers = read_citations(
             pandoc_source, media_root / "source_with_citation_tokens.docx", endnote_xml.resolve(),
         )
         document = _as_json(
@@ -2182,7 +2202,5 @@ def word_to_markdown(source: Path, target: Path, *, endnote_xml: Path = ENDNOTE_
         for token, literal in {**citations, **endnote_markers, **images, **recovered, **booktabs_math}.items():
             if token not in table_citations:
                 markdown = markdown.replace(token, literal)
-        if endnote_layout_marker:
-            markdown = markdown.rstrip() + "\n\n" + endnote_layout_marker + "\n"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(_normalize_markdown_spacing(markdown), encoding="utf-8")

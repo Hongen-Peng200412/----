@@ -2,11 +2,9 @@
 
 ## Ligand-region detection for small molecules
 
-We evaluated small-molecule detection across 94 PDB entries containing 821 small-molecule instances. Emap2lig-Find received the EMDB-recommended contour level. At a bidirectional coverage threshold of 0.3, predictions assigned to other ligand classes were excluded from the small-molecule analysis, while unmatched background predictions counted as false positives.
+We also evaluated small-molecule detection across 94 PDB entries containing 821 small-molecule instances. For the following metrics, non-small-molecule ground-truth instances (such as sugars and metal ions) and associated predicted regions were excluded from both numerators and denominators. In this section, Emap2lig-Find was supplied with the EMDB-recommended contour level.
 
-Mean semantic Dice increased from 0.356 for Emap2lig-Find to 0.482 for LigandSeek-Find with CryoAtom2 receptors (CA2) and 0.576 with deposited receptors (GT). Mean instance-level PRAUC increased from 0.483 to 0.573 and 0.701, respectively ({{figref:stage1-small-molecule-performance|a}}). In the paired Dice comparison, LigandSeek-Find (CA2) scored higher than Emap2lig-Find on 68 of 94 entries, tied on 7 and scored lower on 19 ({{figref:stage1-small-molecule-performance|b}}).
-
-The improvement extended to the final set of predicted regions. With CA2 receptors, mean instance-level precision increased from 0.310 to 0.598 and mean recall from 0.553 to 0.626. With GT receptors, precision and recall reached 0.739 and 0.698, respectively ({{figref:stage1-small-molecule-performance|c}}). Thus, a larger fraction of the predicted regions matched small molecules, and a larger fraction of the deposited small molecules were recovered.
+Mean semantic Dice increased from 0.356 for Emap2lig-Find to 0.482 for LigandSeek-Find with CryoAtom2 receptors (CA2) and 0.576 with deposited receptors (GT). Mean instance-level PRAUC increased from 0.483 to 0.573 and 0.701, respectively ({{figref:stage1-small-molecule-performance|a}}). In the paired Dice comparison, LigandSeek-Find (CA2) scored higher than Emap2lig-Find on 68 of 94 entries, tied on 7 and scored lower on 19 ({{figref:stage1-small-molecule-performance|b}}). Similar gains were also observed in instance-level precision and recall ({{figref:stage1-small-molecule-performance|c}}). Mean precision increased from 0.310 for Emap2lig-Find to 0.598 with CA2 receptors and 0.739 with GT receptors. Mean recall likewise rose from 0.553 to 0.626 and 0.698, respectively. LigandSeek-Find therefore reduced false-positive predictions while recovering more true small-molecule instances.
 
 {{pptfig:"画图/PPT/stage1结果.pptx"|stage1-small-molecule-performance}}
 

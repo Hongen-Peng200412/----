@@ -161,7 +161,12 @@ def render(data, build: Path, cohort: str, figure: str):
             shape["name"] = f"raincloud-edge-{edges}"
             edges += 1
             continue
-        if shape.get("stroke_width") == ARTISTS.PR_CI_LINEWIDTH and shape["h"] == 0:
+        if (
+            shape.get("stroke_width") == ARTISTS.PR_CI_LINEWIDTH
+            and shape["h"] == 0
+            and shape.get("fill") == "none"
+            and shape.get("stroke", "").upper() in COLOURS.values()
+        ):
             shape["name"] = f"ci-cap-{caps}"
             caps += 1
             continue

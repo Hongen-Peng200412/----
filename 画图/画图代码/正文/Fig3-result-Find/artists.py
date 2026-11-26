@@ -6,7 +6,7 @@ draw_scores和draw_precision_recall由正文Fig3与三张关联补图显式复�
 import numpy as np
 from matplotlib.colors import to_rgba
 
-PR_CI_LINEWIDTH = 1.3
+PR_CI_LINEWIDTH = 1.1
 MODELS = ("Emap", "Cryo", "GT")
 COLOURS = {"Emap": "#A1ABB3", "Cryo": "#5B72B7", "GT": "#138B8D"}
 LABELS = {"Emap": "Emap2lig-Find", "Cryo": "LigandSeek-Find (CA2)", "GT": "LigandSeek-Find (GT)"}

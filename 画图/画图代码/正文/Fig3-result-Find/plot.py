@@ -148,16 +148,22 @@ def render(data, build: Path, cohort: str, figure: str):
     # 当前双语备注只由正式作者PPT维护, run.py在候选完成后原样复制; 图元阶段不另存一份图注.
     scene = export_scene(fig, figure, "", build, exemptions)
     # 保留与作者原生对象的名称对应, 以便逐点校验. 两种评估范围沿用原轴宽和方法间距.
+    # 跳过旧版逐 PDB 分布散点的对象名，保留作者对其余图元的引用。
     if cohort == "full":
-        source_indices = [*range(2715), *range(4324, 4330)]
+        source_indices = [*range(1625), *range(2699, 2715), *range(4324, 4330)]
     else:
-        source_indices = [0, *range(2715, 4330)]
+        source_indices = [0, *range(2715, 3744), *range(4308, 4330)]
     original_order = iter(source_indices)
     edges = 0
+    caps = 0
     for shape in scene["shapes"]:
         if shape.get("stroke_alpha") == 0.48 and shape.get("fill") == "none":
             shape["name"] = f"raincloud-edge-{edges}"
             edges += 1
+            continue
+        if shape.get("stroke_width") == ARTISTS.PR_CI_LINEWIDTH and shape["h"] == 0:
+            shape["name"] = f"ci-cap-{caps}"
+            caps += 1
             continue
         index = next(original_order)
         prefix = "text" if shape["kind"] == "text" else "data"
@@ -165,7 +171,7 @@ def render(data, build: Path, cohort: str, figure: str):
         if cohort == "small" and shape.get("text") in ("d", "e", "f"):
             shape["text"] = {"d": "a", "e": "b", "f": "c"}[shape["text"]]
 
-    assert edges == 6 and next(original_order, None) is None
+    assert edges == 6 and caps == 12 and next(original_order, None) is None
     (build / "scenes.json").write_text(json.dumps([scene], ensure_ascii=False), encoding="utf-8")
     (build / "manifest.json").write_text(
         json.dumps([{key: value for key, value in scene.items() if key != "shapes"}], ensure_ascii=False, indent=2),

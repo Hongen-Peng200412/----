@@ -29,7 +29,7 @@ Emap2lig原件根是`/storage/penghongen/Emap2lig/contour_level_20261026/find/he
 
 实例匹配要求交集占预测区域和真实区域均至少0.3, 以最大二分匹配得到一对一命中数. 最终候选P/R只使用`candidate_selected`, PRAUC则按`candidate_prauc_eligible`及原评分遍历断点, 每个断点做最大一对一匹配并累加新增recall乘precision, 不能把P/R单点代替PRAUC曲线.
 
-全配体和小分子分别以PDB为等权单位求条形均值, 10,000次PDB bootstrap, 种子20260922, 取2.5/97.5分位. P/R 以 Scott 带宽对原始逐 PDB 分数估计高斯核密度, 在观测范围内绘制左侧半小提琴; 右侧散点只在水平方向抖动, 同时标出25/50/75%分位, 不以候选数量加权PDB. 配对散点始终是同一PDB的Emap2lig Dice横轴与CA2 Dice纵轴. 颜色来自`/storage/penghongen/AdaLigand/held_out/held_out_base.jsonl`的`quality.map_resolution`, 单位Å, 不据此删除PDB.
+全配体和小分子分别以PDB为等权单位求条形均值, 10,000次PDB bootstrap, 种子20260922, 取2.5/97.5分位. P/R 以 Scott 带宽对原始逐 PDB 分数估计高斯核密度, 在观测范围内绘制对称小提琴; 空心圆和带端帽的误差线标出 PDB 等权均值及其 95% 自举区间. 配对散点始终是同一PDB的Emap2lig Dice横轴与CA2 Dice纵轴. 颜色来自`/storage/penghongen/AdaLigand/held_out/held_out_base.jsonl`的`quality.map_resolution`, 单位Å, 不据此删除PDB.
 
 显式level的生产说明为`/home/penghongen/Feedback/Emap2lig/releases/Emap2lig_3c489443d595/Emap2lig/显式level实验/README.md`, 本地为`C:/Users/15919/Desktop/Emap2lig/显式level实验/README.md`. 实验命令、模型和受体完整来源见[Find](../../../../追溯文档/source/Find.md)、[Emap2lig-level](../../../../追溯文档/source/Emap2lig-level.md)、[原始输入](../../../../追溯文档/source/原始输入.md)与[CryoAtom2受体](../../../../追溯文档/source/CryoAtom2受体.md).
 
@@ -39,6 +39,6 @@ Emap2lig原件根是`/storage/penghongen/Emap2lig/contour_level_20261026/find/he
 
 ## 9NVS 的整体和局部区域
 
-d 采用作者重新排版的三个整体视图和四个局部视图。左、中、右分别为真实区域、LigandSeek-Find (CA2) 和显式 level 的 Emap2lig-Find。实线框均定位 A1B32 (B:1001), 虚线框显示 Emap2lig 的两个受体相关假阳性。七幅原 PNG、裁切、框线、连接关系和原生文字存于本目录 `case/`。病例图像在正文下半页等比例放大, 与 a–c 的可见宽度对齐。d、方法名、Dice 与 IoU 均采用固定字号。方法名与 A1B32 标签沿用作者最终保存的文本框；PDB 编号、Dice 及其余局部标注居中于对应图框。病例组的位置和宽度由 `case/layout.json` 指定，外框宽高比来自 `case/panel-d.xml`。原八视图版本由 [BACKUP](../../BACKUP/Find/Stage1-visualization/trace.md) 独立追溯。
+d 采用作者重新排版的三个整体视图和四个局部视图。左、中、右分别为真实区域、LigandSeek-Find (CA2) 和显式 level 的 Emap2lig-Find。实线框均定位 A1B32 (B:1001), 虚线框显示 Emap2lig 的两个受体相关假阳性。七幅原 PNG、裁切、框线、连接关系和原生文字存于本目录 `case/`。病例组沿用作者在正文下半页保存的大小和位置。d、方法名、Dice 与 IoU 均采用固定字号。方法名与 A1B32 标签沿用作者最终保存的文本框；PDB 编号、Dice 及其余局部标注居中于对应图框。病例组的位置和宽度由 `case/layout.json` 指定，外框宽高比来自 `case/panel-d.xml`。原八视图版本由 [BACKUP](../../BACKUP/Find/Stage1-visualization/trace.md) 独立追溯。
 
 `case/science.py` 在显式 level 与 CA2 的逐 PDB JSONL 中定位 9nvs 的 semantic_macro_f1, 得到整体 Dice 0.160 和 0.757。相同条件的 9nvs 交集 NPZ 以原 occurrence_id=1 定位 A1B32, 分别以原 source_blob_index=2 和 1 定位 Emap 与 CA2 的预测, 按交集除以并集得到 IoU 0.306 和 0.656。原始服务器根、字段和两侧方法的核数都在该模块声明。d 的数值单位与 b 的逐 PDB Dice 和 c 的实例级精确率/召回率分开记录。

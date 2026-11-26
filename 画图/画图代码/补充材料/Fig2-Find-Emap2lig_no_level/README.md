@@ -36,7 +36,7 @@
 
 每个方法的`values[指标]`为长度`n`的float列表, 沿`ids`逐PDB对齐. `bars[指标]`包含PDB等权`mean`与bootstrap区间的`lower/upper`, 只对本图使用的Dice/PRAUC存在. 顶层`bootstrap_replicates=10000`、`bootstrap_seed=20260922`固定重复次数和随机种子. 例如一个条形摘要的结构是`{"mean":0.5,"lower":0.4,"upper":0.6}`, 此例只展示格式, 不是实验观测.
 
-`distribution[指标]`只对本图的precision/recall存在. `grid`是该组观测最小值到最大值间的161个分数, `density`是同长度的高斯核密度估计, 按自身最大值归一到1, 不是概率质量; `quartiles`依次为25%、50%、75%分位. 顶层`kde_bandwidth="scott"`指定 Scott 带宽, 在原始逐 PDB 分数上估计密度. 没有请求的字段不会以零值补齐.
+`distribution[指标]`只对本图的precision/recall存在. `grid`是该组观测最小值到最大值间的161个分数, `density`是同长度的高斯核密度估计, 按自身最大值归一到1, 不是概率质量; `mean/lower/upper` 是 PDB 等权均值及其 95% 自举区间的上下限. 顶层`kde_bandwidth="scott"`指定 Scott 带宽, 在原始逐 PDB 分数上估计密度. 没有请求的字段不会以零值补齐.
 
 
 

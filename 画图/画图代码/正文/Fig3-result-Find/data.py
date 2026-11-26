@@ -63,7 +63,7 @@ def prepare_find(store, condition: str, metrics: tuple[str, ...], with_completio
         - plot_data: dict, condition和cohorts.full/small; 每个cohort含ids/n/models, ids按原PDB顺序, 如small首个9lfa.
             - models[method].values[metric]: list[float], (N_pdb,), 0-1比例, 与ids逐PDB对齐.
             - models[method].bars[metric]: dict, mean/lower/upper为PDB等权均值和10,000次bootstrap的95%区间; 仅当前图请求的Dice/PRAUC.
-            - models[method].distribution[metric]: dict, grid/density均长161, 后者为Scott 带宽 KDE最大值归一到1; quartiles为25/50/75%分位; 仅当前图请求的P/R.
+            - models[method].distribution[metric]: dict, grid/density均长161, 后者为Scott 带宽 KDE最大值归一到1; mean/lower/upper为PDB等权均值及其95%自举区间; 仅当前图请求的P/R.
             - resolution: list[float], (N_pdb,), 原地图分辨率, 单位Å; 只有paired为True时存在.
             - paired_counts: dict[str,int], find_higher/equal/emap_higher为CA2相对Emap的Dice计数; 只有paired为True时存在.
         - completion_inputs: dict, with_completion=False时为空; 否则含facts/types/original_candidates.
@@ -241,21 +241,25 @@ def prepare_find(store, condition: str, metrics: tuple[str, ...], with_completio
                     distribution[metric] = {
                         "grid": grid.tolist(),
                         "density": (density / density.max()).tolist(),
-                        "quartiles": np.quantile(vector, [0.25, 0.5, 0.75]).tolist(),
                     }
             block["models"][method] = {"values": values, "distribution": distribution, "bars": {}}
-        bar_metrics = tuple(metric for metric in metrics if metric in ("dice", "oto03", "oto05"))
-        keys = [(method, metric) for method in METHODS for metric in bar_metrics]
+        # 同一批 PDB 重采样同时用于柱图与小提琴中的均值区间。
+        keys = [(method, metric) for method in METHODS for metric in metrics]
         matrix = np.column_stack([block["models"][method]["values"][metric] for method, metric in keys])
         rng = np.random.default_rng(20260922)
         boot = np.concatenate([matrix[rng.integers(0, len(ids), size=(250, len(ids)))].mean(axis=1) for _ in range(40)])
         bounds = np.quantile(boot, [0.025, 0.975], axis=0)
         for index, (method, metric) in enumerate(keys):
-            block["models"][method]["bars"][metric] = {
+            model = block["models"][method]
+            summary = {
                 "mean": float(matrix[:, index].mean()),
                 "lower": float(bounds[0, index]),
                 "upper": float(bounds[1, index]),
             }
+            if metric in model["distribution"]:
+                model["distribution"][metric].update(summary)
+            else:
+                model["bars"][metric] = summary
         if paired:
             difference = np.asarray(block["models"]["Cryo"]["values"]["dice"]) - np.asarray(
                 block["models"]["Emap"]["values"]["dice"]

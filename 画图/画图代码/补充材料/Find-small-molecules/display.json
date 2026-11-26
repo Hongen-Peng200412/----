@@ -18,13 +18,13 @@
         },
         {
           "first": 622,
-          "last": 1615,
+          "last": 1063,
           "dx": -42335,
           "dy": -3483303
         },
         {
-          "first": 1616,
-          "last": 1621,
+          "first": 1064,
+          "last": 1069,
           "dx": -296905,
           "dy": 95980
         }
@@ -53,8 +53,8 @@
         12,
         13
       ],
-      "expected_source_shapes": 1622,
-      "expected_final_shapes": 1619
+      "expected_source_shapes": 1070,
+      "expected_final_shapes": 1067
     }
   },
   "author": {

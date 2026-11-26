@@ -25,7 +25,7 @@
 
 Emap2lig使用显式level根`/storage/penghongen/Emap2lig/contour_level_20261026/find/held_out_test_0`, 读取`evaluation/official_find_li.jsonl`和`evaluation/per_pdb/<pdb>.npz`. 生产说明为`/home/penghongen/Feedback/Emap2lig/releases/Emap2lig_3c489443d595/Emap2lig/显式level实验/README.md`, 本地入口`C:/Users/15919/Desktop/Emap2lig/显式level实验/README.md`.
 
-在固定0.3非小分子归属过滤之后, 0.5面板的匹配边要求交集占预测与真实区域的比例均至少0.5. P/R使用原最终选择, PRAUC按原资格和原评分的并列断点做最大一对一匹配及阶梯积分. 图中均值与95%区间按PDB等权、10,000次bootstrap、种子20260922; P/R 的半小提琴使用 Scott 带宽, 在逐 PDB 观测范围内绘制, 右侧散点只作水平抖动. 当前入口不请求Dice, 因而不读取显式level的原密度和mapped blob坐标.
+在固定0.3非小分子归属过滤之后, 0.5面板的匹配边要求交集占预测与真实区域的比例均至少0.5. P/R使用原最终选择, PRAUC按原资格和原评分的并列断点做最大一对一匹配及阶梯积分. 图中均值与95%区间按PDB等权、10,000次bootstrap、种子20260922; P/R 的小提琴使用 Scott 带宽, 在逐 PDB 观测范围内绘制, 空心圆和误差线表示逐 PDB 等权均值和 95% 自举区间. 当前入口不请求Dice, 因而不读取显式level的原密度和mapped blob坐标.
 
 ## 预算面板
 

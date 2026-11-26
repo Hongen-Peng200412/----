@@ -1049,6 +1049,31 @@ def _apply_operation_layout(path: Path, reference: Path, image_align: str, image
     document.save(path)
 
 
+def _ppt_caption_body(text: str, bold: bytearray) -> str:
+    """合并作者粗体与段首面板编号的粗体；区间按原文字符计数。"""
+    # 面板的列举及说明分隔符按常规字重排印，即使在 PPT 中与字母一起加粗。
+    for separator in re.finditer(r"[,，、]", text):
+        bold[separator.start()] = 0
+    for panel in re.finditer(
+        r"(?m)^[ \t]*([a-z](?:[ \t]*[-–][ \t]*[a-z])?(?:[ \t]*[,，、][ \t]*[a-z](?:[ \t]*[-–][ \t]*[a-z])?)*)(?=[,，、])",
+        text,
+    ):
+        for label in re.finditer(r"[a-z](?:[ \t]*[-–][ \t]*[a-z])?", panel[1]):
+            start = panel.start(1) + label.start()
+            bold[start:start + len(label[0])] = b"\x01" * len(label[0])
+    # 公式由 Pandoc 整体解析，不能在 TeX 字符中间插入样式标记。
+    for formula in re.finditer(r"(?<!\\)(\$+)(?!\s)(.+?)(?<!\\)\1", text):
+        if not all(bold[formula.start():formula.end()]):
+            bold[formula.start():formula.end()] = bytes(len(formula[0]))
+    pieces = []
+    cursor = 0
+    for span in re.finditer(b"\x01+", bold):
+        pieces.extend((text[cursor:span.start()], '<span class="ppt-note-bold">',
+                       text[span.start():span.end()], "</span>"))
+        cursor = span.end()
+    return "".join(pieces) + text[cursor:]
+
+
 def markdown_to_word(source: Path, target: Path, bibliography: Path | None = None,
                      profile: str = "nature", reference: Path | None = None,
                      image_align: str = "center", image_size: str = "fit",
@@ -1085,6 +1110,7 @@ def markdown_to_word(source: Path, target: Path, bibliography: Path | None = Non
             raise ValueError(f"未知 Word 版式：{profile}")
         figure_specs = {}
         figure_index = {}
+        note_bold_ranges = {}
         figure_owners = {}
         deck_snapshots = {}
         rendered = {}
@@ -1115,7 +1141,7 @@ def markdown_to_word(source: Path, target: Path, bibliography: Path | None = Non
                 snapshot = figure_root / f"deck_{len(deck_snapshots) + 1:06d}.pptx"
                 shutil.copyfile(ppt_path, snapshot)
                 deck_snapshots[ppt_path] = snapshot
-                figure_index[ppt_path] = read_ppt_figures(snapshot)
+                figure_index[ppt_path] = read_ppt_figures(snapshot, bold_ranges=note_bold_ranges)
                 for name in figure_index[ppt_path]:
                     if name in figure_owners and figure_owners[name] != ppt_path:
                         raise ValueError(f"跨 PPT 图名重复：{name}，来自 {figure_owners[name]} 与 {ppt_path}")
@@ -1123,21 +1149,24 @@ def markdown_to_word(source: Path, target: Path, bibliography: Path | None = Non
             if figure_name not in figure_index[ppt_path]:
                 raise ValueError(f"PPT 图名不存在：{ppt_path} 中的 {figure_name}")
             page, caption = figure_index[ppt_path][figure_name]
+            caption = caption.replace("\v", "\n")
+            bold = bytearray(len(caption))
+            for start, end in note_bold_ranges.get(figure_name, ()):
+                bold[start:end] = b"\x01" * (end - start)
             # 独立的 ENGLISH: 或 ENGLISH：行分隔中文与英文图注; 匹配实际换行, 不匹配字面的 \\n.
             language_marker = re.search(r"(?:\A|(?<=[\r\n]))[ \t]*ENGLISH[:：][ \t]*(?:\r?\n|\r)", caption)
             if language_marker is not None:
-                caption = caption[language_marker.end():] if english else caption[:language_marker.start()]
-            caption = caption.strip()
-            caption = MANUAL_FIGURE_NUMBER.sub("", caption)
+                selected = slice(language_marker.end(), None) if english else slice(language_marker.start())
+                caption, bold = caption[selected], bold[selected]
+            start = len(caption) - len(caption.lstrip())
+            caption, bold = caption.strip(), bold[start:len(caption.rstrip())]
+            number = MANUAL_FIGURE_NUMBER.match(caption)
+            if number:
+                caption, bold = caption[number.end():], bold[number.end():]
             if caption:
                 title_end = re.search(r"。|\.(?=\s|$)|\n", caption)
                 split = title_end.end() if title_end else len(caption)
-                # 图注段首的面板字母、范围和并列标识均加粗, 如 a–c 或 e, f; 并列逗号及空格保持原格式.
-                body = re.sub(
-                    r"(?m)^([ \t]*)([a-z](?:[ \t]*[-–][ \t]*[a-z])?(?:[ \t]*[,，、][ \t]*[a-z](?:[ \t]*[-–][ \t]*[a-z])?)*)(?=[,，、])",
-                    lambda match: match.group(1) + re.sub(r"[a-z](?:[ \t]*[-–][ \t]*[a-z])?", r"**\g<0>**", match.group(2)),
-                    caption[split:],
-                )
+                body = _ppt_caption_body(caption[split:], bold[split:])
                 caption = f"**Fig. {figure_numbers[figure_name]} | {caption[:split]}**{body}"
             if not caption:
                 print(f"提示：{ppt_path} 第 {page} 页备注为空，Word 中不会生成该图的图注。", file=sys.stderr)
@@ -1226,6 +1255,10 @@ def markdown_to_word(source: Path, target: Path, bibliography: Path | None = Non
             spec = figure_specs[token]
             recognized_figures.add(token)
             caption_blocks = _as_json(pandoc, spec["caption"], PANDOC_INPUT)["blocks"] if spec["caption"] else []
+            caption_blocks = _walk_nodes(caption_blocks, lambda node: (
+                {"t": "Strong", "c": node["c"][1]}
+                if node.get("t") == "Span" and node["c"][0][1] == ["ppt-note-bold"] else node
+            ))
             alt = caption_blocks[0]["c"] if caption_blocks and caption_blocks[0]["t"] in ("Para", "Plain") else []
             replacements.append({
                 "t": "Figure", "c": [

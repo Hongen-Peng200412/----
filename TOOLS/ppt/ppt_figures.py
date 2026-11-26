@@ -21,8 +21,9 @@ FIGURE_NAME = re.compile(r"@@([^\s|{}]+)\Z")
 EXPORT_SCRIPT = Path(__file__).with_name("export_slide.ps1")
 
 
-def read_ppt_figures(ppt_path: Path) -> dict[str, tuple[int, str]]:
-    """返回图名到 (从 1 开始的页码, 原样备注文字) 的映射; 其他批注不参与定位."""
+def read_ppt_figures(ppt_path: Path, *, bold_ranges: dict[str, list[tuple[int, int]]] | None = None
+                     ) -> dict[str, tuple[int, str]]:
+    """返回图名到 (页码, 原样备注) 的映射；按需记录备注中显式粗体的字符区间 [起点, 终点)。"""
     from pptx import Presentation
 
     presentation = Presentation(ppt_path)
@@ -61,7 +62,20 @@ def read_ppt_figures(ppt_path: Path) -> dict[str, tuple[int, str]]:
             if figure_name in figures:
                 raise ValueError(f"PPT 图名重复：{figure_name}，第 {figures[figure_name][0]} 与 {page} 页")
             # 保留末尾换行, 使仅含 ENGLISH: 分隔行的空英文区也可被识别; 选择语言后再去除首尾空白.
-            note = slide.notes_slide.notes_text_frame.text if slide.has_notes_slide else ""
+            frame = slide.notes_slide.notes_text_frame if slide.has_notes_slide else None
+            note = frame.text if frame is not None else ""
+            if bold_ranges is not None and frame is not None:
+                ranges = []
+                offset = 0
+                for paragraph in frame.paragraphs:
+                    # 与 paragraph.text 使用相同的内容顺序，包括域和段内软换行。
+                    for child in paragraph._p.content_children:
+                        end = offset + len(child.text)
+                        if child.rPr is not None and child.rPr.b and end > offset:
+                            ranges.append((offset, end))
+                        offset = end
+                    offset += 1
+                bold_ranges[figure_name] = ranges
             figures[figure_name] = (page, note)
     return figures
 

@@ -22,6 +22,7 @@ def main() -> None:
     ensure_dependencies()
     from docx import Document
     from PIL import Image
+    from pptx import Presentation
 
     chinese = "中文标题。中文说明。"
     english = "English title. English description."
@@ -30,7 +31,8 @@ def main() -> None:
     panel_chinese += "\ne, f，两个面板。\nq,r,s，三个面板。\nt，u，中文逗号。\nv、w、中文顿号。\na-c, d, f–h，范围与单字母并列。\n比较 e, f，普通说明。"
     panel_english += "\ne, f, Two panels.\nq,r,s, Three panels.\nt，u，Chinese commas.\nv、w、Chinese list separators.\na-c, d, f–h, Mixed ranges and single panels.\nCompare e, f, ordinary prose."
     cases = [
-        (chinese + "\nENGLISH:\n" + english, chinese, english),
+        ("中文标题。参见 a，继续。 \nENGLISH:\nEnglish title. See a, then continue.",
+         "中文标题。参见 a，继续。", "English title. See a, then continue."),
         (chinese + "\nENGLISH：\n" + english, chinese, english),
         (chinese + "\r\nENGLISH:\r\n" + english, chinese, english),
         (chinese + "\rENGLISH：\r" + english, chinese, english),
@@ -63,6 +65,20 @@ def main() -> None:
             deck = work / f"case_{index}.pptx"
             suffix = f"-english-test-{index}"
             make_captioned_ppt(deck, notes, suffix, modern=index % 2 == 0)
+            if index == 0:
+                # 同一段中的局部粗体只能来自 PPT 字符属性，不能靠段首编号规则推断。
+                ppt = Presentation(deck)
+                frame = ppt.slides[0].notes_slide.notes_text_frame
+                frame.clear()
+                for i, (line, marked) in enumerate(zip(notes.split("\n"), ("a，", "ENGLISH:", "a,"))):
+                    paragraph = frame.add_paragraph() if i else frame.paragraphs[0]
+                    before, label, after = line.partition(marked)
+                    paragraph.add_run().text = before
+                    run = paragraph.add_run()
+                    run.text = label
+                    run.font.bold = True
+                    paragraph.add_run().text = after
+                ppt.save(deck)
             name = "fig-overview" + suffix
             assert read_ppt_figures(deck)[name][1] == notes, f"备注读取改变了 case {index}"
             decks.append(deck)
@@ -105,7 +121,7 @@ def main() -> None:
                     assert "Before Fig. 1a, b." in "\n".join(p.text for p in word.paragraphs)
                     first = captions[0]
                     title = "English title." if use_english else "中文标题。"
-                    assert "".join(run.text for run in first.runs if run.bold) == "Fig. 1 | " + title
+                    assert "".join(run.text for run in first.runs if run.bold) == "Fig. 1 | " + title + "a"
                     panels = next(p for p in captions if p.text.startswith(f"Fig. {len(cases)} | "))
                     panel_title = "Panel title." if use_english else "面板标题。"
                     assert "".join(run.text for run in panels.runs if run.bold) == (

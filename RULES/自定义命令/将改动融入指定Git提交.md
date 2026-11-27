@@ -32,7 +32,7 @@
 
 重整后只为实际捕获并验收的完整磁盘状态声明精确覆盖。旧新提交的历史关系对应，不代表旧全面快照与新提交文件逐字节相同；评论被提前融入的新版历史尤其不能用替换source_head制造覆盖。没有完整历史材料的中间提交如实显示未覆盖，不用当前CXS或ignored文件补造过去。当前入口仍只认服务器唯一有效回执。
 
-纯Git历史任务只写论文部署根，不更新实验产物目录中的说明。使用同步套件的 `--document-policy verify` 只读核对明确映射的现有说明；不一致时停止，不借同步修订科学目录。
+纯Git历史任务只写论文部署根，不更新实验产物目录中的说明。使用同步套件的 `--document-policy verify` 只读核对明确映射的现有说明。仅允许 CRLF 与 LF 换行格式不同，其他字节不一致时停止，不借同步修订科学目录。
 
 ```powershell
 D:/Anaconda/python.exe -X utf8 -B TOOLS/sync-to-server/sync.py snapshot --document-index 追溯文档/source/README.md --document-policy verify

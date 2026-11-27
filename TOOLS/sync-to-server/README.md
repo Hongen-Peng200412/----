@@ -67,7 +67,7 @@ D:/Anaconda/python.exe -X utf8 -B TOOLS/sync-to-server/sync.py reset-history --e
 
 ## 明确说明文件的同步范围
 
-历史重整只同步论文项目时, 使用 `--document-policy verify`: 按相同索引只读核对服务器现有说明, 不创建说明暂存、不开启写句柄、不修订实验目录; 任一字节不一致即停止。默认 `--document-policy update` 保持原有明确映射说明的更新行为, 只有该写入范围已获作者授权时使用。处理方式保存在本次 `manifest.json` 的 `document_policy` 字段中, 值为 `verify` 或 `update`; 旧清单没有该字段时仍按原 `update` 契约解释。恢复同一次事务沿用捕获清单中的方式, 不因新的命令参数改变范围。
+历史重整只同步论文项目时, 使用 `--document-policy verify`: 按相同索引只读核对服务器现有说明, 不创建说明暂存、不开启写句柄、不修订实验目录; 仅在此只读比较中将双方的 CRLF 视作 LF，其余字节差异均停止发布，包括空格、BOM、裸 CR 和末尾换行的增减。两端文件与快照均保留各自原字节。默认 `--document-policy update` 保持原有明确映射说明的更新行为, 只有该写入范围已获作者授权时使用。处理方式保存在本次 `manifest.json` 的 `document_policy` 字段中, 值为 `verify` 或 `update`; 旧清单没有该字段时仍按原 `update` 契约解释。恢复同一次事务沿用捕获清单中的方式, 不因新的命令参数改变范围。
 
 ```powershell
 D:/Anaconda/python.exe -X utf8 -B TOOLS/sync-to-server/sync.py snapshot --document-index 追溯文档/source/README.md --document-policy verify
@@ -88,7 +88,7 @@ D:/Anaconda/python.exe -X utf8 -B TOOLS/sync-to-server/sync.py snapshot --docume
 
 项目镜像和说明文件是两个独立写入范围：镜像的删除只限本次 `runs/<syncid>/project/`；说明文件只用既有文件的 `r+b` 写入、截断和复读核对，不创建目标目录、旁边临时文件或备份文件。旧说明字节只短期存入上述论文部署根 `control/document-stage/`，用于同一事务失败时恢复原目标，完成后清除。
 
-所有映射 MD 的原字节一致，且项目 Git 独立恢复通过，才允许发布镜像。项目构造、恢复或发布失败时，工具回滚自己已触及的说明；已有正式回执保持不变。同步期间应暂停同时编辑这些源说明和目标 MD。各目标原位写入不具备跨多个文件的外部可见原子性，成功条件是全部复核后共同发布，不是旁观者永远看不到中间写入。
+所有映射 MD 按当前说明策略核对通过，且项目 Git 独立恢复逐字节一致，才允许发布镜像。项目构造、恢复或发布失败时，工具回滚自己已触及的说明；已有正式回执保持不变。同步期间应暂停同时编辑这些源说明和目标 MD。各目标原位写入不具备跨多个文件的外部可见原子性，成功条件是全部复核后共同发布，不是旁观者永远看不到中间写入。
 
 查看实际完整历史及其对应精选提交：
 

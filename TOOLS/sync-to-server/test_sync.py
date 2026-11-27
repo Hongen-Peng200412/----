@@ -392,6 +392,10 @@ def main():
             results.append('published_' + failure + '_cleanup_failure_keeps_new_documents_and_resumes')
 
         # 历史整理模式既不能写目标, 也不能为说明创建回滚副本.
+        captured_md = b'line one\r\nline two\nlast\rword\r\n'
+        other_eol = b'line one\nline two\r\nlast\rword\n'
+        target_md = '/fake-server/one/trace.md'
+        (source / 'docs/a.md').write_bytes(captured_md)
         readonly_adapter = FakeSFTP({})
         readonly_adapter.files = {item['target']: (source / item['source']).read_bytes() for item in server.parse_document_index(source, 'docs/README.md')}
         readonly_documents = server.parse_document_index(source, 'docs/README.md')
@@ -402,24 +406,53 @@ def main():
             assert not readonly_stage.exists()
             assert not any(mode == 'r+b' for _, mode in readonly_adapter.calls)
             results.append('verify_document_policy_reads_only_without_stage')
-            readonly_adapter.files['/fake-server/one/trace.md'] = b'concurrent scientific explanation'
-            readonly_before = dict(readonly_adapter.files)
+            readonly_adapter.files[target_md] = other_eol
+            with server.document_scope(source, readonly_documents, readonly_stage, 'verify') as result:
+                assert result['changed'] == 0
             def reject_readonly_mismatch():
                 with server.document_scope(source, readonly_documents, readonly_stage, 'verify'):
                     raise AssertionError('mismatch reached publication')
-            reject(reject_readonly_mismatch)
-            assert readonly_adapter.files == readonly_before and not readonly_stage.exists()
+            for different in (other_eol[:-1], other_eol+b'\n', other_eol.replace(b'\rword', b'\nword'),
+                              other_eol.replace(b'line two', b'line  two'), b'\xef\xbb\xbf'+other_eol):
+                readonly_adapter.files[target_md] = different
+                reject(reject_readonly_mismatch)
+                assert readonly_adapter.files[target_md] == different and not readonly_stage.exists()
             assert not any(mode == 'r+b' for _, mode in readonly_adapter.calls)
-            results.append('verify_document_policy_mismatch_never_writes')
+            results.append('verify_mapped_MD_only_CRLF_LF_equivalent_preserves_lone_CR_BOM_spaces_final_newline')
+            readonly_adapter.files[target_md] = other_eol
+            with server.document_scope(source, readonly_documents, control / 'document-stage/test-update-eol', 'update') as result:
+                assert result['changed'] == 1
+            assert readonly_adapter.files[target_md] == captured_md
+            results.append('update_policy_writes_captured_line_endings_exactly')
 
         readonly_id = 'test-readonly-publication'
         previous = server.state()['current']['commit']
         writes_before = sum(mode == 'r+b' for _, mode in fake_sftp.calls)
+        fake_sftp.files[target_md] = other_eol
         stage(client, server, source, base, readonly_id, 'snapshot', previous, 'verify')
+        # 上传镜像自身仍须与捕获字节一致，说明的换行例外只适用于远端既有 MD。
+        mirror = server.ROOT / 'runs' / readonly_id / 'project/docs/a.md'
+        mirror.write_bytes(other_eol)
+        reject(lambda: server.main({'action': 'finalize', 'syncid': readonly_id}))
+        mirror.write_bytes(captured_md)
+        def change_target_after_restore(directory, manifest):
+            original_check(directory, manifest)
+            if directory.is_relative_to(server.ROOT / 'restore'):
+                fake_sftp.files[target_md] = other_eol[:-1]
+        with patch.object(server, 'check_tree', change_target_after_restore):
+            reject(lambda: server.main({'action': 'finalize', 'syncid': readonly_id}))
+        assert server.state()['reference'] == previous and fake_sftp.files[target_md] == other_eol[:-1]
+        fake_sftp.files[target_md] = other_eol
         readonly_published = server.main({'action': 'finalize', 'syncid': readonly_id})
         assert readonly_published['restored_verified'] and readonly_published['documents']['changed'] == 0
         assert sum(mode == 'r+b' for _, mode in fake_sftp.calls) == writes_before
         assert not server.state()['pending_documents'] and not server.state()['locked']
+        assert fake_sftp.files[target_md] == other_eol
+        restored = server.run(server.git_arguments(repository, server.ROOT) +
+                              ['show', readonly_published['commit'] + ':project/docs/a.md'], environment)
+        assert restored == captured_md
+        assert server.main({'action': 'verify', 'syncid': 'test-readonly-restore', 'commit': readonly_published['commit']})['restored_verified']
+        assert readonly_published['commit'] in [version['commit'] for version in server.main({'action': 'coverage'})['versions']]
         results.append('verify_document_policy_full_publication_restores_without_MD_writes')
 
         index_capture = base / 'index-change-capture'

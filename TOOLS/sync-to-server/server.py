@@ -200,12 +200,17 @@ def finish_documents(stage, keep_new):
     shutil.rmtree(stage)
 
 
+def same_mapped_markdown(captured, live):
+    """只读核对索引内的 MD 时只折叠 CRLF；裸 CR、末尾换行及其余字节均参与比较。"""
+    return captured.replace(b'\r\n', b'\n') == live.replace(b'\r\n', b'\n')
+
+
 @contextmanager
 def document_scope(project, documents, stage, policy):
     """更新显式映射的说明文件; 正式发布前失败时恢复同一目标的旧原字节.
 
     documents 为 source/target/sha256 记录列表, 不解释 MD 的科学内容.
-    policy为update或verify; verify只读比对原字节, 不创建说明暂存, 不写任一目标.
+    policy为update或verify; verify只读比对映射 MD，仅允许 CRLF 与 LF 的格式差异.
     old_file 仅暂存在论文部署 control 中, 成功或完成回滚后清除.
     若正式引用和有效回执均已发布本syncid, 收尾异常也保留新说明, 由同次resume清理锁和发布记录.
     """
@@ -227,7 +232,7 @@ def document_scope(project, documents, stage, policy):
         values.append((item, new, read_document(DOCUMENT_IO, item['target'])))
         targets.add(item['target'])
     if policy == 'verify':
-        if any(new != old for _, new, old in values):
+        if any(not same_mapped_markdown(new, old) for _, new, old in values):
             raise ValueError('只读核对发现服务器说明与本地不同; 不写目标, 需另获修订许可')
         yield {'verified': len(values), 'changed': 0}
         return
@@ -397,7 +402,8 @@ def main(request):
         manifest = json.loads(run(arguments + ['show', commit + ':snapshot/manifest.json'], environment))
     else:
         raise ValueError('未知操作')
-    scope = document_scope(directory / 'project', manifest['documents'], document_stage, manifest.get('document_policy', 'update')) if action == 'finalize' else nullcontext(None)
+    document_policy = manifest.get('document_policy', 'update')
+    scope = document_scope(directory / 'project', manifest['documents'], document_stage, document_policy) if action == 'finalize' else nullcontext(None)
     with scope as document_result:
         if action == 'finalize':
             (repository / 'info/attributes').write_text('* -text -filter -ident -working-tree-encoding\n', encoding='ascii')
@@ -438,8 +444,15 @@ def main(request):
         result = {'history_format': 2, 'generation': manifest['generation'], 'history_root': history_root, 'syncid': manifest['syncid'], 'commit': commit, 'source_head': manifest['head'], 'source_branch': manifest['branch'], 'source_dirty': manifest['dirty'], 'captured_utc': manifest['captured_utc'], 'files': len(manifest['files']), 'bytes': sum(item['bytes'] for item in manifest['files']), 'links': len(manifest['links']), 'run': str(ROOT / 'runs' / manifest['syncid']), 'complete': True, 'restored_verified': True, 'documents': {'mapped': len(manifest['documents']), 'live_verified': action == 'finalize', 'changed': document_result['changed'] if document_result else None}}
         if action == 'finalize':
             for item in manifest['documents']:
-                if hashlib.sha256(read_document(DOCUMENT_IO, item['target'])).hexdigest() != item['sha256']:
-                    raise ValueError('正式发布前说明文件字节发生变化: ' + item['target'])
+                live = read_document(DOCUMENT_IO, item['target'])
+                if hashlib.sha256(live).hexdigest() == item['sha256']:
+                    continue
+                if document_policy == 'verify':
+                    # 兼容仅含原 SHA 的清单。用捕获项目的原文作对照，先排除源文件被并发修改。
+                    captured = (directory / 'project' / item['source']).read_bytes()
+                    if hashlib.sha256(captured).hexdigest() == item['sha256'] and same_mapped_markdown(captured, live):
+                        continue
+                raise ValueError('正式发布前说明文件字节发生变化: ' + item['target'])
             pending = control / ('current-' + syncid + '.pending.json')
             pending.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
             journal = control / ('publication-' + syncid + '.pending.json')

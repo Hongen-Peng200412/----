@@ -1,5 +1,17 @@
 # Supplementary Information
 
+## Three-stage architecture of LigandSeek
+
+LigandSeek is an automated three-stage framework that reconstructs all-atom ligand poses from experimental cryo-EM density maps ({{figref:fig-overview-topology,fig-method-color3}}). Inputs comprise an experimental cryo-EM density map, a receptor structure and candidate ligand identities represented by SMILES strings[@weininger1988smiles]. The receptor can be either a deposited structure or a model reconstructed automatically from the density map by CryoAtom2[@cryoatom2_2025], enabling automated ligand modelling without manually built receptors. Across all stages, density information is encoded as a 56-channel multi-view density bank using spatial transformations, while receptor atoms are represented by 50-dimensional features. These atom features capture element types, residue identities, physicochemical properties and local packing environments.
+
+In the first stage, LigandSeek-Find (hereafter Find) uses a hybrid point–voxel network to locate candidate ligand regions (blobs) and extract auxiliary features ({{figref:fig-method-color3|a}}). By coupling a voxel-based 3D U-Net[@cicek20163dunet] with a point-cloud network[@wu2024ptv3] over receptor atoms through iterative feature refinement[@abramson2024alphafold3], Find jointly models the density bank and the surrounding receptor environment. Find operates on $80^3$ voxel crops and combines overlapping predictions through sliding-window inference to obtain a whole-map probability map. Subsequent thresholding, connected-component analysis and filtering yield candidate blobs for Match.
+
+In the second stage, LigandSeek-Match (hereafter Match) assigns chemical identities to candidate blobs across organic small molecules, metal ions, sugars and other ligand classes ({{figref:fig-method-color3|b}}). Match pairs a candidate encoder with an identity encoder in a cross-modal architecture. For each candidate blob, the candidate encoder applies a 3D U-Net to a local $48^3$ voxel crop to obtain a base voxel summary. It then integrates surrounding pocket atoms, blob features and auxiliary features from Find using cross-attention and feature-wise linear modulation (FiLM)[@perez2018film]. In parallel, the identity encoder represents the candidate SMILES strings within the same PDB entry by combining RDKit-derived molecular graphs, pretrained chemical language representations[@soares2025smited] and co-occurring ligand context. Cosine scoring over learned linear projections generates the candidate-to-identity matching score matrix, alongside a predicted foreground probability for each candidate.
+
+In the third stage, LigandSeek-Build (hereafter Build) receives the binding site located by Find and the SMILES identity assigned by Match ({{figref:fig-method-color3|c}}). It combines these inputs with the surrounding receptor pocket and local density to reconstruct an all-atom ligand pose. Its default engine for organic small molecules, density-guided PocketXMol (DG-PocketXMol), adapts the generative model PocketXMol[@pocketxmol] through density-conditioned fine-tuning. DG-PocketXMol incorporates experimental density into pose generation, guiding ligand reconstruction to satisfy both density contours and pocket chemical constraints. Because Find and Match output the binding site and ligand identity independently of pose generation, alternative downstream docking tools such as Vina[@trott2010vina], DiffDock[@corso2023diffdock] or EMERALD[@muenks2023emerald] can also be used in place of DG-PocketXMol.
+
+{{pptfig:"画图/PPT/Method总图.pptx"|fig-method-color3}}
+
 ## Ligand-region detection for small molecules
 
 We also evaluated small-molecule detection across 94 PDB entries containing 821 small-molecule instances. For the following metrics, non-small-molecule ground-truth instances (such as sugars and metal ions) and associated predicted regions were excluded from both numerators and denominators. In this section, Emap2lig-Find was supplied with the EMDB-recommended contour level.
@@ -8,7 +20,7 @@ Mean semantic Dice increased from 0.356 for Emap2lig-Find to 0.482 for LigandSee
 
 {{pptfig:"画图/PPT/stage1结果.pptx"|stage1-small-molecule-performance}}
 
-## Additional analyses of ligand-region detection
+## Ligand-region detection under stricter coverage and candidate limits
 
 We evaluated instance-level $\mathrm{PRAUC}_{0.5}$ at a stricter bidirectional coverage threshold of 0.5 using the same all-ligand and small-molecule cohorts. These comprised 179 PDB entries with 2,502 instances and 94 PDB entries with 821 small-molecule instances, respectively. For all ligands, PDB-equal means were 0.558 with GT receptors and 0.447 with CA2 receptors, compared with 0.152 for Emap2lig-Find ({{figref:stage1-additional-analysis|a}}). The corresponding small-molecule scores were 0.605, 0.499 and 0.337, preserving the same advantage ({{figref:stage1-additional-analysis|d}}). Instance-level precision and recall also remained higher with both LigandSeek-Find receptor inputs under this stricter criterion ({{figref:stage1-additional-analysis|b,e}}). Compared with the results at the 0.3 threshold ({{draft.md|figref:stage1-overall-performance(v1)|a}} and {{figref:stage1-small-molecule-performance|a}}), the relative advantage of LigandSeek-Find over Emap2lig-Find became even more pronounced as the threshold was tightened from 0.3 to 0.5.
 
@@ -18,7 +30,7 @@ From 100% to 300%, mean completion across all ligands increased from 66.4% to 71
 
 {{pptfig:"画图/PPT/stage1结果.pptx"|stage1-additional-analysis}}
 
-## Ligand-region detection without a supplied contour level
+## Emap2lig-Find evaluation without a supplied contour level
 
 We also evaluated Emap2lig-Find without an explicitly supplied EMDB-recommended contour level across the same all-ligand and small-molecule test cohorts ({{figref:stage1-no-level-comparison-NO_LEVEL}}). Across all ligands, its mean semantic Dice, instance-level $\mathrm{PRAUC}_{0.3}$ and $\mathrm{PRAUC}_{0.5}$ were 0.050, 0.255 and 0.126, respectively. The corresponding small-molecule scores were 0.073, 0.462 and 0.293 ({{figref:stage1-no-level-comparison-NO_LEVEL|a,c}}).
 
@@ -26,7 +38,7 @@ Without a supplied contour level, Emap2lig-Find returned an average of 353.9 can
 
 {{pptfig:"画图/PPT/stage1结果.pptx"|stage1-no-level-comparison-NO_LEVEL}}
 
-## Stage 1: Ablation of LigandSeek-Find
+## Internal ablation of LigandSeek-Find
 
 As shown in Table 1, we compared six model variants on the same full test set to assess the contributions of individual designs to ligand detection. Starting with a 3D U-Net receiving experimental density alone(Density only), we added difference density(+ Difference density), a multi-view density bank(+ Density bank) and receptor-atom features(+ Receptor features). We then introduced centroid-aware positional encoding in the receptor embedding head(+ Centroid encoding), followed by the final LigandSeek-Find model. The final model used receptor-atom binding probabilities predicted by the point-cloud branch for Gaussian candidate scoring, while other models used conventional inference without Gaussian candidate scoring.
 

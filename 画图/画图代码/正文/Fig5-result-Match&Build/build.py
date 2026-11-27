@@ -133,4 +133,10 @@ def build_native(output):
 
 
 def build(output):
-    return build_native(output)
+    """重算整页图表，将正式 CXS 的三幅导出装入 g–i 的原始分子框。"""
+    from visual.chimerax_views import insert_chimerax_views
+
+    native = build_native(output)
+    exports = ROOT / "画图/Chimera/BACKUP/stage2&3-visual/9WUP-FAD-ghi"
+    insert_chimerax_views(native, exports, native)
+    return native

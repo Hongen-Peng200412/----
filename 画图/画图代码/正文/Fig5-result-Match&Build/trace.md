@@ -1,6 +1,6 @@
 # Fig5的科学来源与重建口径
 
-Fig5完整标识为`stage2-stage3-results(v1)`, 正式页面在`画图/PPT/stage2-stage3结果.pptx`。本说明描述本图直接读取和统计, 不把作者显示资产或本次输出当作实验真值。分组来源进一步见[Match](../../../../追溯文档/source/Match.md)、[Build](../../../../追溯文档/source/Build.md)、[显式level的Emap2lig](../../../../追溯文档/source/Emap2lig-level.md)、[受控Find–Build](../../../../追溯文档/source/E2E-受控身份.md)、[原始输入](../../../../追溯文档/source/原始输入.md)和[CryoAtom2受体](../../../../追溯文档/source/CryoAtom2受体.md)。
+正文 Fig. 3 的稳定标识为`stage2-stage3-results(v1)`, 正式页面在`画图/PPT/stage2-stage3结果.pptx`。本说明描述本图直接读取和统计, 不把作者显示资产或本次输出当作实验真值。分组来源进一步见[Match](../../../../追溯文档/source/Match.md)、[Build](../../../../追溯文档/source/Build.md)、[显式level的Emap2lig](../../../../追溯文档/source/Emap2lig-level.md)、[受控Find–Build](../../../../追溯文档/source/E2E-受控身份.md)、[原始输入](../../../../追溯文档/source/原始输入.md)和[CryoAtom2受体](../../../../追溯文档/source/CryoAtom2受体.md)。
 
 ## a–c: 身份匹配
 
@@ -32,7 +32,15 @@ Emap实验显式传入EMDB推荐level L, 官方有效阈值为L/2。正式命令
 
 保留res_type<28且距任一展示构象8Å内的受体原子, 密度裁到全部构象包围盒±9Å。源密度为ZYX数组, origin/voxel_size为XYZÅ边界角点与间距; 三线性取样索引为`((xyz-origin)/voxel_size - 0.5)[:, ::-1]`。D是配体重原子值≥contour_canonical的比例; Clash按真实三维距离严格小于`0.75*(配体VDW半径+受体VDW半径)`计原子对, 不由二维交叉决定。RMSD直接取原评价, 不新叠合。
 
-四个构象共同确定PCA相机并保持右手系, 三方法共享缩放与取景。密度marching-cubes顶点按半体素中心转回世界坐标, 只显示三个顶点均距沉积配体<2Å的已有面片; 背景显示邻近沉积配体3.5Å或涉及真实碰撞的整残基。上述都是本图既有科学/显示定义, 不搬进TOOLS或改写服务器。
+四个构象共同确定右手 PCA 相机。三格共享中心、方向和比例，按全部可见受体短棒的投影边界留出至少 7 个显示像素。密度等值面的顶点按半体素中心转回世界坐标，只显示三个顶点均距沉积配体小于 2 Å 的已有面片。
+
+原生 PowerPoint 版本的局部卡通来自服务器 `/storage/penghongen/AdaLigand/Ori_Data/raw/rcsb_mmcif/9wup.cif` 中 A 链的 Cα、羰基取向与沉积螺旋、片层标注。距参考 FAD 小于 6 Å 的 Cα 以及所有碰撞残基构成初选，两端各延伸两个以肽键相连的残基。保留含碰撞端点的链段及含至少两个近邻 Cα 的链段。样条通过实际 Cα，显示截面依二级结构确定，着色后沿共用视角转为可编辑带面轮廓。
+
+Emap2lig-Build 的 14 对碰撞按受体 token 与 mmCIF 的世界坐标逐一连接到沉积 A 链（原子坐标容差 0.001 Å，原子名一致）。受体 token 的 `is_backbone` 将它们分成侧链 4 个原子、5 对，以及主链 6 个原子、9 对。三格均显示 Arg846、Tyr847、Thr924、Trp1064 的完整侧链和 Tyr847、Tyr848、Thr864 的主链短棒，短棒由沉积组分键表和真实肽键生成。g、h 的碰撞数均为零，i 的标记逐对连到对应的配体与受体重原子。
+
+## 正文显示来源
+
+正式页 g–i 采用[ChimeraX 最终会话](../../../Chimera/BACKUP/stage2&3-visual/9WUP-FAD-ghi/README.md)导出的三图。三格共用初始材料、参考 FAD 与局部密度、方向和尺度。原数据、分组、阈值和排名按上文计算。[会话追溯](ChimeraX/trace.md) 逐项连接材料与显示对象。[备份页](../../../PPT/BACKUP-stage3&3/BACKUP-ghi-v1.pptx) 收录相同排版与原生分子图元。
 
 ## 重建边界
 

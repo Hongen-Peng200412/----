@@ -161,6 +161,10 @@ def prepare(store, output: Path):
         "receptor_bonds": mapping[bonds[:, bond_keep]].T,
         "receptor_res_index": receptor["res_index"][keep],
         "receptor_atom_name": receptor["atom_name"][keep],
+        # 例如局部原子 99 的完整 token 行与链、主链标志，与本次裁切后的受体坐标同轴。
+        "receptor_full_index": ids,
+        "receptor_chain_index": receptor["chain_index"][keep],
+        "receptor_is_backbone": receptor["is_backbone"][keep],
     }
     # /storage/penghongen/AdaLigand/Ori_Data/density/9wup/exp.npz给origin/voxel_size(3,)XYZÅ及contour_canonical; 同目录exp.npy原密度squeeze后为ZYX. 只裁全部展示构象±9Å, 不改像素值或阈值, 生产说明同上述Ori_Data/README.md和docking/README.md.
     density_meta = store.npz(raw + f"/density/{pdb}/exp.npz")

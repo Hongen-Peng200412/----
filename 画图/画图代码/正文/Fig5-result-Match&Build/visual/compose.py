@@ -32,14 +32,18 @@ def scene(geometry, metrics):
                 font_family="Arial",
                 font=23,
                 bold=True,
-                color=geometry["methods"][method][3]["color"],
+                color=next(layer["color"] for layer in geometry["methods"][method] if layer["name"] == "PredictedLigand"),
             )
         )
     for column, (method, _) in enumerate(methods):
         x, y, width, height = 24 + 312 * column, 835, 280, 140
         for layer in geometry["methods"][method]:
             name = f"9wup_2_{method}_{layer['name']}"
-            if layer["kind"] == "lines":
+            if layer["kind"] == "ribbon":
+                shapes.append(dict(kind="path", name=name, x=x, y=y, w=width, h=height,
+                                   fill=layer["color"], fill_alpha=1, stroke="none", stroke_alpha=1,
+                                   stroke_width=0, dash="none", parts=layer["parts"]))
+            elif layer["kind"] == "lines":
                 lines = [
                     clipped
                     for line in layer["lines"]

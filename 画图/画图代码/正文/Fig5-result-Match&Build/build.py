@@ -13,7 +13,7 @@ NODE = Path.home() / ".cache/codex-runtimes/codex-primary-runtime/dependencies/n
 SCIENCE = HERE / "science.py"
 
 
-def build(output):
+def build_native(output):
     """读取本图原件、计算必要统计并应用本图作者显示; 返回单页candidate.pptx."""
     output.mkdir(parents=True, exist_ok=True)
     store = SourceStore(output / "downloads", Path("D:/AdaLigand_Visualization/server"))
@@ -130,3 +130,7 @@ def build(output):
 
     patch_presentation(output / "candidate.pptx", definition, excluded, recalculate_match_axes)
     return output / "candidate.pptx"
+
+
+def build(output):
+    return build_native(output)

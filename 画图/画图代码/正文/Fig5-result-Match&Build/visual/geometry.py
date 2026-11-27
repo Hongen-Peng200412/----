@@ -11,6 +11,7 @@ from scipy.spatial.distance import cdist
 from scipy.spatial import cKDTree
 from skimage.measure import marching_cubes
 from visual.arrays import prepare as prepare_arrays
+from visual.receptor import read_pocket, project_pocket
 from TOOLS.ppt.native_geometry import project, bonds_layer
 
 VDW = {
@@ -31,7 +32,7 @@ COLORS = dict(
     tuned="#4878B6",
     build="#94669C",
     gt="#279D98",
-    receptor="#7B8C55",
+    receptor="#82916F",
     density="#A5AFB7",
     clash="#C43D43",
 )
@@ -92,8 +93,13 @@ def prepare(store, build: Path):
     if np.linalg.det(rotation) < 0:
         rotation[:, 2] *= -1
     projected = (all_points - center) @ rotation
+    contact_pairs = [pair for method in ("official", "tuned", "build") for pair in row[method]["clash_indices"]]
+    pocket = read_pocket(store, arrays, contact_pairs)
     # 每例三格共享尺度. 不同案例独立取景, 物理比例尺单独记录.
     scale = min(248 / np.ptp(projected[:, 0]), 118 / np.ptp(projected[:, 1]))
+    # 受体可见短棒全部纳入同一窗口，特别是靠近下缘的 Thr864 肽段。
+    stick_extent = np.max(np.abs((pocket[1] - center) @ rotation), axis=0)
+    scale = min(scale, 133 / stick_extent[0], 63 / stick_extent[1])
     offset = np.array([140.0, 70.0])
     # 密度等值面来自作者推荐 contour_canonical; 仅保留距沉积配体 2 Å 内的已有面片.
     vertices, faces, _, _ = marching_cubes(
@@ -107,21 +113,10 @@ def prepare(store, build: Path):
         axis=0,
     )
     mesh = project(world, center, rotation, scale, offset)
-    # 背景保留接近真值或涉及碰撞的残基; 只显示已取景范围中的原子与键.
+    # 卡通和受体实键为三种方法的共同背景。红点位置仍逐一取自与碰撞计算相同的局部 token 数组。
     rc = arrays["receptor_xyz"]
-    res = arrays["receptor_res_index"]
-    selected_res = set(res[cKDTree(arrays["gt"]).query(rc)[0] < 3.5].tolist())
-    for method in ["official", "tuned", "build"]:
-        selected_res.update(
-            res[[p[1] for p in metrics[(pdb, occurrence)][method]["clash_indices"]]].tolist()
-        )
-    keep = np.isin(res, list(selected_res))
-    rb = arrays["receptor_bonds"]
-    rb = rb[keep[rb].all(1)]
     rp = project(rc, center, rotation, scale, offset)
-    # 越出统一视野的背景键不画; 配体与密度区域没有按方法裁剪.
-    in_frame = ((rp[:, :2] > [0, 0]) & (rp[:, :2] < [280, 140])).all(1)
-    rb = rb[in_frame[rb].all(1)]
+    receptor_layers = project_pocket(pocket, center, rotation, scale, offset, COLORS["receptor"])
     row = dict(
         pdb_id=pdb,
         occurrence_id=occurrence,
@@ -130,13 +125,14 @@ def prepare(store, build: Path):
         rotation=rotation.tolist(),
         pixels_per_A=float(scale),
         contour=float(arrays["contour"]),
+        visible_receptor_residues=pocket[3],
         methods={},
     )
     for method in ["official", "tuned", "build"]:
         points = project(arrays[method], center, rotation, scale, offset)
         gt = project(arrays["gt"], center, rotation, scale, offset)
         layers = [
-            bonds_layer(rp, rb, COLORS["receptor"], 1.05, 0.85, "Receptor"),
+            *receptor_layers,
             bonds_layer(mesh, edges, COLORS["density"], 0.45, 0.65, "ExperimentalDensity"),
             bonds_layer(gt, arrays["bonds"], COLORS["gt"], 1.30, 0.78, "ReferenceLigand"),
             bonds_layer(points, arrays["bonds"], COLORS[method], 2.5, 1.0, "PredictedLigand"),

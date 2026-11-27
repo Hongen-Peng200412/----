@@ -36,6 +36,8 @@ D:/Anaconda/python.exe -X utf8 -B "画图/画图代码/正文/Fig5-result-Match&
 `metadata.json::density_slice_xyz` 是 `[low,high]` 两个 XYZ 网格下标向量，低端含、高端不含；切数组时才反转为 ZYX。代码中的 `mapping` 将完整受体原子轴映射为局部轴，`-1` 表示未保留，只有两端均保留的原键进入 `receptor_bonds`。metadata 另保存原实例、原 Top-1 的采样编号/RMSD及本次实际来源，不从投影图片反推科学坐标。
 
 ## 阅读顺序
+g 采用沉积 FAD 中心的 PocketXMol C0 原 Top-1（sample 22）。h 采用 LigandSeek-Find 在沉积受体条件下预测的 blob 4 中心和给定的 FAD 身份，`local-c1` 原排名首位为 sample 26。h 的 `metadata.json::metrics.tuned` 保存预测 blob 编号、采样编号、输入中心 XYZ（Å）、原 RMSD 和服务器构象目录。本例 h 的密度覆盖为 45/53（图示 85%），Clash 为 0。i 取 Emap2lig 独立检测结果的原 rank 1。
+
 
 1. 读[trace.md](trace.md), 先分清Match的blob支持数、主比较的235实例和标准消融的446实例。
 2. 读`run.py → build.py → science.py`。`read_match(...,'main')`读取最强模型及身份分组; `read_main_build`读取三方共同实例。服务器读取旁的注释给出绝对路径、字段语义和现存生产README。

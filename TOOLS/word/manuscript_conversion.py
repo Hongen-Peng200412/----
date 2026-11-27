@@ -586,7 +586,7 @@ def _append_bibliography(document: dict, original: dict, pandoc: str,
         })
 
 
-def _format_content_paragraphs(document, body_spacing: float, body_size: float, *, center_authors: bool) -> None:
+def _format_content_paragraphs(document, body_spacing: float, body_indent: float, *, center_authors: bool) -> None:
     """设置论文开头和正文段落节奏, 并使块级公式保持独立、居中."""
     from docx.enum.text import WD_ALIGN_PARAGRAPH
     from docx.oxml.ns import qn
@@ -628,7 +628,7 @@ def _format_content_paragraphs(document, body_spacing: float, body_size: float, 
             paragraph_format.keep_with_next = True
         elif paragraph.style.name in ("Body Text", "First Paragraph", "Normal"):
             if paragraph.text.strip():
-                paragraph_format.first_line_indent = Pt(2 * body_size)
+                paragraph_format.first_line_indent = Pt(body_indent)
                 paragraph_format.line_spacing = body_spacing
                 paragraph_format.space_after = Pt(6)
         elif paragraph.style.name in ("Figure Caption", "Image Caption"):
@@ -787,6 +787,7 @@ def _apply_nature_layout(path: Path, image_align: str, image_size: str) -> None:
     from docx.oxml import OxmlElement
     from docx.oxml.ns import qn
     from docx.shared import Inches, Pt, RGBColor
+    from docx.text.paragraph import Paragraph
 
     document = Document(path)
     for section in document.sections:
@@ -828,10 +829,32 @@ def _apply_nature_layout(path: Path, image_align: str, image_size: str) -> None:
             style.paragraph_format.space_before = Pt(12)
         elif level >= 4:
             style.paragraph_format.space_before = Pt(9)
-    for paragraph in document.paragraphs:
-        if paragraph.style.name == "Table Caption":
+    _format_content_paragraphs(document, 2.0, 0, center_authors=False)
+    # 在原有 6 磅段后距上加 24 磅，约为 12 磅双倍行距正文的一行。
+    body_gap = Pt(30)
+    previous_body = None
+    previous_heading = False
+    for paragraph in document.iter_inner_content():
+        if not isinstance(paragraph, Paragraph):
+            previous_body = None
+            previous_heading = False
+            continue
+        style_name = paragraph.style.name
+        is_heading = style_name.startswith("Heading ")
+        is_body = (
+            style_name in ("Body Text", "First Paragraph", "Normal")
+            and bool(paragraph.text.strip())
+            and not paragraph._p.xpath("./m:oMathPara | ./w:pPr/w:numPr")
+        )
+        if previous_body is not None and (is_body or is_heading):
+            previous_body.paragraph_format.space_after = body_gap
+        if previous_heading and is_heading:
+            paragraph.paragraph_format.space_before = Pt(0)
+        previous_body = paragraph if is_body else None
+        previous_heading = is_heading
+        if style_name == "Table Caption":
             paragraph.paragraph_format.keep_with_next = True
-        if paragraph.style.name == "Heading 2":
+        if style_name == "Heading 2":
             text_runs = [run for run in paragraph.runs if run.text.strip()]
             # 整行斜体的二级标题沿用作者样稿的斜体外观，同时保留 Word 的二级大纲。
             if text_runs and all(run.italic is True for run in text_runs):
@@ -844,13 +867,10 @@ def _apply_nature_layout(path: Path, image_align: str, image_size: str) -> None:
                 run.font.name = "Times New Roman"
             if run.font.size is None:
                 run.font.size = Pt(12)
-            if paragraph.style.name == "Table Caption":
+            if style_name == "Table Caption":
                 run.font.bold = True
                 run.font.italic = False
-    _format_content_paragraphs(document, 2.0, 12, center_authors=False)
-    # 图注使用 12 pt 单倍行距, 给竖幅多面板图留出可读宽度; 正文仍为 12 pt 双倍行距.
-    for paragraph in document.paragraphs:
-        if paragraph.style.name in ("Figure Caption", "Image Caption"):
+        if style_name in ("Figure Caption", "Image Caption"):
             paragraph.paragraph_format.line_spacing = 1.0
     # 七列及以上的宽表使用紧凑单元格格式, 如并排展示两种受体下的三项指标, 防止正文缩进与双倍行距挤断数字.
     for table in document.tables:
@@ -1000,7 +1020,7 @@ def _apply_operation_layout(path: Path, reference: Path, image_align: str, image
         style.paragraph_format.alignment = (
             WD_ALIGN_PARAGRAPH.CENTER if level == 1 else WD_ALIGN_PARAGRAPH.LEFT
         )
-    _format_content_paragraphs(document, 1.5, 10.5, center_authors=True)
+    _format_content_paragraphs(document, 1.5, 21, center_authors=True)
     # 表格单元格不继承正文两字首行缩进和 1.5 倍行距, 防止短标签及数值被挤成多行.
     for table in document.tables:
         wide_table = len(table.columns) >= 7

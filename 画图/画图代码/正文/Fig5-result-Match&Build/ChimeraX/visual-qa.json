@@ -1,0 +1,53 @@
+{
+  "frame_size_px": [
+    1620,
+    810
+  ],
+  "roi_bounds_xy_px": [
+    [
+      375,
+      674,
+      973,
+      1273
+    ],
+    [
+      147,
+      642
+    ]
+  ],
+  "native_contrast_0_255": [
+    26.576737012938757,
+    16.69462847201108,
+    17.577216289562287
+  ],
+  "render_contrast_0_255": [
+    24.82414117225769,
+    16.02903621769535,
+    16.533557076094272
+  ],
+  "contrast_ratio": [
+    0.9340552664599938,
+    0.9601313527023612,
+    0.9406243175099483
+  ],
+  "mesh_pose_width_px": [
+    4.007698601035278,
+    21.271270111228898
+  ],
+  "mesh_pose_width_ratio": 0.18840899391896926,
+  "reference_width_px": 15.879194703206387,
+  "reference_pose_width_ratio": 0.7465090058173778,
+  "samples_mesh_pose_ref": [
+    1534,
+    1812,
+    1732
+  ],
+  "native_nominal_mesh_pose_ratio": 0.17998572208457567,
+  "native_ref_center_span": 0.5540779902512185,
+  "render_ref_center_span_estimate": 0.5543955588251812,
+  "ref_axis_bidirectional_p95_px": [
+    3.605551275463989,
+    1.4142135623730951
+  ],
+  "passed_contrast_width_span": true
+}

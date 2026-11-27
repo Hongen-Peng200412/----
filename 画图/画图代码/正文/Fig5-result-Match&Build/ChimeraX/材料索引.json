@@ -1,0 +1,850 @@
+{
+  "seed": "D:/BACK_UP/古法Chimera/stage3/初始材料_9WUP.cxs",
+  "matrix_sha256": "b8b1b02b1ab7ee17b232d35cf610662b50e3b7296ab5d7b1da45aabd509d92a3",
+  "pairs": {
+    "side": [
+      [
+        6,
+        6440
+      ],
+      [
+        38,
+        8150
+      ],
+      [
+        41,
+        7037
+      ],
+      [
+        42,
+        7037
+      ],
+      [
+        46,
+        6448
+      ]
+    ],
+    "main": [
+      [
+        35,
+        6447
+      ],
+      [
+        41,
+        6582
+      ],
+      [
+        42,
+        6582
+      ],
+      [
+        44,
+        6446
+      ],
+      [
+        44,
+        6456
+      ],
+      [
+        44,
+        6457
+      ],
+      [
+        44,
+        6458
+      ],
+      [
+        45,
+        6446
+      ],
+      [
+        45,
+        6447
+      ]
+    ]
+  },
+  "map_step": [
+    0.9960336089134216,
+    0.9960336089134216,
+    0.9960336089134216
+  ],
+  "map_origin": [
+    0.4980168044567108,
+    0.4980168044567108,
+    0.4980168044567108
+  ],
+  "side": [
+    [
+      0,
+      803
+    ],
+    [
+      0,
+      804
+    ],
+    [
+      0,
+      881
+    ],
+    [
+      0,
+      1021
+    ]
+  ],
+  "other": [
+    [
+      0,
+      656
+    ],
+    [
+      0,
+      674
+    ],
+    [
+      0,
+      730
+    ],
+    [
+      0,
+      732
+    ],
+    [
+      0,
+      772
+    ],
+    [
+      0,
+      773
+    ],
+    [
+      0,
+      805
+    ],
+    [
+      0,
+      806
+    ],
+    [
+      0,
+      821
+    ],
+    [
+      0,
+      822
+    ],
+    [
+      0,
+      823
+    ],
+    [
+      0,
+      825
+    ],
+    [
+      0,
+      826
+    ],
+    [
+      0,
+      827
+    ],
+    [
+      0,
+      828
+    ],
+    [
+      0,
+      829
+    ],
+    [
+      0,
+      830
+    ],
+    [
+      0,
+      836
+    ],
+    [
+      0,
+      837
+    ],
+    [
+      0,
+      838
+    ],
+    [
+      0,
+      839
+    ],
+    [
+      0,
+      840
+    ],
+    [
+      0,
+      841
+    ],
+    [
+      0,
+      842
+    ],
+    [
+      0,
+      884
+    ],
+    [
+      0,
+      1019
+    ],
+    [
+      0,
+      1020
+    ],
+    [
+      0,
+      1022
+    ],
+    [
+      0,
+      1023
+    ],
+    [
+      0,
+      1024
+    ],
+    [
+      1,
+      1572
+    ]
+  ],
+  "other_scaffold": [
+    [
+      0,
+      654
+    ],
+    [
+      0,
+      655
+    ],
+    [
+      0,
+      656
+    ],
+    [
+      0,
+      657
+    ],
+    [
+      0,
+      658
+    ],
+    [
+      0,
+      672
+    ],
+    [
+      0,
+      673
+    ],
+    [
+      0,
+      674
+    ],
+    [
+      0,
+      675
+    ],
+    [
+      0,
+      676
+    ],
+    [
+      0,
+      728
+    ],
+    [
+      0,
+      729
+    ],
+    [
+      0,
+      730
+    ],
+    [
+      0,
+      731
+    ],
+    [
+      0,
+      732
+    ],
+    [
+      0,
+      733
+    ],
+    [
+      0,
+      734
+    ],
+    [
+      0,
+      770
+    ],
+    [
+      0,
+      771
+    ],
+    [
+      0,
+      772
+    ],
+    [
+      0,
+      773
+    ],
+    [
+      0,
+      774
+    ],
+    [
+      0,
+      775
+    ],
+    [
+      0,
+      1017
+    ],
+    [
+      0,
+      1018
+    ],
+    [
+      1,
+      1570
+    ],
+    [
+      1,
+      1571
+    ],
+    [
+      1,
+      1572
+    ],
+    [
+      1,
+      1573
+    ],
+    [
+      1,
+      1574
+    ]
+  ],
+  "cartoon": [
+    [
+      [
+        0,
+        801,
+        0
+      ],
+      [
+        0,
+        802,
+        0
+      ],
+      [
+        0,
+        803,
+        2
+      ],
+      [
+        0,
+        804,
+        2
+      ],
+      [
+        0,
+        805,
+        2
+      ],
+      [
+        0,
+        806,
+        2
+      ],
+      [
+        0,
+        807,
+        0
+      ],
+      [
+        0,
+        808,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        819,
+        2
+      ],
+      [
+        0,
+        820,
+        2
+      ],
+      [
+        0,
+        821,
+        2
+      ],
+      [
+        0,
+        822,
+        2
+      ],
+      [
+        0,
+        823,
+        2
+      ],
+      [
+        0,
+        824,
+        0
+      ],
+      [
+        0,
+        825,
+        0
+      ],
+      [
+        0,
+        826,
+        2
+      ],
+      [
+        0,
+        827,
+        2
+      ],
+      [
+        0,
+        828,
+        2
+      ],
+      [
+        0,
+        829,
+        0
+      ],
+      [
+        0,
+        830,
+        0
+      ],
+      [
+        0,
+        831,
+        0
+      ],
+      [
+        0,
+        832,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        834,
+        0
+      ],
+      [
+        0,
+        835,
+        2
+      ],
+      [
+        0,
+        836,
+        2
+      ],
+      [
+        0,
+        837,
+        2
+      ],
+      [
+        0,
+        838,
+        1
+      ],
+      [
+        0,
+        839,
+        1
+      ],
+      [
+        0,
+        840,
+        1
+      ],
+      [
+        0,
+        841,
+        1
+      ],
+      [
+        0,
+        842,
+        1
+      ],
+      [
+        0,
+        843,
+        1
+      ],
+      [
+        0,
+        844,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        879,
+        2
+      ],
+      [
+        0,
+        880,
+        0
+      ],
+      [
+        0,
+        881,
+        0
+      ],
+      [
+        0,
+        882,
+        0
+      ],
+      [
+        0,
+        883,
+        1
+      ],
+      [
+        0,
+        884,
+        1
+      ],
+      [
+        0,
+        885,
+        1
+      ],
+      [
+        0,
+        886,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1019,
+        2
+      ],
+      [
+        0,
+        1020,
+        2
+      ],
+      [
+        0,
+        1021,
+        2
+      ],
+      [
+        0,
+        1022,
+        0
+      ],
+      [
+        0,
+        1023,
+        0
+      ],
+      [
+        0,
+        1024,
+        0
+      ]
+    ]
+  ],
+  "center": [
+    94.93073,
+    101.83703,
+    139.62225
+  ],
+  "rotation": [
+    [
+      -0.7761395424280906,
+      0.019898672763825342,
+      0.630247136845343
+    ],
+    [
+      0.060111448197342744,
+      0.9972848278038833,
+      0.04253922928071482
+    ],
+    [
+      -0.6276894331396161,
+      0.07090144606717991,
+      -0.7752283279592217
+    ]
+  ],
+  "contour": 0.2613414525985718,
+  "field_width_A": 36.68682956097932,
+  "metrics": {
+    "pdb_id": "9wup",
+    "occurrence_id": 2,
+    "occurrence": {
+      "candidate_id": 2,
+      "components": [
+        {
+          "auth_asym_id": "A",
+          "auth_seq_id": 1103,
+          "ccd_id": "FAD",
+          "icode": "",
+          "index": 1,
+          "label_asym_id": "E",
+          "label_seq_id": 1103
+        }
+      ],
+      "inter_bonds": [],
+      "is_covalent": false,
+      "kind": "CCD",
+      "n_heavy_atoms": 53,
+      "object_key": "CCD:FAD",
+      "pdb_id": "9wup",
+      "polymer_length": 1,
+      "type_tag": "small_molecule"
+    },
+    "gt": {
+      "density_fraction": 0.8490566037735849,
+      "density_mean": 0.7327777743339539,
+      "clash_pairs": 0,
+      "clash_atoms": 0,
+      "min_dist": 2.7753674371233585,
+      "clash_indices": []
+    },
+    "official": {
+      "density_fraction": 0.660377358490566,
+      "density_mean": 0.5238553285598755,
+      "clash_pairs": 0,
+      "clash_atoms": 0,
+      "min_dist": 2.560748165510221,
+      "clash_indices": [],
+      "rmsd": 3.8269862588615604
+    },
+    "tuned": {
+      "density_fraction": 0.8490566037735849,
+      "density_mean": 0.72037672996521,
+      "clash_pairs": 0,
+      "clash_atoms": 0,
+      "min_dist": 2.420564330699029,
+      "clash_indices": [],
+      "rmsd": 0.51560464739785
+    },
+    "build": {
+      "density_fraction": 0.7358490566037735,
+      "density_mean": 0.5264098048210144,
+      "clash_pairs": 14,
+      "clash_atoms": 8,
+      "min_dist": 1.6261502327002368,
+      "clash_indices": [
+        [
+          6,
+          98
+        ],
+        [
+          35,
+          105
+        ],
+        [
+          38,
+          366
+        ],
+        [
+          41,
+          154
+        ],
+        [
+          41,
+          310
+        ],
+        [
+          42,
+          154
+        ],
+        [
+          42,
+          310
+        ],
+        [
+          44,
+          104
+        ],
+        [
+          44,
+          114
+        ],
+        [
+          44,
+          115
+        ],
+        [
+          44,
+          116
+        ],
+        [
+          45,
+          104
+        ],
+        [
+          45,
+          105
+        ],
+        [
+          46,
+          106
+        ]
+      ],
+      "rmsd": 1.7883144559654474
+    }
+  },
+  "sources": [
+    {
+      "remote": "/storage/penghongen/PocketXMol/data/smiles-v1/frozen/test.jsonl",
+      "sha256": "b78a8c07b08a7c0ce9b7b519044804ea8cf0c3e5a864bfbfbfa6f329031a1ee6",
+      "bytes": 197317
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/smiles_assets/SMILE_coords/v1/9wup.npz",
+      "sha256": "cdee6adf634b1d124e5d75778bcb062043578611cd2a38a8ad04013bc1481da4",
+      "bytes": 2960
+    },
+    {
+      "remote": "/storage/penghongen/PocketXMol/sampling/official-SMILES/test/C0/occurrences.json",
+      "sha256": "eddacbac85b2d2750e752b84c3d0229a71cb780caff5791ff612c34fe3202f53",
+      "bytes": 681958
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/inputs/stage3/real_candidates.jsonl",
+      "sha256": "b745b1cfbbf88d737fa787662fa18227e3b66838a342680d9f158a50437cb7a6",
+      "bytes": 417959
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/evaluation/GT/docking_results.jsonl",
+      "sha256": "71d351f8fa798f32087926179c1233e60fa0bfb869cb95316d2d96f3d2be9488",
+      "bytes": 128881
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/GT/test/local-c1/9wup/4/scientific_input.json",
+      "sha256": "e765e503fff904b9b2176b398e7b26166b55920833ac96e0f00d9de084a06e98",
+      "bytes": 442
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/GT/test/local-c1/9wup/4/ranking.json",
+      "sha256": "24b2a138fb94f6a50fcb338dfe14ea5dd4161c8cd21f522fc9694216665cecf9",
+      "bytes": 36577
+    },
+    {
+      "remote": "/storage/penghongen/PocketXMol/sampling/official-SMILES/test/C0/9wup/2/poses.sdf",
+      "sha256": "34ea7180173fe6dbb59f0ab29909189d0040b5ab7936601c96945537fc431dad",
+      "bytes": 235586
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/GT/test/local-c1/9wup/4/poses.sdf",
+      "sha256": "fa2f64f9f2e8497e09fc41f5e08ff4a60be56091030992473ef9d8b6ae954dc0",
+      "bytes": 236386
+    },
+    {
+      "remote": "/storage/penghongen/Emap2lig/contour_level_20261026/build/build_occurrences.jsonl",
+      "sha256": "c4ef35d566a2040509a6f01610c6cd9da2e9458f96bbf2b5f4ddaa8160efd97e",
+      "bytes": 3480398
+    },
+    {
+      "remote": "/storage/penghongen/Emap2lig/contour_level_20261026/build/build/9wup/2/build_gate_job423330_20261026T202139_a2/preprocess/ligands/LIG.npz",
+      "sha256": "87204f9513092f79c93531ef69fdc815e3c5ea0529c2b80b8f8c40f51821ff91",
+      "bytes": 3205
+    },
+    {
+      "remote": "/storage/penghongen/Emap2lig/contour_level_20261026/build/build/9wup/2/build_gate_job423330_20261026T202139_a2/build_struct/blob_4/blob_4_LIG_27.cif",
+      "sha256": "9e4c56d498f01765295a399d3881327f705c232e594216330bf16cfca67983e6",
+      "bytes": 6813
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/parse/9wup/receptor_tokens.npz",
+      "sha256": "6e57dd3c9ac66881363d25c55aa5c395201a6ec658d7df2a1f76610198362614",
+      "bytes": 3799842
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/density/9wup/exp.npz",
+      "sha256": "7137c6980c44a9f2e8f0540a2dfcbfbc70295bc14bae526d9c68002a03ac8a5a",
+      "bytes": 6106
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/density/9wup/exp.npy",
+      "sha256": "587bb9b162de054797e09208d83c112a0c73907da9df21f7a7e336b7b8eef71c",
+      "bytes": 53925216,
+      "local": "D:\\AdaLigand_Visualization\\server\\storage\\penghongen\\AdaLigand\\Ori_Data\\density\\9wup\\exp.npy"
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/parse/9wup/occurrences.jsonl",
+      "sha256": "0ed10b2538a586e73b60cd76e86f466b60567b1ea298795a1f15a80a6307fdd2",
+      "bytes": 2696
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/raw/rcsb_mmcif/9wup.cif",
+      "sha256": "58ba040b2023eb8d7c6ebdaadb74bba547376d52ac3cd9038002ed5007d47072",
+      "bytes": 1831027
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/parse/9wup/receptor_tokens.npz",
+      "sha256": "6e57dd3c9ac66881363d25c55aa5c395201a6ec658d7df2a1f76610198362614",
+      "bytes": 3799842
+    },
+    {
+      "remote": "/storage/penghongen/PocketXMol/sampling/local_cov-C-T0-RA/test/C0/9wup/2/poses.sdf",
+      "sha256": "6048769521fbb1eb169be5312116b5de5970518001af2688a0b63f6c30407d95",
+      "bytes": 235686
+    },
+    {
+      "remote": "/storage/penghongen/Adaligand_E2E/test/test_0/build/PocketXMol-tuned/GT/test/local-c1/9wup/4/poses.sdf",
+      "sha256": "fa2f64f9f2e8497e09fc41f5e08ff4a60be56091030992473ef9d8b6ae954dc0",
+      "bytes": 236386
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/raw/rcsb_mmcif/9wup.cif",
+      "sha256": "58ba040b2023eb8d7c6ebdaadb74bba547376d52ac3cd9038002ed5007d47072",
+      "bytes": 1831027
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/density/9wup/exp.npy",
+      "sha256": "587bb9b162de054797e09208d83c112a0c73907da9df21f7a7e336b7b8eef71c",
+      "bytes": 53925216,
+      "local": "D:\\AdaLigand_Visualization\\server\\storage\\penghongen\\AdaLigand\\Ori_Data\\density\\9wup\\exp.npy"
+    },
+    {
+      "remote": "/storage/penghongen/AdaLigand/Ori_Data/density/9wup/exp.npz",
+      "sha256": "7137c6980c44a9f2e8f0540a2dfcbfbc70295bc14bae526d9c68002a03ac8a5a",
+      "bytes": 6106
+    }
+  ]
+}
